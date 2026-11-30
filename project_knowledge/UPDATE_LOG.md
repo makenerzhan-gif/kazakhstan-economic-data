@@ -628,3 +628,21 @@ during an NBK outage (2 h 20 min) is the lesser cost: it is committed.
 Not from the breaker, same run: 12 BNS trade datasets (elements 446905, 446906) stopped with a structural-change
 error, and two IMF series got HTTP 403.
 
+## 2026-11-30 — BNS trade workbooks: Kazakh region headings and footnote marks on HS codes (12 datasets)
+
+Run 115 stopped the twelve `bns_trade` datasets with a structural-change error (the run itself was not committed
+for other reasons, see the previous entry). The export and import workbooks (elements 446905, 446906; the export
+file is byte-identical to the one archived on 2026-11-28) changed in two ways:
+
+- the sheet of the current year («январь-сентябрь 2026г.») writes the region headings in Kazakh -- «Ақмола»,
+  «Батыс Қазақстан», «Алматы» (the oblast), «Алматы қаласы» (the city) ... 17 of the 20; the earlier sheets keep the
+  Russian ones. `bns_trade.KAZAKH_REGION_HEADINGS` maps them (the order of the blocks is the same in both
+  spellings). Kept in the parser, not in dictionaries/regions.csv: «Алматы» alone is the city elsewhere;
+- the natural gas line carries a footnote mark, `271121*` in the 2025 sheet and `271121**` in the 2026 one («в
+  объем импорта природного газа из Российской Федерации включен газ казахстанского происхождения,
+  возвращенный после переработки в РФ»). The mark is stripped; the line is data like any other.
+
+All twelve datasets read again and gain September 2026 (exports 7 895.6 mln USD, imports 5 761.8 mln USD). BNS
+also revised its preliminary January-August 2026 figures -- the revisions recorded today are the source's, all
+inside 2026: e.g. natural gas exports in June 2026 from 9.7 to 126.3 mln USD (total exports of the month +117 mln).
+Nothing before 2026 changed; the history guard reports nothing.
