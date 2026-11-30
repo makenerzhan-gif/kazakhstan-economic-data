@@ -34,7 +34,7 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from lib import history_guard, pipeline_logging, run_report, staleness, unified  # noqa: E402
+from lib import history_guard, host_breaker, pipeline_logging, run_report, staleness, unified  # noqa: E402
 import update_bns, update_nbk, update_minfin, update_imf, update_ardfm, update_wb, update_kase, update_foreign  # noqa: E402
 import update_dims, update_derived  # noqa: E402
 import build_project_knowledge, build_calendar, build_dashboard  # noqa: E402
@@ -206,6 +206,7 @@ def announce_cross_source(failed: list[str]) -> None:
 def main() -> int:
     run_ts = datetime.now().isoformat()
     logger = pipeline_logging.RunLogger(run_timestamp=run_ts)
+    host_breaker.install()         # a host that accepts no connection is asked three times, not once per series
 
     # The agencies' scalar updaters read and write only their own files, so they run side by side
     # (PARALLEL_GROUPS); the rest follows in order. update_derived last: its scalar series are

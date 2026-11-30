@@ -645,3 +645,9 @@ Taldau lacks from the bulletin and keeps Taldau wherever it has a value. Loaded 
 
 The 1 152 "new" warnings of run 114 are the NBK datasets' usual ones: the baseline of known warnings was
 written on 2026-11-28 while the NBK API was down.
+
+**A host that does not answer is asked three times, not once per series** (`lib/host_breaker.py`, installed by
+`update_all`). On 2026-11-28 data.nationalbank.kz accepted no connection all day; 166 NBK series each waited out
+a connect timeout and the two runs took 2 h 23 min and 2 h 16 min instead of about 55 minutes. After three
+connection failures in a row a host is skipped for five minutes (its series fail at once and keep their previous
+data, as before), then one request is let through. A slow answer or an HTTP error does not count.
