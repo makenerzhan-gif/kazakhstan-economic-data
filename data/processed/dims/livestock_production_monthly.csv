@@ -15733,6 +15733,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ABY,MILK,"Молоко, тыс. тонн",39.202966,level
 2026-08-01,ABY,MILK,"Молоко, тыс. тонн",37.149928,level
 2026-09-01,ABY,MILK,"Молоко, тыс. тонн",35.717772,level
+2026-10-01,ABY,MILK,"Молоко, тыс. тонн",27.686406,level
 2020-01-01,AKM,MILK,"Молоко, тыс. тонн",15.75641,level
 2020-02-01,AKM,MILK,"Молоко, тыс. тонн",18.2245,level
 2020-03-01,AKM,MILK,"Молоко, тыс. тонн",28.76571,level
@@ -15814,6 +15815,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKM,MILK,"Молоко, тыс. тонн",26.67959,level
 2026-08-01,AKM,MILK,"Молоко, тыс. тонн",24.472571,level
 2026-09-01,AKM,MILK,"Молоко, тыс. тонн",24.056092,level
+2026-10-01,AKM,MILK,"Молоко, тыс. тонн",20.008344,level
 2020-01-01,AKT,MILK,"Молоко, тыс. тонн",5.54396,level
 2020-02-01,AKT,MILK,"Молоко, тыс. тонн",15.37996,level
 2020-03-01,AKT,MILK,"Молоко, тыс. тонн",30.07193,level
@@ -15895,6 +15897,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKT,MILK,"Молоко, тыс. тонн",23.016282,level
 2026-08-01,AKT,MILK,"Молоко, тыс. тонн",20.905768,level
 2026-09-01,AKT,MILK,"Молоко, тыс. тонн",19.443795,level
+2026-10-01,AKT,MILK,"Молоко, тыс. тонн",15.384888,level
 2020-01-01,ALA,MILK,"Молоко, тыс. тонн",0.3856,level
 2020-02-01,ALA,MILK,"Молоко, тыс. тонн",0.0639,level
 2020-03-01,ALA,MILK,"Молоко, тыс. тонн",0.0664,level
@@ -15976,6 +15979,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALA,MILK,"Молоко, тыс. тонн",0.0236,level
 2026-08-01,ALA,MILK,"Молоко, тыс. тонн",0.0254,level
 2026-09-01,ALA,MILK,"Молоко, тыс. тонн",0.0255,level
+2026-10-01,ALA,MILK,"Молоко, тыс. тонн",0.0255,level
 2020-01-01,ALM,MILK,"Молоко, тыс. тонн",51.53533,level
 2020-02-01,ALM,MILK,"Молоко, тыс. тонн",44.9148,level
 2020-03-01,ALM,MILK,"Молоко, тыс. тонн",58.75361,level
@@ -16057,6 +16061,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALM,MILK,"Молоко, тыс. тонн",32.608758,level
 2026-08-01,ALM,MILK,"Молоко, тыс. тонн",33.647262,level
 2026-09-01,ALM,MILK,"Молоко, тыс. тонн",38.92623,level
+2026-10-01,ALM,MILK,"Молоко, тыс. тонн",36.277115,level
 2020-01-01,AST,MILK,"Молоко, тыс. тонн",0.0135,level
 2020-02-01,AST,MILK,"Молоко, тыс. тонн",0.0135,level
 2020-03-01,AST,MILK,"Молоко, тыс. тонн",0.0133,level
@@ -16138,6 +16143,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AST,MILK,"Молоко, тыс. тонн",0.0233,level
 2026-08-01,AST,MILK,"Молоко, тыс. тонн",0.0229,level
 2026-09-01,AST,MILK,"Молоко, тыс. тонн",0.0164,level
+2026-10-01,AST,MILK,"Молоко, тыс. тонн",0.0164,level
 2020-01-01,ATY,MILK,"Молоко, тыс. тонн",2.2394,level
 2020-02-01,ATY,MILK,"Молоко, тыс. тонн",2.4945,level
 2020-03-01,ATY,MILK,"Молоко, тыс. тонн",3.7159,level
@@ -16219,6 +16225,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ATY,MILK,"Молоко, тыс. тонн",3.3398,level
 2026-08-01,ATY,MILK,"Молоко, тыс. тонн",3.8833,level
 2026-09-01,ATY,MILK,"Молоко, тыс. тонн",3.2678,level
+2026-10-01,ATY,MILK,"Молоко, тыс. тонн",2.1423,level
 2020-01-01,KRG,MILK,"Молоко, тыс. тонн",10.2814,level
 2020-02-01,KRG,MILK,"Молоко, тыс. тонн",17.63815,level
 2020-03-01,KRG,MILK,"Молоко, тыс. тонн",40.23869,level
@@ -16300,6 +16307,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KRG,MILK,"Молоко, тыс. тонн",23.35682,level
 2026-08-01,KRG,MILK,"Молоко, тыс. тонн",19.80107,level
 2026-09-01,KRG,MILK,"Молоко, тыс. тонн",25.67066,level
+2026-10-01,KRG,MILK,"Молоко, тыс. тонн",15.51191,level
 2020-01-01,KST,MILK,"Молоко, тыс. тонн",19.51859,level
 2020-02-01,KST,MILK,"Молоко, тыс. тонн",26.51982,level
 2020-03-01,KST,MILK,"Молоко, тыс. тонн",26.12942,level
@@ -16381,6 +16389,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KST,MILK,"Молоко, тыс. тонн",24.873252,level
 2026-08-01,KST,MILK,"Молоко, тыс. тонн",14.526914,level
 2026-09-01,KST,MILK,"Молоко, тыс. тонн",14.109829,level
+2026-10-01,KST,MILK,"Молоко, тыс. тонн",12.988455,level
 2020-01-01,KZL,MILK,"Молоко, тыс. тонн",5.41864,level
 2020-02-01,KZL,MILK,"Молоко, тыс. тонн",5.48477,level
 2020-03-01,KZL,MILK,"Молоко, тыс. тонн",6.33146,level
@@ -16462,6 +16471,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KZL,MILK,"Молоко, тыс. тонн",4.89715,level
 2026-08-01,KZL,MILK,"Молоко, тыс. тонн",4.52257,level
 2026-09-01,KZL,MILK,"Молоко, тыс. тонн",4.62042,level
+2026-10-01,KZL,MILK,"Молоко, тыс. тонн",4.4553,level
 2020-01-01,MNG,MILK,"Молоко, тыс. тонн",0.11,level
 2020-02-01,MNG,MILK,"Молоко, тыс. тонн",0.1176,level
 2020-03-01,MNG,MILK,"Молоко, тыс. тонн",0.1496,level
@@ -16560,6 +16570,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,PVL,MILK,"Молоко, тыс. тонн",27.96447,level
 2026-08-01,PVL,MILK,"Молоко, тыс. тонн",26.221819,level
 2026-09-01,PVL,MILK,"Молоко, тыс. тонн",21.735059,level
+2026-10-01,PVL,MILK,"Молоко, тыс. тонн",19.768826,level
 2020-01-01,SHM,MILK,"Молоко, тыс. тонн",2.3626,level
 2020-02-01,SHM,MILK,"Молоко, тыс. тонн",2.65424,level
 2020-03-01,SHM,MILK,"Молоко, тыс. тонн",3.41696,level
@@ -16641,6 +16652,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SHM,MILK,"Молоко, тыс. тонн",6.38,level
 2026-08-01,SHM,MILK,"Молоко, тыс. тонн",5.245,level
 2026-09-01,SHM,MILK,"Молоко, тыс. тонн",4.2701,level
+2026-10-01,SHM,MILK,"Молоко, тыс. тонн",3.708,level
 2020-01-01,SKO,MILK,"Молоко, тыс. тонн",17.71209,level
 2020-02-01,SKO,MILK,"Молоко, тыс. тонн",20.99161,level
 2020-03-01,SKO,MILK,"Молоко, тыс. тонн",27.11277,level
@@ -16722,6 +16734,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SKO,MILK,"Молоко, тыс. тонн",48.420528,level
 2026-08-01,SKO,MILK,"Молоко, тыс. тонн",46.102067,level
 2026-09-01,SKO,MILK,"Молоко, тыс. тонн",41.591915,level
+2026-10-01,SKO,MILK,"Молоко, тыс. тонн",30.463881,level
 2020-01-01,TRK,MILK,"Молоко, тыс. тонн",42.15376,level
 2020-02-01,TRK,MILK,"Молоко, тыс. тонн",46.39144,level
 2020-03-01,TRK,MILK,"Молоко, тыс. тонн",60.63521,level
@@ -16803,6 +16816,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,TRK,MILK,"Молоко, тыс. тонн",36.308879,level
 2026-08-01,TRK,MILK,"Молоко, тыс. тонн",33.851215,level
 2026-09-01,TRK,MILK,"Молоко, тыс. тонн",30.41823,level
+2026-10-01,TRK,MILK,"Молоко, тыс. тонн",15.712685,level
 2022-06-01,ULT,MILK,"Молоко, тыс. тонн",16.6329,level
 2022-07-01,ULT,MILK,"Молоко, тыс. тонн",15.4298,level
 2022-08-01,ULT,MILK,"Молоко, тыс. тонн",12.9543,level
@@ -16855,6 +16869,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ULT,MILK,"Молоко, тыс. тонн",10.05728,level
 2026-08-01,ULT,MILK,"Молоко, тыс. тонн",7.257,level
 2026-09-01,ULT,MILK,"Молоко, тыс. тонн",3.092,level
+2026-10-01,ULT,MILK,"Молоко, тыс. тонн",6.3763,level
 2020-01-01,VKO,MILK,"Молоко, тыс. тонн",36.02702,level
 2020-02-01,VKO,MILK,"Молоко, тыс. тонн",43.82368,level
 2020-03-01,VKO,MILK,"Молоко, тыс. тонн",65.50447,level
@@ -16936,6 +16951,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,VKO,MILK,"Молоко, тыс. тонн",29.393704,level
 2026-08-01,VKO,MILK,"Молоко, тыс. тонн",27.183496,level
 2026-09-01,VKO,MILK,"Молоко, тыс. тонн",21.048407,level
+2026-10-01,VKO,MILK,"Молоко, тыс. тонн",20.762203,level
 2020-01-01,ZHM,MILK,"Молоко, тыс. тонн",16.8605,level
 2020-02-01,ZHM,MILK,"Молоко, тыс. тонн",16.995,level
 2020-03-01,ZHM,MILK,"Молоко, тыс. тонн",18.722,level
@@ -17017,6 +17033,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHM,MILK,"Молоко, тыс. тонн",23.121883,level
 2026-08-01,ZHM,MILK,"Молоко, тыс. тонн",25.803688,level
 2026-09-01,ZHM,MILK,"Молоко, тыс. тонн",25.303418,level
+2026-10-01,ZHM,MILK,"Молоко, тыс. тонн",16.057595,level
 2022-06-01,ZHT,MILK,"Молоко, тыс. тонн",40.31655,level
 2022-07-01,ZHT,MILK,"Молоко, тыс. тонн",32.67368,level
 2022-08-01,ZHT,MILK,"Молоко, тыс. тонн",33.51583,level
@@ -17069,6 +17086,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHT,MILK,"Молоко, тыс. тонн",22.01811,level
 2026-08-01,ZHT,MILK,"Молоко, тыс. тонн",21.89573,level
 2026-09-01,ZHT,MILK,"Молоко, тыс. тонн",27.296666,level
+2026-10-01,ZHT,MILK,"Молоко, тыс. тонн",19.478951,level
 2020-01-01,ZKO,MILK,"Молоко, тыс. тонн",3.82147,level
 2020-02-01,ZKO,MILK,"Молоко, тыс. тонн",6.79247,level
 2020-03-01,ZKO,MILK,"Молоко, тыс. тонн",9.73216,level
@@ -17150,6 +17168,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZKO,MILK,"Молоко, тыс. тонн",29.56177,level
 2026-08-01,ZKO,MILK,"Молоко, тыс. тонн",21.756825,level
 2026-09-01,ZKO,MILK,"Молоко, тыс. тонн",20.7988,level
+2026-10-01,ZKO,MILK,"Молоко, тыс. тонн",11.873815,level
 2020-01-01,national,MILK,"Молоко, тыс. тонн",246.25699,level
 2020-02-01,national,MILK,"Молоко, тыс. тонн",289.09309,level
 2020-03-01,national,MILK,"Молоко, тыс. тонн",407.72702,level
@@ -17231,3 +17250,4 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,national,MILK,"Молоко, тыс. тонн",411.247542,level
 2026-08-01,national,MILK,"Молоко, тыс. тонн",374.274423,level
 2026-09-01,national,MILK,"Молоко, тыс. тонн",361.408993,level
+2026-10-01,national,MILK,"Молоко, тыс. тонн",278.698874,level
