@@ -83,6 +83,26 @@ def _content(flow: str, today: date) -> tuple[bytes, str]:
     return content, path.name
 
 
+# From the January-September 2026 sheet (files of 2026-11-30) BNS writes the region headings of
+# the current year in Kazakh; the earlier sheets keep the Russian ones. Read here and not in
+# dictionaries/regions.csv: «Алматы» alone is the oblast in this file and the city in others.
+# The order of the headings is the same in both spellings, which is how the pairs were checked.
+KAZAKH_REGION_HEADINGS = {
+    "ақмола": "AKM", "ақтөбе": "AKT", "алматы": "ALM", "атырау": "ATY", "батыс қазақстан": "ZKO", "жамбыл": "ZHM",
+    "қарағанды": "KRG", "қостанай": "KST", "қызылорда": "KZL", "маңғыстау": "MNG", "павлодар": "PVL",
+    "солтүстік қазақстан": "SKO", "түркістан": "TRK", "шығыс қазақстан": "VKO",
+    "астана қаласы": "AST", "алматы қаласы": "ALA", "шымкент қаласы": "SHM",
+}
+
+
+def region_of(label: str) -> str | None:
+    """Region code for a heading of the trade workbook, None for the country row or an unknown label."""
+    hit = dims.match_region(label)
+    if hit is not None:
+        return None if hit[0] == dims.NATIONAL else hit[0]
+    return KAZAKH_REGION_HEADINGS.get(" ".join(label.lower().split()))
+
+
 class Scan:
     """One pass over a trade workbook for several dictionaries at once (the import file is
     ~140 MB; each pass takes a minute or two).
@@ -145,14 +165,19 @@ def scan(content: bytes, dictionaries: dict[str, list[dict]], ds: dict) -> Scan:
             if i < 4 or not row or row[0] is None:
                 continue
             code = str(row[0]).strip()
+            if code.rstrip("*").isdigit():
+                # «271121*», «271121**»: a product line carrying a footnote mark (natural gas, sheets
+                # 2025 and 2026: «в объем импорта природного газа из РФ включен газ казахстанского
+                # происхождения, возвращенный после переработки»). The line is data like any other.
+                code = code.rstrip("*")
             if not code.isdigit():
-                hit = dims.match_region(code)
+                hit = region_of(code)
                 if hit is None and not any(isinstance(v, (int, float)) and not isinstance(v, bool) for v in row[1:]):
                     continue                              # a footnote («*Предварительные данные.»)
-                if hit is None or hit[0] == dims.NATIONAL:
+                if hit is None:
                     _structural(ds, f"sheet {sheet_name!r} row {i + 1}: {code!r} is neither a 6-digit code nor a region",
                                 "a region heading from dictionaries/regions.csv", code)
-                region = hit[0]
+                region = hit
                 region_heads[region] = row
                 continue
             if len(code) != 6:

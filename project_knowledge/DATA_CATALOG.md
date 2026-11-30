@@ -39,7 +39,7 @@ From config/source_issues.yaml (audit 2026-09-25). The values are what the offic
 | GDP_DEFLATOR | 2011-12-31, 2017-12-31, 2023-12-31 | inconsistent | still in the data | Derive the deflator from nominal and real GDP when the two must be consistent. |
 | PRODUCTION_NATURAL_BY_REGION | 2004-12-31 | error | still in the data | Treat 2004 regional and national gas output as missing. |
 | FX_OTC_VOLUME_EUR | 2024-07-01, 2025-09-01 | break | still in the data | Do not use the OTC volume levels across these months without a break dummy. |
-| EXPORTS_VALUE_BY_COMMODITY_GROUP | 2026-06-01, 2026-07-01 | preliminary | still in the data | Treat the last one or two months of the commodity breakdown as preliminary. |
+| EXPORTS_VALUE_BY_COMMODITY_GROUP | 2026-06-01, 2026-07-01 | preliminary | no longer in the data -- source corrected? remove the entry | Treat the last one or two months of the commodity breakdown as preliminary. |
 | PENSION_CONTRIBUTIONS_ARREARS | 2025-01-01 | inconsistent | still in the data | Do not use without confirming against the Minfin/ЕНПФ publication. |
 | GDP_NOMINAL | - | caveat | caveat | For discrete quarters use the QNA_* datasets, not GDP_NOMINAL decumulated. |
 | POVERTY_HEADCOUNT | - | caveat | caveat | Check the Taldau definition (index 2928350) before using it as the poverty rate. |
