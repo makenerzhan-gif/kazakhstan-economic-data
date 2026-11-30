@@ -3759,6 +3759,7 @@ datasets:
   # Taldau 19073959 (all partners) / 19073960 (EAEU) / 19073961 (outside the EAEU), period 4
   # (month); dimension 1 = ТН ВЭД, expanded one level into its 21 sections (term ids below).
   - id: IMPORT_PRICE_INDEX_BY_HS_SECTION
+    stale_ok: "Taldau 19073959 ends at 2026-07 (checked 2026-11-30). The BNS bulletin «Индексы цен экспортных поставок и импортных поступлений» runs to 2026-09 but splits imports into CIS / rest of the world, not EAEU / non-EAEU, and by commodity group names rather than HS sections; it feeds the scalar IMPORT_PRICE_INDEX."
     name_ru: "Индексы цен импорта по разделам ТН ВЭД, отчётный месяц к декабрю прошлого года"
     name_en: "Import price indices by HS section, month vs December of the previous year"
     agency: bns
@@ -3779,6 +3780,7 @@ datasets:
     note: "Taldau 19073959, monthly from 2020-01. Items = HS sections I-XXI (roman numerals as dictionaries/hs_sections.csv; XXI from 2024) and TOTAL. Month-on-month = I(t)/I(t-1) within a year, January = I(Jan). Laspeyres, CIF, customs duties excluded, in tenge (BNS methodology). Consumer goods: IV (prepared food), XI (textiles, clothing), XII (footwear), XVI (appliances), XVII (cars), VI (pharmaceuticals, with chemicals)."
 
   - id: IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION
+    stale_ok: "Taldau 19073959 ends at 2026-07 (checked 2026-11-30). The BNS bulletin «Индексы цен экспортных поставок и импортных поступлений» runs to 2026-09 but splits imports into CIS / rest of the world, not EAEU / non-EAEU, and by commodity group names rather than HS sections; it feeds the scalar IMPORT_PRICE_INDEX."
     name_ru: "Индексы цен импорта из стран ЕАЭС по разделам ТН ВЭД, к декабрю прошлого года"
     name_en: "Import price indices from EAEU countries by HS section, vs December of the previous year"
     agency: bns
@@ -3799,6 +3801,7 @@ datasets:
     note: "Taldau 19073960 (partner group «Страны ЕАЭС», i.e. mostly Russia), monthly from 2020-01; as IMPORT_PRICE_INDEX_BY_HS_SECTION."
 
   - id: IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION
+    stale_ok: "Taldau 19073959 ends at 2026-07 (checked 2026-11-30). The BNS bulletin «Индексы цен экспортных поставок и импортных поступлений» runs to 2026-09 but splits imports into CIS / rest of the world, not EAEU / non-EAEU, and by commodity group names rather than HS sections; it feeds the scalar IMPORT_PRICE_INDEX."
     name_ru: "Индексы цен импорта из стран вне ЕАЭС по разделам ТН ВЭД, к декабрю прошлого года"
     name_en: "Import price indices from outside the EAEU by HS section, vs December of the previous year"
     agency: bns

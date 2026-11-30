@@ -203,3 +203,22 @@ def test_gross_fdi_totals_by_industry_and_by_country_agree():
     b = {k[2]: v for k, v in _stored("fdi_gross_inflow_by_country").items() if k[0] == "TOTAL"}
     assert len(a) >= 80 and set(a) == set(b)
     assert all(abs(a[d] - b[d]) < 0.5 for d in a)
+
+
+def test_open_position_months_at_the_edge_of_the_window_keep_their_stored_values():
+    """The NBK page serves three sliding years: the oldest month was re-averaged over fewer days on every run."""
+    rec = lambda d, code, v: {"date": d, "region": "national", "item_code": code, "item_name": code, "value": v}   # noqa: E731
+    stored = [rec("2023-11-01", "BALANCE.AVG", "-4761.9"), rec("2023-12-01", "CORR_ACCOUNTS.AVG", "-700.0"),
+              rec("2023-12-01", "BALANCE.AVG", "-4000.0"), rec("2024-01-01", "BALANCE.AVG", "-3000.0")]
+    computed = [rec("2023-11-01", "BALANCE.AVG", -4761.9), rec("2023-12-01", "CORR_ACCOUNTS.AVG", -650.0),   # 3 days left of December
+                rec("2023-12-01", "BALANCE.AVG", -4000.0), rec("2023-12-01", "NOTES.AVG", -10.0),
+                rec("2024-01-01", "BALANCE.AVG", -3100.0), rec("2024-01-01", "CORR_ACCOUNTS.AVG", -600.0)]
+    out = {(r["date"], r["item_code"]): r["value"] for r in nbk_operations.keep_stored_months(computed, stored, "2023-12-27")}
+    assert out[("2023-12-01", "CORR_ACCOUNTS.AVG")] == -700.0        # the stored full-month average stands
+    assert out[("2023-12-01", "NOTES.AVG")] == -10.0                 # nothing stored: taken (the annexes cover the month)
+    assert out[("2024-01-01", "BALANCE.AVG")] == -3100.0 and out[("2024-01-01", "CORR_ACCOUNTS.AVG")] == -600.0   # inside the window: fresh
+    assert out[("2023-11-01", "BALANCE.AVG")] == -4761.9 and len(out) == 6
+    # with nothing stored, a window-only item is not started from a partly covered month
+    out = nbk_operations.keep_stored_months(computed, [], "2023-12-27")
+    assert ("2023-12-01", "CORR_ACCOUNTS.AVG") not in {(r["date"], r["item_code"]) for r in out} and len(out) == 5
+    assert len(nbk_operations.keep_stored_months(computed, [], "2023-12-01")) == 6

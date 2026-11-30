@@ -275,8 +275,41 @@ def fetch_open_position(ds: dict) -> tuple[list[dict], dict]:
             _structural(ds, f"{d}: operations sum to {parts:.2f}, the balance is {day['BALANCE']:.2f}")
     days.update(fresh)
     names = {code: name for _, code, name in OPEN_POSITION_ITEMS} | {CORR_FIELD[1]: CORR_FIELD[2]}
-    return monthly(days, names), {"frequency": "monthly", "source_url": OPEN_POSITION_RECORDS,
-                                  "dataset_id": "open position records + MPR annexes 85709/99362", "note": ds.get("note", "")}
+    records = keep_stored_months(monthly(days, names), dims.load_processed(ds["id"]), min(fresh))
+    return records, {"frequency": "monthly", "source_url": OPEN_POSITION_RECORDS,
+                     "dataset_id": "open position records + MPR annexes 85709/99362", "note": ds.get("note", "")}
+
+
+WINDOW_ONLY = (CORR_FIELD[1],)     # served by the records page alone; the annexes do not carry it
+
+
+def keep_stored_months(computed: list[dict], stored: list[dict], first_fresh_day: str) -> list[dict]:
+    """The records page serves a sliding window of three years (2023-12-01..2026-11-26 on
+    2026-11-30). As its first day moves through a month, that month is averaged over ever fewer
+    days and then leaves the window: during November 2026 CORR_ACCOUNTS.AVG for 2023-11 went from
+    -621.3 to -687.6 in ten "revisions" and on 2026-11-30 was dropped; from February 2027, when
+    the window passes the end of the annexes (2024-01-31), every item would go the same way.
+
+    So for the month the window begins in and every month before it, a stored value stands;
+    a value computed now is added there only if nothing is stored -- and a window-only item is
+    not started from a month the window covers in part."""
+    boundary = first_fresh_day[:7] + "-01"
+    key = lambda r: (r["date"], r.get("region") or dims.NATIONAL, r["item_code"])      # noqa: E731
+    old = {key(r): r for r in stored if r["date"] <= boundary}
+    partial = int(first_fresh_day[8:10]) > 5
+    out = []
+    for r in computed:
+        if r["date"] > boundary or key(r) in old:
+            if r["date"] > boundary:
+                out.append(r)
+            continue
+        if r["date"] == boundary and partial and r["item_code"].split(".")[0] in WINDOW_ONLY:
+            continue
+        out.append(r)
+    for k, r in old.items():
+        out.append({"date": r["date"], "region": r.get("region") or dims.NATIONAL, "item_code": r["item_code"],
+                    "item_name": r["item_name"], "value": float(r["value"])})
+    return sorted(out, key=key)
 
 
 # ---------------------------------------------------------------- deposit auctions

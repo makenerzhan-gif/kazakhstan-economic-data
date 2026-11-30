@@ -97851,6 +97851,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-04-01,KZ,national,monthly,RETAIL_TRADE_INDEX_FOOD_MONTHLY,117.407922681891,index (same month previous year = 100),bns,2026-11-30,level,2026-11-30
 2026-04-01,KZ,national,monthly,RETAIL_TRADE_INDEX_MONTHLY,105.0,index (same month previous year = 100),bns,2026-11-30,level,2026-11-30
 2026-04-01,KZ,national,monthly,RETAIL_TRADE_INDEX_NONFOOD_MONTHLY,100.200171096102,index (same month previous year = 100),bns,2026-11-30,level,2026-11-30
+2026-04-01,KZ,national,monthly,RETAIL_TRADE_INDEX_YTD,103.4,index (same period previous year = 100),bns,2026-11-30,level,2026-11-30
 2026-04-01,KZ,national,monthly,RETAIL_TRADE_MONTHLY,1879309844.0,thousand KZT,bns,2026-11-30,level,2026-11-30
 2026-04-01,RUS,national,daily,RUB_USD,81.2504,RUB per USD,cbr,2026-11-30,level,2026-11-30
 2026-04-01,RUS,national,monthly,RU_CPI_MOM,100.1,"index, previous month = 100",eec,2026-11-30,level,2026-11-30
@@ -98209,6 +98210,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-05-01,KZ,national,monthly,RER_RUB,108.09204,"index, December 2016 = 100",nbk,2026-11-30,level,2026-11-30
 2026-05-01,KZ,national,monthly,RER_USD,119.00934,"index, December 2016 = 100",nbk,2026-11-30,level,2026-11-30
 2026-05-01,KZ,national,monthly,RETAIL_TRADE_INDEX_MONTHLY,104.3,index (same month previous year = 100),bns,2026-11-30,level,2026-11-30
+2026-05-01,KZ,national,monthly,RETAIL_TRADE_INDEX_YTD,103.6,index (same period previous year = 100),bns,2026-11-30,level,2026-11-30
 2026-05-01,KZ,national,monthly,RETAIL_TRADE_MONTHLY,1933856242.0,thousand KZT,bns,2026-11-30,level,2026-11-30
 2026-05-01,RUS,national,daily,RUB_USD,74.8014,RUB per USD,cbr,2026-11-30,level,2026-11-30
 2026-05-01,RUS,national,monthly,RU_CPI_MOM,100.2,"index, previous month = 100",eec,2026-11-30,level,2026-11-30
@@ -98591,6 +98593,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-06-01,KZ,national,monthly,RER_RUB,105.75404,"index, December 2016 = 100",nbk,2026-11-30,level,2026-11-30
 2026-06-01,KZ,national,monthly,RER_USD,116.28077,"index, December 2016 = 100",nbk,2026-11-30,level,2026-11-30
 2026-06-01,KZ,national,monthly,RETAIL_TRADE_INDEX_MONTHLY,104.8,index (same month previous year = 100),bns,2026-11-30,level,2026-11-30
+2026-06-01,KZ,national,monthly,RETAIL_TRADE_INDEX_YTD,103.8,index (same period previous year = 100),bns,2026-11-30,level,2026-11-30
 2026-06-01,KZ,national,monthly,RETAIL_TRADE_MONTHLY,2516468405.0,thousand KZT,bns,2026-11-30,level,2026-11-30
 2026-06-01,RUS,national,monthly,RU_CPI_MOM,100.9,"index, previous month = 100",eec,2026-11-30,level,2026-11-30
 2026-06-01,RUS,national,monthly,RU_CPI_YOY,106.0,"index, same month previous year = 100",eec,2026-11-30,level,2026-11-30
@@ -99468,6 +99471,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-08-01,KZ,national,monthly,RER_RUB,126.36027,"index, December 2016 = 100",nbk,2026-11-30,level,2026-11-30
 2026-08-01,KZ,national,monthly,RER_USD,123.16133,"index, December 2016 = 100",nbk,2026-11-30,level,2026-11-30
 2026-08-01,KZ,national,monthly,RETAIL_TRADE_INDEX_MONTHLY,106.3,index (same month previous year = 100),bns,2026-11-30,level,2026-11-30
+2026-08-01,KZ,national,monthly,RETAIL_TRADE_INDEX_YTD,104.5,index (same period previous year = 100),bns,2026-11-30,level,2026-11-30
 2026-08-01,KZ,national,monthly,RETAIL_TRADE_MONTHLY,2865362077.0,thousand KZT,bns,2026-11-30,level,2026-11-30
 2026-08-01,RUS,national,daily,RUB_USD,79.4637,RUB per USD,cbr,2026-11-30,level,2026-11-30
 2026-08-01,RUS,national,monthly,RU_CPI_MOM,99.9,"index, previous month = 100",eec,2026-11-30,level,2026-11-30
@@ -99843,6 +99847,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-09-01,KZ,national,monthly,RER_RUB,133.05585,"index, December 2016 = 100",nbk,2026-11-30,level,2026-11-30
 2026-09-01,KZ,national,monthly,RER_USD,127.3091,"index, December 2016 = 100",nbk,2026-11-30,level,2026-11-30
 2026-09-01,KZ,national,monthly,RETAIL_TRADE_INDEX_MONTHLY,105.0,index (same month previous year = 100),bns,2026-11-30,level,2026-11-30
+2026-09-01,KZ,national,monthly,RETAIL_TRADE_INDEX_YTD,104.5,index (same period previous year = 100),bns,2026-11-30,level,2026-11-30
 2026-09-01,KZ,national,monthly,RETAIL_TRADE_MONTHLY,3020251323.0,thousand KZT,bns,2026-11-30,level,2026-11-30
 2026-09-01,RUS,national,daily,RUB_USD,86.3793,RUB per USD,cbr,2026-11-30,level,2026-11-30
 2026-09-01,RUS,national,monthly,RU_CPI_MOM,100.4,"index, previous month = 100",eec,2026-11-30,level,2026-11-30
@@ -100220,6 +100225,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-10-01,KZ,national,quarterly,RAW_MATERIALS_PRICE_DIFFUSION_INDEX,68.355856,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
 2026-10-01,KZ,national,quarterly,RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX,63.52759,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
 2026-10-01,KZ,national,monthly,RETAIL_TRADE_INDEX_MONTHLY,105.9,index (same month previous year = 100),bns,2026-11-30,level,2026-11-30
+2026-10-01,KZ,national,monthly,RETAIL_TRADE_INDEX_YTD,104.7,index (same period previous year = 100),bns,2026-11-30,level,2026-11-30
 2026-10-01,KZ,national,monthly,RETAIL_TRADE_MONTHLY,2985667433.0,thousand KZT,bns,2026-11-30,level,2026-11-30
 2026-10-01,RUS,national,daily,RUB_USD,83.5588,RUB per USD,cbr,2026-11-30,level,2026-11-30
 2026-10-01,KZ,national,quarterly,STATE_DEBT_TOTAL,38817222.32154116,million KZT,minfin,2026-11-30,level,2026-11-30
