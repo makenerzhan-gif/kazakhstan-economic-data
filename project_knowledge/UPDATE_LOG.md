@@ -1,45 +1,7 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-07 — four datasets failing since mid-October fixed; natural-capital workflow limited to main» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-07 — 22 item-level datasets: housing prices, loans by industry and purpose, NBK operations, gross FDI, price chains, forecasts (the «11 пунктов» request)» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
-
-## 2026-11-07 — 22 item-level datasets: housing prices, loans by industry and purpose, NBK operations, gross FDI, price chains, forecasts (the «11 пунктов» request)
-
-Item-level datasets 243 -> 265 (config/dims.yaml). New fetchers: fetchers/nbk_cube.py (sums of the NBK's fully
-disaggregated open-data forms), fetchers/nbk_operations.py (interventions, open position, deposit auctions),
-fetchers/manual_vintages.py (hand-kept forecast vintages); taldau_dims.fetch_regional gained per-item index_id,
-quarterly/annual dating, `flat_regions` + `region_terms` (city lists) and `segments` (an index whose dimensions changed).
-
-1. **Housing prices** (Taldau 703083 / 703116, monthly, by city): HOUSING_PRICE_INDEX_BY_CITY (new, resale, rent; m/m and
-   y/y), HOUSING_PRICE_M2_BY_CITY (KZT per m2). National 2026-08: new +0.6 % m/m, +13.1 % y/y; 625 435 KZT/m2.
-   sources.yaml had the index as frozen at 2020: only its quarterly period is.
-2. **Loans by industry and purpose, mortgages** (NBK forms 488 stock / 493 issued, monthly from 2023-01): LOANS_STOCK_BY_INDUSTRY,
-   LOANS_STOCK_BY_PURPOSE, LOANS_ISSUED_BY_INDUSTRY, LOANS_ISSUED_BY_PURPOSE. Form 488's second-tier banks at 2026-09-01,
-   42 825 457.5 mln KZT, equal BANK_LOANS_STB_TOTAL to the tenge. Housing loans to individuals: stock 8 195.6 bn KZT
-   (2026-09-01), issued 265.1 bn in August 2026. Form 47 (LOAN_PORTFOLIO_QUALITY): debt by days past due and provisions.
-3. **NBK operations**: NBK_FX_INTERVENTIONS (net, mln USD, 1996-01 on; gold-mirroring FX sales from 2025-01),
-   NBK_OPEN_POSITION (balance and instruments, monthly average and end of month, 2020-01 on; 2026-11-05 balance
-   -8 705.65 bn KZT), NBK_DEPOSIT_AUCTIONS (monthly volume, number, weighted yield, 2019-02 on),
-   GOV_SECURITIES_OUTSTANDING_BY_TYPE (form 430, incl. NBK notes; 454 129 mln at 2025-01-01 = the open position's notes).
-4. **Gross FDI inflow** (forms 286 / 287, quarterly 2005 Q1 on): by industry and by country; totals equal in all 86 quarters
-   (2024 17.9 bn USD, 2025 20.4 bn).
-5. **Wages by region**: WAGE_BY_REGION_QUARTERLY (Taldau 702972, 2016 Q1 on; 2026 Q2 national 486 386, Astana 647 920 KZT).
-6. **Agricultural producer prices**: AGRI_PRODUCER_PRICE_INDEX_BY_REGION (Taldau 703025; Taldau has no 2026-08).
-7. **Construction prices and tariffs**: CONSTRUCTION_PRICE_INDEX_BY_REGION (total, works, machinery), FREIGHT_TARIFF_INDEX_BY_REGION
-   (two Taldau segments stitched at 2026-01), COMMUNICATION_TARIFF_INDEX.
-8. **Legal entities**: LEGAL_ENTITIES_BY_REGION (registered / active, 2011-01 on; 559 558 / 451 479 on 1 October 2026).
-9. **Household debt**: IMF_FSI_HOUSEHOLDS (debt/GDP 15.3 %, debt/income 80.9 %, debt service 5.5 %, 2023 Q4; the IMF series
-   stops in 2024 Q1); current household lending by purpose and overdue from forms 488 / 47 above. Not machine-readable:
-   the Financial Stability Report, First Credit Bureau dashboards, number of borrowers.
-10. **NBK forecasts**: config/nbk_forecast_rounds.yaml -> NBK_FORECAST_ROUNDS, 16 rounds Dec-2022 … Aug-2026 (GDP and CPI
-    ranges, Brent); every number found in its report's text.
-11. **Government forecast (ПСЭР)**: config/gov_forecast_vintages.yaml -> GOV_MACRO_FORECAST_VINTAGES, 27 vintages 2015-2026
-    (GDP, growth, implied exchange rate, Brent, CPI band, oil output); the implied rate comes out round in every forecast
-    year, which checks the transcription. Both YAML files are maintained by hand: a new NBK round four times a year, a
-    new Government vintage each August (gov.kz misfiles them; the 2027-2029 forecast is under record 1060939).
-
-Big forms are fetched in full once and then from 6 months back (API startDate); their pages are archived gzipped.
-Tests: tests/test_new_sources_2026_11.py (12 + 2 cross-source), tests/test_dims.py config checks.
 
 ## 2026-11-09 — the second batch of missing indicators: loan rates by purpose, securities market, vacancies, investment by source, KASE, KMG, FAO, UN population, transport by mode, consumer sentiment (the «сделай все» request)
 
@@ -651,3 +613,18 @@ written on 2026-11-28 while the NBK API was down.
 a connect timeout and the two runs took 2 h 23 min and 2 h 16 min instead of about 55 minutes. After three
 connection failures in a row a host is skipped for five minutes (its series fail at once and keep their previous
 data, as before), then one request is let through. A slow answer or an HTTP error does not count.
+
+## 2026-11-30 — host_breaker removed: it discarded run 115
+
+Run 115, the first with `lib/host_breaker` (added the same day), was not committed: 256 of 921 dataset updates
+failed, over the 20 % gate. 166 were NBK (data.nationalbank.kz timed out again, as on 2026-11-28) -- alone 18 %,
+under the gate, as in runs 112 and 113, which were committed. The other 88 were Minfin: after 38 indicators had
+loaded, www.gov.kz failed to connect three times in a row at about 11:13 UTC and the breaker skipped the host for
+five minutes; the Minfin indicators read cached workbooks and take under a second each, so all 88 that remained
+ran inside that pause and were skipped without one more attempt. A slow failure had been the fetchers' only
+backoff; the breaker removed it. The module, its tests and the call in `update_all` are removed. A long run
+during an NBK outage (2 h 20 min) is the lesser cost: it is committed.
+
+Not from the breaker, same run: 12 BNS trade datasets (elements 446905, 446906) stopped with a structural-change
+error, and two IMF series got HTTP 403.
+
