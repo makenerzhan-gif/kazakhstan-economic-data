@@ -1,18 +1,178 @@
 # Update report — 2026-11-30
 
-Run timestamp: 2026-11-30T02:59:25.594348
+Run timestamp: 2026-11-30T15:08:05.216441
 Unified dataset updated: True
 Tests passed: True
 Cross-source checks failed: 0
 
-## Series with no new observations for longer than their frequency allows
+## Failed this run — previous data kept
 
-The source answered, but its newest observation is old: it may have stopped publishing, moved, or the fetcher reads a superseded document. Fix the fetcher, or say why in config/indicators.yaml or config/dims.yaml (`stale_ok: "reason"`, or a `lifecycle`; scripts/lib/staleness.py).
-
-- **bns/RETAIL_TRADE_INDEX_YTD** (monthly): last observation 2026-07-01, 152 days ago
-- **bns/IMPORT_PRICE_INDEX_BY_HS_SECTION** (monthly): last observation 2026-07-01, 152 days ago
-- **bns/IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION** (monthly): last observation 2026-07-01, 152 days ago
-- **bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION** (monthly): last observation 2026-07-01, 152 days ago
+- **nbk/BASE_RATE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data/base-rate?from=2000-01-01&to=2027-11-30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8d3b32c0>, 'Connection to data.nationalbank.kz timed out. (c
+- **nbk/FX_RESERVES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=34&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccfcad0>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/NATIONAL_FUND_ASSETS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=34&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccfe000>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/REER**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccfe570>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/NEER**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cd0b3e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=353&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cd14d10>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LENDING_RATE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=27&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cd17c20>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/LOAN_RATE_ISSUED_LEGAL_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899bb0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOAN_RATE_ISSUED_INDIVIDUAL_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899610>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/NATIONAL_FUND_TRANSFERS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=470&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89b080>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/KASE_USD_VOLUME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89ab10>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/REMITTANCES_SENT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=408&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899040>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REMITTANCES_RECEIVED**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=408&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899b20>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/INFLATION_EXPECTATIONS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=305&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89aba0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/BUSINESS_ACTIVITY_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=339&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89ae40>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/NON_CASH_PAYMENTS_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=303&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89bbc0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/CAPITAL_ADEQUACY_RATIO**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89ac00>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/NPL_RATIO**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93ac42c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOANS_TO_ECONOMY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93ac4290>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/FDI_NET_INFLOW**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=337&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899bb0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/GOV_SECURITIES_MEUKAM**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=430&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c8988f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/IIP_NET**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89aff0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/IIP_ASSETS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899370>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/IIP_LIABILITIES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899a60>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/CURRENT_ACCOUNT_BALANCE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93ac40b0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/BOP_GOODS_BALANCE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a7ad20>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/BOP_SERVICES_BALANCE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a3c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/BOP_PRIMARY_INCOME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a060>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/BOP_SECONDARY_INCOME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73aa50>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXCHANGE_RATE_CNY_KASE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b7a0>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/KASE_CNY_VOLUME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a785f0>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/KASE_EUR_VOLUME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a7b5c0>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/KASE_RUB_VOLUME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bcb0>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/PAYMENTS_TOTAL_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b980>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PAYMENT_CARDS_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b5f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/CASHLESS_PAYMENTS_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c7390d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/CASH_WITHDRAWALS_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a7b5c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REMITTANCES_SENT_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=412&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a782c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REMITTANCES_RECEIVED_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=412&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bb90>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/BANK_ROA**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739e80>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/BANK_ROE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bb60>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PENSION_FUND_ASSETS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=25&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739610>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/INSURANCE_PREMIUMS_GENERAL**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=132&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a796a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/INSURANCE_PREMIUMS_LIFE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=132&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a78ec0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PENSION_PAYMENTS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=29&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a450>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/RESERVES_IMPORT_COVER**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=469&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bfe0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PRODUCTION_VOLUME_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=365&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739a00>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PRODUCTION_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=365&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73ae10>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/DEMAND_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a78170>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/DEMAND_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a782c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOAN_RATE_ACCEPTABLE_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739850>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOAN_RATE_ACCEPTABLE_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738950>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOAN_TERM_ACCEPTABLE_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738a40>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOAN_TERM_ACCEPTABLE_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738080>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/INVENTORIES_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=362&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739370>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/INVENTORIES_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=362&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73ad50>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/IMPORT_PRICE_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738950>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/IMPORT_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a0f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RAW_MATERIALS_PRICE_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c7397f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a7bf80>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/CAPACITY_UTILIZATION**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=369&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c87b6e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/FINISHED_GOODS_PRICE_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739be0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a5d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/OVERDUE_ACCOUNTS_PAYABLE_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bdd0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/OVERDUE_ACCOUNTS_RECEIVABLE_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a510>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/OVERDUE_BANK_LOANS_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b260>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/ENTERPRISE_DEBT_BURDEN**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=392&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c878230>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXPORTERS_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=368&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738950>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/IMPORTERS_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=368&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b290>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PAYMENTS_TOTAL_VALUE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738860>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/CASHLESS_PAYMENTS_VALUE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a782c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/CASH_WITHDRAWALS_VALUE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c8799d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PAYMENT_CARDS_VALUE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c87b290>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739490>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bf80>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b4d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b590>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/HOUSEHOLD_DEPOSITS_SAVING_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c878290>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/HOUSEHOLD_DEPOSITS_SAVING_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c878140>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOANS_BUSINESS_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739910>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOANS_BUSINESS_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a5a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOANS_INDIVIDUALS_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739af0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOANS_INDIVIDUALS_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a79880>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOANS_MICROFINANCE_INDIVIDUALS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa67b0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOANS_MICROFINANCE_BUSINESS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa75c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_LONG_TERM**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4a40>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_SHORT_TERM**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7500>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PRIVATE_EXTERNAL_DEBT_INTERCOMPANY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa44d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7170>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/GOLD_BULLION_SALES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=476&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6060>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REMITTANCES_SENT_USD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa74a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REMITTANCES_SENT_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6b10>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REMITTANCES_SENT_RUB**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7200>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REMITTANCES_RECEIVED_USD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c9319d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REMITTANCES_RECEIVED_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5790>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REMITTANCES_RECEIVED_RUB**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa67b0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_GOV_LOANS_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa59a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_BANKS_LOANS_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4d10>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_BANKS_SECURITIES_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7fb0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_OTHER_SECURITIES_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa62a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/GOV_SECURITIES_SECONDARY_NBK_NOTES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=16&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6f00>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/EXCHANGE_RATE_EUR_OTC**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6f90>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/EXCHANGE_RATE_RUB_OTC**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4ad0>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/EXCHANGE_RATE_USD_OTC**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4dd0>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/FX_OTC_VOLUME_USD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5c40>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/FX_OTC_VOLUME_EUR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c932870>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/FX_OTC_VOLUME_RUB**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7e00>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/OFC_NET_FOREIGN_ASSETS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa67b0>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/OFC_CLAIMS_ON_NONRESIDENTS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4d40>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/OFC_LIABILITIES_TO_NONRESIDENTS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6060>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4500>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c932fc0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_CENTRAL_BANK**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5ca0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_BANKS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5970>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_OTHER_SECTORS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5f10>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5460>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5a00>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c9330b0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6b70>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa43e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_GOV_GUARANTEED**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4a10>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_LOANS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5550>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6480>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_TRADE_CREDITS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c933860>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7350>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_SDR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7fb0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7d40>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=348&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7920>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RESERVES_AND_NATIONAL_FUND**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6f30>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RESERVES_AND_NF_IMPORT_COVER**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c932ff0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RESERVES_AND_NF_GDP_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5c40>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/NATIONAL_FUND_GDP_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4e00>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RESERVE_ASSETS_GDP_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5d90>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/FINANCIAL_ACCOUNT_BALANCE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7fb0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/BOP_OVERALL_BALANCE_GDP_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4d70>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/INFLATION_TARGET**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data/indicators?from=2000-01-01&to=2026-11-30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c9327e0>, 'Connection to data.nationalbank.kz timed out. (
+- **nbk/RER_USD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5580>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RER_RUB**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6840>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RER_EUR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4ec0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RER_CNY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7c20>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/REER_EX_OIL**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa66f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/NEER_EX_OIL**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c930e90>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/CAPACITY_UTILIZATION_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=369&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c7900e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=346&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca51d00>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOANS_BY_CREDITOR_TYPE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccc64b0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=470&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccc6630>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/NBK_MONETARY_SURVEY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=50&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccc4ec0>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca07620>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/FINISHED_GOODS_PRICE_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca05a90>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca06930>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca04590>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/DEMAND_EXPECTATIONS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca067e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PRICE_FACTORS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=384&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca067e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/PENSION_FUND_FLOWS_YTD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=25&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cea5f70>, 'Connection to data.nationalbank.kz timed out. (connect tim
+- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=286&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e7122e4b0>, 'Connection to data.nationalbank.kz timed out. (connect t
+- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=287&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e7122fb30>, 'Connection to data.nationalbank.kz timed out. (connect t
+- **nbk/LOANS_ISSUED_BY_INDUSTRY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=493&page=0&pageSize=5000&startDate=2026-05-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cdc2e40>, 'Connection to data.nationalbank.kz 
+- **nbk/LOANS_ISSUED_BY_PURPOSE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=493&page=0&pageSize=5000&startDate=2026-05-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e65181790>, 'Connection to data.nationalbank.kz 
+- **nbk/LOANS_STOCK_BY_INDUSTRY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=488&page=0&pageSize=5000&startDate=2026-05-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e64acd190>, 'Connection to data.nationalbank.kz 
+- **nbk/LOANS_STOCK_BY_PURPOSE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=488&page=0&pageSize=5000&startDate=2026-05-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e60a987a0>, 'Connection to data.nationalbank.kz 
+- **nbk/LOAN_PORTFOLIO_QUALITY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=47&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e60a99220>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=430&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e64e8a2d0>, 'Connection to data.nationalbank.kz timed out. (connect t
+- **nbk/LOAN_RATES_BY_PURPOSE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=27&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e6aed1970>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/LOAN_RATES_BY_MATURITY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e69d21220>, 'Connection to data.nationalbank.kz timed out. (connect t
+- **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=17&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e69d22db0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/GOV_SECURITIES_SECONDARY_MARKET**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=16&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e69d22ab0>, 'Connection to data.nationalbank.kz timed out. (connect ti
 
 ## Stopped series with a known reason
 
@@ -80,872 +240,358 @@ The source answered, but its newest observation is old: it may have stopped publ
 - bns/QNA_GVA_BY_REGION_SECTION: last 2026-01-01 — stat.gov.kz element 471384 «Валовой региональный продукт на квартальной основе» ends at 2026 Q1 (file read 2026-11-28); the regional quarterly accounts come out later than the national ones.
 - bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY: last 2026-06-01 — Taldau index 701622 has no month after 2026-06 (checked 2026-11-22: its only segment, region dictionary 68, ends there; the other regional industry indices 701592 and 701608 run to 2026-09 and 2026-10). Remove when it re
 - bns/FUEL_PRICES_BY_CITY: last 2026-06-01 — Taldau index 703115 has no month after 2026-06 (checked 2026-11-22: its only segment, dictionaries 67+82, ends there). Petrol and diesel price indices continue in the CPI detail (cpi_detail_mom). Remove when it resumes.
-
-## Stored history changed shape
-
-Compared with the data committed before this run (scripts/lib/history_guard.py). A source may have published back history; a fetcher may also have damaged what was stored -- look at each.
-
-- **dims/nbk_open_position.csv**: 2 stored observations removed (2023-11-01..2023-11-01)
+- bns/IMPORT_PRICE_INDEX_BY_HS_SECTION: last 2026-07-01 — Taldau 19073959 ends at 2026-07 (checked 2026-11-30). The BNS bulletin «Индексы цен экспортных поставок и импортных поступлений» runs to 2026-09 but splits imports into CIS / rest of the world, not EAEU / non-EAEU, and b
+- bns/IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION: last 2026-07-01 — Taldau 19073959 ends at 2026-07 (checked 2026-11-30). The BNS bulletin «Индексы цен экспортных поставок и импортных поступлений» runs to 2026-09 but splits imports into CIS / rest of the world, not EAEU / non-EAEU, and b
+- bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION: last 2026-07-01 — Taldau 19073959 ends at 2026-07 (checked 2026-11-30). The BNS bulletin «Индексы цен экспортных поставок и импортных поступлений» runs to 2026-09 but splits imports into CIS / rest of the world, not EAEU / non-EAEU, and b
 
 ## Revisions of stored history
 
-2 series changed values that were already stored (20 observations; metadata/revisions/).
+37 series changed values that were already stored (2786 observations; metadata/revisions/).
 
-### Revised routinely: 2
+### Seldom revised (fewer than 5 earlier dates): 19
 
-EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2)
+- **RESOURCE_USE_ANNUAL**: 1005 observations, 2024-12-31..2024-12-31, largest change 100%; revised on 0 earlier dates
+- **IMPORTS_VALUE_BY_REGION_HS_SECTION**: 470 observations, 2026-01-01..2026-08-01, largest change 147%; revised on 1 earlier dates
+- **IMPORTS_VOLUME_BY_REGION_HS_SECTION**: 266 observations, 2026-01-01..2026-08-01, largest change 14%; revised on 1 earlier dates
+- **IMPORTS_VALUE_BY_HS_CHAPTER**: 183 observations, 2026-01-01..2026-08-01, largest change 26.1%; revised on 1 earlier dates
+- **EXPORTS_VALUE_BY_REGION_HS_SECTION**: 147 observations, 2026-01-01..2026-08-01, largest change 250%; revised on 1 earlier dates
+- **EXPORTS_VOLUME_BY_REGION_HS_SECTION**: 121 observations, 2026-01-01..2026-08-01, largest change 35.4%; revised on 1 earlier dates
+- **IMPORTS_VOLUME_BY_HS_CHAPTER**: 109 observations, 2026-01-01..2026-08-01, largest change 11.8%; revised on 1 earlier dates
+- **EXPORTS_VOLUME_BY_REGION_PRODUCT**: 78 observations, 2026-01-01..2026-08-01, largest change 831%; revised on 1 earlier dates
+- **IMPORTS_VOLUME_BY_REGION_PRODUCT**: 75 observations, 2026-01-01..2026-08-01, largest change 4.03%; revised on 1 earlier dates
+- **REGIONAL_PRODUCT_BALANCE**: 60 observations, 2026-02-01..2026-08-01, largest change 831%; revised on 1 earlier dates
+- **EXPORTS_VALUE_BY_HS_CHAPTER**: 55 observations, 2026-01-01..2026-08-01, largest change 5.92%; revised on 1 earlier dates
+- **EXPORTS_VOLUME_BY_HS_CHAPTER**: 49 observations, 2026-01-01..2026-08-01, largest change 7.21%; revised on 1 earlier dates
+- **EXPORTS_VALUE_BY_COMMODITY_GROUP**: 32 observations, 2026-01-01..2026-08-01, largest change 1.2e+03%; revised on 2 earlier dates
+- **EXPORTS_VOLUME_BY_COMMODITY_GROUP**: 28 observations, 2026-01-01..2026-08-01, largest change 1.92%; revised on 2 earlier dates
+- **NBK_SURVEY_HISTORY**: 9 observations, 2026-11-01..2026-11-01, largest change 1.35%; revised on 2 earlier dates
+- **BANKING_SYSTEM_SURVEY_HISTORY**: 8 observations, 2026-11-01..2026-11-01, largest change 5.93%; revised on 2 earlier dates
+- **EXPORTS**: 7 observations, 2026-01-01..2026-08-01, largest change 1.19%; revised on 2 earlier dates
+- **OIL_EXPORTS_VALUE**: 3 observations, 2026-06-01..2026-08-01, largest change 0.809%; revised on 2 earlier dates
+- **OIL_EXPORTS_VOLUME**: 3 observations, 2026-06-01..2026-08-01, largest change 1.06%; revised on 2 earlier dates
+
+### Revised routinely: 18
+
+EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (10), EUROBOND_PRICE_BY_ISSUE (8), EUROBOND_YTM_BY_ISSUE (7), EUROBOND_SPREAD_BY_ISSUE (5), YIELD_CURVE_SPREADS (5), NBK_DEPOSIT_AUCTIONS (2), NEER_IMPORT_WEIGHTED (2), GS_YIELD_10Y (1), GS_YIELD_1Y (1), GS_YIELD_2Y (1), GS_YIELD_3M (1), GS_YIELD_5Y (1), GS_YIELD_6M (1), KZ_EUROBOND_SPREAD (1), KZ_EUROBOND_YIELD (1), MONETARY_CONDITIONS (1)
 
 ## Warnings
 
-12406 in all: jump 10899, gap 1218, not listed 171, other 66, not re-downloaded 52. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
+11647 in all: jump 10286, gap 1071, not listed 168, other 62, not re-downloaded 60. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
 
-### New this run: 1152 in 80 datasets
+### New this run: 409 in 20 datasets
 
-- **nbk/LOAN_RATE_ISSUED_LEGAL_KZT**
-  - Unexpected jump of 61.3% in value between 2015-12-01 (16.0) and 2016-01-01 (25.8).
-  - Gap of 214 days between 2014-06-01 and 2015-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 67.3% in value between 2014-06-01 (10.4) and 2015-01-01 (17.4).
-  - Gap of 334 days between 2009-01-01 and 2009-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 184 days between 2008-07-01 and 2009-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 91 days between 2007-09-01 and 2007-12-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/LOAN_RATE_ISSUED_INDIVIDUAL_KZT**
-  - Gap of 214 days between 2014-06-01 and 2015-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 334 days between 2009-01-01 and 2009-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 184 days between 2008-07-01 and 2009-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 91 days between 2007-09-01 and 2007-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 68.7% in value between 1999-12-01 (16.3) and 2000-01-01 (27.5).
-  - Unexpected jump of 53.4% in value between 1999-08-01 (26.2) and 1999-09-01 (40.2).
-- **nbk/NATIONAL_FUND_TRANSFERS**
-  - Unexpected jump of 54.0% in value between 2026-09-01 (507.0) and 2026-10-01 (233.0).
-  - Unexpected jump of 143.8% in value between 2026-08-01 (208.0) and 2026-09-01 (507.0).
-  - Unexpected jump of 54.8% in value between 2026-07-01 (460.0) and 2026-08-01 (208.0).
-  - Unexpected jump of 79.7% in value between 2025-01-01 (306.0) and 2025-02-01 (550.0).
-  - Unexpected jump of 51.8% in value between 2024-12-01 (635.0) and 2025-01-01 (306.0).
-  - Unexpected jump of 80.0% in value between 2024-08-01 (250.0) and 2024-09-01 (450.0).
-- **nbk/REMITTANCES_SENT**
-  - Unexpected jump of 50.4% in value between 2026-07-01 (56375.429860767) and 2026-08-01 (27938.922912448).
-- **nbk/REMITTANCES_RECEIVED**
-  - Unexpected jump of 105.1% in value between 2022-03-01 (25583.625044329) and 2022-04-01 (52467.054826664).
-  - Unexpected jump of 50.1% in value between 2021-12-01 (27253.83888086) and 2022-01-01 (13594.67906766).
-- **nbk/INFLATION_EXPECTATIONS**
-  - Unexpected jump of 89.6% in value between 2022-02-01 (9.6) and 2022-03-01 (18.2).
-  - Gap of 62 days between 2021-12-01 and 2022-02-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/FDI_NET_INFLOW**
-  - Unexpected jump of 184.1% in value between 2026-01-01 (2958.03374) and 2026-04-01 (-2487.406931).
-  - Unexpected jump of 216.4% in value between 2025-10-01 (-2542.090277) and 2026-01-01 (2958.03374).
-  - Unexpected jump of 454.9% in value between 2025-07-01 (716.250537) and 2025-10-01 (-2542.090277).
-  - Unexpected jump of 136.7% in value between 2025-04-01 (-1953.4107) and 2025-07-01 (716.250537).
-  - Unexpected jump of 167.8% in value between 2025-01-01 (2881.89961) and 2025-04-01 (-1953.4107).
-  - Unexpected jump of 929.5% in value between 2024-10-01 (-347.43038) and 2025-01-01 (2881.89961).
-  - Unexpected jump of 77.1% in value between 2024-07-01 (-1515.72186) and 2024-10-01 (-347.43038).
-  - Unexpected jump of 380.9% in value between 2024-04-01 (-315.165556) and 2024-07-01 (-1515.72186).
-  - Unexpected jump of 113.2% in value between 2024-01-01 (2383.307878) and 2024-04-01 (-315.165556).
-  - Unexpected jump of 334.5% in value between 2023-10-01 (-1016.17856) and 2024-01-01 (2383.307878).
-  - Unexpected jump of 317.1% in value between 2023-07-01 (468.012017) and 2023-10-01 (-1016.17856).
-  - Unexpected jump of 68.3% in value between 2023-04-01 (1476.959941) and 2023-07-01 (468.012017).
-  - Unexpected jump of 983.2% in value between 2022-10-01 (-301.459891) and 2023-01-01 (2662.456823).
-  - Unexpected jump of 106.5% in value between 2022-07-01 (4668.345663) and 2022-10-01 (-301.459891).
-  - Unexpected jump of 1055.8% in value between 2022-04-01 (403.921307) and 2022-07-01 (4668.345663).
-  - Unexpected jump of 77.2% in value between 2022-01-01 (1771.28898) and 2022-04-01 (403.921307).
-  - Unexpected jump of 644.7% in value between 2021-10-01 (-325.17931) and 2022-01-01 (1771.28898).
-  - Unexpected jump of 113.8% in value between 2021-07-01 (2349.42844) and 2021-10-01 (-325.17931).
-  - Unexpected jump of 109.3% in value between 2021-04-01 (1122.71464) and 2021-07-01 (2349.42844).
-  - Unexpected jump of 444.3% in value between 2021-01-01 (206.280745) and 2021-04-01 (1122.71464).
-  - ... and 34 more
-- **nbk/CURRENT_ACCOUNT_BALANCE**
-  - Unexpected jump of 498.3% in value between 2026-01-01 (-796.084017) and 2026-04-01 (3171.029227).
-  - Unexpected jump of 86.3% in value between 2025-10-01 (-5806.561159) and 2026-01-01 (-796.084017).
-  - Unexpected jump of 57.4% in value between 2025-07-01 (-3688.570148) and 2025-10-01 (-5806.561159).
-  - Unexpected jump of 60.9% in value between 2025-04-01 (-2292.444128) and 2025-07-01 (-3688.570148).
-  - Unexpected jump of 75.5% in value between 2025-01-01 (-1305.911926) and 2025-04-01 (-2292.444128).
-  - Unexpected jump of 63.8% in value between 2024-10-01 (-3612.047077) and 2025-01-01 (-1305.911926).
-  - Unexpected jump of 105.1% in value between 2024-07-01 (-1761.183847) and 2024-10-01 (-3612.047077).
-  - Unexpected jump of 6005.7% in value between 2024-01-01 (24.909268) and 2024-04-01 (-1471.056288).
-  - Unexpected jump of 101.1% in value between 2023-10-01 (-2285.645457) and 2024-01-01 (24.909268).
-  - Unexpected jump of 65.0% in value between 2023-07-01 (-1385.249082) and 2023-10-01 (-2285.645457).
-  - Unexpected jump of 56.8% in value between 2023-04-01 (-3208.279737) and 2023-07-01 (-1385.249082).
-  - Unexpected jump of 128.3% in value between 2023-01-01 (-1405.176198) and 2023-04-01 (-3208.279737).
-  - Unexpected jump of 282.3% in value between 2022-10-01 (-367.5249435) and 2023-01-01 (-1405.176198).
-  - Unexpected jump of 132.0% in value between 2022-07-01 (1146.724615) and 2022-10-01 (-367.5249435).
-  - Unexpected jump of 72.0% in value between 2022-01-01 (4420.288151) and 2022-04-01 (1236.914796).
-  - Unexpected jump of 10356.2% in value between 2021-10-01 (-43.09866828) and 2022-01-01 (4420.288151).
-  - Unexpected jump of 97.7% in value between 2021-07-01 (-1904.807968) and 2021-10-01 (-43.09866828).
-  - Unexpected jump of 125.4% in value between 2021-04-01 (-844.9059404) and 2021-07-01 (-1904.807968).
-  - Unexpected jump of 845.4% in value between 2021-01-01 (113.3538939) and 2021-04-01 (-844.9059404).
-  - Unexpected jump of 108.5% in value between 2020-10-01 (-1329.008226) and 2021-01-01 (113.3538939).
-  - ... and 60 more
-- **nbk/BOP_GOODS_BALANCE**
-  - Unexpected jump of 130.9% in value between 2026-01-01 (4883.924663) and 2026-04-01 (11278.217894).
-  - Unexpected jump of 1652.2% in value between 2025-10-01 (-314.65411) and 2026-01-01 (4883.924663).
-  - Unexpected jump of 110.4% in value between 2025-07-01 (3012.588013) and 2025-10-01 (-314.65411).
-  - Unexpected jump of 87.5% in value between 2024-10-01 (2437.075141) and 2025-01-01 (4569.833797).
-  - Unexpected jump of 60.9% in value between 2021-10-01 (7549.247832) and 2022-01-01 (12147.66415).
-  - Unexpected jump of 191.3% in value between 2020-10-01 (1915.301376) and 2021-01-01 (5578.72849).
-  - Unexpected jump of 2291.9% in value between 2020-07-01 (-87.38074753) and 2020-10-01 (1915.301376).
-  - Unexpected jump of 79.3% in value between 2020-04-01 (-48.73738356) and 2020-07-01 (-87.38074753).
-  - Unexpected jump of 101.2% in value between 2020-01-01 (4229.801801) and 2020-04-01 (-48.73738356).
-  - Unexpected jump of 74.4% in value between 2018-10-01 (4314.891504) and 2019-01-01 (7523.850746).
-  - Unexpected jump of 57.5% in value between 2016-10-01 (3083.274294) and 2017-01-01 (4856.938794).
-  - Unexpected jump of 153.2% in value between 2015-07-01 (673.572903) and 2015-10-01 (1705.634883).
-  - Unexpected jump of 65.8% in value between 2015-04-01 (1968.216915) and 2015-07-01 (673.572903).
-  - Unexpected jump of 60.8% in value between 2014-07-01 (6017.87841) and 2014-10-01 (2360.584084).
-  - Unexpected jump of 154.4% in value between 2010-10-01 (6822.637673) and 2011-01-01 (17355.677446).
-  - Unexpected jump of 55.6% in value between 2009-10-01 (6059.703208) and 2010-01-01 (9429.071188).
-  - Unexpected jump of 50.8% in value between 2009-01-01 (2835.074072) and 2009-04-01 (4276.587233).
-  - Unexpected jump of 189.2% in value between 2008-10-01 (980.393606) and 2009-01-01 (2835.074072).
-  - Unexpected jump of 83.3% in value between 2008-07-01 (5884.722741) and 2008-10-01 (980.393606).
-  - Unexpected jump of 72.1% in value between 2007-10-01 (6262.920231) and 2008-01-01 (10777.937715).
-  - ... and 9 more
-- **nbk/BOP_SERVICES_BALANCE**
-  - Unexpected jump of 681.2% in value between 2025-07-01 (-59.840093) and 2025-10-01 (-467.496384).
-  - Unexpected jump of 82.8% in value between 2025-04-01 (-347.863828) and 2025-07-01 (-59.840093).
-  - Unexpected jump of 163.7% in value between 2022-07-01 (-206.7770768) and 2022-10-01 (-545.2781485).
-  - Unexpected jump of 77.3% in value between 2016-04-01 (-729.593086) and 2016-07-01 (-1293.567833).
-  - Unexpected jump of 52.2% in value between 2014-10-01 (-1742.88508) and 2015-01-01 (-832.353533).
-  - Unexpected jump of 57.9% in value between 2010-10-01 (-2342.041418) and 2011-01-01 (-986.190309).
-  - Unexpected jump of 59.3% in value between 2005-01-01 (-794.829965) and 2005-04-01 (-1266.208562).
-  - Unexpected jump of 78.8% in value between 2002-01-01 (-317.740682) and 2002-04-01 (-568.163169).
-  - Unexpected jump of 76.3% in value between 2001-01-01 (-235.583058) and 2001-04-01 (-415.300791).
-  - Unexpected jump of 67.2% in value between 2000-04-01 (-193.564986) and 2000-07-01 (-323.632984).
-- **nbk/BOP_PRIMARY_INCOME**
-  - Unexpected jump of 95.9% in value between 2009-01-01 (-1657.26325) and 2009-04-01 (-3246.104566).
-  - Unexpected jump of 56.0% in value between 2008-10-01 (-3764.224413) and 2009-01-01 (-1657.26325).
-  - Unexpected jump of 53.8% in value between 2006-01-01 (-1591.274331) and 2006-04-01 (-2447.899248).
-  - Unexpected jump of 52.2% in value between 2004-04-01 (-585.603653) and 2004-07-01 (-891.274101).
-- **nbk/BOP_SECONDARY_INCOME**
-  - Unexpected jump of 224.5% in value between 2025-10-01 (-79.09401) and 2026-01-01 (98.504654).
-  - Unexpected jump of 285.7% in value between 2025-07-01 (-20.505007) and 2025-10-01 (-79.09401).
-  - Unexpected jump of 80.7% in value between 2025-04-01 (-106.081023) and 2025-07-01 (-20.505007).
-  - Unexpected jump of 384.5% in value between 2025-01-01 (37.282972) and 2025-04-01 (-106.081023).
-  - Unexpected jump of 389.4% in value between 2024-07-01 (-22.052465) and 2024-10-01 (63.822606).
-  - Unexpected jump of 136.6% in value between 2024-04-01 (60.231568) and 2024-07-01 (-22.052465).
-  - Unexpected jump of 178.2% in value between 2023-10-01 (-105.041077) and 2024-01-01 (82.157974).
-  - Unexpected jump of 219.5% in value between 2023-01-01 (-47.628945) and 2023-04-01 (-152.175767).
-  - Unexpected jump of 82.6% in value between 2022-10-01 (-274.3441226) and 2023-01-01 (-47.628945).
-  - Unexpected jump of 300.5% in value between 2021-10-01 (-83.11141562) and 2022-01-01 (-332.8594033).
-  - Unexpected jump of 58.2% in value between 2021-07-01 (-198.6415376) and 2021-10-01 (-83.11141562).
-  - Unexpected jump of 76.9% in value between 2021-01-01 (-127.4366969) and 2021-04-01 (-225.456334).
-  - Unexpected jump of 109.9% in value between 2020-10-01 (1281.56756) and 2021-01-01 (-127.4366969).
-  - Unexpected jump of 4296.7% in value between 2020-07-01 (29.14823717) and 2020-10-01 (1281.56756).
-  - Unexpected jump of 229.8% in value between 2020-04-01 (-22.45868373) and 2020-07-01 (29.14823717).
-  - Unexpected jump of 139.1% in value between 2020-01-01 (57.4467333) and 2020-04-01 (-22.45868373).
-  - Unexpected jump of 82.6% in value between 2019-10-01 (330.22138) and 2020-01-01 (57.4467333).
-  - Unexpected jump of 156.0% in value between 2018-04-01 (126.266414) and 2018-07-01 (323.235004).
-  - Unexpected jump of 395.9% in value between 2017-10-01 (-42.111706) and 2018-01-01 (124.594644).
-  - Unexpected jump of 684.1% in value between 2017-07-01 (-5.370672) and 2017-10-01 (-42.111706).
-  - ... and 40 more
-- **nbk/KASE_CNY_VOLUME**
-  - Unexpected jump of 58.8% in value between 2026-09-01 (4507189863.0) and 2026-10-01 (1858786074.0).
-  - Unexpected jump of 52.9% in value between 2026-08-01 (2947241264.0) and 2026-09-01 (4507189863.0).
-  - Unexpected jump of 52.6% in value between 2026-07-01 (1930871767.0) and 2026-08-01 (2947241264.0).
-  - Unexpected jump of 90.5% in value between 2026-05-01 (1096257932.0) and 2026-06-01 (2088053344.0).
-  - Unexpected jump of 65.0% in value between 2026-04-01 (3136384254.0) and 2026-05-01 (1096257932.0).
-  - Unexpected jump of 68.6% in value between 2026-03-01 (1860457507.0) and 2026-04-01 (3136384254.0).
-  - Unexpected jump of 111.4% in value between 2026-02-01 (880046786.0) and 2026-03-01 (1860457507.0).
-  - Unexpected jump of 55.7% in value between 2025-12-01 (2762728044.0) and 2026-01-01 (1223591921.0).
-  - Unexpected jump of 62.8% in value between 2025-11-01 (1697196914.0) and 2025-12-01 (2762728044.0).
-  - Unexpected jump of 82.6% in value between 2025-05-01 (760677000.0) and 2025-06-01 (1388679877.0).
-- **nbk/KASE_EUR_VOLUME**
-  - Unexpected jump of 64.6% in value between 2026-08-01 (60651714.0) and 2026-09-01 (99857190.0).
-  - Unexpected jump of 81.8% in value between 2025-06-01 (30062975.0) and 2025-07-01 (54643625.0).
-  - Unexpected jump of 69.0% in value between 2025-02-01 (149081157.0) and 2025-03-01 (46255660.0).
-  - Unexpected jump of 59.1% in value between 2025-01-01 (93731688.0) and 2025-02-01 (149081157.0).
-- **nbk/KASE_RUB_VOLUME**
-  - Unexpected jump of 63.8% in value between 2026-03-01 (70943760874.0) and 2026-04-01 (116228489175.0).
-  - Unexpected jump of 53.3% in value between 2025-12-01 (134560334406.0) and 2026-01-01 (62859414953.0).
-- **nbk/PAYMENTS_TOTAL_COUNT**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/PAYMENT_CARDS_COUNT**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/CASHLESS_PAYMENTS_COUNT**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/CASH_WITHDRAWALS_COUNT**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/REMITTANCES_SENT_COUNT**
-  - Unexpected jump of 65.4% in value between 2026-07-01 (126.227) and 2026-08-01 (43.696).
-  - Unexpected jump of 53.0% in value between 2022-03-01 (167.585) and 2022-04-01 (256.327).
-  - Unexpected jump of 55.6% in value between 2021-12-01 (226.259) and 2022-01-01 (100.472).
-- **nbk/REMITTANCES_RECEIVED_COUNT**
-  - Unexpected jump of 86.5% in value between 2022-03-01 (96.643) and 2022-04-01 (180.237).
-- **nbk/BANK_ROE**
-  - Unexpected jump of 65.5% in value between 2022-04-01 (15.55) and 2022-07-01 (25.74).
-  - Unexpected jump of 50.4% in value between 2022-01-01 (31.32) and 2022-04-01 (15.55).
-- **nbk/PENSION_FUND_ASSETS**
-  - Gap of 61 days between 2025-08-01 and 2025-10-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/INSURANCE_PREMIUMS_GENERAL**
-  - Unexpected jump of 90.5% in own-period contribution between 2025-12-01 (685712.614) and 2026-01-01 (65238.985).
-  - Gap of 365 days between 2024-12-01 and 2025-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 1068.1% in own-period contribution between 2024-12-01 (58703.5) and 2025-12-01 (685712.614).
-  - Unexpected jump of 50.4% in own-period contribution between 2024-01-01 (85783.675) and 2024-02-01 (42507.29699999999).
-  - Unexpected jump of 51.0% in own-period contribution between 2023-12-01 (56819.93200000003) and 2024-01-01 (85783.675).
-  - Unexpected jump of 65.2% in own-period contribution between 2023-05-01 (35705.122) and 2023-06-01 (58985.56599999996).
-- **nbk/INSURANCE_PREMIUMS_LIFE**
-  - Unexpected jump of 72.7% in own-period contribution between 2026-05-01 (87446.86000000004) and 2026-06-01 (150997.88400000002).
-  - Unexpected jump of 92.2% in own-period contribution between 2025-12-01 (1065144.803) and 2026-01-01 (82855.48).
-  - Gap of 365 days between 2024-12-01 and 2025-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 801.0% in own-period contribution between 2024-12-01 (118218.70700000005) and 2025-12-01 (1065144.803).
-- **nbk/PENSION_PAYMENTS**
-  - Unexpected jump of 54.9% in own-period contribution between 2026-06-01 (145690.06300000002) and 2026-07-01 (65645.93099999998).
-  - Unexpected jump of 69.1% in own-period contribution between 2025-12-01 (282149.16500000004) and 2026-01-01 (87285.341).
-  - Unexpected jump of 145.9% in own-period contribution between 2025-11-01 (114757.06499999994) and 2025-12-01 (282149.16500000004).
-  - Unexpected jump of 53.6% in own-period contribution between 2024-11-01 (90237.47000000009) and 2024-12-01 (138622.61).
-  - Unexpected jump of 62.9% in own-period contribution between 2024-06-01 (62270.37400000001) and 2024-07-01 (101424.41700000002).
-  - Unexpected jump of 106.9% in own-period contribution between 2023-06-01 (35425.995000000024) and 2023-07-01 (73284.788).
-  - Unexpected jump of 97.3% in own-period contribution between 2022-12-01 (1155398.586) and 2023-01-01 (31166.536).
-- **nbk/OVERDUE_BANK_LOANS_SHARE**
-  - Unexpected jump of 402.7% in value between 2020-01-01 (2.418861) and 2020-04-01 (12.158809).
-- **nbk/PAYMENTS_TOTAL_VALUE**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/CASHLESS_PAYMENTS_VALUE**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/CASH_WITHDRAWALS_VALUE**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/PAYMENT_CARDS_VALUE**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/LOANS_BUSINESS_KZT**
-  - Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-10-01 and 2023-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-07-01 and 2022-10-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 91 days between 2022-04-01 and 2022-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2022-01-01 and 2022-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/LOANS_BUSINESS_FX**
-  - Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-10-01 and 2023-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-07-01 and 2022-10-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 91 days between 2022-04-01 and 2022-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2022-01-01 and 2022-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/LOANS_INDIVIDUALS_KZT**
-  - Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-10-01 and 2023-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-07-01 and 2022-10-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 91 days between 2022-04-01 and 2022-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2022-01-01 and 2022-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/LOANS_INDIVIDUALS_FX**
-  - Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-10-01 and 2023-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-07-01 and 2022-10-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 91 days between 2022-04-01 and 2022-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2022-01-01 and 2022-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/LOANS_MICROFINANCE_INDIVIDUALS**
-  - Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-10-01 and 2023-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-07-01 and 2022-10-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 91 days between 2022-04-01 and 2022-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2022-01-01 and 2022-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/LOANS_MICROFINANCE_BUSINESS**
-  - Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-10-01 and 2023-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 92 days between 2022-07-01 and 2022-10-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 91 days between 2022-04-01 and 2022-07-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 90 days between 2022-01-01 and 2022-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/GOLD_BULLION_SALES**
-  - Gap of 183 days between 2026-04-01 and 2026-10-01 is outside expected range for frequency=quarterly (80-100d).
-  - Unexpected jump of 59.7% in value between 2026-01-01 (16597.0) and 2026-04-01 (6681.0).
-  - Unexpected jump of 82.2% in value between 2025-10-01 (9110.0) and 2026-01-01 (16597.0).
-  - Unexpected jump of 127.3% in value between 2025-07-01 (4008.0) and 2025-10-01 (9110.0).
-  - Unexpected jump of 63.8% in value between 2025-04-01 (11084.0) and 2025-07-01 (4008.0).
-  - Unexpected jump of 52.7% in value between 2025-01-01 (23445.0) and 2025-04-01 (11084.0).
-  - Unexpected jump of 68.2% in value between 2024-10-01 (13940.0) and 2025-01-01 (23445.0).
-  - Unexpected jump of 77.1% in value between 2024-01-01 (10710.0) and 2024-04-01 (18969.0).
-  - Unexpected jump of 57.1% in value between 2020-07-01 (4166.0) and 2020-10-01 (6545.0).
-  - Unexpected jump of 66.8% in value between 2020-04-01 (2497.0) and 2020-07-01 (4166.0).
-  - Unexpected jump of 295.3% in value between 2019-07-01 (1853.0) and 2019-10-01 (7324.0).
-  - Unexpected jump of 54.5% in value between 2019-01-01 (1092.0) and 2019-04-01 (1687.0).
-  - Unexpected jump of 94.1% in value between 2018-04-01 (560.0) and 2018-07-01 (1087.0).
-  - Unexpected jump of 238.7% in value between 2017-07-01 (225.0) and 2017-10-01 (762.0).
-- **nbk/REMITTANCES_SENT_KZT**
-  - Unexpected jump of 72.9% in value between 2026-07-01 (30838.4536972) and 2026-08-01 (8370.92654509999).
-  - Unexpected jump of 79.4% in value between 2022-06-01 (13597.55890139) and 2022-07-01 (24396.72373385).
-  - Unexpected jump of 52.7% in value between 2022-04-01 (9390.57069132) and 2022-05-01 (14339.6470739).
-  - Unexpected jump of 84.3% in value between 2022-03-01 (5095.81663903) and 2022-04-01 (9390.57069132).
-  - Unexpected jump of 63.8% in value between 2022-01-01 (2616.94285723) and 2022-02-01 (4287.82910448).
-  - Unexpected jump of 65.3% in value between 2021-12-01 (7535.75044157) and 2022-01-01 (2616.94285723).
-- **nbk/REMITTANCES_SENT_RUB**
-  - Unexpected jump of 90.9% in value between 2026-07-01 (6947.47614315) and 2026-08-01 (630.07897972).
-  - Unexpected jump of 55.6% in value between 2022-12-01 (12272.84606747) and 2023-01-01 (5444.04381183).
-  - Unexpected jump of 69.3% in value between 2022-03-01 (8394.11491677) and 2022-04-01 (14209.19187954).
-  - Unexpected jump of 70.6% in value between 2022-02-01 (4921.3584205) and 2022-03-01 (8394.11491677).
-- **nbk/REMITTANCES_RECEIVED_USD**
-  - Unexpected jump of 131.7% in value between 2022-03-01 (16433.033167949) and 2022-04-01 (38079.979214164).
-- **nbk/REMITTANCES_RECEIVED_KZT**
-  - Unexpected jump of 76.7% in value between 2026-07-01 (3778.09730199) and 2026-08-01 (879.775130950001).
-  - Unexpected jump of 71.2% in value between 2022-06-01 (15181.31978941) and 2022-07-01 (25995.12395873).
-  - Unexpected jump of 62.9% in value between 2022-04-01 (8713.61985846) and 2022-05-01 (14194.89113365).
-  - Unexpected jump of 94.2% in value between 2022-03-01 (4486.05744728) and 2022-04-01 (8713.61985846).
-  - Unexpected jump of 53.0% in value between 2021-12-01 (7228.53167229) and 2022-01-01 (3394.3982902).
-- **nbk/REMITTANCES_RECEIVED_RUB**
-  - Unexpected jump of 76.8% in value between 2026-07-01 (1061.88531109) and 2026-08-01 (246.42898136).
-  - Unexpected jump of 141.4% in value between 2022-02-01 (1181.43375686) and 2022-03-01 (2851.80089685).
-  - Unexpected jump of 52.1% in value between 2021-12-01 (1743.38269675) and 2022-01-01 (834.67709836).
-- **nbk/EXTERNAL_DEBT_BANKS_LOANS_LT**
-  - Unexpected jump of 62.1% in value between 2025-04-01 (1852.913104) and 2025-07-01 (3002.922104).
-  - Unexpected jump of 61.5% in value between 2022-07-01 (4404.157104) and 2022-10-01 (1697.076104).
-  - Unexpected jump of 121.3% in value between 2022-01-01 (1541.171104) and 2022-04-01 (3411.103104).
-- **nbk/EXTERNAL_DEBT_BANKS_SECURITIES_LT**
-  - Unexpected jump of 60.3% in value between 2025-10-01 (2242.385139) and 2026-01-01 (3593.993792).
-  - Unexpected jump of 97.1% in value between 2024-04-01 (510.06002) and 2024-07-01 (1005.192055).
-- **nbk/GOV_SECURITIES_SECONDARY_NBK_NOTES**
-  - Unexpected jump of 383.0% in value between 2026-08-01 (104458.59191936) and 2026-09-01 (504583.255701369).
-  - Unexpected jump of 77.6% in value between 2026-06-01 (109574.25879704) and 2026-07-01 (194549.94580431).
-  - Unexpected jump of 69.7% in value between 2026-02-01 (98317.28749319) and 2026-03-01 (166885.23968497).
-  - Unexpected jump of 239.5% in value between 2026-01-01 (28955.97168899) and 2026-02-01 (98317.28749319).
-  - Unexpected jump of 64.9% in value between 2025-12-01 (82567.22102183) and 2026-01-01 (28955.97168899).
-  - Unexpected jump of 939.1% in value between 2025-10-01 (5732.88289281) and 2025-11-01 (59568.01594448).
-  - Unexpected jump of 86.1% in value between 2025-09-01 (41286.17094888) and 2025-10-01 (5732.88289281).
-  - Unexpected jump of 70.4% in value between 2025-05-01 (127791.02688463) and 2025-06-01 (37844.52712701).
-  - Unexpected jump of 825.5% in value between 2025-02-01 (16605.6953883) and 2025-03-01 (153685.95133191).
-  - Unexpected jump of 89.8% in value between 2025-01-01 (162398.49656527) and 2025-02-01 (16605.6953883).
-  - Unexpected jump of 64.7% in value between 2024-04-01 (462654.3142991) and 2024-05-01 (163137.22263474).
-  - Unexpected jump of 375.4% in value between 2024-03-01 (97315.38623732) and 2024-04-01 (462654.3142991).
-  - Unexpected jump of 72.1% in value between 2024-02-01 (348934.50555998) and 2024-03-01 (97315.38623732).
-  - Unexpected jump of 181.7% in value between 2023-12-01 (120313.45265052) and 2024-01-01 (338872.23811407).
-  - Unexpected jump of 72.0% in value between 2023-11-01 (429668.1746287) and 2023-12-01 (120313.45265052).
-  - Unexpected jump of 109.6% in value between 2023-10-01 (204966.35872824) and 2023-11-01 (429668.1746287).
-  - Unexpected jump of 66.6% in value between 2023-07-01 (208770.41759544) and 2023-08-01 (347858.35572444).
-  - Unexpected jump of 82.2% in value between 2023-05-01 (900203.22013916) and 2023-06-01 (160459.44686594).
-- **nbk/FX_OTC_VOLUME_USD**
-  - Unexpected jump of 315.8% in value between 2025-09-01 (7673.19460581) and 2025-10-01 (31903.14004966).
-- **nbk/FX_OTC_VOLUME_EUR**
-  - Unexpected jump of 229.3% in value between 2025-08-01 (1007.12166264) and 2025-09-01 (3316.73066392).
-  - Unexpected jump of 2576.4% in value between 2025-07-01 (37.6295546) and 2025-08-01 (1007.12166264).
-  - Unexpected jump of 71.4% in value between 2025-06-01 (21.94826975) and 2025-07-01 (37.6295546).
-  - Unexpected jump of 98.2% in value between 2025-05-01 (1197.57744684) and 2025-06-01 (21.94826975).
-  - Unexpected jump of 38714.4% in value between 2025-03-01 (2.71311907) and 2025-04-01 (1053.08085191).
-  - Unexpected jump of 93.8% in value between 2025-02-01 (43.47637811) and 2025-03-01 (2.71311907).
-  - Unexpected jump of 84.2% in value between 2024-11-01 (33.89795482) and 2024-12-01 (62.44354394).
-  - Unexpected jump of 307.7% in value between 2024-10-01 (8.31511494) and 2024-11-01 (33.89795482).
-  - Unexpected jump of 58.4% in value between 2024-08-01 (22.48569887) and 2024-09-01 (9.35293447).
-  - Unexpected jump of 98.7% in value between 2024-07-01 (1724.06505769) and 2024-08-01 (22.48569887).
-  - Unexpected jump of 9764.8% in value between 2024-06-01 (17.47688425) and 2024-07-01 (1724.06505769).
-  - Unexpected jump of 63.2% in value between 2024-05-01 (47.55011162) and 2024-06-01 (17.47688425).
-  - Unexpected jump of 293.6% in value between 2023-11-01 (32.46711045) and 2023-12-01 (127.78599308).
-  - Unexpected jump of 86.9% in value between 2023-04-01 (51.50716283) and 2023-05-01 (96.27563099).
-  - Unexpected jump of 50.4% in value between 2023-03-01 (103.7886563) and 2023-04-01 (51.50716283).
-  - Unexpected jump of 278.1% in value between 2023-02-01 (27.45185617) and 2023-03-01 (103.7886563).
-- **nbk/FX_OTC_VOLUME_RUB**
-  - Unexpected jump of 87.7% in value between 2026-05-01 (11778.6457546) and 2026-06-01 (22113.81732956).
-  - Unexpected jump of 132.7% in value between 2026-02-01 (12708.96987589) and 2026-03-01 (29574.76288046).
-  - Unexpected jump of 56.3% in value between 2025-12-01 (56774.97777926) and 2026-01-01 (24799.4919284).
-  - Unexpected jump of 148.4% in value between 2025-01-01 (25358.91346323) and 2025-02-01 (62987.32398228).
-  - Unexpected jump of 63.4% in value between 2024-11-01 (17733.32086136) and 2024-12-01 (28975.18712813).
-  - Unexpected jump of 75.2% in value between 2024-10-01 (71639.23431021) and 2024-11-01 (17733.32086136).
-  - Unexpected jump of 257.6% in value between 2024-09-01 (20032.31138816) and 2024-10-01 (71639.23431021).
-  - Unexpected jump of 64.2% in value between 2024-03-01 (4312.92394988) and 2024-04-01 (7082.66701895).
-  - Unexpected jump of 60.2% in value between 2024-02-01 (10828.63096657) and 2024-03-01 (4312.92394988).
-  - Unexpected jump of 146.6% in value between 2023-11-01 (5689.16127649) and 2023-12-01 (14028.91267118).
-  - Unexpected jump of 83.6% in value between 2023-10-01 (34795.24853584) and 2023-11-01 (5689.16127649).
-  - Unexpected jump of 376.2% in value between 2023-09-01 (7307.38477158) and 2023-10-01 (34795.24853584).
-  - Unexpected jump of 99.0% in value between 2023-06-01 (8497.83758494) and 2023-07-01 (16914.13384886).
-  - Unexpected jump of 52.2% in value between 2023-04-01 (6328.62441345) and 2023-05-01 (9629.28545988).
-  - Unexpected jump of 94.0% in value between 2022-12-01 (105058.08166441) and 2023-01-01 (6277.93852608).
-- **nbk/EXTERNAL_DEBT_CENTRAL_BANK**
-  - Unexpected jump of 78.0% in value between 2021-07-01 (1714.690681) and 2021-10-01 (3051.342042).
-  - Unexpected jump of 65.0% in value between 2020-10-01 (805.595509) and 2021-01-01 (1329.369253).
-  - Unexpected jump of 105.0% in value between 2018-01-01 (926.315338) and 2018-04-01 (1899.180947).
-- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS**
-  - Unexpected jump of 66.9% in value between 2022-07-01 (2461.514757) and 2022-10-01 (4108.944138).
-- **nbk/EXTERNAL_DEBT_SDR**
-  - Unexpected jump of 315.7% in value between 2021-07-01 (495.690733) and 2021-10-01 (2060.49031).
-- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES**
-  - Unexpected jump of 84.5% in value between 2025-01-01 (2455.63062) and 2025-04-01 (4531.678568).
-  - Unexpected jump of 54.3% in value between 2021-10-01 (1292.050422) and 2022-01-01 (1993.129368).
-  - Unexpected jump of 68.3% in value between 2021-01-01 (799.938294) and 2021-04-01 (1346.108917).
-  - Unexpected jump of 57.5% in value between 2017-10-01 (2172.574489) and 2018-01-01 (923.512828).
-  - Unexpected jump of 50.3% in value between 2017-07-01 (1445.802869) and 2017-10-01 (2172.574489).
-- **nbk/RESERVE_ASSETS_GDP_SHARE**
-  - Unexpected jump of 97.5% in value between 2016-04-01 (11.629221) and 2016-07-01 (22.969044).
-- **nbk/FINANCIAL_ACCOUNT_BALANCE**
-  - Unexpected jump of 142.8% in value between 2026-01-01 (1583.191703) and 2026-04-01 (3843.320169).
-  - Unexpected jump of 147.8% in value between 2025-10-01 (-3313.188989) and 2026-01-01 (1583.191703).
-  - Unexpected jump of 264.3% in value between 2025-07-01 (-909.521501) and 2025-10-01 (-3313.188989).
-  - Unexpected jump of 143.0% in value between 2025-04-01 (2114.425759) and 2025-07-01 (-909.521501).
-  - Unexpected jump of 188.6% in value between 2025-01-01 (732.744262) and 2025-04-01 (2114.425759).
-  - Unexpected jump of 120.4% in value between 2024-10-01 (-3588.017666) and 2025-01-01 (732.744262).
-  - Unexpected jump of 375.7% in value between 2024-07-01 (-754.20349) and 2024-10-01 (-3588.017666).
-  - Unexpected jump of 161.1% in value between 2024-04-01 (1233.791491) and 2024-07-01 (-754.20349).
-  - Unexpected jump of 272.8% in value between 2024-01-01 (-713.875321) and 2024-04-01 (1233.791491).
-  - Unexpected jump of 55.4% in value between 2023-10-01 (-1600.300265) and 2024-01-01 (-713.875321).
-  - Unexpected jump of 314.2% in value between 2023-07-01 (747.108013) and 2023-10-01 (-1600.300265).
-  - Unexpected jump of 162.3% in value between 2023-04-01 (-1199.841612) and 2023-07-01 (747.108013).
-  - Unexpected jump of 426.8% in value between 2023-01-01 (367.120334) and 2023-04-01 (-1199.841612).
-  - Unexpected jump of 232.6% in value between 2022-10-01 (-276.831333) and 2023-01-01 (367.120334).
-  - Unexpected jump of 477.8% in value between 2022-07-01 (73.270242) and 2022-10-01 (-276.831333).
-  - Unexpected jump of 97.8% in value between 2022-04-01 (3314.275075) and 2022-07-01 (73.270242).
-  - Unexpected jump of 213.3% in value between 2021-07-01 (-3467.437175) and 2021-10-01 (3929.334441).
-  - Unexpected jump of 479.6% in value between 2021-01-01 (-402.894651) and 2021-04-01 (-2335.181491).
-  - Unexpected jump of 92.1% in value between 2020-10-01 (-5088.549054) and 2021-01-01 (-402.894651).
-  - Unexpected jump of 82.6% in value between 2020-07-01 (-2786.229651) and 2020-10-01 (-5088.549054).
-  - ... and 45 more
-- **nbk/BOP_OVERALL_BALANCE_GDP_SHARE**
-  - Unexpected jump of 85.5% in value between 2026-01-01 (4.011331) and 2026-04-01 (0.580275).
-  - Unexpected jump of 906.5% in value between 2025-10-01 (0.398537) and 2026-01-01 (4.011331).
-  - Unexpected jump of 84.8% in value between 2025-07-01 (2.629723) and 2025-10-01 (0.398537).
-  - Unexpected jump of 141.2% in value between 2024-10-01 (0.917813) and 2025-01-01 (2.214093).
-  - Unexpected jump of 231.4% in value between 2024-07-01 (-0.698363) and 2024-10-01 (0.917813).
-  - Unexpected jump of 140.9% in value between 2024-04-01 (-0.289872) and 2024-07-01 (-0.698363).
-  - Unexpected jump of 128.4% in value between 2024-01-01 (1.021658) and 2024-04-01 (-0.289872).
-  - Unexpected jump of 191.7% in value between 2023-10-01 (-1.113539) and 2024-01-01 (1.021658).
-  - Unexpected jump of 119.0% in value between 2023-07-01 (5.875824) and 2023-10-01 (-1.113539).
-  - Unexpected jump of 98.3% in value between 2023-04-01 (2.963561) and 2023-07-01 (5.875824).
-  - Unexpected jump of 679.3% in value between 2022-10-01 (0.434229) and 2023-01-01 (3.383904).
-  - Unexpected jump of 109.6% in value between 2022-07-01 (-4.500662) and 2022-10-01 (0.434229).
-  - Unexpected jump of 390.7% in value between 2022-04-01 (1.548226) and 2022-07-01 (-4.500662).
-  - Unexpected jump of 80.9% in value between 2022-01-01 (8.126961) and 2022-04-01 (1.548226).
-  - Unexpected jump of 53.6% in value between 2021-10-01 (5.291228) and 2022-01-01 (8.126961).
-  - Unexpected jump of 1508.9% in value between 2021-07-01 (-0.375566) and 2021-10-01 (5.291228).
-  - Unexpected jump of 110.4% in value between 2021-04-01 (3.598443) and 2021-07-01 (-0.375566).
-  - Unexpected jump of 692.4% in value between 2021-01-01 (-0.607402) and 2021-04-01 (3.598443).
-  - Unexpected jump of 165.5% in value between 2020-10-01 (0.926798) and 2021-01-01 (-0.607402).
-  - Unexpected jump of 84.1% in value between 2020-07-01 (5.823157) and 2020-10-01 (0.926798).
-  - ... and 54 more
-- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE**
-  - [BANKS_PRINCIPAL_M10_12] Unexpected jump of 86.6% in value between 2026-04-01 (1037.310433) and 2026-07-01 (1935.72456).
-  - [BANKS_PRINCIPAL_M19_21] Unexpected jump of 60.6% in value between 2026-04-01 (609.423081) and 2026-07-01 (240.28996).
-  - [CB_PRINCIPAL_M01_03] Unexpected jump of 58.0% in value between 2026-04-01 (260.693057) and 2026-07-01 (109.444938).
-  - [CB_PRINCIPAL_ON_DEMAND] Unexpected jump of 78.6% in value between 2026-04-01 (140.884212) and 2026-07-01 (30.214513).
-  - [GG_PRINCIPAL_M22_24] Unexpected jump of 87.1% in value between 2026-04-01 (181.5848) and 2026-07-01 (339.734155).
-  - [BANKS_PRINCIPAL_M01_03] Unexpected jump of 69.0% in value between 2026-01-01 (1823.493371) and 2026-04-01 (3081.595896).
-  - [BANKS_PRINCIPAL_M13_15] Unexpected jump of 213.6% in value between 2026-01-01 (367.28231) and 2026-04-01 (1151.672673).
-  - [BANKS_PRINCIPAL_M22_24] Unexpected jump of 56.9% in value between 2026-01-01 (670.831841) and 2026-04-01 (289.223123).
-  - [CB_INTEREST_M01_03] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
-  - [CB_INTEREST_M04_06] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
-  - [CB_INTEREST_M07_09] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
-  - [CB_INTEREST_M10_12] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
-  - [CB_INTEREST_M13_15] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
-  - [CB_INTEREST_M16_18] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
-  - [CB_INTEREST_M19_21] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
-  - [CB_INTEREST_M22_24] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
-  - [CB_PRINCIPAL_ON_DEMAND] Unexpected jump of 53.0% in value between 2026-01-01 (299.6748) and 2026-04-01 (140.884212).
-  - [GG_PRINCIPAL_M01_03] Unexpected jump of 245.5% in value between 2026-01-01 (117.139778) and 2026-04-01 (404.691357).
-  - [GG_PRINCIPAL_M16_18] Unexpected jump of 54.1% in value between 2026-01-01 (191.108714) and 2026-04-01 (294.50792).
-- **nbk/LOANS_BY_CREDITOR_TYPE**
-  - [OPS.FX.HH] Gap of 62 days between 2026-07-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
-  - [BANKS.FX.BUS] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [BANKS.FX.HH] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [BANKS.KZT.BUS] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [BANKS.KZT.HH] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [MFO.KZT.BUS] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [MFO.KZT.HH] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [MORTGAGE.KZT.BUS] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [MORTGAGE.KZT.HH] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [OPS.KZT.BUS] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [OPS.KZT.HH] Gap of 91 days between 2023-04-01 and 2023-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [BANKS.FX.BUS] Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - [BANKS.FX.HH] Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - [BANKS.KZT.BUS] Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - [BANKS.KZT.HH] Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - [MFO.KZT.BUS] Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - [MFO.KZT.HH] Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - [MORTGAGE.KZT.BUS] Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - [MORTGAGE.KZT.HH] Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
-  - [OPS.KZT.BUS] Gap of 90 days between 2023-01-01 and 2023-04-01 is outside expected range for frequency=monthly (25-40d).
+- **bns/EXPORTS_VALUE_BY_COMMODITY_GROUP**
+  - [ZINC_ORE] Unexpected jump of 70.5% in value between 2026-08-01 (35175.3747) and 2026-09-01 (59965.31446000001).
+  - [NATURAL_GAS] Unexpected jump of 81.3% in value between 2026-08-01 (4824.817) and 2026-09-01 (904.649).
+  - [GOLD] Unexpected jump of 239.2% in value between 2026-08-01 (33686.99862) and 2026-09-01 (114276.37966).
+  - [FERROALLOYS] Unexpected jump of 93.2% in value between 2026-08-01 (144985.01925999997) and 2026-09-01 (280100.28757).
+  - [LEAD] Unexpected jump of 14265.7% in value between 2026-08-01 (125.95942) and 2026-09-01 (18094.94421).
+  - [GOLD] Unexpected jump of 63.9% in value between 2026-07-01 (93196.42698999999) and 2026-08-01 (33686.99862).
+  - [LEAD] Unexpected jump of 98.8% in value between 2026-07-01 (10302.1411) and 2026-08-01 (125.95942).
+  - [TRANSPORT] Unexpected jump of 67.4% in value between 2026-07-01 (107526.86364000001) and 2026-08-01 (35085.359229999995).
+  - [NATURAL_GAS] Unexpected jump of 96.2% in value between 2026-06-01 (126274.92238) and 2026-07-01 (4838.264).
+  - [LEAD] Unexpected jump of 384.5% in value between 2026-06-01 (2126.1773300000004) and 2026-07-01 (10302.1411).
+  - [ZINC] Unexpected jump of 160.5% in value between 2026-06-01 (30157.55732) and 2026-07-01 (78573.53203999999).
+  - [TRANSPORT] Unexpected jump of 127.6% in value between 2026-06-01 (47248.352309999995) and 2026-07-01 (107526.86364000001).
+  - [ZINC_ORE] Unexpected jump of 233.0% in value between 2026-05-01 (10849.95284) and 2026-06-01 (36125.97221).
+  - [CRUDE_OIL] Unexpected jump of 86.9% in value between 2026-05-01 (2768427.89497) and 2026-06-01 (5173038.197679999).
+  - [PETROLEUM_PRODUCTS] Unexpected jump of 106.6% in value between 2026-05-01 (26423.85497) and 2026-06-01 (54585.52452).
+  - [SILVER] Unexpected jump of 74.1% in value between 2026-05-01 (116562.58085) and 2026-06-01 (202888.82214).
+  - [LEAD] Unexpected jump of 85.4% in value between 2026-05-01 (14579.21213) and 2026-06-01 (2126.1773300000004).
+  - [ALUMINIUM] Unexpected jump of 216.4% in value between 2026-05-01 (25915.65625) and 2026-06-01 (82004.41294000001).
+  - [INORGANIC_CHEM] Unexpected jump of 105.1% in value between 2026-05-01 (375782.59331999987) and 2026-06-01 (770703.6109399998).
+  - [TRANSPORT] Unexpected jump of 67.7% in value between 2026-05-01 (28170.57521) and 2026-06-01 (47248.352309999995).
   - ... and 10 more
-- **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS**
-  - [TRANSFERS] Unexpected jump of 54.0% in value between 2026-09-01 (507.0) and 2026-10-01 (233.0).
-  - [FX_SALES_KZT] Unexpected jump of 229.0% in value between 2026-08-01 (93.0) and 2026-09-01 (306.0).
-  - [FX_SALES_USD] Unexpected jump of 240.0% in value between 2026-08-01 (200.0) and 2026-09-01 (680.0).
-  - [KZT_ACCOUNT] Unexpected jump of 80.4% in value between 2026-08-01 (214.0) and 2026-09-01 (42.0).
-  - [TRANSFERS] Unexpected jump of 143.8% in value between 2026-08-01 (208.0) and 2026-09-01 (507.0).
-  - [FX_SALES_KZT] Unexpected jump of 72.1% in value between 2026-07-01 (333.0) and 2026-08-01 (93.0).
-  - [FX_SALES_USD] Unexpected jump of 71.4% in value between 2026-07-01 (700.0) and 2026-08-01 (200.0).
-  - [KZT_ACCOUNT] Unexpected jump of 463.2% in value between 2026-07-01 (38.0) and 2026-08-01 (214.0).
-  - [TRANSFERS] Unexpected jump of 54.8% in value between 2026-07-01 (460.0) and 2026-08-01 (208.0).
-  - [KZT_ACCOUNT] Unexpected jump of 60.8% in value between 2026-06-01 (97.0) and 2026-07-01 (38.0).
-  - [FX_SALES_KZT] Unexpected jump of 67.4% in value between 2026-04-01 (141.0) and 2026-05-01 (236.0).
-  - [FX_SALES_USD] Unexpected jump of 66.7% in value between 2026-04-01 (300.0) and 2026-05-01 (500.0).
-  - [KZT_ACCOUNT] Unexpected jump of 153.3% in value between 2026-04-01 (60.0) and 2026-05-01 (152.0).
-  - [KZT_ACCOUNT] Unexpected jump of 66.2% in value between 2026-01-01 (130.0) and 2026-02-01 (216.0).
-  - [KZT_ACCOUNT] Unexpected jump of 147.8% in value between 2025-11-01 (90.0) and 2025-12-01 (223.0).
-  - [OTHER_OPS] Unexpected jump of 100.0% in value between 2025-11-01 (9.0) and 2025-12-01 (0.0).
-  - [KZT_ACCOUNT] Unexpected jump of 51.0% in value between 2025-09-01 (149.0) and 2025-10-01 (73.0).
-  - [OTHER_OPS] Unexpected jump of 100.0% in value between 2025-06-01 (3.0) and 2025-07-01 (0.0).
-  - [KZT_ACCOUNT] Unexpected jump of 61.5% in value between 2025-05-01 (65.0) and 2025-06-01 (105.0).
-  - [OTHER_OPS] Unexpected jump of 100.0% in value between 2025-04-01 (2.0) and 2025-05-01 (0.0).
+- **bns/EXPORTS_VOLUME_BY_COMMODITY_GROUP**
+  - [IRON_ORE] Unexpected jump of 55.3% in value between 2026-08-01 (971393.6909999999) and 2026-09-01 (1508166.3059999999).
+  - [ZINC_ORE] Unexpected jump of 73.2% in value between 2026-08-01 (32184.52) and 2026-09-01 (55734.478).
+  - [GOLD] Unexpected jump of 224.4% in value between 2026-08-01 (0.25045) and 2026-09-01 (0.81246).
+  - [FERROALLOYS] Unexpected jump of 98.7% in value between 2026-08-01 (101726.804) and 2026-09-01 (202153.109).
+  - [LEAD] Unexpected jump of 16750.4% in value between 2026-08-01 (61.204100000000004) and 2026-09-01 (10313.152).
+  - [GOLD] Unexpected jump of 65.9% in value between 2026-07-01 (0.7334299999999999) and 2026-08-01 (0.25045).
+  - [LEAD] Unexpected jump of 98.9% in value between 2026-07-01 (5664.582) and 2026-08-01 (61.204100000000004).
+  - [TOTAL] Unexpected jump of 74.3% in value between 2026-07-01 (14373692.235879958) and 2026-08-01 (25054497.51970004).
+  - [LEAD] Unexpected jump of 368.7% in value between 2026-06-01 (1208.498) and 2026-07-01 (5664.582).
+  - [ZINC] Unexpected jump of 145.4% in value between 2026-06-01 (9479.978000000001) and 2026-07-01 (23267.788).
+  - [ZINC_ORE] Unexpected jump of 113.0% in value between 2026-05-01 (15779.974) and 2026-06-01 (33604.597).
+  - [CHROME_ORE] Unexpected jump of 57.9% in value between 2026-05-01 (9498.75) and 2026-06-01 (15000.0).
+  - [PETROLEUM_PRODUCTS] Unexpected jump of 93.5% in value between 2026-05-01 (51153.2004) and 2026-06-01 (98980.34519).
+  - [SILVER] Unexpected jump of 80.9% in value between 2026-05-01 (47.94014) and 2026-06-01 (86.7404).
+  - [GOLD] Unexpected jump of 53.5% in value between 2026-05-01 (0.34523) and 2026-06-01 (0.52981).
+  - [LEAD] Unexpected jump of 85.5% in value between 2026-05-01 (8333.633000000002) and 2026-06-01 (1208.498).
+  - [ALUMINIUM] Unexpected jump of 230.2% in value between 2026-05-01 (8636.7233) and 2026-06-01 (28514.783400000004).
+  - [ZINC_ORE] Unexpected jump of 55.6% in value between 2026-04-01 (35510.967) and 2026-05-01 (15779.974).
+  - [CHROME_ORE] Unexpected jump of 73.1% in value between 2026-04-01 (5488.95) and 2026-05-01 (9498.75).
+  - [PETROLEUM_PRODUCTS] Unexpected jump of 54.8% in value between 2026-04-01 (113083.45842000001) and 2026-05-01 (51153.2004).
   - ... and 10 more
-- **nbk/NBK_MONETARY_SURVEY**
-  - [2.3] Unexpected jump of 52.9% in value between 2026-09-01 (-527424.8811) and 2026-10-01 (-806347.2594).
-  - [3.1.4] Unexpected jump of 437.6% in value between 2026-09-01 (13852.11396) and 2026-10-01 (74471.24218).
-  - [2.3] Unexpected jump of 69.5% in value between 2026-08-01 (-311173.6723) and 2026-09-01 (-527424.8811).
-  - [3.1.4] Unexpected jump of 90.5% in value between 2026-08-01 (7269.717155) and 2026-09-01 (13852.11396).
-  - [3.1.4] Unexpected jump of 91.3% in value between 2026-06-01 (3364.937914) and 2026-07-01 (6435.756876).
-  - [2.3] Unexpected jump of 60.0% in value between 2026-04-01 (-1029494.208) and 2026-05-01 (-411906.7456).
-  - [2.3] Unexpected jump of 98.5% in value between 2026-03-01 (-518589.1746) and 2026-04-01 (-1029494.208).
-  - [3.3] Unexpected jump of 120.9% in value between 2026-03-01 (571962.058051) and 2026-04-01 (1263428.07521).
-  - [2.3] Unexpected jump of 55.9% in value between 2026-02-01 (-332624.5073) and 2026-03-01 (-518589.1746).
-  - [3.3] Unexpected jump of 147.7% in value between 2026-02-01 (230948.179868) and 2026-03-01 (571962.058051).
-  - [2.3] Unexpected jump of 257.4% in value between 2026-01-01 (-93070.2833449198) and 2026-02-01 (-332624.5073).
-  - [2.3] Unexpected jump of 1009.9% in value between 2025-12-01 (10228.0918334) and 2026-01-01 (-93070.2833449198).
-  - [3.2] Unexpected jump of 71.6% in value between 2025-12-01 (803037.25037996) and 2026-01-01 (1377828.03247962).
-  - [2.3] Unexpected jump of 2886.9% in value between 2025-11-01 (-367.0) and 2025-12-01 (10228.0918334).
-  - [3.4] Gap of 153 days between 2025-07-01 and 2025-12-01 is outside expected range for frequency=monthly (25-40d).
-  - [3.5] Gap of 153 days between 2025-07-01 and 2025-12-01 is outside expected range for frequency=monthly (25-40d).
-  - [2.3] Unexpected jump of 99.1% in value between 2025-10-01 (-41123.0) and 2025-11-01 (-367.0).
-  - [3.2] Unexpected jump of 97.8% in value between 2025-10-01 (394483.0) and 2025-11-01 (780454.0).
-  - [2.3] Unexpected jump of 64.3% in value between 2025-07-01 (-124418.0) and 2025-08-01 (-44450.0).
-  - [3.4] Gap of 547 days between 2024-01-01 and 2025-07-01 is outside expected range for frequency=monthly (25-40d).
+- **bns/EXPORTS_VALUE_BY_HS_CHAPTER**
+  - [HS06] Unexpected jump of 68.2% in value between 2026-08-01 (1344.22046) and 2026-09-01 (427.3398400000001).
+  - [HS12] Unexpected jump of 84.9% in value between 2026-08-01 (54099.627739999996) and 2026-09-01 (100004.51067000003).
+  - [HS17] Unexpected jump of 95.5% in value between 2026-08-01 (6491.16804) and 2026-09-01 (12689.31338).
+  - [HS30] Unexpected jump of 122.5% in value between 2026-08-01 (4255.45235) and 2026-09-01 (9468.5739).
+  - [HS35] Unexpected jump of 60.8% in value between 2026-08-01 (1545.06563) and 2026-09-01 (2484.99279).
+  - [HS37] Unexpected jump of 70.5% in value between 2026-08-01 (1417.1217499999998) and 2026-09-01 (418.24539000000004).
+  - [HS43] Unexpected jump of 437.8% in value between 2026-08-01 (25.44) and 2026-09-01 (136.80868).
+  - [HS46] Unexpected jump of 58.4% in value between 2026-08-01 (53.41371) and 2026-09-01 (22.246180000000003).
+  - [HS47] Unexpected jump of 89.4% in value between 2026-08-01 (51.868970000000004) and 2026-09-01 (5.486219999999999).
+  - [HS49] Unexpected jump of 592.4% in value between 2026-08-01 (204.03098) and 2026-09-01 (1412.7561600000004).
+  - [HS53] Unexpected jump of 348.8% in value between 2026-08-01 (12.43084) and 2026-09-01 (55.792860000000005).
+  - [HS57] Unexpected jump of 160.6% in value between 2026-08-01 (654.0585399999999) and 2026-09-01 (1704.6729199999997).
+  - [HS58] Unexpected jump of 94.2% in value between 2026-08-01 (150.81449) and 2026-09-01 (8.68981).
+  - [HS61] Unexpected jump of 141.5% in value between 2026-08-01 (1957.2805099999991) and 2026-09-01 (4726.187569999999).
+  - [HS62] Unexpected jump of 52.0% in value between 2026-08-01 (2814.5028999999995) and 2026-09-01 (4279.194110000003).
+  - [HS64] Unexpected jump of 55.3% in value between 2026-08-01 (1565.0136599999998) and 2026-09-01 (2430.05396).
+  - [HS66] Unexpected jump of 99.9% in value between 2026-08-01 (0.8301) and 2026-09-01 (0.0009).
+  - [HS67] Unexpected jump of 58.0% in value between 2026-08-01 (4.51722) and 2026-09-01 (1.89632).
+  - [HS71] Unexpected jump of 61.9% in value between 2026-08-01 (138342.40365) and 2026-09-01 (224023.16205).
+  - [HS75] Unexpected jump of 80.1% in value between 2026-08-01 (146.8665) and 2026-09-01 (29.16988).
   - ... and 10 more
-- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR**
-  - [D] Unexpected jump of 62.1% in value between 2019-01-01 (31.176471) and 2019-04-01 (50.531915).
-- **nbk/FINISHED_GOODS_PRICE_BY_SECTOR**
-  - [G] Unexpected jump of 51.8% in value between 2015-07-01 (46.666667) and 2015-10-01 (70.861833).
-  - [B] Unexpected jump of 57.5% in value between 2009-01-01 (30.19802) and 2009-04-01 (47.572816).
-- **nbk/DEMAND_EXPECTATIONS_BY_SECTOR**
-  - [D] Unexpected jump of 61.3% in value between 2021-07-01 (41.752577) and 2021-10-01 (67.346939).
-  - [D] Unexpected jump of 64.2% in value between 2020-07-01 (42.1875) and 2020-10-01 (69.270833).
-  - [D] Unexpected jump of 52.8% in value between 2019-07-01 (45.876289) and 2019-10-01 (70.103093).
-  - [D] Unexpected jump of 73.6% in value between 2018-07-01 (43.373494) and 2018-10-01 (75.301205).
-  - [D] Unexpected jump of 61.0% in value between 2017-07-01 (47.530864) and 2017-10-01 (76.54321).
-  - [J] Unexpected jump of 54.9% in value between 2017-01-01 (38.888889) and 2017-04-01 (60.227273).
-  - [D] Unexpected jump of 58.0% in value between 2016-07-01 (48.795181) and 2016-10-01 (77.108434).
-  - [C] Unexpected jump of 59.0% in value between 2016-01-01 (39.772727) and 2016-04-01 (63.244048).
-  - [D] Unexpected jump of 52.0% in value between 2016-01-01 (68.674699) and 2016-04-01 (32.941176).
-  - [F] Unexpected jump of 52.8% in value between 2016-01-01 (36.085627) and 2016-04-01 (55.140187).
-  - [I] Unexpected jump of 61.9% in value between 2016-01-01 (30.882353) and 2016-04-01 (50.0).
-  - [D] Unexpected jump of 54.7% in value between 2013-07-01 (46.91358) and 2013-10-01 (72.560976).
-  - [D] Unexpected jump of 55.9% in value between 2012-07-01 (46.052632) and 2012-10-01 (71.794872).
-  - [D] Unexpected jump of 58.0% in value between 2006-07-01 (52.727273) and 2006-10-01 (83.333333).
-  - [D] Unexpected jump of 50.6% in value between 2006-04-01 (35.0) and 2006-07-01 (52.727273).
-  - [D] Unexpected jump of 53.0% in value between 2006-01-01 (74.489796) and 2006-04-01 (35.0).
-  - [D] Unexpected jump of 90.7% in value between 2005-07-01 (43.518519) and 2005-10-01 (83.0).
-- **nbk/PRICE_FACTORS_BY_SECTOR**
-  - [OTHER.A] Unexpected jump of 54.1% in value between 2026-07-01 (11.702128) and 2026-10-01 (5.376344).
-  - [OTHER.A] Unexpected jump of 86.3% in value between 2026-04-01 (6.282723) and 2026-07-01 (11.702128).
-  - [OTHER.NRS] Unexpected jump of 64.2% in value between 2026-04-01 (6.818182) and 2026-07-01 (11.19403).
-  - [OTHER.A] Unexpected jump of 56.7% in value between 2026-01-01 (14.507772) and 2026-04-01 (6.282723).
-  - [OTHER.J] Unexpected jump of 60.0% in value between 2024-10-01 (8.064516) and 2025-01-01 (12.903226).
-  - [OTHER.M] Unexpected jump of 113.5% in value between 2024-07-01 (4.379562) and 2024-10-01 (9.352518).
-  - [OTHER.A] Unexpected jump of 68.3% in value between 2024-04-01 (6.878307) and 2024-07-01 (11.578947).
-  - [OTHER.L] Unexpected jump of 56.6% in value between 2024-04-01 (5.960265) and 2024-07-01 (9.333333).
-  - [OTHER.A] Unexpected jump of 76.5% in value between 2024-01-01 (29.255319) and 2024-04-01 (6.878307).
-  - [OTHER.E] Unexpected jump of 52.8% in value between 2024-01-01 (27.659574) and 2024-04-01 (13.043478).
-  - [COMPETITORS.E] Unexpected jump of 56.7% in value between 2023-10-01 (24.444444) and 2024-01-01 (38.297872).
-  - [OTHER.J] Unexpected jump of 50.1% in value between 2023-04-01 (11.290323) and 2023-07-01 (16.949153).
-  - [OTHER.NRS] Unexpected jump of 60.0% in value between 2023-01-01 (10.10101) and 2023-04-01 (16.161616).
-  - [FUEL.I] Unexpected jump of 51.8% in value between 2021-01-01 (37.234043) and 2021-04-01 (56.521739).
-  - [OTHER.I] Unexpected jump of 78.0% in value between 2020-07-01 (11.827957) and 2020-10-01 (21.052632).
-  - [OTHER.A] Unexpected jump of 269.6% in value between 2020-04-01 (7.035176) and 2020-07-01 (26.0).
-  - [OTHER.C] Unexpected jump of 192.5% in value between 2020-04-01 (7.826087) and 2020-07-01 (22.889843).
-  - [OTHER.D] Unexpected jump of 190.5% in value between 2020-04-01 (8.247423) and 2020-07-01 (23.958333).
-  - [OTHER.E] Unexpected jump of 175.0% in value between 2020-04-01 (9.756098) and 2020-07-01 (26.829268).
-  - [OTHER.F] Unexpected jump of 227.8% in value between 2020-04-01 (7.954545) and 2020-07-01 (26.074499).
-  - ... and 8 more
-- **nbk/PENSION_FUND_FLOWS_YTD**
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 75.4% in value between 2026-08-01 (1137.203) and 2026-09-01 (1995.0430000000001).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 65.1% in value between 2026-07-01 (688.612) and 2026-08-01 (1137.203).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 87.7% in value between 2026-06-01 (366.938) and 2026-07-01 (688.612).
-  - [IN.INV_INCOME.ALL] Unexpected jump of 7390.1% in value between 2026-05-01 (10750.155) and 2026-06-01 (805193.0160000001).
-  - [OUT.FEE.FROM_INCOME] Unexpected jump of 6675.3% in value between 2026-05-01 (179.698) and 2026-06-01 (12175.139000000001).
-  - [IN.INV_INCOME.ALL] Unexpected jump of 96.1% in value between 2026-04-01 (278059.197) and 2026-05-01 (10750.155).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 264.2% in value between 2026-04-01 (89.311) and 2026-05-01 (325.247).
-  - [OUT.FEE.FROM_INCOME] Unexpected jump of 95.7% in value between 2026-04-01 (4145.078) and 2026-05-01 (179.698).
-  - [IN.CONTRIB.OPV] Unexpected jump of 50.9% in value between 2026-03-01 (446328.69) and 2026-04-01 (673414.711).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 329.2% in value between 2026-03-01 (20.81) and 2026-04-01 (89.311).
-  - [IN.PENALTIES.LATE_OPV] Unexpected jump of 56.8% in value between 2026-03-01 (531.761) and 2026-04-01 (834.023).
-  - [OUT.FEE.FROM_ASSETS] Unexpected jump of 50.0% in value between 2026-03-01 (3904.541) and 2026-04-01 (5857.79).
-  - [OUT.PAYMENTS.ALL] Unexpected jump of 51.8% in value between 2026-03-01 (237126.757) and 2026-04-01 (360024.71).
-  - [OUT.PAYMENTS.TO_INSURERS] Unexpected jump of 51.2% in value between 2026-03-01 (72731.908) and 2026-04-01 (109941.39).
-  - [IN.CONTRIB.DPV] Unexpected jump of 87.9% in value between 2026-02-01 (184.833) and 2026-03-01 (347.323).
-  - [IN.CONTRIB.OPPV] Unexpected jump of 92.1% in value between 2026-02-01 (13995.913) and 2026-03-01 (26886.04).
-  - [IN.CONTRIB.OPV] Unexpected jump of 110.8% in value between 2026-02-01 (211719.77300000002) and 2026-03-01 (446328.69).
-  - [IN.INV_INCOME.ALL] Unexpected jump of 128.5% in value between 2026-02-01 (227502.472) and 2026-03-01 (519778.526).
-  - [IN.OTHER.ALL] Unexpected jump of 67.0% in value between 2026-02-01 (20144.198) and 2026-03-01 (33635.223).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 179.7% in value between 2026-02-01 (7.44) and 2026-03-01 (20.81).
+- **bns/EXPORTS_VOLUME_BY_HS_CHAPTER**
+  - [HS03] Unexpected jump of 80.0% in value between 2026-08-01 (1138.2592) and 2026-09-01 (2049.0957000000003).
+  - [HS06] Unexpected jump of 92.1% in value between 2026-08-01 (1089.8788500000003) and 2026-09-01 (86.21431999999997).
+  - [HS07] Unexpected jump of 98.3% in value between 2026-08-01 (117583.75147999998) and 2026-09-01 (233133.59356).
+  - [HS09] Unexpected jump of 64.1% in value between 2026-08-01 (1738.35145) and 2026-09-01 (624.5988400000001).
+  - [HS12] Unexpected jump of 95.9% in value between 2026-08-01 (109543.62223) and 2026-09-01 (214552.36810999998).
+  - [HS17] Unexpected jump of 193.0% in value between 2026-08-01 (5470.798200000001) and 2026-09-01 (16030.53703).
+  - [HS18] Unexpected jump of 100.0% in value between 2026-08-01 (10807096.600600006) and 2026-09-01 (3137.7647300000003).
+  - [HS35] Unexpected jump of 70.5% in value between 2026-08-01 (198.17680000000001) and 2026-09-01 (337.89455999999996).
+  - [HS37] Unexpected jump of 85.6% in value between 2026-08-01 (48.36161) and 2026-09-01 (6.95231).
+  - [HS45] Unexpected jump of 99.2% in value between 2026-08-01 (0.41846) and 2026-09-01 (0.00331).
+  - [HS46] Unexpected jump of 56.8% in value between 2026-08-01 (16.965110000000003) and 2026-09-01 (7.321340000000001).
+  - [HS49] Unexpected jump of 764.8% in value between 2026-08-01 (13.88231) and 2026-09-01 (120.04784).
+  - [HS52] Unexpected jump of 65.0% in value between 2026-08-01 (2952.11024) and 2026-09-01 (4869.85224).
+  - [HS53] Unexpected jump of 113.7% in value between 2026-08-01 (13.410400000000001) and 2026-09-01 (28.655880000000003).
+  - [HS57] Unexpected jump of 320.2% in value between 2026-08-01 (235.15485) and 2026-09-01 (988.12495).
+  - [HS58] Unexpected jump of 88.9% in value between 2026-08-01 (10.06544) and 2026-09-01 (1.11592).
+  - [HS59] Unexpected jump of 177.5% in value between 2026-08-01 (31.994489999999995) and 2026-09-01 (88.79448).
+  - [HS61] Unexpected jump of 89.0% in value between 2026-08-01 (80.97282000000001) and 2026-09-01 (153.05642999999998).
+  - [HS62] Unexpected jump of 83.2% in value between 2026-08-01 (64.70315) and 2026-09-01 (118.54994).
+  - [HS66] Unexpected jump of 86.9% in value between 2026-08-01 (0.00842) and 2026-09-01 (0.0010999999999999998).
   - ... and 10 more
-- **krem/TARIFF_DECISIONS**
-  - records by source: {'documents': 3503, 'news': 90, 'electricity caps': 20, 'gas caps': 202}
-  - documents skipped by reason: {'estimate_only': 4, 'kazakh': 68, 'no_date': 144, 'no_service': 15, 'not_a_decision': 651, 'out_of_scope': 55}
-  - news clauses skipped by reason: {'no_region': 24, 'no_verb': 31, 'out_of_scope': 1, 'plan_or_unchanged': 28}
-- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY**
-  - [B] Unexpected jump of 145.1% in value between 2026-01-01 (1486.3653299999999) and 2026-04-01 (-670.3560399999999).
-  - [B.METAL_ORES] Unexpected jump of 265.9% in value between 2026-01-01 (219.35311) and 2026-04-01 (802.68573).
-  - [B.OIL_GAS] Unexpected jump of 229.6% in value between 2026-01-01 (1180.4156) and 2026-04-01 (-1529.37978).
-  - [B.OTHER_MINING] Unexpected jump of 376.0% in value between 2026-01-01 (-3.38998) and 2026-04-01 (9.356).
-  - [C.ELECTRICAL] Unexpected jump of 197.1% in value between 2026-01-01 (-1.18883) and 2026-04-01 (1.15493).
-  - [C.ELECTRONICS] Unexpected jump of 1801.3% in value between 2026-01-01 (-0.57182) and 2026-04-01 (9.72838).
-  - [C.MACHINERY] Unexpected jump of 91.8% in value between 2026-01-01 (36.00043) and 2026-04-01 (69.03923).
-  - [C.METALS] Unexpected jump of 129.8% in value between 2026-01-01 (208.31448) and 2026-04-01 (-62.03663).
-  - [C.OTHER_MANUFACTURING] Unexpected jump of 324.4% in value between 2026-01-01 (-1.18549) and 2026-04-01 (-5.0317).
-  - [C.PHARMA] Unexpected jump of 416.5% in value between 2026-01-01 (7.10653) and 2026-04-01 (36.70771).
-  - [C.REFINING] Unexpected jump of 130.1% in value between 2026-01-01 (37.58158) and 2026-04-01 (-11.29332).
-  - [C.RUBBER_MINERALS] Unexpected jump of 406.5% in value between 2026-01-01 (21.87594) and 2026-04-01 (110.80247).
-  - [C.TEXTILES] Unexpected jump of 362.8% in value between 2026-01-01 (0.8315) and 2026-04-01 (3.84835).
-  - [C.TRANSPORT_EQUIPMENT] Unexpected jump of 58.0% in value between 2026-01-01 (-19.37033) and 2026-04-01 (-30.60085).
-  - [D] Unexpected jump of 56.3% in value between 2026-01-01 (193.10006) and 2026-04-01 (84.34165).
-  - [E] Unexpected jump of 196.2% in value between 2026-01-01 (0.67716) and 2026-04-01 (-0.65141).
-  - [F] Unexpected jump of 197.1% in value between 2026-01-01 (278.10305) and 2026-04-01 (826.18719).
-  - [H.AIR] Unexpected jump of 296.5% in value between 2026-01-01 (0.31005) and 2026-04-01 (-0.60913).
-  - [H.POSTAL] Unexpected jump of 109.1% in value between 2026-01-01 (-15.40197) and 2026-04-01 (1.39842).
-  - [H.WAREHOUSING] Unexpected jump of 100.3% in value between 2026-01-01 (170.37804) and 2026-04-01 (-0.53008).
+- **bns/IMPORTS_VALUE_BY_HS_CHAPTER**
+  - [HS10] Unexpected jump of 154.4% in value between 2026-08-01 (14989.487259999998) and 2026-09-01 (38132.53208999999).
+  - [HS13] Unexpected jump of 82.8% in value between 2026-08-01 (641.15387) and 2026-09-01 (1171.90768).
+  - [HS50] Unexpected jump of 84.5% in value between 2026-08-01 (45.92411) and 2026-09-01 (7.11938).
+  - [HS51] Unexpected jump of 50.6% in value between 2026-08-01 (1665.8544499999996) and 2026-09-01 (2508.7496900000006).
+  - [HS71] Unexpected jump of 50.2% in value between 2026-08-01 (113404.51448000003) and 2026-09-01 (56525.25822999997).
+  - [HS79] Unexpected jump of 50.4% in value between 2026-08-01 (884.8460499999999) and 2026-09-01 (439.26113999999995).
+  - [HS80] Unexpected jump of 93.3% in value between 2026-08-01 (1282.8928999999998) and 2026-09-01 (85.91641999999999).
+  - [HS81] Unexpected jump of 244.8% in value between 2026-08-01 (4559.312730000001) and 2026-09-01 (15719.289269999997).
+  - [HS86] Unexpected jump of 51.4% in value between 2026-08-01 (71305.38188999999) and 2026-09-01 (107967.97464999999).
+  - [HS88] Unexpected jump of 238.1% in value between 2026-08-01 (9219.685609999999) and 2026-09-01 (31168.892449999996).
+  - [HS89] Unexpected jump of 2835.6% in value between 2026-08-01 (489.34177000000005) and 2026-09-01 (14365.30615).
+  - [HS97] Unexpected jump of 93.3% in value between 2026-08-01 (1389.5128499999998) and 2026-09-01 (93.37249000000001).
+  - [HS99] Unexpected jump of 54.3% in value between 2026-08-01 (46587.289650000006) and 2026-09-01 (21304.271969999998).
+  - [HS14] Unexpected jump of 56.9% in value between 2026-07-01 (387.7394) and 2026-08-01 (608.4148).
+  - [HS28] Unexpected jump of 209.1% in value between 2026-07-01 (54644.39426000005) and 2026-08-01 (168904.64156999992).
+  - [HS41] Unexpected jump of 122.7% in value between 2026-07-01 (42.09646) and 2026-08-01 (93.76978).
+  - [HS43] Unexpected jump of 339.8% in value between 2026-07-01 (58.04132) and 2026-08-01 (255.27468000000005).
+  - [HS47] Unexpected jump of 67.8% in value between 2026-07-01 (1191.90071) and 2026-08-01 (2000.2724800000003).
+  - [HS50] Unexpected jump of 105.7% in value between 2026-07-01 (22.328709999999997) and 2026-08-01 (45.92411).
+  - [HS71] Unexpected jump of 153.7% in value between 2026-07-01 (44706.45107999999) and 2026-08-01 (113404.51448000003).
   - ... and 10 more
-- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY**
-  - [ARE] Unexpected jump of 87.5% in value between 2026-01-01 (632.38201) and 2026-04-01 (79.24632).
-  - [ARM] Unexpected jump of 96.6% in value between 2026-01-01 (-5.13853) and 2026-04-01 (-0.17533).
-  - [AUS] Unexpected jump of 56.7% in value between 2026-01-01 (5.79289) and 2026-04-01 (2.50745).
-  - [AUT] Unexpected jump of 74.8% in value between 2026-01-01 (40.27173) and 2026-04-01 (10.12969).
-  - [AZE] Unexpected jump of 89.5% in value between 2026-01-01 (3.13369) and 2026-04-01 (0.32961).
-  - [BGR] Unexpected jump of 104.5% in value between 2026-01-01 (3.03641) and 2026-04-01 (6.2082).
-  - [BHR] Unexpected jump of 490.6% in value between 2026-01-01 (-0.11685) and 2026-04-01 (0.45646).
-  - [BLR] Unexpected jump of 59.2% in value between 2026-01-01 (4.48357) and 2026-04-01 (1.82885).
-  - [CAN] Unexpected jump of 716.3% in value between 2026-01-01 (-3.10466) and 2026-04-01 (19.13325).
-  - [CHE] Unexpected jump of 204.1% in value between 2026-01-01 (247.65119) and 2026-04-01 (-257.891601).
-  - [CHN] Unexpected jump of 50.8% in value between 2026-01-01 (586.40707) and 2026-04-01 (884.59234).
-  - [CRI] Unexpected jump of 292.9% in value between 2026-01-01 (-0.12735) and 2026-04-01 (0.24563).
-  - [CYP] Unexpected jump of 146.2% in value between 2026-01-01 (142.57582) and 2026-04-01 (350.98301).
-  - [DNK] Unexpected jump of 58.2% in value between 2026-01-01 (6.32754) and 2026-04-01 (10.00715).
-  - [ESP] Unexpected jump of 221.6% in value between 2026-01-01 (2.83384) and 2026-04-01 (-3.44531).
-  - [EST] Unexpected jump of 193.3% in value between 2026-01-01 (3.04246) and 2026-04-01 (8.92307).
-  - [FIN] Unexpected jump of 186.2% in value between 2026-01-01 (1.51534) and 2026-04-01 (4.33681).
-  - [FRA] Unexpected jump of 54.9% in value between 2026-01-01 (114.7682) and 2026-04-01 (177.80122).
-  - [GEO] Unexpected jump of 214.4% in value between 2026-01-01 (69.07765) and 2026-04-01 (-79.04952).
-  - [GGY] Unexpected jump of 136.6% in value between 2026-01-01 (1.53462) and 2026-04-01 (-0.562).
+- **bns/IMPORTS_VOLUME_BY_HS_CHAPTER**
+  - [HS05] Unexpected jump of 58.3% in value between 2026-08-01 (453.17692000000005) and 2026-09-01 (189.03987999999995).
+  - [HS10] Unexpected jump of 157.6% in value between 2026-08-01 (99468.66669) and 2026-09-01 (256231.23423).
+  - [HS11] Unexpected jump of 106.7% in value between 2026-08-01 (10229.336619999996) and 2026-09-01 (21148.291359999992).
+  - [HS12] Unexpected jump of 66.3% in value between 2026-08-01 (11157.674999999997) and 2026-09-01 (18552.052420000007).
+  - [HS13] Unexpected jump of 54.0% in value between 2026-08-01 (78.91205999999997) and 2026-09-01 (121.54812).
+  - [HS36] Unexpected jump of 50.4% in value between 2026-08-01 (839.38381) and 2026-09-01 (416.4843800000001).
+  - [HS41] Unexpected jump of 72.5% in value between 2026-08-01 (25.9005) and 2026-09-01 (7.125049999999999).
+  - [HS43] Unexpected jump of 96.6% in value between 2026-08-01 (3.6995200000000006) and 2026-09-01 (7.272280000000001).
+  - [HS45] Unexpected jump of 300.8% in value between 2026-08-01 (2.74484) and 2026-09-01 (11.00105).
+  - [HS49] Unexpected jump of 67.0% in value between 2026-08-01 (1538.61904) and 2026-09-01 (508.1241999999999).
+  - [HS50] Unexpected jump of 97.6% in value between 2026-08-01 (0.7383299999999999) and 2026-09-01 (0.018).
+  - [HS51] Unexpected jump of 56.7% in value between 2026-08-01 (681.4642) and 2026-09-01 (1067.9518799999998).
+  - [HS63] Unexpected jump of 73.5% in value between 2026-08-01 (8180.818089999998) and 2026-09-01 (14190.284719999998).
+  - [HS69] Unexpected jump of 76.5% in value between 2026-08-01 (333546.5732699999) and 2026-09-01 (78398.08678).
+  - [HS71] Unexpected jump of 83.2% in value between 2026-08-01 (94.46659) and 2026-09-01 (173.06100999999998).
+  - [HS72] Unexpected jump of 63.3% in value between 2026-08-01 (191667.74256000016) and 2026-09-01 (313041.86929999996).
+  - [HS79] Unexpected jump of 86.2% in value between 2026-08-01 (452.84263999999985) and 2026-09-01 (62.29191).
+  - [HS80] Unexpected jump of 91.9% in value between 2026-08-01 (21.896749999999997) and 2026-09-01 (1.7747600000000001).
+  - [HS81] Unexpected jump of 89.0% in value between 2026-08-01 (137.25758) and 2026-09-01 (259.36922).
+  - [HS84] Unexpected jump of 58.3% in value between 2026-08-01 (111541.23008000011) and 2026-09-01 (176599.33608999976).
   - ... and 10 more
-- **nbk/LOANS_ISSUED_BY_INDUSTRY**
-  - [COMMUNICATION] Unexpected jump of 50.0% in value between 2026-08-01 (21010.74623399998) and 2026-09-01 (31525.976954).
-  - [INDUSTRY.MINING] Unexpected jump of 73.4% in value between 2026-08-01 (178810.59322599988) and 2026-09-01 (47490.18236999998).
-  - [INDUSTRY.OTHER_INDUSTRY] Unexpected jump of 58.2% in value between 2026-08-01 (83243.00263399997) and 2026-09-01 (34806.29839799999).
-  - [TRANSPORT] Unexpected jump of 201.1% in value between 2026-08-01 (59154.95846500003) and 2026-09-01 (178121.64750399988).
-  - [TRANSPORT] Unexpected jump of 58.5% in value between 2026-07-01 (142554.70079499995) and 2026-08-01 (59154.95846500003).
-  - [COMMUNICATION] Unexpected jump of 78.6% in value between 2026-06-01 (145546.11766599998) and 2026-07-01 (31088.183301999998).
-  - [INDUSTRY.MINING] Unexpected jump of 277.2% in value between 2026-06-01 (56743.97846499998) and 2026-07-01 (214053.2888600001).
-  - [COMMUNICATION] Unexpected jump of 2154.8% in value between 2026-05-01 (6454.977832000001) and 2026-06-01 (145546.11766599998).
-  - [CONSTRUCTION] Unexpected jump of 108.8% in value between 2026-05-01 (87346.639738) and 2026-06-01 (182366.4520399999).
-  - [INDUSTRY] Unexpected jump of 55.2% in value between 2026-05-01 (495283.5567170006) and 2026-06-01 (768704.904541).
-  - [INDUSTRY.MANUFACTURING] Unexpected jump of 83.7% in value between 2026-05-01 (316792.1445630001) and 2026-06-01 (581850.9424209996).
-  - [TRANSPORT] Unexpected jump of 216.3% in value between 2026-05-01 (70245.39164699998) and 2026-06-01 (222157.3222919999).
-  - [COMMUNICATION] Unexpected jump of 73.4% in value between 2026-04-01 (24285.069126) and 2026-05-01 (6454.977832000001).
-  - [INDUSTRY.MINING] Unexpected jump of 144.1% in value between 2026-03-01 (37608.894001) and 2026-04-01 (91793.172822).
-  - [INDUSTRY.OTHER_INDUSTRY] Unexpected jump of 71.5% in value between 2026-03-01 (48611.36592499998) and 2026-04-01 (83386.35776699996).
-  - [AGRICULTURE] Unexpected jump of 88.2% in value between 2026-02-01 (33734.177309000006) and 2026-03-01 (63480.49480599999).
-  - [INDUSTRY.OTHER_INDUSTRY] Unexpected jump of 102.4% in value between 2026-02-01 (24021.80558799999) and 2026-03-01 (48611.36592499998).
-  - [COMMUNICATION] Unexpected jump of 589.7% in value between 2026-01-01 (4055.487477) and 2026-02-01 (27968.89487699999).
-  - [AGRICULTURE] Unexpected jump of 65.0% in value between 2025-12-01 (69825.24259700002) and 2026-01-01 (24413.095589999997).
-  - [COMMUNICATION] Unexpected jump of 67.9% in value between 2025-12-01 (12628.256639999998) and 2026-01-01 (4055.487477).
+- **bns/EXPORTS_VOLUME_BY_REGION_PRODUCT**
+  - [IRON_ORE] Unexpected jump of 55.3% in value between 2026-08-01 (971393.6909999999) and 2026-09-01 (1508166.3059999999).
+  - [FERROALLOYS] Unexpected jump of 98.7% in value between 2026-08-01 (101726.804) and 2026-09-01 (202153.109).
+  - [LEAD] Unexpected jump of 16750.4% in value between 2026-08-01 (61.204100000000004) and 2026-09-01 (10313.152).
+  - [SUGAR_WHITE] Unexpected jump of 709.3% in value between 2026-08-01 (1562.2802000000001) and 2026-09-01 (12644.1299).
+  - [OIL_PRODUCTS@AKM] Unexpected jump of 100.0% in value between 2026-08-01 (39.261700000000005) and 2026-09-01 (0.0).
+  - [SUNFLOWER_OIL@AKM] Unexpected jump of 95.7% in value between 2026-08-01 (2443.8199999999997) and 2026-09-01 (4781.469).
+  - [OIL_PRODUCTS@AKT] Unexpected jump of 57.4% in value between 2026-08-01 (4253.206) and 2026-09-01 (1812.35).
+  - [IRON_ORE@AKT] Unexpected jump of 54.8% in value between 2026-08-01 (65403.0) and 2026-09-01 (101275.0).
+  - [FLOUR@AKT] Unexpected jump of 86.4% in value between 2026-08-01 (21.85) and 2026-09-01 (2.98).
+  - [TOTAL@ALM] Unexpected jump of 98.7% in value between 2026-08-01 (10935999.552230028) and 2026-09-01 (146626.5571600001).
+  - [FLOUR@ALM] Unexpected jump of 100.0% in value between 2026-08-01 (135.0) and 2026-09-01 (0.0).
+  - [SUGAR_WHITE@ALM] Unexpected jump of 57.1% in value between 2026-08-01 (472.5) and 2026-09-01 (202.5).
+  - [SUNFLOWER_OIL@ALM] Unexpected jump of 119.9% in value between 2026-08-01 (272.0) and 2026-09-01 (598.0).
+  - [OIL_PRODUCTS@ATY] Unexpected jump of 132.5% in value between 2026-08-01 (7498.1) and 2026-09-01 (17434.850000000002).
+  - [FLAT_ROLLED@ATY] Unexpected jump of 100.0% in value between 2026-08-01 (100.29) and 2026-09-01 (0.0).
+  - [ALUMINA@ATY] Unexpected jump of 100.0% in value between 2026-08-01 (0.0165) and 2026-09-01 (0.0).
+  - [FLAT_ROLLED@ZKO] Unexpected jump of 79.5% in value between 2026-08-01 (80.065) and 2026-09-01 (16.443).
+  - [SUNFLOWER_OIL@ZKO] Unexpected jump of 51.8% in value between 2026-08-01 (959.1276) and 2026-09-01 (462.42532).
+  - [OIL_PRODUCTS@ZHM] Unexpected jump of 100.0% in value between 2026-08-01 (1.297) and 2026-09-01 (0.0).
+  - [FERROALLOYS@ZHM] Unexpected jump of 181.7% in value between 2026-08-01 (24.0) and 2026-09-01 (67.6).
   - ... and 10 more
-- **nbk/LOANS_ISSUED_BY_PURPOSE**
-  - [BUS.CONSUMER] Unexpected jump of 96.4% in value between 2026-09-01 (249.5) and 2026-10-01 (490.135592).
-  - [BUS.SECURITIES] Unexpected jump of 106.6% in value between 2026-09-01 (126874.63283700003) and 2026-10-01 (262089.55106100015).
-  - [SECURITIES] Unexpected jump of 106.6% in value between 2026-09-01 (126874.63283700003) and 2026-10-01 (262089.55106100015).
-  - [BUS.CONSUMER] Gap of 62 days between 2026-07-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
-  - [BUS.FIXED_ASSETS] Unexpected jump of 68.2% in value between 2026-08-01 (173530.69928399986) and 2026-09-01 (55151.13085700008).
-  - [FIXED_ASSETS] Unexpected jump of 65.0% in value between 2026-08-01 (183889.5948099998) and 2026-09-01 (64324.01366500008).
-  - [HH.OTHER] Unexpected jump of 64.6% in value between 2026-08-01 (5671.6855369999985) and 2026-09-01 (9333.648385000002).
-  - [BUS.FIXED_ASSETS] Unexpected jump of 357.8% in value between 2026-07-01 (37908.538317000006) and 2026-08-01 (173530.69928399986).
-  - [FIXED_ASSETS] Unexpected jump of 281.1% in value between 2026-07-01 (48246.973116999994) and 2026-08-01 (183889.5948099998).
-  - [HH.OTHER] Unexpected jump of 59.1% in value between 2026-07-01 (3564.56262) and 2026-08-01 (5671.6855369999985).
-  - [BUS.CONSUMER] Unexpected jump of 86.0% in value between 2026-06-01 (120.4) and 2026-07-01 (224.0).
-  - [BUS.FX] Unexpected jump of 88.9% in value between 2026-05-01 (430247.28250000003) and 2026-06-01 (812809.602319).
-  - [BUS.OTHER] Unexpected jump of 64.7% in value between 2026-05-01 (507891.1007279999) and 2026-06-01 (836640.6738630005).
-  - [BUS.SECURITIES] Unexpected jump of 52.1% in value between 2026-05-01 (164197.85380799999) and 2026-06-01 (249792.67431199984).
-  - [OTHER] Unexpected jump of 64.5% in value between 2026-05-01 (511183.52483300003) and 2026-06-01 (841024.2975060004).
-  - [SECURITIES] Unexpected jump of 52.1% in value between 2026-05-01 (164197.85380799999) and 2026-06-01 (249792.67431199984).
-  - [BUS.CONSUMER] Unexpected jump of 54.9% in value between 2026-04-01 (272.396) and 2026-05-01 (122.9).
-  - [BUS.FIXED_ASSETS] Unexpected jump of 59.0% in value between 2026-03-01 (87112.81194899995) and 2026-04-01 (35759.32052800002).
-  - [HH.OTHER] Unexpected jump of 148.2% in value between 2026-03-01 (2104.1940529999997) and 2026-04-01 (5222.355621999999).
-  - [BUS.FIXED_ASSETS] Unexpected jump of 232.4% in value between 2026-02-01 (26209.06601999999) and 2026-03-01 (87112.81194899995).
+- **bns/IMPORTS_VOLUME_BY_REGION_PRODUCT**
+  - [COAL] Unexpected jump of 72.8% in value between 2026-08-01 (113873.68800000001) and 2026-09-01 (30919.6555).
+  - [OIL_PRODUCTS] Unexpected jump of 50.5% in value between 2026-08-01 (71594.08369999999) and 2026-09-01 (107722.63911000002).
+  - [FERROALLOYS] Unexpected jump of 51.7% in value between 2026-08-01 (1838.8139999999999) and 2026-09-01 (888.2920000000001).
+  - [FLAT_ROLLED] Unexpected jump of 80.4% in value between 2026-08-01 (47482.961) and 2026-09-01 (85657.19798000003).
+  - [COPPER_REFINED] Unexpected jump of 63.9% in value between 2026-08-01 (59.35486) and 2026-09-01 (21.409010000000002).
+  - [SUGAR_WHITE] Unexpected jump of 67.8% in value between 2026-08-01 (19548.33251) and 2026-09-01 (32798.1248).
+  - [OIL_PRODUCTS@AKM] Unexpected jump of 54.0% in value between 2026-08-01 (97.87667) and 2026-09-01 (150.70435).
+  - [FLAT_ROLLED@AKM] Unexpected jump of 93.6% in value between 2026-08-01 (275.87681) and 2026-09-01 (534.17981).
+  - [ZINC@AKM] Unexpected jump of 100.0% in value between 2026-08-01 (2.004) and 2026-09-01 (0.0).
+  - [FLOUR@AKM] Unexpected jump of 391.3% in value between 2026-08-01 (6.552) and 2026-09-01 (32.19).
+  - [SUGAR_WHITE@AKM] Unexpected jump of 2751.4% in value between 2026-08-01 (2.3758999999999997) and 2026-09-01 (67.74549999999999).
+  - [SUNFLOWER_OIL@AKM] Unexpected jump of 360.8% in value between 2026-08-01 (0.278) and 2026-09-01 (1.281).
+  - [FLAT_ROLLED@AKT] Unexpected jump of 128.5% in value between 2026-08-01 (2389.5012500000007) and 2026-09-01 (5459.67738).
+  - [SUGAR_WHITE@AKT] Unexpected jump of 512.3% in value between 2026-08-01 (432.51329999999996) and 2026-09-01 (2648.1638900000003).
+  - [FERTILIZERS@AKT] Unexpected jump of 75.3% in value between 2026-08-01 (370.09218) and 2026-09-01 (91.37655).
+  - [OIL_PRODUCTS@ALM] Unexpected jump of 335.2% in value between 2026-08-01 (81.0295) and 2026-09-01 (352.65951999999993).
+  - [CEMENT@ALM] Unexpected jump of 100.0% in value between 2026-08-01 (2002.0) and 2026-09-01 (0.0).
+  - [FLAT_ROLLED@ALM] Unexpected jump of 139.3% in value between 2026-08-01 (1829.3445999999997) and 2026-09-01 (4377.47677).
+  - [ALUMINA@ALM] Unexpected jump of 100.0% in value between 2026-08-01 (0.2) and 2026-09-01 (0.0).
+  - [SUNFLOWER_OIL@ALM] Unexpected jump of 654.8% in value between 2026-08-01 (19.041) and 2026-09-01 (143.7272).
   - ... and 10 more
-- **nbk/LOANS_STOCK_BY_INDUSTRY**
-  - [CONSTRUCTION] Unexpected jump of 63.4% in value between 2026-07-01 (937398.2532719997) and 2026-08-01 (1531474.3984020005).
-  - [OTHER.OVERDUE] Unexpected jump of 52.7% in value between 2025-09-01 (94033.05630000007) and 2025-10-01 (143589.93216699996).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 56.5% in value between 2025-08-01 (32097.28817499999) and 2025-09-01 (13952.952077999997).
-  - [INDUSTRY.OVERDUE] Unexpected jump of 57.8% in value between 2025-08-01 (64051.961337000015) and 2025-09-01 (101093.35735400011).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 155.6% in value between 2025-07-01 (12555.398458000012) and 2025-08-01 (32097.28817499999).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 100.2% in value between 2025-07-01 (27202.74329700001) and 2025-08-01 (54455.544115).
-  - [OTHER.OVERDUE] Unexpected jump of 63.4% in value between 2025-06-01 (79070.85681500006) and 2025-07-01 (129178.478336).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 53.7% in value between 2025-05-01 (28036.348883000013) and 2025-06-01 (12967.83582).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 97.9% in value between 2025-04-01 (14168.102930999998) and 2025-05-01 (28036.348883000013).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 57.8% in value between 2025-04-01 (67287.39540799994) and 2025-05-01 (28383.664135000006).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 53.2% in value between 2025-01-01 (10880.386502999989) and 2025-02-01 (16668.280071999998).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 170.1% in value between 2025-01-01 (27246.604361) and 2025-02-01 (73581.19743499998).
-  - [TRANSPORT.OVERDUE] Unexpected jump of 72.9% in value between 2024-12-01 (12709.909697999994) and 2025-01-01 (21977.434841000006).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 58.1% in value between 2024-11-01 (73898.46654899996) and 2024-12-01 (30949.891176999987).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 143.3% in value between 2024-09-01 (30104.111692000006) and 2024-10-01 (73252.04038500003).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 51.4% in value between 2024-01-01 (28730.67878399998) and 2024-02-01 (43498.43995600002).
-  - [COMMUNICATION.OVERDUE] Unexpected jump of 67.9% in value between 2023-06-01 (1600.0685489999998) and 2023-07-01 (513.1753010000001).
-  - [COMMUNICATION.OVERDUE] Unexpected jump of 239.0% in value between 2023-05-01 (472.01466200000004) and 2023-06-01 (1600.0685489999998).
-- **nbk/LOANS_STOCK_BY_PURPOSE**
-  - [HH.SECURITIES.OVERDUE] Unexpected jump of 60.8% in value between 2026-09-01 (0.274827) and 2026-10-01 (0.442017).
-  - [HH.SECURITIES.OVERDUE] Gap of 608 days between 2024-12-01 and 2026-08-01 is outside expected range for frequency=monthly (25-40d).
-  - [HH.SECURITIES.OVERDUE] Unexpected jump of 486176.3% in value between 2024-12-01 (5.9e-05) and 2026-08-01 (0.286903).
-  - [HH.SECURITIES] Unexpected jump of 11686.4% in value between 2025-09-01 (2.664997) and 2025-10-01 (314.105885).
-  - [BUS.SECURITIES.OVERDUE] Unexpected jump of 74.1% in value between 2025-08-01 (33191.608024999994) and 2025-09-01 (57786.84438699999).
-  - [HH.FIXED_ASSETS] Gap of 212 days between 2025-02-01 and 2025-09-01 is outside expected range for frequency=monthly (25-40d).
-  - [HH.FIXED_ASSETS] Unexpected jump of 1087641.5% in value between 2025-02-01 (10.280485) and 2025-09-01 (111825.10571299998).
-  - [HH.FIXED_ASSETS.OVERDUE] Gap of 212 days between 2025-02-01 and 2025-09-01 is outside expected range for frequency=monthly (25-40d).
-  - [HH.FIXED_ASSETS.OVERDUE] Unexpected jump of 39864.7% in value between 2025-02-01 (10.280485) and 2025-09-01 (4108.564048000001).
-  - [HH.WORKING_CAPITAL] Unexpected jump of 588699.7% in value between 2025-08-01 (16.998936999999998) and 2025-09-01 (100089.69567300005).
-  - [HH.WORKING_CAPITAL.OVERDUE] Unexpected jump of 43378.4% in value between 2025-08-01 (11.104257) and 2025-09-01 (4827.951274999999).
-  - [HH.WORKING_CAPITAL] Unexpected jump of 95.3% in value between 2025-04-01 (30.387062) and 2025-05-01 (59.334927).
-  - [HH.WORKING_CAPITAL] Unexpected jump of 89.6% in value between 2024-12-01 (15.054503) and 2025-01-01 (28.547659).
-  - [HH.SECURITIES.OVERDUE] Gap of 214 days between 2024-05-01 and 2024-12-01 is outside expected range for frequency=monthly (25-40d).
-  - [HH.SECURITIES.OVERDUE] Unexpected jump of 99.9% in value between 2024-05-01 (0.081215) and 2024-12-01 (5.9e-05).
-  - [HH.WORKING_CAPITAL] Unexpected jump of 84.0% in value between 2024-09-01 (236.469427) and 2024-10-01 (37.888294).
-  - [HH.SECURITIES] Unexpected jump of 65.2% in value between 2024-07-01 (29.888295) and 2024-08-01 (10.397647).
-  - [HH.WORKING_CAPITAL] Unexpected jump of 902.4% in value between 2024-07-01 (19.105264000000002) and 2024-08-01 (191.50758399999998).
-  - [BUS.HOUSING] Unexpected jump of 169.0% in value between 2024-06-01 (55962.74904099999) and 2024-07-01 (150558.46691299995).
-  - [BUS.NEW_CONSTRUCTION] Unexpected jump of 124.0% in value between 2024-06-01 (109388.50330600003) and 2024-07-01 (245025.76338899997).
+- **bns/EXPORTS_VALUE_BY_REGION_HS_SECTION**
+  - [XIV] Unexpected jump of 61.9% in value between 2026-08-01 (138342.40365) and 2026-09-01 (224023.16205).
+  - [XVI] Unexpected jump of 78.9% in value between 2026-08-01 (151860.59630000012) and 2026-09-01 (271741.38351).
+  - [XXI] Unexpected jump of 7852.3% in value between 2026-08-01 (0.16157) and 2026-09-01 (12.84855).
+  - [OTHER] Unexpected jump of 58.1% in value between 2026-08-01 (627.06166) and 2026-09-01 (262.63519999999994).
+  - [III@AKM] Unexpected jump of 87.5% in value between 2026-08-01 (4431.136399999999) and 2026-09-01 (8310.09468).
+  - [VI@AKM] Unexpected jump of 335.4% in value between 2026-08-01 (66.58297) and 2026-09-01 (289.87626000000006).
+  - [VII@AKM] Unexpected jump of 65.4% in value between 2026-08-01 (1352.46354) and 2026-09-01 (467.85866999999996).
+  - [XIII@AKM] Unexpected jump of 50.3% in value between 2026-08-01 (63.07603) and 2026-09-01 (31.335269999999998).
+  - [XVII@AKM] Unexpected jump of 93.0% in value between 2026-08-01 (536.05538) and 2026-09-01 (37.34561).
+  - [XVIII@AKM] Unexpected jump of 498.0% in value between 2026-08-01 (58.05792999999999) and 2026-09-01 (347.16772999999995).
+  - [I@AKT] Unexpected jump of 70.8% in value between 2026-08-01 (34.01) and 2026-09-01 (58.077).
+  - [IV@AKT] Unexpected jump of 124.6% in value between 2026-08-01 (843.00575) and 2026-09-01 (1893.2889699999998).
+  - [VI@AKT] Unexpected jump of 104.7% in value between 2026-08-01 (752.13323) and 2026-09-01 (1539.2505500000002).
+  - [VII@AKT] Unexpected jump of 60.0% in value between 2026-08-01 (335.07005000000004) and 2026-09-01 (133.86123999999998).
+  - [IX@AKT] Unexpected jump of 95.0% in value between 2026-08-01 (3.13653) and 2026-09-01 (0.15693).
+  - [X@AKT] Unexpected jump of 886.8% in value between 2026-08-01 (0.03856999999999999) and 2026-09-01 (0.38062).
+  - [XI@AKT] Unexpected jump of 183.0% in value between 2026-08-01 (17.730980000000002) and 2026-09-01 (50.18508).
+  - [XVIII@AKT] Unexpected jump of 627.3% in value between 2026-08-01 (47.36442) and 2026-09-01 (344.48104).
+  - [XX@AKT] Unexpected jump of 296.2% in value between 2026-08-01 (153.12852) and 2026-09-01 (606.73).
+  - [V@ALM] Unexpected jump of 82.7% in value between 2026-08-01 (26292.06382) and 2026-09-01 (4536.71519).
   - ... and 10 more
-- **nbk/LOAN_PORTFOLIO_QUALITY**
-  - [DEBT.FIN.DPD1_30] Gap of 61 days between 2026-08-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [DEBT.FIN.DPD1_30] Unexpected jump of 172.7% in value between 2026-08-01 (0.11) and 2026-10-01 (0.3).
-  - [DEBT.REPO] Unexpected jump of 112.0% in value between 2026-08-01 (371.36) and 2026-09-01 (787.12).
-  - [DEBT.REPO.DPD0] Unexpected jump of 112.0% in value between 2026-08-01 (371.36) and 2026-09-01 (787.12).
-  - [DEBT.FIN.DPD31_60] Gap of 92 days between 2026-05-01 and 2026-08-01 is outside expected range for frequency=monthly (25-40d).
-  - [DEBT.NFC.DPD61_90] Unexpected jump of 91.5% in value between 2026-05-01 (44.480000000000004) and 2026-06-01 (85.16).
-  - [PROVISION.REPO] Unexpected jump of 100.0% in value between 2026-05-01 (0.01) and 2026-06-01 (0.0).
-  - [PROVISION.REPO.DPD0_90] Unexpected jump of 100.0% in value between 2026-05-01 (0.01) and 2026-06-01 (0.0).
-  - [DEBT.FIN.DPD1_30] Unexpected jump of 66.7% in value between 2026-04-01 (0.18) and 2026-05-01 (0.30000000000000004).
-  - [DEBT.NFC.DPD31_60] Unexpected jump of 69.6% in value between 2026-04-01 (62.47) and 2026-05-01 (105.94).
-  - [PROVISION.FIN] Unexpected jump of 105.7% in value between 2026-04-01 (2.64) and 2026-05-01 (5.43).
-  - [PROVISION.FIN.DPD0_90] Unexpected jump of 106.9% in value between 2026-04-01 (2.6100000000000003) and 2026-05-01 (5.3999999999999995).
-  - [DEBT.FIN.DPD1_30] Unexpected jump of 89.5% in value between 2026-03-01 (1.71) and 2026-04-01 (0.18).
-  - [DEBT.NFC.DPD1_30] Unexpected jump of 54.6% in value between 2026-03-01 (232.17000000000002) and 2026-04-01 (359.03000000000003).
-  - [DEBT.REPO] Unexpected jump of 71.9% in value between 2026-03-01 (375.78999999999996) and 2026-04-01 (646.15).
-  - [DEBT.REPO.DPD0] Unexpected jump of 71.9% in value between 2026-03-01 (375.78999999999996) and 2026-04-01 (646.15).
-  - [DEBT.FIN.DPD1_30] Unexpected jump of 714.3% in value between 2026-02-01 (0.21) and 2026-03-01 (1.71).
-  - [DEBT.NFC.DPD1_30] Unexpected jump of 77.2% in value between 2026-01-01 (155.87000000000003) and 2026-02-01 (276.13).
-  - [DEBT.NFC.DPD31_60] Unexpected jump of 57.5% in value between 2026-01-01 (58.96) and 2026-02-01 (92.85).
-  - [DEBT] Gap of 92 days between 2025-10-01 and 2026-01-01 is outside expected range for frequency=monthly (25-40d).
+- **bns/EXPORTS_VOLUME_BY_REGION_HS_SECTION**
+  - [IV] Unexpected jump of 95.3% in value between 2026-08-01 (11235412.296150004) and 2026-09-01 (530341.3929900005).
+  - [XIV] Unexpected jump of 74.8% in value between 2026-08-01 (63.337350000000015) and 2026-09-01 (110.73455000000004).
+  - [XXI] Unexpected jump of 1557.6% in value between 2026-08-01 (0.02646) and 2026-09-01 (0.4386).
+  - [OTHER] Unexpected jump of 64.3% in value between 2026-08-01 (48.9495) and 2026-09-01 (17.491600000000002).
+  - [III@AKM] Unexpected jump of 86.0% in value between 2026-08-01 (3478.8199999999997) and 2026-09-01 (6471.091).
+  - [VI@AKM] Unexpected jump of 241.5% in value between 2026-08-01 (102.66) and 2026-09-01 (350.56).
+  - [VII@AKM] Unexpected jump of 66.8% in value between 2026-08-01 (1188.4337400000002) and 2026-09-01 (394.51221).
+  - [X@AKM] Unexpected jump of 100.2% in value between 2026-08-01 (21.0193) and 2026-09-01 (42.08623).
+  - [XVII@AKM] Unexpected jump of 89.8% in value between 2026-08-01 (21.111150000000002) and 2026-09-01 (2.15733).
+  - [I@AKT] Unexpected jump of 140.6% in value between 2026-08-01 (25.18) and 2026-09-01 (60.594).
+  - [IV@AKT] Unexpected jump of 51.2% in value between 2026-08-01 (2391.32123) and 2026-09-01 (3615.81398).
+  - [VI@AKT] Unexpected jump of 158.3% in value between 2026-08-01 (358.81661) and 2026-09-01 (926.8679999999999).
+  - [VII@AKT] Unexpected jump of 65.9% in value between 2026-08-01 (64.61599) and 2026-09-01 (22.04791).
+  - [IX@AKT] Unexpected jump of 55.9% in value between 2026-08-01 (0.196) and 2026-09-01 (0.0865).
+  - [X@AKT] Unexpected jump of 5119.4% in value between 2026-08-01 (0.010300000000000002) and 2026-09-01 (0.5376000000000001).
+  - [XI@AKT] Unexpected jump of 240.7% in value between 2026-08-01 (6.8424) and 2026-09-01 (23.3122).
+  - [XVII@AKT] Unexpected jump of 549.1% in value between 2026-08-01 (2.7119999999999997) and 2026-09-01 (17.6043).
+  - [XVIII@AKT] Unexpected jump of 508.8% in value between 2026-08-01 (0.13032) and 2026-09-01 (0.79342).
+  - [XX@AKT] Unexpected jump of 666.4% in value between 2026-08-01 (9.36243) and 2026-09-01 (71.754).
+  - [TOTAL@ALM] Unexpected jump of 98.7% in value between 2026-08-01 (10935999.552230028) and 2026-09-01 (146626.5571600001).
   - ... and 10 more
-- **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE**
-  - [METICKAM] Unexpected jump of 55.2% in value between 2026-08-01 (367702.0) and 2026-09-01 (570737.0).
-  - [METICKAM] Unexpected jump of 60.4% in value between 2026-06-01 (199924.0) and 2026-07-01 (320729.0).
-  - [METICKAM] Unexpected jump of 589.4% in value between 2026-05-01 (29000.0) and 2026-06-01 (199924.0).
-  - [MUIKAM] Unexpected jump of 75.6% in value between 2026-04-01 (127025.0) and 2026-05-01 (223021.0).
-  - [MUIKAM] Unexpected jump of 56.5% in value between 2026-03-01 (81162.0) and 2026-04-01 (127025.0).
-  - [NBK_NOTES] Unexpected jump of 52.5% in value between 2026-03-01 (1123572.0) and 2026-04-01 (1713384.0).
-  - [NBK_NOTES] Unexpected jump of 97.7% in value between 2026-02-01 (568309.0) and 2026-03-01 (1123572.0).
-  - [METIKAM] Unexpected jump of 64.5% in value between 2022-11-01 (401538.0) and 2022-12-01 (660680.0).
-  - [METIKAM] Unexpected jump of 155.6% in value between 2022-10-01 (157097.0) and 2022-11-01 (401538.0).
-  - [METIKAM] Unexpected jump of 111.2% in value between 2022-09-01 (74374.0) and 2022-10-01 (157097.0).
-  - [MEKKAM] Unexpected jump of 147.6% in value between 2022-08-01 (71026.0) and 2022-09-01 (175876.0).
-  - [MEKKAM] Unexpected jump of 51.4% in value between 2022-04-01 (46898.0) and 2022-05-01 (71026.0).
-  - [MEKKAM] Unexpected jump of 72.6% in value between 2022-01-01 (143727.0) and 2022-02-01 (39415.0).
-  - [MEKKAM] Unexpected jump of 69.0% in value between 2021-05-01 (463090.0) and 2021-06-01 (143727.0).
-  - [MEKKAM] Unexpected jump of 137.1% in value between 2020-06-01 (106007.0) and 2020-07-01 (251310.0).
-  - [MUNICIPAL] Unexpected jump of 58.3% in value between 2020-06-01 (365301.0) and 2020-07-01 (578196.0).
-  - [MUNICIPAL] Unexpected jump of 95.6% in value between 2020-04-01 (188942.0) and 2020-05-01 (369512.0).
-  - [MEOKAM] Unexpected jump of 58.9% in value between 2017-07-01 (454290.0) and 2017-08-01 (721972.0).
-  - [MUNICIPAL] Unexpected jump of 1840.3% in value between 2016-08-01 (1700.0) and 2016-09-01 (32985.0).
-  - [NBK_NOTES] Unexpected jump of 176.4% in value between 2016-04-01 (408660.0) and 2016-05-01 (1129368.0).
+- **bns/IMPORTS_VALUE_BY_REGION_HS_SECTION**
+  - [XIV] Unexpected jump of 50.2% in value between 2026-08-01 (113404.51448000003) and 2026-09-01 (56525.25822999997).
+  - [XXI] Unexpected jump of 93.3% in value between 2026-08-01 (1389.5128499999998) and 2026-09-01 (93.37249000000001).
+  - [OTHER] Unexpected jump of 54.3% in value between 2026-08-01 (46587.289650000006) and 2026-09-01 (21304.271969999998).
+  - [II@AKM] Unexpected jump of 95.1% in value between 2026-08-01 (1121.8963700000002) and 2026-09-01 (2189.2847699999993).
+  - [III@AKM] Unexpected jump of 52.7% in value between 2026-08-01 (545.51404) and 2026-09-01 (832.96216).
+  - [XIV@AKM] Unexpected jump of 64.9% in value between 2026-08-01 (16.474990000000002) and 2026-09-01 (5.78343).
+  - [II@AKT] Unexpected jump of 67.5% in value between 2026-08-01 (977.5716900000001) and 2026-09-01 (1637.552).
+  - [XIV@AKT] Unexpected jump of 91.7% in value between 2026-08-01 (121.72564) and 2026-09-01 (10.061160000000001).
+  - [II@ALM] Unexpected jump of 91.8% in value between 2026-08-01 (8052.400539999999) and 2026-09-01 (15447.17779).
+  - [III@ALM] Unexpected jump of 103.8% in value between 2026-08-01 (1145.23241) and 2026-09-01 (2333.82666).
+  - [VIII@ALM] Unexpected jump of 73.1% in value between 2026-08-01 (175.84365000000003) and 2026-09-01 (47.31238).
+  - [XII@ALM] Unexpected jump of 196.6% in value between 2026-08-01 (47.13118) and 2026-09-01 (139.77949999999998).
+  - [XIV@ALM] Unexpected jump of 58.5% in value between 2026-08-01 (34.783879999999996) and 2026-09-01 (14.42004).
+  - [TOTAL@ATY] Unexpected jump of 59.5% in value between 2026-08-01 (111469.22112000002) and 2026-09-01 (177816.45431000012).
+  - [I@ATY] Unexpected jump of 94.6% in value between 2026-08-01 (518.61443) and 2026-09-01 (1009.0023900000001).
+  - [VI@ATY] Unexpected jump of 97.1% in value between 2026-08-01 (5717.956540000003) and 2026-09-01 (11268.429169999998).
+  - [IX@ATY] Unexpected jump of 87.6% in value between 2026-08-01 (1313.30113) and 2026-09-01 (163.48218).
+  - [XIII@ATY] Unexpected jump of 132.9% in value between 2026-08-01 (1993.0775799999997) and 2026-09-01 (4641.6561900000015).
+  - [XIV@ATY] Unexpected jump of 83.2% in value between 2026-08-01 (1.79806) and 2026-09-01 (0.30264).
+  - [XV@ATY] Unexpected jump of 95.2% in value between 2026-08-01 (35114.00051) and 2026-09-01 (68539.56880999998).
   - ... and 10 more
-- **nbk/LOAN_RATES_BY_PURPOSE**
-  - [FX.HH.OTHER] Gap of 92 days between 2026-07-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.OTHER] Unexpected jump of 100.0% in value between 2026-07-01 (3.1) and 2026-10-01 (0.0).
-  - [FX.HH.OTHER.LT] Gap of 92 days between 2026-07-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.OTHER.LT] Unexpected jump of 100.0% in value between 2026-07-01 (3.1) and 2026-10-01 (0.0).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 814.5% in value between 2026-08-01 (2.2537494283024064) and 2026-09-01 (20.61072608946335).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 85.8% in value between 2026-07-01 (15.92394592879059) and 2026-08-01 (2.2537494283024064).
-  - [FX.HH.CONSUMER.ST] Gap of 122 days between 2026-03-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.CONSUMER.ST] Unexpected jump of 137.5% in value between 2026-03-01 (4.0) and 2026-07-01 (9.5).
-  - [FX.HH.OTHER] Gap of 61 days between 2026-05-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.OTHER.LT] Gap of 61 days between 2026-05-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 232.0% in value between 2026-06-01 (4.795671509563313) and 2026-07-01 (15.92394592879059).
-  - [FX.HH] Unexpected jump of 64.9% in value between 2026-04-01 (4.594824368316831) and 2026-05-01 (7.578155941061783).
-  - [FX.HH.CONSUMER] Unexpected jump of 69.9% in value between 2026-04-01 (4.594823909542622) and 2026-05-01 (7.805619640266408).
-  - [FX.HH.CONSUMER.LT] Unexpected jump of 69.9% in value between 2026-04-01 (4.594823909542622) and 2026-05-01 (7.805619640266408).
-  - [FX.HH.OTHER] Unexpected jump of 100.0% in value between 2026-04-01 (24.0) and 2026-05-01 (0.0).
-  - [FX.HH.OTHER.LT] Unexpected jump of 100.0% in value between 2026-04-01 (24.0) and 2026-05-01 (0.0).
-  - [FX.HH.CONSUMER.ST] Gap of 516 days between 2024-10-01 and 2026-03-01 is outside expected range for frequency=monthly (25-40d).
-  - [KZT.HH.MORTGAGE.ST] Gap of 59 days between 2026-01-01 and 2026-03-01 is outside expected range for frequency=monthly (25-40d).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 601.7% in value between 2025-12-01 (0.6465543519231404) and 2026-01-01 (4.536664102969289).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 85.6% in value between 2025-11-01 (4.490283134532515) and 2025-12-01 (0.6465543519231404).
+- **bns/IMPORTS_VOLUME_BY_REGION_HS_SECTION**
+  - [II] Unexpected jump of 97.6% in value between 2026-08-01 (199393.30509999953) and 2026-09-01 (394046.47874000017).
+  - [XIII] Unexpected jump of 59.3% in value between 2026-08-01 (413619.2258599998) and 2026-09-01 (168445.72412999996).
+  - [XIV] Unexpected jump of 83.2% in value between 2026-08-01 (94.46659) and 2026-09-01 (173.06100999999998).
+  - [XVI] Unexpected jump of 53.3% in value between 2026-08-01 (151689.1542600003) and 2026-09-01 (232529.8343499997).
+  - [XXI] Unexpected jump of 459.5% in value between 2026-08-01 (0.30856) and 2026-09-01 (1.72644).
+  - [II@AKM] Unexpected jump of 125.9% in value between 2026-08-01 (3668.020770000001) and 2026-09-01 (8286.3169).
+  - [V@AKM] Unexpected jump of 55.1% in value between 2026-08-01 (3601.96059) and 2026-09-01 (1616.29466).
+  - [XIV@AKM] Unexpected jump of 92.5% in value between 2026-08-01 (0.029369999999999997) and 2026-09-01 (0.0022).
+  - [II@AKT] Unexpected jump of 229.6% in value between 2026-08-01 (2323.457529999999) and 2026-09-01 (7659.0412300000025).
+  - [IV@AKT] Unexpected jump of 50.5% in value between 2026-08-01 (6946.0042699999985) and 2026-09-01 (10451.01643).
+  - [XIV@AKT] Unexpected jump of 89.1% in value between 2026-08-01 (0.046079999999999996) and 2026-09-01 (0.00504).
+  - [XVI@AKT] Unexpected jump of 95.3% in value between 2026-08-01 (3495.445159999999) and 2026-09-01 (6826.468980000001).
+  - [II@ALM] Unexpected jump of 353.4% in value between 2026-08-01 (12760.27516) and 2026-09-01 (57850.024229999995).
+  - [III@ALM] Unexpected jump of 70.1% in value between 2026-08-01 (673.4301800000001) and 2026-09-01 (1145.52523).
+  - [VIII@ALM] Unexpected jump of 50.3% in value between 2026-08-01 (42.75430999999999) and 2026-09-01 (21.266260000000006).
+  - [XII@ALM] Unexpected jump of 233.7% in value between 2026-08-01 (4.50718) and 2026-09-01 (15.040840000000001).
+  - [XIV@ALM] Unexpected jump of 1211.8% in value between 2026-08-01 (0.066) and 2026-09-01 (0.8658).
+  - [III@ATY] Unexpected jump of 54.6% in value between 2026-08-01 (9.829) and 2026-09-01 (4.466).
+  - [XII@ATY] Unexpected jump of 222.9% in value between 2026-08-01 (6.48319) and 2026-09-01 (20.934770000000004).
+  - [XV@ATY] Unexpected jump of 120.1% in value between 2026-08-01 (10052.86774) and 2026-09-01 (22126.884809999967).
   - ... and 10 more
-- **nbk/LOAN_RATES_BY_MATURITY**
-  - [FX.HH.M3_12] Gap of 61 days between 2026-08-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.ALL] Unexpected jump of 58.8% in value between 2026-08-01 (4.144092) and 2026-09-01 (6.581618).
-  - [FX.HH.M0_1] Gap of 62 days between 2026-07-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.Y1_5] Unexpected jump of 50.8% in value between 2026-08-01 (4.221718) and 2026-09-01 (2.075327).
-  - [FX.HH.M0_1] Gap of 1734 days between 2021-10-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.M3_12] Gap of 122 days between 2026-03-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.M3_12] Unexpected jump of 127.6% in value between 2026-03-01 (4.0) and 2026-07-01 (9.102056).
-  - [FX.HH.Y1_5] Unexpected jump of 54.3% in value between 2026-06-01 (4.518377) and 2026-07-01 (6.973764).
-  - [FX.HH.ALL] Unexpected jump of 67.0% in value between 2026-04-01 (4.594824) and 2026-05-01 (7.673774).
-  - [FX.HH.Y1_5] Unexpected jump of 73.2% in value between 2026-04-01 (4.700735) and 2026-05-01 (8.140032).
-  - [FX.HH.Y5] Unexpected jump of 50.5% in value between 2026-04-01 (5.80711) and 2026-05-01 (8.742129).
-  - [FX.HH.M3_12] Gap of 669 days between 2024-05-01 and 2026-03-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.Y5] Unexpected jump of 80.9% in value between 2025-12-01 (3.983659) and 2026-01-01 (7.206455).
-  - [FX.LEGAL.Y5] Unexpected jump of 52.0% in value between 2025-10-01 (4.623782) and 2025-11-01 (7.02879).
-  - [FX.HH.Y5] Unexpected jump of 106.9% in value between 2025-08-01 (3.516283) and 2025-09-01 (7.276671).
-  - [FX.HH.ALL] Unexpected jump of 72.3% in value between 2025-07-01 (3.635371) and 2025-08-01 (6.262723).
-  - [FX.HH.Y5] Unexpected jump of 56.5% in value between 2025-06-01 (6.684328) and 2025-07-01 (2.9105).
-  - [FX.HH.Y5] Unexpected jump of 55.7% in value between 2025-05-01 (4.293818) and 2025-06-01 (6.684328).
-  - [FX.LEGAL.Y5] Unexpected jump of 73.2% in value between 2025-03-01 (4.245474) and 2025-04-01 (7.351548).
-  - [FX.HH.Y1_5] Unexpected jump of 52.8% in value between 2025-02-01 (7.012956) and 2025-03-01 (3.313561).
+- **bns/RESOURCE_USE_ANNUAL**
+  - [akkumulyatory_elektricheskie_nikelkadmievye_nikelgidridnye_litievoionnye_litievopol_76e093.EXP] Unexpected jump of 57.3% in value between 2024-12-31 (718566.0) and 2025-12-31 (1130418.8).
+  - [akkumulyatory_elektricheskie_nikelkadmievye_nikelgidridnye_litievoionnye_litievopol_76e093.PROD] Unexpected jump of 2231.4% in value between 2024-12-31 (493.0) and 2025-12-31 (11494.0).
+  - [akkumulyatory_elektricheskie_svintsovokislotnye_krome_akkumulyatorov_svintsovokislo_49b361.EXP] Unexpected jump of 501.1% in value between 2024-12-31 (4821.0) and 2025-12-31 (28977.0).
+  - [antibiotiki_kg.EXP] Unexpected jump of 160.4% in value between 2024-12-31 (242.65) and 2025-12-31 (631.77).
+  - [antibiotiki_kg.PROD] Unexpected jump of 59.0% in value between 2024-12-31 (18079.0) and 2025-12-31 (28738.0).
+  - [avtomobili_dlya_perevozki_desyati_ili_bolee_chelovek_shtuk.EXP] Unexpected jump of 2456.5% in value between 2024-12-31 (23.0) and 2025-12-31 (588.0).
+  - [avtomobili_legkovye_passazhirskie_shtuk.IMP] Unexpected jump of 55.3% in value between 2024-12-31 (149588.0) and 2025-12-31 (232379.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.DOM] Unexpected jump of 104.0% in value between 2024-12-31 (4038.0) and 2025-12-31 (8238.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.EXP] Unexpected jump of 81.5% in value between 2024-12-31 (108.0) and 2025-12-31 (196.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.IMP] Unexpected jump of 115.9% in value between 2024-12-31 (3486.0) and 2025-12-31 (7526.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.RES] Unexpected jump of 103.4% in value between 2024-12-31 (4146.0) and 2025-12-31 (8434.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.USE] Unexpected jump of 103.4% in value between 2024-12-31 (4146.0) and 2025-12-31 (8434.0).
+  - [avtomobilisamosvaly_dlya_ispolzovaniya_v_usloviyakh_bezdorozhya_shtuk.EXP] Unexpected jump of 104.4% in value between 2024-12-31 (91.0) and 2025-12-31 (186.0).
+  - [avtomobilisamosvaly_dlya_ispolzovaniya_v_usloviyakh_bezdorozhya_shtuk.IMP] Unexpected jump of 55.4% in value between 2024-12-31 (435.0) and 2025-12-31 (676.0).
+  - [avtomobilisamosvaly_dlya_ispolzovaniya_v_usloviyakh_bezdorozhya_shtuk.RES] Unexpected jump of 55.4% in value between 2024-12-31 (435.0) and 2025-12-31 (676.0).
+  - [avtomobilisamosvaly_dlya_ispolzovaniya_v_usloviyakh_bezdorozhya_shtuk.USE] Unexpected jump of 55.4% in value between 2024-12-31 (435.0) and 2025-12-31 (676.0).
+  - [benzin_motornyy_temperatura_peregonki_30_220_gradusov_tselsiya_dlya_dvigateley_s_is_3d938b.EXP] Unexpected jump of 476.9% in value between 2024-12-31 (37278.661) and 2025-12-31 (215072.431).
+  - [benzin_motornyy_temperatura_peregonki_30_220_gradusov_tselsiya_dlya_dvigateley_s_is_3d938b.IMP] Unexpected jump of 93.2% in value between 2024-12-31 (20255.029) and 2025-12-31 (1371.485).
+  - [beton_tovarnyy_tys_tonn.EXP] Unexpected jump of 100.0% in value between 2024-12-31 (0.001) and 2025-12-31 (0.0).
+  - [beton_tovarnyy_tys_tonn.IMP] Unexpected jump of 84.5% in value between 2024-12-31 (4.224) and 2025-12-31 (0.656).
   - ... and 10 more
-- **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS**
-  - [MEOKAM.T48M] Unexpected jump of 57.2% in value between 2026-09-01 (61228.58088434) and 2026-10-01 (96231.69269766).
-  - [MEUKAM] Unexpected jump of 60.7% in value between 2026-09-01 (477766.56745721) and 2026-10-01 (187804.51778517).
-  - [MEUKAM.T180M] Gap of 122 days between 2026-06-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEUKAM.T72M] Unexpected jump of 57.2% in value between 2026-09-01 (106539.55911553) and 2026-10-01 (45556.12).
-  - [MEKKAM] Unexpected jump of 90.3% in value between 2026-08-01 (64266.91858855) and 2026-09-01 (6239.14120343).
-  - [MEKKAM.T12M] Unexpected jump of 90.3% in value between 2026-08-01 (64266.91858855) and 2026-09-01 (6239.14120343).
-  - [METICKAM.T84M] Unexpected jump of 55.9% in value between 2026-08-01 (124173.66802022) and 2026-09-01 (54735.31232875).
-  - [MEUKAM.T144M] Gap of 274 days between 2025-12-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEUKAM.T144M] Unexpected jump of 301.9% in value between 2025-12-01 (30035.41569382) and 2026-09-01 (120713.69653629).
-  - [MEUKAM.T300M] Unexpected jump of 84.9% in value between 2026-08-01 (59082.23132329) and 2026-09-01 (109250.82783334).
-  - [MEOKAM.T48M] Gap of 334 days between 2025-09-01 and 2026-08-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEOKAM.T60M] Unexpected jump of 108.9% in value between 2026-07-01 (54175.00436395) and 2026-08-01 (113155.60879686).
-  - [METICKAM] Unexpected jump of 332.2% in value between 2026-07-01 (46972.2834852) and 2026-08-01 (203035.31545358).
-  - [METICKAM.T48M] Gap of 61 days between 2026-06-01 and 2026-08-01 is outside expected range for frequency=monthly (25-40d).
-  - [METICKAM.T84M] Unexpected jump of 164.4% in value between 2026-07-01 (46972.2834852) and 2026-08-01 (124173.66802022).
-  - [MEUKAM.T96M] Unexpected jump of 59.1% in value between 2026-07-01 (86869.70025819) and 2026-08-01 (35531.65555557).
-  - [MEKKAM] Gap of 61 days between 2026-05-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEKKAM] Unexpected jump of 70.0% in value between 2026-05-01 (58851.27171957) and 2026-07-01 (100030.77793229).
-  - [MEKKAM.T12M] Gap of 61 days between 2026-05-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEKKAM.T12M] Unexpected jump of 70.0% in value between 2026-05-01 (58851.27171957) and 2026-07-01 (100030.77793229).
-  - ... and 10 more
-- **nbk/GOV_SECURITIES_SECONDARY_MARKET**
-  - [EURONOTES] Unexpected jump of 185.3% in value between 2026-09-01 (523.4134888864) and 2026-10-01 (1493.4075080431).
-  - [MEKKAM] Unexpected jump of 81.7% in value between 2026-09-01 (10075.77216555) and 2026-10-01 (1839.13374281).
-  - [MEKKAM.T12M] Unexpected jump of 81.7% in value between 2026-09-01 (10075.77216555) and 2026-10-01 (1839.13374281).
-  - [MEOKAM] Unexpected jump of 113.5% in value between 2026-09-01 (169681.34929416) and 2026-10-01 (362343.43400273996).
-  - [MEOKAM.T60M] Unexpected jump of 176.9% in value between 2026-09-01 (107422.60064756) and 2026-10-01 (297450.71497235).
-  - [MEUKAM] Unexpected jump of 50.7% in value between 2026-09-01 (711687.2631334101) and 2026-10-01 (351141.09162053).
-  - [MEUKAM.T120M] Unexpected jump of 80.2% in value between 2026-09-01 (312293.82679357) and 2026-10-01 (61985.39392714).
-  - [MEUKAM.T180M] Unexpected jump of 137.4% in value between 2026-09-01 (21088.61134215) and 2026-10-01 (50053.8953704).
-  - [MEUKAM.T192M] Unexpected jump of 78.1% in value between 2026-09-01 (24625.39380157) and 2026-10-01 (5403.75072555).
-  - [MEUKAM.T96M] Unexpected jump of 184.7% in value between 2026-09-01 (42165.07095247) and 2026-10-01 (120042.35253245).
-  - [MUIKAM] Unexpected jump of 50.0% in value between 2026-09-01 (1001.02862156) and 2026-10-01 (500.28503729).
-  - [MUIKAM.T72M] Unexpected jump of 50.0% in value between 2026-09-01 (1001.02862156) and 2026-10-01 (500.28503729).
-  - [EURONOTES] Unexpected jump of 99.0% in value between 2026-08-01 (50078.068919) and 2026-09-01 (523.4134888864).
-  - [MEOKAM] Unexpected jump of 56.8% in value between 2026-08-01 (393074.35673336) and 2026-09-01 (169681.34929416).
-  - [MEOKAM.T48M] Unexpected jump of 59.5% in value between 2026-08-01 (153620.6233352) and 2026-09-01 (62258.7486466).
-  - [MEOKAM.T60M] Unexpected jump of 55.1% in value between 2026-08-01 (239453.73339816) and 2026-09-01 (107422.60064756).
-  - [METICKAM] Unexpected jump of 52.1% in value between 2026-08-01 (11202.44367253) and 2026-09-01 (5362.24767123).
-  - [METICKAM.T48M] Unexpected jump of 52.1% in value between 2026-08-01 (11202.44367253) and 2026-09-01 (5362.24767123).
-  - [MEUKAM.T144M] Gap of 123 days between 2026-05-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEUKAM.T144M] Unexpected jump of 1069.9% in value between 2026-05-01 (7205.21562697) and 2026-09-01 (84291.24826569).
-  - ... and 10 more
-- **kase/KASE_INDICES**
-  - [MM_INDEX.AVG] Unexpected jump of 64.7% in value between 2016-01-01 (45.9769) and 2016-02-01 (16.2188).
-  - [MM_INDEX.EOM] Unexpected jump of 68.2% in value between 2015-12-01 (78.4129) and 2016-01-01 (24.9338).
-  - [MM_INDEX.AVG] Unexpected jump of 183.5% in value between 2015-11-01 (28.1269) and 2015-12-01 (79.7314).
-  - [MM_INDEX.EOM] Unexpected jump of 152.7% in value between 2015-11-01 (31.0292) and 2015-12-01 (78.4129).
-  - [MM_INDEX.EOM] Unexpected jump of 64.9% in value between 2015-10-01 (18.8114) and 2015-11-01 (31.0292).
-  - [MM_INDEX.AVG] Unexpected jump of 60.5% in value between 2015-08-01 (10.9833) and 2015-09-01 (17.6284).
-  - [MM_INDEX.EOM] Unexpected jump of 110.5% in value between 2015-08-01 (13.783) and 2015-09-01 (29.0174).
-  - [MM_INDEX.AVG] Unexpected jump of 134.3% in value between 2015-07-01 (4.6879) and 2015-08-01 (10.9833).
-  - [MM_INDEX.EOM] Unexpected jump of 231.3% in value between 2015-07-01 (4.1605) and 2015-08-01 (13.783).
-  - [MM_INDEX.AVG] Unexpected jump of 69.0% in value between 2015-05-01 (12.2745) and 2015-06-01 (3.8018).
-  - [MM_INDEX.EOM] Unexpected jump of 72.8% in value between 2015-04-01 (13.415) and 2015-05-01 (3.6539).
-  - [MM_INDEX.AVG] Unexpected jump of 67.2% in value between 2014-12-01 (47.0417) and 2015-01-01 (15.4282).
-  - [MM_INDEX.AVG] Unexpected jump of 517.0% in value between 2014-11-01 (7.6237) and 2014-12-01 (47.0417).
-  - [MM_INDEX.EOM] Unexpected jump of 209.3% in value between 2014-11-01 (5.0966) and 2014-12-01 (15.7645).
-  - [MM_INDEX.AVG] Unexpected jump of 758.8% in value between 2014-09-01 (0.7602) and 2014-10-01 (6.5286).
-  - [MM_INDEX.EOM] Unexpected jump of 899.0% in value between 2014-09-01 (0.8856) and 2014-10-01 (8.8474).
-  - [MM_INDEX.AVG] Unexpected jump of 79.5% in value between 2014-08-01 (3.7136) and 2014-09-01 (0.7602).
-  - [MM_INDEX.EOM] Unexpected jump of 78.1% in value between 2014-08-01 (4.0512) and 2014-09-01 (0.8856).
-  - [MM_INDEX.AVG] Unexpected jump of 98.2% in value between 2014-07-01 (1.8735) and 2014-08-01 (3.7136).
-  - [MM_INDEX.EOM] Unexpected jump of 81.8% in value between 2014-06-01 (2.1979) and 2014-07-01 (3.9966).
-  - ... and 10 more
-- **bns/LIVESTOCK_PRODUCTION_MONTHLY**
-  - [MILK@ULT] Unexpected jump of 106.2% in value between 2026-09-01 (3.092) and 2026-10-01 (6.3763).
+- **bns/REGIONAL_PRODUCT_BALANCE**
+  - [ALUMINA.IMP@PVL] Unexpected jump of 100.0% in value between 2026-08-01 (0.55) and 2026-09-01 (0.0).
+  - [ALUMINIUM.EXP@ALA] Unexpected jump of 244.7% in value between 2026-08-01 (285.832) and 2026-09-01 (985.277).
+  - [ALUMINIUM.IMP@ALA] Unexpected jump of 100.0% in value between 2026-08-01 (4.489) and 2026-09-01 (0.0).
+  - [ALUMINIUM.APPARENT_USE@ALA] Unexpected jump of 275.6% in value between 2026-08-01 (237.657) and 2026-09-01 (-417.277).
+  - [ALUMINIUM.APPARENT_USE@AST] Unexpected jump of 60.0% in value between 2026-08-01 (-573.0) and 2026-09-01 (-228.962).
+  - [ALUMINIUM.IMP@KST] Unexpected jump of 100.0% in value between 2026-08-01 (40.0) and 2026-09-01 (0.0).
+  - [ALUMINIUM.EXP@MNG] Unexpected jump of 191.7% in value between 2026-08-01 (181.4) and 2026-09-01 (529.2).
+  - [ALUMINIUM.APPARENT_USE@MNG] Unexpected jump of 372.4% in value between 2026-08-01 (-93.4) and 2026-09-01 (-441.2).
+  - [ALUMINIUM.APPARENT_USE@PVL] Unexpected jump of 52.3% in value between 2026-08-01 (3746.33) and 2026-09-01 (1786.199).
+  - [ALUMINIUM.EXP@SHM] Unexpected jump of 87.7% in value between 2026-08-01 (812.305) and 2026-09-01 (1524.726).
+  - [ALUMINIUM.EXP@SKO] Unexpected jump of 100.0% in value between 2026-08-01 (54.99) and 2026-09-01 (109.963).
+  - [ALUMINIUM.IMP@SKO] Unexpected jump of 100.0% in value between 2026-08-01 (1.547) and 2026-09-01 (0.0).
+- **kase/EUROBOND_SPREAD_BY_ISSUE**
+  - [XS1120709826] Unexpected jump of 460.8% in value between 2022-06-01 (24.5) and 2022-07-01 (137.4).
+- **nbk/BANKING_SYSTEM_SURVEY_HISTORY**
+  - [BS.n_e_a_o_e_a] Unexpected jump of 146.3% in value between 2026-10-01 (-153215.0) and 2026-11-01 (-377350.0).
+- **nbk/FINANCIAL_SECTOR_SURVEY**
+  - [FS.d_f_i] Unexpected jump of 7746.1% in value between 2026-07-01 (1057.0) and 2026-10-01 (82933.0).
+  - [FS.o_a_n] Unexpected jump of 56.1% in value between 2026-07-01 (-1128802.0) and 2026-10-01 (-1762396.0).
+- **nbk/NBK_OPEN_POSITION**
+  - [REVERSE_REPO.AVG] Unexpected jump of 70.9% in value between 2026-10-01 (3.5262) and 2026-11-01 (1.026).
+- **bns/EXPORTS**
+  - Unexpected jump of 58.3% in value between 2026-05-01 (6275515.3020300055) and 2026-06-01 (9937237.352430012).
+- **bns/OIL_EXPORTS_VALUE**
+  - Unexpected jump of 86.9% in value between 2026-05-01 (2768427.89497) and 2026-06-01 (5173038.197679999).
 
 ## Per-dataset results
 
@@ -1045,7 +691,7 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2)
 - **bns/RETAIL_TRADE_INDEX_MONTHLY** — fetch+validate+process: ok (downloaded=129, processed=129, warnings=1)
 - **bns/RETAIL_TRADE_INDEX_FOOD_MONTHLY** — fetch+validate+process: ok (downloaded=123, processed=123, warnings=1)
 - **bns/RETAIL_TRADE_INDEX_NONFOOD_MONTHLY** — fetch+validate+process: ok (downloaded=123, processed=123, warnings=4)
-- **bns/RETAIL_TRADE_INDEX_YTD** — fetch+validate+process: ok (downloaded=123, processed=123, warnings=2)
+- **bns/RETAIL_TRADE_INDEX_YTD** — fetch+validate+process: ok (downloaded=129, processed=129, warnings=1)
 - **bns/WHOLESALE_TRADE_INDEX_MONTHLY** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **bns/CONSTRUCTION_OUTPUT** — fetch+validate+process: ok (downloaded=7, processed=7, warnings=3)
 - **bns/CONSTRUCTION_INDEX** — fetch+validate+process: ok (downloaded=7, processed=7)
@@ -1113,7 +759,8 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2)
 - **bns/HOURS_PER_EMPLOYEE** — fetch+validate+process: ok (downloaded=13, processed=13)
 - **bns/GINI_COEFFICIENT_ANNUAL** — fetch+validate+process: ok (downloaded=25, processed=25)
 - **bns/DECILE_INCOME_RATIO_ANNUAL** — fetch+validate+process: ok (downloaded=15, processed=15)
-- **nbk/BASE_RATE** — fetch+validate+process: ok (downloaded=92, processed=92)
+- **nbk/BASE_RATE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data/base-rate?from=2000-01-01&to=2027-11-30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8d3b32c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **nbk/EXCHANGE_RATE** — fetch+validate+process: ok (downloaded=8579, processed=8579, warnings=3)
 - **nbk/EXCHANGE_RATE_AVG** — fetch+validate+process: ok (downloaded=118, processed=118)
 - **nbk/EXCHANGE_RATE_EUR** — fetch+validate+process: ok (downloaded=7242, processed=7242, warnings=3)
@@ -1124,95 +771,177 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2)
 - **nbk/MONETARY_BASE** — fetch+validate+process: ok (downloaded=394, processed=394, warnings=1)
 - **nbk/M0** — fetch+validate+process: ok (downloaded=394, processed=394)
 - **nbk/M1** — fetch+validate+process: ok (downloaded=394, processed=394, warnings=2)
-- **nbk/FX_RESERVES** — fetch+validate+process: ok (downloaded=381, processed=381)
-- **nbk/NATIONAL_FUND_ASSETS** — fetch+validate+process: ok (downloaded=309, processed=309)
-- **nbk/REER** — fetch+validate+process: ok (downloaded=381, processed=381)
-- **nbk/NEER** — fetch+validate+process: ok (downloaded=382, processed=382)
+- **nbk/FX_RESERVES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=34&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccfcad0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NATIONAL_FUND_ASSETS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=34&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccfe000>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REER** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccfe570>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NEER** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cd0b3e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **nbk/DEPOSITS_TOTAL** — fetch+validate+process: ok (downloaded=394, processed=394, warnings=2)
-- **nbk/EXTERNAL_DEBT** — fetch+validate+process: ok (downloaded=86, processed=86)
-- **nbk/LENDING_RATE** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **nbk/EXTERNAL_DEBT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=353&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cd14d10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LENDING_RATE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=27&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cd17c20>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **nbk/DEPOSIT_RATE** — fetch+validate+process: ok (downloaded=359, processed=359, warnings=8)
-- **nbk/LOAN_RATE_ISSUED_LEGAL_KZT** — fetch+validate+process: ok (downloaded=335, processed=335, warnings=6)
-- **nbk/LOAN_RATE_ISSUED_INDIVIDUAL_KZT** — fetch+validate+process: ok (downloaded=335, processed=335, warnings=6)
-- **nbk/NATIONAL_FUND_TRANSFERS** — fetch+validate+process: ok (downloaded=33, processed=33, warnings=6)
-- **nbk/KASE_USD_VOLUME** — fetch+validate+process: ok (downloaded=23, processed=23)
-- **nbk/REMITTANCES_SENT** — fetch+validate+process: ok (downloaded=61, processed=61, warnings=1)
-- **nbk/REMITTANCES_RECEIVED** — fetch+validate+process: ok (downloaded=61, processed=61, warnings=2)
-- **nbk/INFLATION_EXPECTATIONS** — fetch+validate+process: ok (downloaded=129, processed=129, warnings=2)
-- **nbk/BUSINESS_ACTIVITY_INDEX** — fetch+validate+process: ok (downloaded=82, processed=82)
-- **nbk/NON_CASH_PAYMENTS_SHARE** — fetch+validate+process: ok (downloaded=5, processed=5)
-- **nbk/CAPITAL_ADEQUACY_RATIO** — fetch+validate+process: ok (downloaded=18, processed=18)
-- **nbk/NPL_RATIO** — fetch+validate+process: ok (downloaded=18, processed=18)
-- **nbk/LOANS_TO_ECONOMY** — fetch+validate+process: ok (downloaded=18, processed=18)
-- **nbk/FDI_NET_INFLOW** — fetch+validate+process: ok (downloaded=86, processed=86, warnings=54)
-- **nbk/GOV_SECURITIES_MEUKAM** — fetch+validate+process: ok (downloaded=202, processed=202)
-- **nbk/IIP_NET** — fetch+validate+process: ok (downloaded=103, processed=103)
-- **nbk/IIP_ASSETS** — fetch+validate+process: ok (downloaded=23, processed=23)
-- **nbk/IIP_LIABILITIES** — fetch+validate+process: ok (downloaded=23, processed=23)
-- **nbk/CURRENT_ACCOUNT_BALANCE** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=80)
+- **nbk/LOAN_RATE_ISSUED_LEGAL_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899bb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOAN_RATE_ISSUED_INDIVIDUAL_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899610>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NATIONAL_FUND_TRANSFERS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=470&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89b080>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/KASE_USD_VOLUME** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89ab10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_SENT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=408&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899040>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_RECEIVED** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=408&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899b20>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/INFLATION_EXPECTATIONS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=305&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89aba0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/BUSINESS_ACTIVITY_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=339&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89ae40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NON_CASH_PAYMENTS_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=303&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89bbc0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/CAPITAL_ADEQUACY_RATIO** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89ac00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NPL_RATIO** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93ac42c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOANS_TO_ECONOMY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93ac4290>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/FDI_NET_INFLOW** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=337&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899bb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/GOV_SECURITIES_MEUKAM** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=430&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c8988f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/IIP_NET** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c89aff0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/IIP_ASSETS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899370>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/IIP_LIABILITIES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c899a60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/CURRENT_ACCOUNT_BALANCE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93ac40b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **nbk/BOP_GOODS_EXPORTS** — fetch+validate+process: ok (downloaded=106, processed=106)
 - **nbk/BOP_SERVICES_EXPORTS** — fetch+validate+process: ok (downloaded=106, processed=106)
 - **nbk/IIP_PORTFOLIO_LIABILITIES** — fetch+validate+process: ok (downloaded=103, processed=103, warnings=3)
 - **nbk/M3_OTHER_FX_DEPOSITS_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=382, processed=382, warnings=1)
 - **nbk/M3_OTHER_FX_DEPOSITS_NONBANK** — fetch+validate+process: ok (downloaded=382, processed=382, warnings=7)
-- **nbk/BOP_GOODS_BALANCE** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=29)
-- **nbk/BOP_SERVICES_BALANCE** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=10)
-- **nbk/BOP_PRIMARY_INCOME** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=4)
-- **nbk/BOP_SECONDARY_INCOME** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=60)
-- **nbk/EXCHANGE_RATE_CNY_KASE** — fetch+validate+process: ok (downloaded=23, processed=23)
-- **nbk/KASE_CNY_VOLUME** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=10)
-- **nbk/KASE_EUR_VOLUME** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=4)
-- **nbk/KASE_RUB_VOLUME** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=2)
-- **nbk/PAYMENTS_TOTAL_COUNT** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
-- **nbk/PAYMENT_CARDS_COUNT** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
-- **nbk/CASHLESS_PAYMENTS_COUNT** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
-- **nbk/CASH_WITHDRAWALS_COUNT** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
-- **nbk/REMITTANCES_SENT_COUNT** — fetch+validate+process: ok (downloaded=61, processed=61, warnings=3)
-- **nbk/REMITTANCES_RECEIVED_COUNT** — fetch+validate+process: ok (downloaded=61, processed=61, warnings=1)
-- **nbk/BANK_ROA** — fetch+validate+process: ok (downloaded=18, processed=18)
-- **nbk/BANK_ROE** — fetch+validate+process: ok (downloaded=18, processed=18, warnings=2)
-- **nbk/PENSION_FUND_ASSETS** — fetch+validate+process: ok (downloaded=46, processed=46, warnings=1)
-- **nbk/INSURANCE_PREMIUMS_GENERAL** — fetch+validate+process: ok (downloaded=34, processed=34, warnings=6)
-- **nbk/INSURANCE_PREMIUMS_LIFE** — fetch+validate+process: ok (downloaded=34, processed=34, warnings=4)
-- **nbk/PENSION_PAYMENTS** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=7)
-- **nbk/RESERVES_IMPORT_COVER** — fetch+validate+process: ok (downloaded=51, processed=51)
-- **nbk/PRODUCTION_VOLUME_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/PRODUCTION_EXPECTATIONS_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/DEMAND_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=87, processed=87)
-- **nbk/DEMAND_EXPECTATIONS_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=87, processed=87)
-- **nbk/LOAN_RATE_ACCEPTABLE_KZT** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/LOAN_RATE_ACCEPTABLE_FX** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/LOAN_TERM_ACCEPTABLE_KZT** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/LOAN_TERM_ACCEPTABLE_FX** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/INVENTORIES_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/INVENTORIES_EXPECTATIONS_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/IMPORT_PRICE_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/IMPORT_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/RAW_MATERIALS_PRICE_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=87, processed=87)
-- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=87, processed=87)
-- **nbk/CAPACITY_UTILIZATION** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/FINISHED_GOODS_PRICE_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=87, processed=87)
-- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=87, processed=87)
-- **nbk/OVERDUE_ACCOUNTS_PAYABLE_SHARE** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/OVERDUE_ACCOUNTS_RECEIVABLE_SHARE** — fetch+validate+process: ok (downloaded=43, processed=43)
-- **nbk/OVERDUE_BANK_LOANS_SHARE** — fetch+validate+process: ok (downloaded=43, processed=43, warnings=1)
-- **nbk/ENTERPRISE_DEBT_BURDEN** — fetch+validate+process: ok (downloaded=27, processed=27)
-- **nbk/EXPORTERS_SHARE** — fetch+validate+process: ok (downloaded=27, processed=27)
-- **nbk/IMPORTERS_SHARE** — fetch+validate+process: ok (downloaded=27, processed=27)
-- **nbk/PAYMENTS_TOTAL_VALUE** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
-- **nbk/CASHLESS_PAYMENTS_VALUE** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
-- **nbk/CASH_WITHDRAWALS_VALUE** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
-- **nbk/PAYMENT_CARDS_VALUE** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
-- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT** — fetch+validate+process: ok (downloaded=46, processed=46)
-- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_FX** — fetch+validate+process: ok (downloaded=46, processed=46)
-- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_KZT** — fetch+validate+process: ok (downloaded=46, processed=46)
-- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_FX** — fetch+validate+process: ok (downloaded=46, processed=46)
-- **nbk/HOUSEHOLD_DEPOSITS_SAVING_KZT** — fetch+validate+process: ok (downloaded=46, processed=46)
-- **nbk/HOUSEHOLD_DEPOSITS_SAVING_FX** — fetch+validate+process: ok (downloaded=46, processed=46)
-- **nbk/LOANS_BUSINESS_KZT** — fetch+validate+process: ok (downloaded=46, processed=46, warnings=6)
-- **nbk/LOANS_BUSINESS_FX** — fetch+validate+process: ok (downloaded=46, processed=46, warnings=6)
-- **nbk/LOANS_INDIVIDUALS_KZT** — fetch+validate+process: ok (downloaded=46, processed=46, warnings=6)
-- **nbk/LOANS_INDIVIDUALS_FX** — fetch+validate+process: ok (downloaded=46, processed=46, warnings=6)
+- **nbk/BOP_GOODS_BALANCE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a7ad20>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/BOP_SERVICES_BALANCE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a3c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/BOP_PRIMARY_INCOME** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a060>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/BOP_SECONDARY_INCOME** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73aa50>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXCHANGE_RATE_CNY_KASE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b7a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/KASE_CNY_VOLUME** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a785f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/KASE_EUR_VOLUME** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a7b5c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/KASE_RUB_VOLUME** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bcb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PAYMENTS_TOTAL_COUNT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b980>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PAYMENT_CARDS_COUNT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b5f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/CASHLESS_PAYMENTS_COUNT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c7390d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/CASH_WITHDRAWALS_COUNT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a7b5c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_SENT_COUNT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=412&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a782c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_RECEIVED_COUNT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=412&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bb90>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/BANK_ROA** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739e80>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/BANK_ROE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bb60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PENSION_FUND_ASSETS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=25&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739610>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/INSURANCE_PREMIUMS_GENERAL** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=132&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a796a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/INSURANCE_PREMIUMS_LIFE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=132&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a78ec0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PENSION_PAYMENTS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=29&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a450>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RESERVES_IMPORT_COVER** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=469&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bfe0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PRODUCTION_VOLUME_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=365&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739a00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PRODUCTION_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=365&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73ae10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/DEMAND_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a78170>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/DEMAND_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a782c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOAN_RATE_ACCEPTABLE_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739850>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOAN_RATE_ACCEPTABLE_FX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738950>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOAN_TERM_ACCEPTABLE_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738a40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOAN_TERM_ACCEPTABLE_FX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738080>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/INVENTORIES_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=362&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739370>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/INVENTORIES_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=362&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73ad50>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/IMPORT_PRICE_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738950>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/IMPORT_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a0f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RAW_MATERIALS_PRICE_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c7397f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a7bf80>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/CAPACITY_UTILIZATION** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=369&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c87b6e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/FINISHED_GOODS_PRICE_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739be0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a5d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/OVERDUE_ACCOUNTS_PAYABLE_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bdd0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/OVERDUE_ACCOUNTS_RECEIVABLE_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a510>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/OVERDUE_BANK_LOANS_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b260>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/ENTERPRISE_DEBT_BURDEN** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=392&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c878230>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXPORTERS_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=368&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738950>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/IMPORTERS_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=368&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b290>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PAYMENTS_TOTAL_VALUE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c738860>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/CASHLESS_PAYMENTS_VALUE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a782c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/CASH_WITHDRAWALS_VALUE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c8799d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PAYMENT_CARDS_VALUE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c87b290>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739490>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_FX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73bf80>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b4d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_FX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73b590>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/HOUSEHOLD_DEPOSITS_SAVING_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c878290>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/HOUSEHOLD_DEPOSITS_SAVING_FX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c878140>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOANS_BUSINESS_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739910>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOANS_BUSINESS_FX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c73a5a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOANS_INDIVIDUALS_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c739af0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOANS_INDIVIDUALS_FX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93a79880>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **nbk/BANK_LOANS_STB_TOTAL** — fetch+validate+process: ok (downloaded=370, processed=370)
 - **nbk/BANK_LOANS_STB_KZT** — fetch+validate+process: ok (downloaded=370, processed=370)
 - **nbk/BANK_LOANS_STB_FX** — fetch+validate+process: ok (downloaded=370, processed=370)
@@ -1222,65 +951,124 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2)
 - **nbk/BANK_LOANS_STB_INDIVIDUALS** — fetch+validate+process: ok (downloaded=370, processed=370)
 - **nbk/BANK_LOANS_STB_BUSINESS** — fetch+validate+process: ok (downloaded=286, processed=286)
 - **nbk/BANK_LOANS_STB_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=286, processed=286)
-- **nbk/LOANS_MICROFINANCE_INDIVIDUALS** — fetch+validate+process: ok (downloaded=46, processed=46, warnings=6)
-- **nbk/LOANS_MICROFINANCE_BUSINESS** — fetch+validate+process: ok (downloaded=46, processed=46, warnings=6)
-- **nbk/EXTERNAL_DEBT_LONG_TERM** — fetch+validate+process: ok (downloaded=48, processed=48)
-- **nbk/EXTERNAL_DEBT_SHORT_TERM** — fetch+validate+process: ok (downloaded=103, processed=103)
-- **nbk/PRIVATE_EXTERNAL_DEBT_INTERCOMPANY** — fetch+validate+process: ok (downloaded=48, processed=48)
-- **nbk/PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT** — fetch+validate+process: ok (downloaded=48, processed=48)
-- **nbk/GOLD_BULLION_SALES** — fetch+validate+process: ok (downloaded=37, processed=37, warnings=14)
-- **nbk/REMITTANCES_SENT_USD** — fetch+validate+process: ok (downloaded=61, processed=61)
-- **nbk/REMITTANCES_SENT_KZT** — fetch+validate+process: ok (downloaded=61, processed=61, warnings=6)
-- **nbk/REMITTANCES_SENT_RUB** — fetch+validate+process: ok (downloaded=61, processed=61, warnings=4)
-- **nbk/REMITTANCES_RECEIVED_USD** — fetch+validate+process: ok (downloaded=61, processed=61, warnings=1)
-- **nbk/REMITTANCES_RECEIVED_KZT** — fetch+validate+process: ok (downloaded=61, processed=61, warnings=5)
-- **nbk/REMITTANCES_RECEIVED_RUB** — fetch+validate+process: ok (downloaded=61, processed=61, warnings=3)
-- **nbk/EXTERNAL_DEBT_GOV_LOANS_LT** — fetch+validate+process: ok (downloaded=27, processed=27)
-- **nbk/EXTERNAL_DEBT_BANKS_LOANS_LT** — fetch+validate+process: ok (downloaded=27, processed=27, warnings=3)
-- **nbk/EXTERNAL_DEBT_BANKS_SECURITIES_LT** — fetch+validate+process: ok (downloaded=27, processed=27, warnings=2)
-- **nbk/EXTERNAL_DEBT_OTHER_SECURITIES_LT** — fetch+validate+process: ok (downloaded=27, processed=27)
-- **nbk/GOV_SECURITIES_SECONDARY_NBK_NOTES** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=18)
-- **nbk/EXCHANGE_RATE_EUR_OTC** — fetch+validate+process: ok (downloaded=47, processed=47)
-- **nbk/EXCHANGE_RATE_RUB_OTC** — fetch+validate+process: ok (downloaded=47, processed=47)
-- **nbk/EXCHANGE_RATE_USD_OTC** — fetch+validate+process: ok (downloaded=47, processed=47)
-- **nbk/FX_OTC_VOLUME_USD** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=1)
-- **nbk/FX_OTC_VOLUME_EUR** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=16)
-- **nbk/FX_OTC_VOLUME_RUB** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=15)
-- **nbk/OFC_NET_FOREIGN_ASSETS** — fetch+validate+process: ok (downloaded=16, processed=16)
-- **nbk/OFC_CLAIMS_ON_NONRESIDENTS** — fetch+validate+process: ok (downloaded=16, processed=16)
-- **nbk/OFC_LIABILITIES_TO_NONRESIDENTS** — fetch+validate+process: ok (downloaded=16, processed=16)
-- **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM** — fetch+validate+process: ok (downloaded=16, processed=16)
-- **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_CENTRAL_BANK** — fetch+validate+process: ok (downloaded=50, processed=50, warnings=3)
-- **nbk/EXTERNAL_DEBT_BANKS** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_OTHER_SECTORS** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_GOV_GUARANTEED** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_LOANS** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_TRADE_CREDITS** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS** — fetch+validate+process: ok (downloaded=50, processed=50, warnings=1)
-- **nbk/EXTERNAL_DEBT_SDR** — fetch+validate+process: ok (downloaded=50, processed=50, warnings=1)
-- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES** — fetch+validate+process: ok (downloaded=50, processed=50, warnings=5)
-- **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR** — fetch+validate+process: ok (downloaded=50, processed=50)
-- **nbk/RESERVES_AND_NATIONAL_FUND** — fetch+validate+process: ok (downloaded=86, processed=86)
-- **nbk/RESERVES_AND_NF_IMPORT_COVER** — fetch+validate+process: ok (downloaded=86, processed=86)
-- **nbk/RESERVES_AND_NF_GDP_SHARE** — fetch+validate+process: ok (downloaded=86, processed=86)
-- **nbk/NATIONAL_FUND_GDP_SHARE** — fetch+validate+process: ok (downloaded=86, processed=86)
-- **nbk/RESERVE_ASSETS_GDP_SHARE** — fetch+validate+process: ok (downloaded=86, processed=86, warnings=1)
-- **nbk/FINANCIAL_ACCOUNT_BALANCE** — fetch+validate+process: ok (downloaded=86, processed=86, warnings=65)
-- **nbk/BOP_OVERALL_BALANCE_GDP_SHARE** — fetch+validate+process: ok (downloaded=86, processed=86, warnings=74)
-- **nbk/INFLATION_TARGET** — fetch+validate+process: ok (downloaded=1, processed=1)
-- **nbk/RER_USD** — fetch+validate+process: ok (downloaded=381, processed=381)
-- **nbk/RER_RUB** — fetch+validate+process: ok (downloaded=381, processed=381)
-- **nbk/RER_EUR** — fetch+validate+process: ok (downloaded=381, processed=381)
-- **nbk/RER_CNY** — fetch+validate+process: ok (downloaded=381, processed=381)
-- **nbk/REER_EX_OIL** — fetch+validate+process: ok (downloaded=381, processed=381)
-- **nbk/NEER_EX_OIL** — fetch+validate+process: ok (downloaded=382, processed=382)
+- **nbk/LOANS_MICROFINANCE_INDIVIDUALS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa67b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/LOANS_MICROFINANCE_BUSINESS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa75c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_LONG_TERM** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4a40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_SHORT_TERM** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7500>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PRIVATE_EXTERNAL_DEBT_INTERCOMPANY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa44d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7170>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/GOLD_BULLION_SALES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=476&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6060>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_SENT_USD** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa74a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_SENT_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6b10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_SENT_RUB** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7200>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_RECEIVED_USD** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c9319d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_RECEIVED_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5790>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REMITTANCES_RECEIVED_RUB** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa67b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_GOV_LOANS_LT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa59a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_BANKS_LOANS_LT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4d10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_BANKS_SECURITIES_LT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7fb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_OTHER_SECURITIES_LT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa62a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/GOV_SECURITIES_SECONDARY_NBK_NOTES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=16&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6f00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXCHANGE_RATE_EUR_OTC** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6f90>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXCHANGE_RATE_RUB_OTC** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4ad0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXCHANGE_RATE_USD_OTC** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4dd0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/FX_OTC_VOLUME_USD** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5c40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/FX_OTC_VOLUME_EUR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c932870>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/FX_OTC_VOLUME_RUB** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7e00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/OFC_NET_FOREIGN_ASSETS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa67b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/OFC_CLAIMS_ON_NONRESIDENTS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4d40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/OFC_LIABILITIES_TO_NONRESIDENTS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6060>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4500>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c932fc0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_CENTRAL_BANK** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5ca0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_BANKS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5970>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_OTHER_SECTORS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5f10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5460>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5a00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c9330b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6b70>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa43e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_GOV_GUARANTEED** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4a10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_LOANS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5550>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6480>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_TRADE_CREDITS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c933860>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7350>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_SDR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7fb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7d40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=348&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7920>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RESERVES_AND_NATIONAL_FUND** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6f30>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RESERVES_AND_NF_IMPORT_COVER** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c932ff0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RESERVES_AND_NF_GDP_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5c40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NATIONAL_FUND_GDP_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4e00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RESERVE_ASSETS_GDP_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5d90>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/FINANCIAL_ACCOUNT_BALANCE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7fb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/BOP_OVERALL_BALANCE_GDP_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4d70>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/INFLATION_TARGET** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data/indicators?from=2000-01-01&to=2026-11-30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c9327e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RER_USD** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa5580>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RER_RUB** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa6840>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RER_EUR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa4ec0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RER_CNY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa7c20>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/REER_EX_OIL** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e93aa66f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NEER_EX_OIL** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c930e90>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **minfin/GOV_REVENUE** — fetch+validate+process: ok (downloaded=12, processed=12)
 - **minfin/GOV_EXPENDITURE** — fetch+validate+process: ok (downloaded=12, processed=12)
 - **minfin/GOV_DEBT** — fetch+validate+process: ok (downloaded=25, processed=25, warnings=6)
@@ -1446,39 +1234,39 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2)
 - **imf/MANGANESE_PRICE** — fetch+validate+process: ok (downloaded=173, processed=173)
 - **imf/COMMODITY_TERMS_OF_TRADE** — fetch+validate+process: ok (downloaded=415, processed=415)
 - **imf/COMMODITY_TERMS_OF_TRADE_FIXED_WEIGHTS** — fetch+validate+process: ok (downloaded=415, processed=415)
-- **ardfm/BANK_NPL_90_SHARE** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_NPL_90_AMOUNT** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_LOANS_TOTAL** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_PROVISIONS_IFRS** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_CAPITAL_ADEQUACY_K1** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_CAPITAL_ADEQUACY_K2** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_ROA_MONTHLY** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_ROE_MONTHLY** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_NET_INCOME** — fetch+validate+process: ok (downloaded=6, processed=6, warnings=1)
-- **ardfm/BANK_ASSETS_TOTAL** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_ASSETS_GROSS** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_LIABILITIES_TOTAL** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_CLIENT_DEPOSITS** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_DEPOSITS_LEGAL_ENTITIES** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_DEPOSITS_INDIVIDUALS** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_DEPOSITS_INDIVIDUALS_FX_SHARE** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_LIQUID_ASSETS** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_ASSETS_TO_GDP** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_LOANS_TO_GDP** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_DEPOSITS_TO_GDP** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_LOANS_CORPORATE** — fetch+validate+process: ok (downloaded=6, processed=6)
+- **ardfm/BANK_NPL_90_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_NPL_90_AMOUNT** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LOANS_TOTAL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_PROVISIONS_IFRS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_CAPITAL_ADEQUACY_K1** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_CAPITAL_ADEQUACY_K2** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_ROA_MONTHLY** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_ROE_MONTHLY** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_NET_INCOME** — fetch+validate+process: ok (downloaded=7, processed=7, warnings=1)
+- **ardfm/BANK_ASSETS_TOTAL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_ASSETS_GROSS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LIABILITIES_TOTAL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_CLIENT_DEPOSITS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_DEPOSITS_LEGAL_ENTITIES** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_DEPOSITS_INDIVIDUALS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_DEPOSITS_INDIVIDUALS_FX_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LIQUID_ASSETS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_ASSETS_TO_GDP** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LOANS_TO_GDP** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_DEPOSITS_TO_GDP** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LOANS_CORPORATE** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **ardfm/BANK_NPL_90_CORPORATE_SHARE** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_LOANS_RETAIL** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_NPL_90_RETAIL_SHARE** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_LOANS_SME** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_NPL_90_SME_SHARE** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_SHARE_CAPITAL** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_TOP5_ASSETS_SHARE** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_TOP5_LOANS_SHARE** — fetch+validate+process: ok (downloaded=6, processed=6)
-- **ardfm/BANK_TOP5_DEPOSITS_SHARE** — fetch+validate+process: ok (downloaded=6, processed=6)
+- **ardfm/BANK_LOANS_RETAIL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_NPL_90_RETAIL_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LOANS_SME** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_NPL_90_SME_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_SHARE_CAPITAL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_TOP5_ASSETS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_TOP5_LOANS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_TOP5_DEPOSITS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **wb/OIL_PRICE_BRENT** — fetch+validate+process: ok (downloaded=802, processed=802, warnings=3)
-- **kase/TONIA** — fetch+validate+process: ok (downloaded=6237, processed=6237, warnings=891)
-- **kase/SWAP_1D** — fetch+validate+process: ok (downloaded=2849, processed=2849, warnings=172)
+- **kase/TONIA** — fetch+validate+process: ok (downloaded=6238, processed=6238, warnings=891)
+- **kase/SWAP_1D** — fetch+validate+process: ok (downloaded=2850, processed=2850, warnings=172)
 - **kase/GS_YIELD_3M** — fetch+validate+process: ok (downloaded=85, processed=85)
 - **kase/GS_YIELD_6M** — fetch+validate+process: ok (downloaded=85, processed=85)
 - **kase/GS_YIELD_1Y** — fetch+validate+process: ok (downloaded=85, processed=85)
@@ -1486,7 +1274,7 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2)
 - **kase/GS_YIELD_5Y** — fetch+validate+process: ok (downloaded=85, processed=85)
 - **kase/GS_YIELD_10Y** — fetch+validate+process: ok (downloaded=85, processed=85)
 - **kase/KZ_EUROBOND_YIELD** — fetch+validate+process: ok (downloaded=124, processed=124, warnings=2)
-- **kase/KZ_EUROBOND_SPREAD** — fetch+validate+process: ok (downloaded=124, processed=124, warnings=4)
+- **kase/KZ_EUROBOND_SPREAD** — fetch+validate+process: ok (downloaded=124, processed=124, warnings=3)
 - **cbr/RU_KEY_RATE** — fetch+validate+process: ok (downloaded=66, processed=66, warnings=2)
 - **cbr/RUB_USD** — fetch+validate+process: ok (downloaded=7174, processed=7174, warnings=67)
 - **eec/RU_CPI_MOM** — fetch+validate+process: ok (downloaded=261, processed=261)
@@ -1626,88 +1414,28 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2)
 - **bns/GDP_COMPONENTS_BY_SECTOR_OTHER_TAXES** — fetch+validate+process: ok (downloaded=1296, processed=1296, warnings=31)
 - **bns/GDP_COMPONENTS_BY_SECTOR_CFC** — fetch+validate+process: ok (downloaded=1293, processed=1293, warnings=31)
 - **bns/GDP_COMPONENTS_BY_SECTOR_PROFIT** — fetch+validate+process: ok (downloaded=1297, processed=1297, warnings=31)
-- **bns/EXPORTS_VALUE_BY_COMMODITY_GROUP** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/EXPORTS_VALUE_BY_COMMODITY_GROUP (element 446905)
-WHAT CHANGED: sheet '2025' row 11574: '271121*' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: 271121*
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/EXPORTS_VOLUME_BY_COMMODITY_GROUP** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/EXPORTS_VOLUME_BY_COMMODITY_GROUP (element 446905)
-WHAT CHANGED: sheet '2025' row 11574: '271121*' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: 271121*
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/EXPORTS_VALUE_BY_HS_CHAPTER** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/EXPORTS_VALUE_BY_HS_CHAPTER (element 446905)
-WHAT CHANGED: sheet '2025' row 11574: '271121*' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: 271121*
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/EXPORTS_VOLUME_BY_HS_CHAPTER** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/EXPORTS_VOLUME_BY_HS_CHAPTER (element 446905)
-WHAT CHANGED: sheet '2025' row 11574: '271121*' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: 271121*
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/IMPORTS_VALUE_BY_HS_CHAPTER** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/IMPORTS_VALUE_BY_HS_CHAPTER (element 446906)
-WHAT CHANGED: sheet 'январь-сентябрь 2026г.' row 2004: 'Ақмола' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: Ақмола
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/IMPORTS_VOLUME_BY_HS_CHAPTER** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/IMPORTS_VOLUME_BY_HS_CHAPTER (element 446906)
-WHAT CHANGED: sheet 'январь-сентябрь 2026г.' row 2004: 'Ақмола' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: Ақмола
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/EXPORTS_VOLUME_BY_REGION_PRODUCT** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/EXPORTS_VOLUME_BY_REGION_PRODUCT (element 446905)
-WHAT CHANGED: sheet '2025' row 11574: '271121*' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: 271121*
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/IMPORTS_VOLUME_BY_REGION_PRODUCT** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/IMPORTS_VOLUME_BY_REGION_PRODUCT (element 446906)
-WHAT CHANGED: sheet 'январь-сентябрь 2026г.' row 2004: 'Ақмола' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: Ақмола
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/EXPORTS_VALUE_BY_REGION_HS_SECTION** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/EXPORTS_VALUE_BY_REGION_HS_SECTION (element 446905)
-WHAT CHANGED: sheet '2025' row 11574: '271121*' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: 271121*
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/EXPORTS_VOLUME_BY_REGION_HS_SECTION** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/EXPORTS_VOLUME_BY_REGION_HS_SECTION (element 446905)
-WHAT CHANGED: sheet '2025' row 11574: '271121*' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: 271121*
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/IMPORTS_VALUE_BY_REGION_HS_SECTION** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/IMPORTS_VALUE_BY_REGION_HS_SECTION (element 446906)
-WHAT CHANGED: sheet 'январь-сентябрь 2026г.' row 2004: 'Ақмола' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: Ақмола
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
-- **bns/IMPORTS_VOLUME_BY_REGION_HS_SECTION** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in bns/IMPORTS_VOLUME_BY_REGION_HS_SECTION (element 446906)
-WHAT CHANGED: sheet 'январь-сентябрь 2026г.' row 2004: 'Ақмола' is neither a 6-digit code nor a region
-EXPECTED: a region heading from dictionaries/regions.csv
-ACTUAL: Ақмола
-ACTION REQUIRED: open the trade workbook, compare with the layout described in scripts/fetchers/bns_trade.py and fetchers/bns.py, update the parser or the dictionary, then re-run.
+- **bns/EXPORTS_VALUE_BY_COMMODITY_GROUP** — fetch+validate+process: ok (downloaded=3361, processed=3361, warnings=31)
+- **bns/EXPORTS_VOLUME_BY_COMMODITY_GROUP** — fetch+validate+process: ok (downloaded=3361, processed=3361, warnings=31)
+- **bns/EXPORTS_VALUE_BY_HS_CHAPTER** — fetch+validate+process: ok (downloaded=13721, processed=13721, warnings=31)
+- **bns/EXPORTS_VOLUME_BY_HS_CHAPTER** — fetch+validate+process: ok (downloaded=13721, processed=13721, warnings=31)
+- **bns/IMPORTS_VALUE_BY_HS_CHAPTER** — fetch+validate+process: ok (downloaded=13721, processed=13721, warnings=31)
+- **bns/IMPORTS_VOLUME_BY_HS_CHAPTER** — fetch+validate+process: ok (downloaded=13721, processed=13721, warnings=31)
+- **bns/EXPORTS_VOLUME_BY_REGION_PRODUCT** — fetch+validate+process: ok (downloaded=52985, processed=52985, warnings=31)
+- **bns/IMPORTS_VOLUME_BY_REGION_PRODUCT** — fetch+validate+process: ok (downloaded=53441, processed=53441, warnings=31)
+- **bns/EXPORTS_VALUE_BY_REGION_HS_SECTION** — fetch+validate+process: ok (downloaded=60929, processed=60929, warnings=31)
+- **bns/EXPORTS_VOLUME_BY_REGION_HS_SECTION** — fetch+validate+process: ok (downloaded=60929, processed=60929, warnings=31)
+- **bns/IMPORTS_VALUE_BY_REGION_HS_SECTION** — fetch+validate+process: ok (downloaded=61457, processed=61457, warnings=31)
+- **bns/IMPORTS_VOLUME_BY_REGION_HS_SECTION** — fetch+validate+process: ok (downloaded=61457, processed=61457, warnings=31)
 - **bns/RESOURCE_USE_MONTHLY** — fetch+validate+process: ok (downloaded=176130, processed=176130, warnings=31)
 - **bns/RESOURCE_USE_YTD** — fetch+validate+process: ok (downloaded=177177, processed=177177, warnings=31)
-- **bns/RESOURCE_USE_ANNUAL** — fetch+validate+process: ok (downloaded=7303, processed=7303, warnings=31)
+- **bns/RESOURCE_USE_ANNUAL** — fetch+validate+process: ok (downloaded=9118, processed=9118, warnings=31)
 - **bns/AGRI_BALANCE** — fetch+validate+process: ok (downloaded=998, processed=998, warnings=31)
 - **bns/ENERGY_BALANCE_TJ** — fetch+validate+process: ok (downloaded=5232, processed=5232, warnings=31)
 - **bns/ENERGY_BALANCE_NATURAL** — fetch+validate+process: ok (downloaded=5118, processed=5118, warnings=31)
 - **bns/INDUSTRY_OUTPUT_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=44397, processed=44397, warnings=32)
 - **bns/INDUSTRY_PRODUCTION_PHYSICAL_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=51036, processed=51036, warnings=32)
 - **bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=65851, processed=65851, warnings=32)
-- **bns/REGIONAL_PRODUCT_BALANCE** — fetch+validate+process: ok (downloaded=55125, processed=55125, warnings=31)
+- **bns/REGIONAL_PRODUCT_BALANCE** — fetch+validate+process: ok (downloaded=55545, processed=55545, warnings=31)
 - **wb/WB_COMMODITY_PRICES_ANNUAL** — fetch+validate+process: ok (downloaded=4116, processed=4116, warnings=31)
 - **wb/WB_COMMODITY_INDICES_ANNUAL** — fetch+validate+process: ok (downloaded=1056, processed=1056, warnings=31)
 - **wb/WB_COMMODITY_PRICES_MONTHLY** — fetch+validate+process: ok (downloaded=50518, processed=50518, warnings=31)
@@ -1738,14 +1466,16 @@ ACTION REQUIRED: open the trade workbook, compare with the layout described in s
 - **bns/FIXED_ASSETS_WEAR_BY_SECTION** — fetch+validate+process: ok (downloaded=481, processed=481, warnings=31)
 - **bns/FIXED_ASSETS_GROSS_BY_ASSET** — fetch+validate+process: ok (downloaded=134, processed=134, warnings=6)
 - **bns/EMPLOYED_BY_SECTION_LONG** — fetch+validate+process: ok (downloaded=407, processed=407, warnings=8)
-- **nbk/CAPACITY_UTILIZATION_BY_SECTOR** — fetch+validate+process: ok (downloaded=602, processed=602)
+- **nbk/CAPACITY_UTILIZATION_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=369&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8c7900e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **wb/WGI_GE** — fetch+validate+process: ok (downloaded=5373, processed=5373, warnings=32)
 - **wb/WGI_RQ** — fetch+validate+process: ok (downloaded=5374, processed=5374, warnings=32)
 - **wb/WGI_RL** — fetch+validate+process: ok (downloaded=5503, processed=5503, warnings=32)
 - **wb/WGI_CC** — fetch+validate+process: ok (downloaded=5408, processed=5408, warnings=32)
 - **wb/WGI_VA** — fetch+validate+process: ok (downloaded=5488, processed=5488, warnings=32)
 - **wb/WGI_PV** — fetch+validate+process: ok (downloaded=5462, processed=5462, warnings=32)
-- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE** — fetch+validate+process: ok (downloaded=363, processed=363, warnings=19)
+- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=346&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca51d00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **bns/INCOME_SHARE_BY_DECILE** — fetch+validate+process: ok (downloaded=150, processed=150)
 - **bns/INCOME_SHARE_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=580, processed=580, warnings=20)
 - **bns/INCOME_MEAN_BY_DECILE** — fetch+validate+process: ok (downloaded=40, processed=40)
@@ -1778,25 +1508,34 @@ ACTION REQUIRED: open the trade workbook, compare with the layout described in s
 - **imf/IMF_GFS_BALANCE_SHEET_PCT_GDP** — fetch+validate+process: ok (downloaded=5027, processed=5027, warnings=32)
 - **imf/IMF_QGFS_KZT** — fetch+validate+process: ok (downloaded=3514, processed=3514, warnings=32)
 - **wb/WDI_KAZ** — fetch+validate+process: ok (downloaded=34407, processed=34407, warnings=32)
-- **nbk/LOANS_BY_CREDITOR_TYPE** — fetch+validate+process: ok (downloaded=479, processed=479, warnings=31)
-- **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS** — fetch+validate+process: ok (downloaded=297, processed=297, warnings=31)
-- **nbk/NBK_MONETARY_SURVEY** — fetch+validate+process: ok (downloaded=1142, processed=1142, warnings=31)
-- **nbk/NBK_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=8485, processed=8485, warnings=32)
+- **nbk/LOANS_BY_CREDITOR_TYPE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccc64b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=470&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccc6630>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NBK_MONETARY_SURVEY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=50&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ccc4ec0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/NBK_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=8485, processed=8485, warnings=31)
 - **nbk/BANKS_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=9176, processed=9176, warnings=31)
 - **nbk/BANKING_SYSTEM_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=6761, processed=6761, warnings=31)
 - **nbk/OFC_SURVEY** — fetch+validate+process: ok (downloaded=2068, processed=2068, warnings=31)
-- **nbk/FINANCIAL_SECTOR_SURVEY** — fetch+validate+process: ok (downloaded=874, processed=874, warnings=31)
+- **nbk/FINANCIAL_SECTOR_SURVEY** — fetch+validate+process: ok (downloaded=893, processed=893, warnings=31)
 - **nbk/BANKS_GOV_HOLDING_BORROWINGS** — fetch+validate+process: ok (downloaded=606, processed=606, warnings=12)
 - **damu/DAMU_SUBSIDISED_LOANS_ANNUAL** — fetch+validate+process: ok (downloaded=6667, processed=6667, warnings=32)
 - **damu/DAMU_SUBSIDISED_LOANS_MONTHLY** — fetch+validate+process: ok (downloaded=3110, processed=3110, warnings=32)
 - **nbk/INFLATION_EXPECTATIONS_SURVEY** — fetch+validate+process: ok (downloaded=22128, processed=22128, warnings=32)
 - **nbk/PROFESSIONAL_FORECASTS_SURVEY** — fetch+validate+process: ok (downloaded=740, processed=740, warnings=32)
-- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR** — fetch+validate+process: ok (downloaded=1218, processed=1218, warnings=1)
-- **nbk/FINISHED_GOODS_PRICE_BY_SECTOR** — fetch+validate+process: ok (downloaded=1218, processed=1218, warnings=2)
-- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_BY_SECTOR** — fetch+validate+process: ok (downloaded=1218, processed=1218)
-- **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR** — fetch+validate+process: ok (downloaded=602, processed=602)
-- **nbk/DEMAND_EXPECTATIONS_BY_SECTOR** — fetch+validate+process: ok (downloaded=1218, processed=1218, warnings=17)
-- **nbk/PRICE_FACTORS_BY_SECTOR** — fetch+validate+process: ok (downloaded=3402, processed=3402, warnings=28)
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca07620>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/FINISHED_GOODS_PRICE_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca05a90>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca06930>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca04590>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/DEMAND_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca067e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+- **nbk/PRICE_FACTORS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=384&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8ca067e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS** — fetch+validate+process: ok (downloaded=1964, processed=1964, warnings=32)
 - **bns/IMPORT_PRICE_INDEX_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1611, processed=1611)
 - **bns/IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1611, processed=1611)
@@ -1805,7 +1544,8 @@ ACTION REQUIRED: open the trade workbook, compare with the layout described in s
 - **nbk/EXCHANGE_RATES_OFFICIAL_MONTHLY** — fetch+validate+process: ok (downloaded=5304, processed=5304, warnings=12)
 - **comtrade/IMPORTS_BY_PARTNER_COMTRADE** — fetch+validate+process: ok (downloaded=9319, processed=9319, warnings=32)
 - **gfss/SOCIAL_CONTRIBUTIONS_BY_REGION** — fetch+validate+process: ok (downloaded=7215, processed=7215, warnings=32)
-- **nbk/PENSION_FUND_FLOWS_YTD** — fetch+validate+process: ok (downloaded=644, processed=644, warnings=31)
+- **nbk/PENSION_FUND_FLOWS_YTD** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=25&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cea5f70>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
 - **derived/NEER_IMPORT_WEIGHTED** — fetch+validate+process: ok (downloaded=744, processed=744, warnings=1)
 - **derived/NEER_IMPORT_WEIGHTS** — fetch+validate+process: ok (downloaded=1165, processed=1165, warnings=31)
 - **minfin/REGIONAL_BUDGETS_YTD** — fetch+validate+process: ok (downloaded=82369, processed=82369, warnings=84)
@@ -1814,16 +1554,20 @@ ACTION REQUIRED: open the trade workbook, compare with the layout described in s
 - **bns/CPI_WEIGHTS** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=24)
 - **derived/CPI_WEIGHTS_ESTIMATED** — fetch+validate+process: ok (downloaded=85, processed=85, warnings=5)
 - **derived/GVA_VOLUME_INDEX_BY_SECTION_DISCRETE** — fetch+validate+process: ok (downloaded=1729, processed=1729, warnings=31)
-- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3815, processed=3815, warnings=3)
+- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3815, processed=3815, warnings=1)
 - **derived/TARIFF_CHANGE_MONTHS** — fetch+validate+process: ok (downloaded=305, processed=305, warnings=31)
 - **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=2)
 - **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=32)
 - **cisstat/CIS_POPULATION** — fetch+validate+process: ok (downloaded=2814, processed=2814, warnings=13)
 - **cisstat/CIS_MIGRATION** — fetch+validate+process: ok (downloaded=3009, processed=3009, warnings=32)
-- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=4717, processed=4717, warnings=31)
-- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY** — fetch+validate+process: ok (downloaded=6929, processed=6929, warnings=31)
-- **nbk/LOANS_ISSUED_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=552, processed=552, warnings=31)
-- **nbk/LOANS_ISSUED_BY_PURPOSE** — fetch+validate+process: ok (downloaded=1156, processed=1156, warnings=31)
+- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=286&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e7122e4b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=287&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e7122fb30>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+- **nbk/LOANS_ISSUED_BY_INDUSTRY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=493&page=0&pageSize=5000&startDate=2026-05-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e8cdc2e40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+- **nbk/LOANS_ISSUED_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=493&page=0&pageSize=5000&startDate=2026-05-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e65181790>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
 - **bns/HOUSING_PRICE_INDEX_BY_CITY** — fetch+validate+process: ok (downloaded=17705, processed=17705, warnings=10)
 - **bns/HOUSING_PRICE_M2_BY_CITY** — fetch+validate+process: ok (downloaded=9146, processed=9146, warnings=13)
 - **bns/AGRI_PRODUCER_PRICE_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=17840, processed=17840)
@@ -1832,20 +1576,28 @@ ACTION REQUIRED: open the trade workbook, compare with the layout described in s
 - **bns/COMMUNICATION_TARIFF_INDEX** — fetch+validate+process: ok (downloaded=6938, processed=6938)
 - **bns/LEGAL_ENTITIES_BY_REGION** — fetch+validate+process: ok (downloaded=6959, processed=6959, warnings=21)
 - **bns/WAGE_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=798, processed=798)
-- **nbk/LOANS_STOCK_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=1058, processed=1058, warnings=18)
-- **nbk/LOANS_STOCK_BY_PURPOSE** — fetch+validate+process: ok (downloaded=1789, processed=1789, warnings=31)
+- **nbk/LOANS_STOCK_BY_INDUSTRY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=488&page=0&pageSize=5000&startDate=2026-05-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e64acd190>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+- **nbk/LOANS_STOCK_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=488&page=0&pageSize=5000&startDate=2026-05-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e60a987a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
 - **imf/IMF_FSI_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=195, processed=195, warnings=1)
-- **nbk/LOAN_PORTFOLIO_QUALITY** — fetch+validate+process: ok (downloaded=510, processed=510, warnings=31)
-- **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE** — fetch+validate+process: ok (downloaded=3030, processed=3030, warnings=31)
+- **nbk/LOAN_PORTFOLIO_QUALITY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=47&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e60a99220>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+- **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=430&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e64e8a2d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
 - **mne/GOV_MACRO_FORECAST_VINTAGES** — fetch+validate+process: ok (downloaded=1248, processed=1248, warnings=6)
 - **nbk/NBK_FORECAST_ROUNDS** — fetch+validate+process: ok (downloaded=245, processed=245, warnings=3)
 - **nbk/NBK_FX_INTERVENTIONS** — fetch+validate+process: ok (downloaded=414, processed=414, warnings=31)
 - **nbk/NBK_OPEN_POSITION** — fetch+validate+process: ok (downloaded=1566, processed=1566, warnings=31)
 - **nbk/NBK_DEPOSIT_AUCTIONS** — fetch+validate+process: ok (downloaded=282, processed=282, warnings=5)
-- **nbk/LOAN_RATES_BY_PURPOSE** — fetch+validate+process: ok (downloaded=2204, processed=2204, warnings=31)
-- **nbk/LOAN_RATES_BY_MATURITY** — fetch+validate+process: ok (downloaded=7844, processed=7844, warnings=31)
-- **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS** — fetch+validate+process: ok (downloaded=643, processed=643, warnings=31)
-- **nbk/GOV_SECURITIES_SECONDARY_MARKET** — fetch+validate+process: ok (downloaded=999, processed=999, warnings=31)
+- **nbk/LOAN_RATES_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=27&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e6aed1970>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+- **nbk/LOAN_RATES_BY_MATURITY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e69d21220>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+- **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=17&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e69d22db0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+- **nbk/GOV_SECURITIES_SECONDARY_MARKET** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=16&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x704e69d22ab0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
 - **bns/VACANCIES_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=1779, processed=1779, warnings=31)
 - **bns/EMPLOYEE_SEPARATIONS_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=798, processed=798, warnings=17)
 - **bns/REGISTERED_UNEMPLOYED_SHARE** — fetch+validate+process: ok (downloaded=119, processed=119, warnings=19)
@@ -1876,16 +1628,16 @@ ACTION REQUIRED: open the trade workbook, compare with the layout described in s
 - **legal/TAX_SCHEDULES** — fetch+validate+process: ok (downloaded=10700, processed=10700, warnings=6)
 - **bns/ENVIRONMENTAL_TAXES_BY_OKED** — fetch+validate+process: ok (downloaded=1050, processed=1050, warnings=31)
 - **vap/TAX_STRUCTURE_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=113, processed=113, warnings=3)
-- **bns/SUBSISTENCE_MINIMUM_BY_REGION** — fetch+validate+process: ok (downloaded=9625, processed=9625)
+- **bns/SUBSISTENCE_MINIMUM_BY_REGION** — fetch+validate+process: ok (downloaded=9625, processed=9625, warnings=1)
 - **legal/SOCIAL_STANDARDS** — fetch+validate+process: ok (downloaded=1255, processed=1255, warnings=1)
-- **bns/ENTERPRISE_PROFIT_LOSS_QUARTERLY** — fetch+validate+process: ok (downloaded=23744, processed=23744, warnings=31)
-- **bns/ENTERPRISE_LOSS_MAKING_SHARE_QUARTERLY** — fetch+validate+process: ok (downloaded=1732, processed=1732, warnings=10)
+- **bns/ENTERPRISE_PROFIT_LOSS_QUARTERLY** — fetch+validate+process: ok (downloaded=23744, processed=23744, warnings=32)
+- **bns/ENTERPRISE_LOSS_MAKING_SHARE_QUARTERLY** — fetch+validate+process: ok (downloaded=1732, processed=1732, warnings=11)
 - **bns/INFORMAL_EMPLOYMENT_SHARE** — fetch+validate+process: ok (downloaded=678, processed=678, warnings=32)
-- **bns/UNPRODUCTIVE_SELF_EMPLOYED_SHARE** — fetch+validate+process: ok (downloaded=304, processed=304, warnings=31)
+- **bns/UNPRODUCTIVE_SELF_EMPLOYED_SHARE** — fetch+validate+process: ok (downloaded=304, processed=304, warnings=32)
 - **bns/NET_LENDING_BY_SECTOR** — fetch+validate+process: ok (downloaded=167, processed=167, warnings=8)
-- **bns/LIVESTOCK_STOCK_MONTHLY** — fetch+validate+process: ok (downloaded=14545, processed=14545, warnings=31)
-- **bns/LIVESTOCK_PRODUCTION_MONTHLY** — fetch+validate+process: ok (downloaded=17252, processed=17252, warnings=31)
-- **bns/FUEL_PRICES_BY_CITY** — fetch+validate+process: ok (downloaded=17896, processed=17896, warnings=31)
+- **bns/LIVESTOCK_STOCK_MONTHLY** — fetch+validate+process: ok (downloaded=14545, processed=14545, warnings=32)
+- **bns/LIVESTOCK_PRODUCTION_MONTHLY** — fetch+validate+process: ok (downloaded=17252, processed=17252, warnings=32)
+- **bns/FUEL_PRICES_BY_CITY** — fetch+validate+process: ok (downloaded=17896, processed=17896, warnings=32)
 - **bns/SECTOR_ACCOUNTS** — fetch+validate+process: ok (downloaded=885, processed=885, warnings=31)
 - **nbk/DEPOSITS_BY_CURRENCY** — fetch+validate+process: ok (downloaded=7287, processed=7287, warnings=31)
 - **bns/SOCIAL_FOOD_PRICES_WEEKLY** — fetch+validate+process: ok (downloaded=1333, processed=1333)
@@ -1907,7 +1659,7 @@ ACTION REQUIRED: open the trade workbook, compare with the layout described in s
 - **bns/IMPORTS_GS_REAL_SA** — derive+validate+process: ok (downloaded=0, processed=66)
 - **bns/IND_PROD** — derive+validate+process: ok (downloaded=0, processed=36)
 - **bns/INVESTMENT** — derive+validate+process: ok (downloaded=0, processed=23)
-- **bns/EXPORTS** — derive+validate+process: ok (downloaded=0, processed=140, warnings=2)
+- **bns/EXPORTS** — derive+validate+process: ok (downloaded=0, processed=141, warnings=2)
 - **bns/POPULATION_BNS** — derive+validate+process: ok (downloaded=0, processed=35)
 - **bns/POPULATION_BOY_BNS** — derive+validate+process: ok (downloaded=0, processed=36)
 - **bns/EMPLOYED_TOTAL** — derive+validate+process: ok (downloaded=0, processed=25)
@@ -1915,8 +1667,8 @@ ACTION REQUIRED: open the trade workbook, compare with the layout described in s
 - **bns/IND_PROD_MINING** — derive+validate+process: ok (downloaded=0, processed=36)
 - **bns/IND_PROD_MANUFACTURING** — derive+validate+process: ok (downloaded=0, processed=36)
 - **bns/IND_PROD_ELECTRICITY** — derive+validate+process: ok (downloaded=0, processed=36)
-- **bns/OIL_EXPORTS_VOLUME** — derive+validate+process: ok (downloaded=0, processed=139, warnings=4)
-- **bns/OIL_EXPORTS_VALUE** — derive+validate+process: ok (downloaded=0, processed=139, warnings=7)
+- **bns/OIL_EXPORTS_VOLUME** — derive+validate+process: ok (downloaded=0, processed=140, warnings=4)
+- **bns/OIL_EXPORTS_VALUE** — derive+validate+process: ok (downloaded=0, processed=140, warnings=7)
 - **bns/GDP_REAL** — fill_gaps: ok (downloaded=0, processed=9)
 - **bns/GDP_DEFLATOR** — fill_gaps: ok (downloaded=0, processed=9)
 - **bns/GFCF** — fill_gaps: ok (downloaded=0, processed=4)

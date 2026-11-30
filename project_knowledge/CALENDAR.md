@@ -45,8 +45,8 @@
 | — | `COMPENSATION_EMPLOYEES` | bns | 2026-11-30 (—) | «ВВП_доходы» (compensation_of_employees) |
 | — | `CPI_YTD` | bns | 2026-11-30 (—) | «Внешние и внутренние факторы» (cpi_december) |
 | — | `EXPORTS` | bns | 2026-11-30 (—) | «Экспорт» (exports_total) |
-| — | `EXPORTS_VALUE_BY_COMMODITY_GROUP` | bns | 2026-11-14 (—) | «Экспорт» (exports_value_groups) |
-| — | `EXPORTS_VOLUME_BY_COMMODITY_GROUP` | bns | 2026-11-14 (—) | «Экспорт» (exports_volume_tonnes, exports_volume_thousand_tonnes) |
+| — | `EXPORTS_VALUE_BY_COMMODITY_GROUP` | bns | 2026-11-30 (—) | «Экспорт» (exports_value_groups) |
+| — | `EXPORTS_VOLUME_BY_COMMODITY_GROUP` | bns | 2026-11-30 (—) | «Экспорт» (exports_volume_tonnes, exports_volume_thousand_tonnes) |
 | — | `EXPORT_VOLUME_INDEX` | bns | 2026-11-30 (—) | «ВВП_расходы_МКИ» (export_volume_index) |
 | — | `GDP_DEFLATOR` | bns | 2026-11-30 (—) | «Дефляторы_производ_регионы» (gdp_deflator) |
 | — | `GDP_INCOME_METHOD` | bns | 2026-11-30 (—) | «ВДС_производ_регионы» (gdp_nominal); «ВВП_доходы» (gdp_nominal) |

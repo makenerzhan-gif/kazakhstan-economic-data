@@ -11,3 +11,10 @@
 {"indicator_id": "EXPORTS", "period": "2026-05-01", "old_value": 6276443.178570007, "new_value": 6275164.492850004, "detected_date": "2026-10-17", "source": "bns", "reason": "not stated by source"}
 {"indicator_id": "EXPORTS", "period": "2026-06-01", "old_value": 9816470.38185002, "new_value": 9820130.494390013, "detected_date": "2026-10-17", "source": "bns", "reason": "not stated by source"}
 {"indicator_id": "EXPORTS", "period": "2026-07-01", "old_value": 10169912.73756003, "new_value": 10175921.460140029, "detected_date": "2026-10-17", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS", "period": "2026-01-01", "old_value": 6478407.812470027, "new_value": 6478577.763600028, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS", "period": "2026-03-01", "old_value": 6220626.898149988, "new_value": 6220562.4881499875, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS", "period": "2026-04-01", "old_value": 6020205.813540035, "new_value": 6020202.701760034, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS", "period": "2026-05-01", "old_value": 6275164.492850004, "new_value": 6275515.3020300055, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS", "period": "2026-06-01", "old_value": 9820130.494390013, "new_value": 9937237.352430012, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS", "period": "2026-07-01", "old_value": 10175921.460140029, "new_value": 10181449.083630031, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS", "period": "2026-08-01", "old_value": 9458915.048320012, "new_value": 9495656.177700011, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}

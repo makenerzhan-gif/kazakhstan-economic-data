@@ -345,7 +345,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CB.n_e_a,Чистые внешние активы,61300140.0,level
 2026-09-01,national,CB.n_e_a,Чистые внешние активы,64032394.0,level
 2026-10-01,national,CB.n_e_a,Чистые внешние активы,58506667.0,level
-2026-11-01,national,CB.n_e_a,Чистые внешние активы,59605726.0,level
+2026-11-01,national,CB.n_e_a,Чистые внешние активы,59480080.0,level
 1998-01-01,national,CB.n_i_r,Чистые внешние активы: Чистые международные резервы,130463.0,level
 1998-02-01,national,CB.n_i_r,Чистые внешние активы: Чистые международные резервы,119807.0,level
 1998-03-01,national,CB.n_i_r,Чистые внешние активы: Чистые международные резервы,115589.0,level
@@ -692,7 +692,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CB.n_i_r,Чистые внешние активы: Чистые международные резервы,29046733.0,level
 2026-09-01,national,CB.n_i_r,Чистые внешние активы: Чистые международные резервы,31531573.0,level
 2026-10-01,national,CB.n_i_r,Чистые внешние активы: Чистые международные резервы,28108320.0,level
-2026-11-01,national,CB.n_i_r,Чистые внешние активы: Чистые международные резервы,28282266.0,level
+2026-11-01,national,CB.n_i_r,Чистые внешние активы: Чистые международные резервы,28125465.0,level
 1998-01-01,national,CB.n_i_r_scv,"Валовые международные активы, СКВ",173102.0,level
 1998-02-01,national,CB.n_i_r_scv,"Валовые международные активы, СКВ",162088.0,level
 1998-03-01,national,CB.n_i_r_scv,"Валовые международные активы, СКВ",157811.0,level
@@ -1039,7 +1039,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CB.n_i_r_scv,"Валовые международные активы, СКВ",29989717.0,level
 2026-09-01,national,CB.n_i_r_scv,"Валовые международные активы, СКВ",32460662.0,level
 2026-10-01,national,CB.n_i_r_scv,"Валовые международные активы, СКВ",29044413.0,level
-2026-11-01,national,CB.n_i_r_scv,"Валовые международные активы, СКВ",29180568.0,level
+2026-11-01,national,CB.n_i_r_scv,"Валовые международные активы, СКВ",29023767.0,level
 1998-01-01,national,CB.n_i_r_scv_minus,"Минус: Внешние обязательства, СКВ",42640.0,level
 1998-02-01,national,CB.n_i_r_scv_minus,"Минус: Внешние обязательства, СКВ",42281.0,level
 1998-03-01,national,CB.n_i_r_scv_minus,"Минус: Внешние обязательства, СКВ",42222.0,level
@@ -1696,7 +1696,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CB.n_i_r_national_fund,Чистые внешние активы: Активы Национального Фонда,31314436.0,level
 2026-09-01,national,CB.n_i_r_national_fund,Чистые внешние активы: Активы Национального Фонда,31540836.0,level
 2026-10-01,national,CB.n_i_r_national_fund,Чистые внешние активы: Активы Национального Фонда,29308951.0,level
-2026-11-01,national,CB.n_i_r_national_fund,Чистые внешние активы: Активы Национального Фонда,30378265.0,level
+2026-11-01,national,CB.n_i_r_national_fund,Чистые внешние активы: Активы Национального Фонда,30396634.0,level
 1998-01-01,national,CB.n_i_r_other_asset,"Прочие чистые внешние активы, ПВВ",-8.0,level
 1998-02-01,national,CB.n_i_r_other_asset,"Прочие чистые внешние активы, ПВВ",-4.0,level
 1998-03-01,national,CB.n_i_r_other_asset,"Прочие чистые внешние активы, ПВВ",-5.0,level
@@ -2043,7 +2043,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CB.n_i_r_other_asset,"Прочие чистые внешние активы, ПВВ",938971.0,level
 2026-09-01,national,CB.n_i_r_other_asset,"Прочие чистые внешние активы, ПВВ",959986.0,level
 2026-10-01,national,CB.n_i_r_other_asset,"Прочие чистые внешние активы, ПВВ",1089397.0,level
-2026-11-01,national,CB.n_i_r_other_asset,"Прочие чистые внешние активы, ПВВ",945195.0,level
+2026-11-01,national,CB.n_i_r_other_asset,"Прочие чистые внешние активы, ПВВ",957982.0,level
 1998-01-01,national,CB.n_d_a,Чистые внутренние активы,-15048.0,level
 1998-02-01,national,CB.n_d_a,Чистые внутренние активы,-25921.0,level
 1998-03-01,national,CB.n_d_a,Чистые внутренние активы,-23160.0,level
@@ -2390,7 +2390,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CB.n_d_a,Чистые внутренние активы,-42591463.0,level
 2026-09-01,national,CB.n_d_a,Чистые внутренние активы,-46381119.0,level
 2026-10-01,national,CB.n_d_a,Чистые внутренние активы,-40562172.0,level
-2026-11-01,national,CB.n_d_a,Чистые внутренние активы,-41085899.0,level
+2026-11-01,national,CB.n_d_a,Чистые внутренние активы,-40960253.0,level
 1998-01-01,national,CB.n_d_a_central_goverment,Чистые требования к Центральному Правительству,23538.0,level
 1998-02-01,national,CB.n_d_a_central_goverment,Чистые требования к Центральному Правительству,11716.0,level
 1998-03-01,national,CB.n_d_a_central_goverment,Чистые требования к Центральному Правительству,14798.0,level
@@ -3741,7 +3741,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CB.n_d_a_fund_national_fund,Чистые внутренние активы: Средства Национального Фонда,37888380.0,level
 2026-09-01,national,CB.n_d_a_fund_national_fund,Чистые внутренние активы: Средства Национального Фонда,38461433.0,level
 2026-10-01,national,CB.n_d_a_fund_national_fund,Чистые внутренние активы: Средства Национального Фонда,36020921.0,level
-2026-11-01,national,CB.n_d_a_fund_national_fund,Чистые внутренние активы: Средства Национального Фонда,37121253.0,level
+2026-11-01,national,CB.n_d_a_fund_national_fund,Чистые внутренние активы: Средства Национального Фонда,37139622.0,level
 1998-01-01,national,CB.n_d_a_b_r_not_nbk,Требования к банкам (за вычетом обязательств НБК по краткосрочным нотам),1393.0,level
 1998-02-01,national,CB.n_d_a_b_r_not_nbk,Требования к банкам (за вычетом обязательств НБК по краткосрочным нотам),6074.0,level
 1998-03-01,national,CB.n_d_a_b_r_not_nbk,Требования к банкам (за вычетом обязательств НБК по краткосрочным нотам),5339.0,level
@@ -4435,7 +4435,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CB.n_d_a_r_non_banking,Требования к небанковским финансовым организациям,5153606.0,level
 2026-09-01,national,CB.n_d_a_r_non_banking,Требования к небанковским финансовым организациям,5137668.0,level
 2026-10-01,national,CB.n_d_a_r_non_banking,Требования к небанковским финансовым организациям,5145743.0,level
-2026-11-01,national,CB.n_d_a_r_non_banking,Требования к небанковским финансовым организациям,5159741.0,level
+2026-11-01,national,CB.n_d_a_r_non_banking,Требования к небанковским финансовым организациям,5146129.0,level
 1998-01-01,national,CB.n_d_a_r_rest_economy,Требования к остальной экономике,199.0,level
 1998-02-01,national,CB.n_d_a_r_rest_economy,Требования к остальной экономике,197.0,level
 1998-03-01,national,CB.n_d_a_r_rest_economy,Требования к остальной экономике,194.0,level
@@ -5129,7 +5129,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CB.n_d_a_r_other_domestic,Прочие чистые внутренние активы,-15476079.0,level
 2026-09-01,national,CB.n_d_a_r_other_domestic,Прочие чистые внутренние активы,-17860483.0,level
 2026-10-01,national,CB.n_d_a_r_other_domestic,Прочие чистые внутренние активы,-13995797.0,level
-2026-11-01,national,CB.n_d_a_r_other_domestic,Прочие чистые внутренние активы,-13767136.0,level
+2026-11-01,national,CB.n_d_a_r_other_domestic,Прочие чистые внутренние активы,-13609510.0,level
 1998-01-01,national,CB.l,Пассивы,115407.0,level
 1998-02-01,national,CB.l,Пассивы,93883.0,level
 1998-03-01,national,CB.l,Пассивы,92423.0,level

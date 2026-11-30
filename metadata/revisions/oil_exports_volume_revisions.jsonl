@@ -3,3 +3,6 @@
 {"indicator_id": "OIL_EXPORTS_VOLUME", "period": "2026-06-01", "old_value": 6142051.07458, "new_value": 6205503.07458, "detected_date": "2026-09-16", "source": "bns", "reason": "not stated by source"}
 {"indicator_id": "OIL_EXPORTS_VOLUME", "period": "2026-06-01", "old_value": 6205503.07458, "new_value": 6209683.473, "detected_date": "2026-10-17", "source": "bns", "reason": "not stated by source"}
 {"indicator_id": "OIL_EXPORTS_VOLUME", "period": "2026-07-01", "old_value": 6618503.6910000015, "new_value": 6642671.6910000015, "detected_date": "2026-10-17", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_EXPORTS_VOLUME", "period": "2026-06-01", "old_value": 6209683.473, "new_value": 6211583.473, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_EXPORTS_VOLUME", "period": "2026-07-01", "old_value": 6642671.6910000015, "new_value": 6654243.6910000015, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_EXPORTS_VOLUME", "period": "2026-08-01", "old_value": 7071931.074999999, "new_value": 7146629.074999999, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
