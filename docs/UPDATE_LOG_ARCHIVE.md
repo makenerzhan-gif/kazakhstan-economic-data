@@ -5849,3 +5849,34 @@ final consumption 99.9 (households 100.1), gross fixed capital formation 103.9, 
 the quarter's growth is net exports. The production QNA (283162) still ends at 2025 Q4
 (qna_production_2026_withdrawn stays). model_data rebuilt (first time since 2026-09-28): gdp/gdp_sa through
 2026 Q2.
+
+## 2026-11-07 — four datasets failing since mid-October fixed; natural-capital workflow limited to main
+
+Four item-level datasets had kept their previous data in every daily run since mid-October (the run passes, the
+dataset is reported as a structural change):
+
+- **GRAIN_SOWN_AREA_BY_REGION** (since 22.10). On 21.10.2026 BNS reshuffled the crop tables of «Сельское, лесное
+  и рыбное хозяйство → Динамические таблицы»: element 8154 is now «Валовый сбор основных с/х культур» (it was the
+  sown area), 8159 «Уточненная посевная площадь», 8158 «Урожайность»; each workbook has one sheet per crop
+  («зерновых и бобовых культур», «масличные», «овощей» …). The old harvest and yield elements 8160 and 8166 are no
+  longer on the page but still serve their September files, so GRAIN_HARVEST_BY_REGION and GRAIN_YIELD_BY_REGION
+  did not fail, they were reading files BNS no longer lists. All three now read 8154/8159/8158, sheet «зерновых и
+  бобовых культур». The yield sheet has no «Всего» row over the first block, so group_blocks takes a new
+  `initial_group` (TOTAL there). The values are identical to the stored ones (702 / 706 / 701 points, 2004-2025);
+  only the source changes.
+- **WB_COMMODITY_PRICE_FORECASTS, WB_COMMODITY_INDEX_FORECASTS** (since 28.10). The October 2026 CMO renamed the
+  sheet 'Forecast' to 'Forecast vs CMO' (new `sheet_aliases`), added footnote numbers after some labels («Energy 2»,
+  stripped in parse_forecasts) and spells out «United States» (dictionary regexes). Its third 'f' block holds the
+  April forecasts; the parser already takes the first 'f' column per year. The April 2026 forecasts are replaced by
+  October's and 2028 is added: Brent 91 / 79 / 70 $/bbl for 2026 / 2027 / 2028 (April: 86 / 70); the total index
+  121.1 / 112.6 / 102.7 (April 113.7 / 99.8). 46 prices and 16 indices, as before.
+- **LOANS_BY_CREDITOR_TYPE** (since 17.10). Form 445 renamed «other public sector» to «Other public sector
+  entities» over the whole history; the 104 stored OPS values are unchanged. Both names map to OPS; four new
+  values for 2026-09.
+
+Tests: tests/test_dims.py (initial_group, the grain element ids), tests/test_wb_eia.py (October 2026 layout,
+pick_sheet, «United States» labels), tests/test_policy_gaps.py (both creditor names).
+
+.github/workflows/natural-capital.yml: the push trigger is limited to main. On 2026-11-07 a push of
+claude/confident-dijkstra-kk47n5 (a fast-forward to main, so carrying the fetcher's changes) started a run that
+committed its reports to that branch, which then diverged from main (PR #26).

@@ -1,38 +1,7 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-06 — quarterly national accounts for 2026 Q2 (expenditure, published 04.11.2026); «2025*» parse fix (scheduled check from «Сделай все три пункта», point 3)» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-07 — four datasets failing since mid-October fixed; natural-capital workflow limited to main» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
-
-## 2026-11-07 — four datasets failing since mid-October fixed; natural-capital workflow limited to main
-
-Four item-level datasets had kept their previous data in every daily run since mid-October (the run passes, the
-dataset is reported as a structural change):
-
-- **GRAIN_SOWN_AREA_BY_REGION** (since 22.10). On 21.10.2026 BNS reshuffled the crop tables of «Сельское, лесное
-  и рыбное хозяйство → Динамические таблицы»: element 8154 is now «Валовый сбор основных с/х культур» (it was the
-  sown area), 8159 «Уточненная посевная площадь», 8158 «Урожайность»; each workbook has one sheet per crop
-  («зерновых и бобовых культур», «масличные», «овощей» …). The old harvest and yield elements 8160 and 8166 are no
-  longer on the page but still serve their September files, so GRAIN_HARVEST_BY_REGION and GRAIN_YIELD_BY_REGION
-  did not fail, they were reading files BNS no longer lists. All three now read 8154/8159/8158, sheet «зерновых и
-  бобовых культур». The yield sheet has no «Всего» row over the first block, so group_blocks takes a new
-  `initial_group` (TOTAL there). The values are identical to the stored ones (702 / 706 / 701 points, 2004-2025);
-  only the source changes.
-- **WB_COMMODITY_PRICE_FORECASTS, WB_COMMODITY_INDEX_FORECASTS** (since 28.10). The October 2026 CMO renamed the
-  sheet 'Forecast' to 'Forecast vs CMO' (new `sheet_aliases`), added footnote numbers after some labels («Energy 2»,
-  stripped in parse_forecasts) and spells out «United States» (dictionary regexes). Its third 'f' block holds the
-  April forecasts; the parser already takes the first 'f' column per year. The April 2026 forecasts are replaced by
-  October's and 2028 is added: Brent 91 / 79 / 70 $/bbl for 2026 / 2027 / 2028 (April: 86 / 70); the total index
-  121.1 / 112.6 / 102.7 (April 113.7 / 99.8). 46 prices and 16 indices, as before.
-- **LOANS_BY_CREDITOR_TYPE** (since 17.10). Form 445 renamed «other public sector» to «Other public sector
-  entities» over the whole history; the 104 stored OPS values are unchanged. Both names map to OPS; four new
-  values for 2026-09.
-
-Tests: tests/test_dims.py (initial_group, the grain element ids), tests/test_wb_eia.py (October 2026 layout,
-pick_sheet, «United States» labels), tests/test_policy_gaps.py (both creditor names).
-
-.github/workflows/natural-capital.yml: the push trigger is limited to main. On 2026-11-07 a push of
-claude/confident-dijkstra-kk47n5 (a fast-forward to main, so carrying the fetcher's changes) started a run that
-committed its reports to that branch, which then diverged from main (PR #26).
 
 ## 2026-11-07 — 22 item-level datasets: housing prices, loans by industry and purpose, NBK operations, gross FDI, price chains, forecasts (the «11 пунктов» request)
 
@@ -648,3 +617,37 @@ now reaches 2026 Q2 (102.0); `ea_gdp` in model_data follows.
 Run 112 itself: 166 NBK series were not loaded (data.nationalbank.kz timed out for the whole run; previous
 data kept, issue #44). The new report was 219 KB against 1.6 MB, the history guard found nothing, 119 new
 manifests instead of about 2 000.
+
+## 2026-11-30 — NBK open position: months at the edge of the source's window; retail volume index filled from the bulletin
+
+Run 114 (the first with the NBK API back; all 166 NBK series loaded) reported one history-guard finding and four
+monthly series newly stale.
+
+**NBK_OPEN_POSITION** (history guard: «2 stored observations removed, 2023-11»). The NBK records page serves a
+sliding window of three years (2023-12-01..2026-11-26 on 2026-11-30); the monthly series is rebuilt on every run
+from the two Monetary Policy Report annexes (to 2024-01-31) and that window, and CORR_ACCOUNTS comes from the
+window alone. As the window's first day moved through November 2023 the month was averaged over ever fewer days:
+CORR_ACCOUNTS.AVG for 2023-11 went from -621.3 (2026-11-07) to -687.6 (2026-11-28) in ten recorded "revisions"
+and was then dropped. From February 2027, past the end of the annexes, every item would have gone the same way.
+Fix (`nbk_operations.keep_stored_months`): for the month the window begins in and all earlier months a stored
+value stands; a window-only item is not started from a partly covered month. The two dropped 2023-11 values are
+not restored -- they were partial-month figures from the start (the dataset was first loaded in November 2026).
+The file's 1 566 values are unchanged; its rows are now in a fixed order (they were written in set order).
+
+**RETAIL_TRADE_INDEX_YTD.** Taldau 702041 (period 8) had January-March and July 2026 and nothing after. The
+monthly trade bulletin prints the same index for its reporting month (sheet 2, «отчетный период к
+соответствующему периоду»; July 2026: 104.1 there, 104.1076 in Taldau). The fetcher now fills the months
+Taldau lacks from the bulletin and keeps Taldau wherever it has a value. Loaded from the editions of April-October
+2026 (elements 346323, 346655, 347237, 347844, 348870, 354951): 103.4, 103.6, 103.8, 104.5, 104.5, 104.7.
+
+**Import price indices by HS section** (three datasets): Taldau 19073959 ends at 2026-07. The bulletin runs to
+2026-09 but by CIS / rest of the world and commodity group names, not EAEU / non-EAEU and HS sections -- `stale_ok`.
+
+The 1 152 "new" warnings of run 114 are the NBK datasets' usual ones: the baseline of known warnings was
+written on 2026-11-28 while the NBK API was down.
+
+**A host that does not answer is asked three times, not once per series** (`lib/host_breaker.py`, installed by
+`update_all`). On 2026-11-28 data.nationalbank.kz accepted no connection all day; 166 NBK series each waited out
+a connect timeout and the two runs took 2 h 23 min and 2 h 16 min instead of about 55 minutes. After three
+connection failures in a row a host is skipped for five minutes (its series fail at once and keep their previous
+data, as before), then one request is let through. A slow answer or an HTTP error does not count.

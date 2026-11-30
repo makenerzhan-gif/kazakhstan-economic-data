@@ -2734,8 +2734,11 @@ def _fetch_local_market_value(row_marker: str, indicator_id: str,
                                 f"sheet-1/{row_marker}", note)
 
 
+LOCAL_MARKET_COL_MONTH_YOY, LOCAL_MARKET_COL_YTD_YOY = 2, 4     # positions in the sheet-2 row, see below
+
+
 def _fetch_local_market_index(section: str, value_marker: str, indicator_id: str,
-                              note: str) -> tuple[list[dict], dict]:
+                              note: str, value_pos: int = LOCAL_MARKET_COL_MONTH_YOY) -> tuple[list[dict], dict]:
     existing = _load_local_market_history(indicator_id)
     fetched: dict[str, float] = {}
     for year, month, wb, eid, content in _local_market_editions(indicator_id):
@@ -2772,7 +2775,7 @@ def _fetch_local_market_index(section: str, value_marker: str, indicator_id: str
                    "sheet": "2", "section": section})
         # nums: [YTD value, month value, month vs same month last year,
         #        month vs previous month, period vs same period last year]
-        fetched[f"{year:04d}-{month:02d}-01"] = float(nums[2])
+        fetched[f"{year:04d}-{month:02d}-01"] = float(nums[value_pos])
 
     return _local_market_result(indicator_id, existing, fetched,
                                 f"sheet-2/{section}", note)
@@ -2859,10 +2862,26 @@ def fetch_retail_trade_index_nonfood_monthly() -> tuple[list[dict], dict]:
 
 
 def fetch_retail_trade_index_ytd() -> tuple[list[dict], dict]:
-    """Retail trade volume index, January-to-month against the same months a year earlier."""
-    return _taldau_only_monthly("RETAIL_TRADE_INDEX_YTD", _retail_volume_taldau("TOTAL", "RETAIL_TRADE_INDEX_YTD", "8"),
-                                "Index, January to the month against the same months of the previous year = 100 "
-                                "(«месяц с накоплением»), total retail trade in real terms, Taldau 702041, from 2016-01.")
+    """Retail trade volume index, January-to-month against the same months a year earlier.
+
+    Taldau 702041 (period 8) is the series, but it is loaded late and with holes: on 2026-11-30
+    it had January-March and July 2026 and nothing after. The monthly trade bulletin prints the
+    same index for its reporting month (sheet 2, «отчетный период к соответствующему периоду»;
+    July 2026: 104.1 there, 104.1076 in Taldau), so the bulletin fills the months Taldau lacks
+    and Taldau stands wherever it has a value."""
+    note = ("Index, January to the month against the same months of the previous year = 100 "
+            "(«месяц с накоплением»), total retail trade in real terms: Taldau 702041 from 2016-01; months Taldau "
+            "has not loaded are from the BNS trade bulletin (sheet 2, one decimal).")
+    try:
+        bulletin, _ = _fetch_local_market_index("Розничная торговля", "Розничная торговля, всего", "RETAIL_TRADE_INDEX_YTD",
+                                                note, value_pos=LOCAL_MARKET_COL_YTD_YOY)
+        from_bulletin = {r["date"]: r["value"] for r in bulletin}
+    except validation.StructuralChangeError:
+        raise
+    except Exception:  # noqa: BLE001 -- the bulletin only fills holes; Taldau and the stored history remain
+        from_bulletin = {}
+    taldau = _retail_volume_taldau("TOTAL", "RETAIL_TRADE_INDEX_YTD", "8")
+    return _taldau_only_monthly("RETAIL_TRADE_INDEX_YTD", {**from_bulletin, **taldau}, note)
 
 
 def fetch_wholesale_trade_index_monthly() -> tuple[list[dict], dict]:
