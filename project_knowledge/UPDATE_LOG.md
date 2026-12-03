@@ -1,29 +1,7 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-10 — derived analytics (block A) and 17 new sources (block B)» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — a faster daily run; dollarisation and yield-curve spreads» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
-
-## 2026-11-13 — a faster daily run; dollarisation and yield-curve spreads
-
-**Run time** (the run of 2026-11-12 took 101 minutes: BNS 12, NBK 16, Minfin 38, other scalars 7, item-level datasets 28):
-1. Minfin workbooks are parsed once per process (`minfin._open_workbook` keeps plain rows keyed by content): 35 indicators
-   re-opened every edition of the 50-sheet Statistical Bulletin, about 49 s each -- some 28 minutes. Rows are identical to
-   the old parse (checked on archived bulletins).
-2. `gravity._get` stops asking a host that timed out or answered 5xx in the same run (api.worldbank.org cost 5 x 120 s on
-   2026-11-10 and 2026-11-12); a 4xx does not trip it. WDI / WGI datasets are refreshed every 30 days, not daily.
-3. update.yml: pip cache.
-4. Schedule (owner's decision, 2026-11-13): the full run is twice a week, Wednesday and Saturday 06:00 UTC, not daily.
-   Daily series are downloaded with their history, so nothing is lost between runs; the accumulating sources keep several
-   editions online. A release reaches the repository up to four days late; workflow_dispatch runs it on demand.
-Not done (need a decision): updaters in parallel, logs out of the repository.
-
-**New derived datasets** (scripts/fetchers/analytics.py):
-4. DOLLARIZATION: FX share of bank loans (1996 on: 44.9 % in 2009-02, 10.0 % in 2026-10), of business loans (2022 on,
-   31.8 %), of household deposits (2023 on, 17.9 %). All-deposit dollarisation needs corporate deposits by currency (not held).
-5. YIELD_CURVE_SPREADS: slopes 10y-1y (-1.26 pp in 2026-11, inverted), 10y-3m, 5y-2y; 1-year yield and TONIA less the base
-   rate; real 10-year yield on household expectations. The sovereign USD spread already exists (KZ_EUROBOND_SPREAD).
-
-Tests: tests/test_run_speed.py (3), tests/test_analytics.py (+1).
 
 ## 2026-11-13 — stale series explained, a skipped bulletin, parallel updaters, PR tests, dashboard; eleven new datasets (the «сделай все» request)
 
@@ -653,3 +631,22 @@ current year's two annual files (about 27 MB; last year's too until March) and k
   (`jodi_2017_05_copied_april`).
 - Gaps as published: crude production 2005-09..11, 2010-01..2012-12, 2013-11 (41 months); the same for the products; exports 71 months.
 - Not taken: refinery intake (JODI's REFINOBS for Kazakhstan is a constant and one tonnage value), demand and stocks flows.
+
+## 2026-12-03 — National Fund: annual reports 2004-2007 found and stored (no new indicators)
+
+The reports «о формировании и использовании Национального фонда» that the Government publishes by presidential decree (Budget Code art. 130)
+exist in the open legal database for 2004-2007; they are the only official source of the fund's receipts before the Minfin reports of 2018.
+Found by decree number on ИПС «Әділет» (the page is JavaScript, read with the headless browser): № 1640 of 1 Sep 2005 (2004), № 173 of
+5 Sep 2006 (2005), № 343 of 5 Jun 2007 (2006), № 630 of 8 Jul 2008 (2007). Texts: `data/raw/nf_reports/`; the lines of section 1 (thousand
+KZT): `data/reference/nf_annual_reports_2004_2007.csv` (65 values), identities in `tests/test_nf_reports.py`.
+
+- Receipts: 2004 139.3 bn, 2005 413.7 bn, 2006 774.3 bn, 2007 1 139.3 bn KZT; direct taxes of oil-sector enterprises 2006 672.1 bn, 2007
+  1 037.1 bn; fund balance 667.0 / 1 080.0 / 1 853.4 / 2 733.4 bn at the year's end. Each report's lines add up to its total and the balance closes
+  (2005 closing 1 080 011 008 against 2006 opening 1 080 010 632: 376 thousand, noted in the 2006 report).
+- The 2007 report equals the KGD-based monthly series of the repository to the thousand tenge for CIT (693 042 316), excess profit tax
+  (116 739 184), bonuses (10 965 412) and the PSA share (44 496 821). It also gives the **royalty**, 171 238 124 thousand in 2007 (67.5 bn in
+  2005, 178.0 bn in 2006), which the KGD files lack: `NF_MET_YTD` starts in 2009, when the mineral extraction tax replaced it.
+- The definition changes: until 30 Jun 2006 the fund received official transfers (the excess of the budget's receipts from the raw-material sector
+  over their annual volumes); from 1 Jul 2006 the direct taxes of oil-sector enterprises. A series across 2005/2006 needs a note on that.
+- Not found: reports for 2001-2003 (an adilet draft decree exists for 2001 only; a 2013 article says the 2003 report was never published) and 2008.
+  Annual 2001-2003 receipts remain unavailable from open sources.
