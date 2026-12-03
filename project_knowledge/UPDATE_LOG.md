@@ -610,8 +610,9 @@ First batch of the oil-sector list. All BNS figures come from Taldau 701608 (Â«Ð
 
 - `OIL_PRODUCTION` was 13 months accumulated from the monthly bulletin (2025-05..). It is now 166 months from 2013-01:
   2014 onward Taldau 701608, 2013 the sum of crude and condensate of the predecessor index 702142 (0.07 % under the
-  annual figure), the bulletin only for months after Taldau's last. October 2026 is 8 556.7 in both. The bulletin
-  values of 2025-05/06 (8 338.7, 8 581.2) become Taldau's 8 327.7, 8 570.2 -- the revision is recorded. 2010-2012
+  annual figure), the bulletin only for months after Taldau's last. October 2026 is 8 556.7 in both. The six stored
+  bulletin months 2025-05..10 are replaced by Taldau's, 0.13-0.34 % lower (2025-05: 8 338.7 -> 8 327.7; 2025-10:
+  8 034.7 -> 8 007.4) -- recorded in `metadata/revisions/oil_production_revisions.jsonl`. 2010-2012
   monthly is not published anywhere open (annual 2009-2012: 76 482.6, 79 684.8, 80 060.9, 79 224.5).
 - `OIL_PRODUCTION_ANNUAL` (1991-2025, thousand tonnes): BNS where Taldau has the year (2000-2002, 2009 onward), the
   Energy Institute figure otherwise; which years come from EI is in the metadata note. EI equals BNS to its rounding
