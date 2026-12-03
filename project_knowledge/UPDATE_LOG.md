@@ -1,35 +1,7 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — tax receipts by economic activity: no KGD table exists; the Audit Chamber's structure and BNS environmental taxes connected instead» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — the budget's economic classification in full, its GFSM bridge, and subsoil payments split oil / non-oil» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
-
-## 2026-11-13 — the budget's economic classification in full, its GFSM bridge, and subsoil payments split oil / non-oil
-
-Follow-up to the ОКЭД search: the Minfin Statistical Bulletin classifies EXPENDITURE by type (the economic classification), not
-by industry, and so does the IMF's GFSM 2014 -- neither has an ОКЭД dimension. But the bulletin's RECEIPTS by budget code split
-subsoil payments into «организации нефтяного сектора» (paid into the National Fund) and everyone else (the budget).
-scripts/fetchers/minfin_classification.py, two datasets, January-to-month, million KZT:
-1. BUDGET_EXPENDITURE_ECONOMIC_YTD: «табл 6» (state budget, subclasses), «табл 10» (republican) and «таб 11» (local) with
-   specifics -- 254 items against the three lines the pipeline had (wages, capital, subsidies). Adds interest (210 / 220),
-   goods and services (140-160), employers' contributions (120), transfers to individuals (320, pensions 323), loans and
-   financial assets. GFS.21 … GFS.32 regroup the subclasses to GFSM 2014 (compensation, goods and services, interest,
-   subsidies, grants, social benefits, other, nonfinancial assets; loans and financial assets, which GFS keeps below the
-   line while the Kazakh budget counts them in the deficit). A bridge by subclass on a cash basis for the budget only: it
-   does not equal IMF_GFS_OPERATIONS_KZT (general government with the National Fund; IMF annual data end in 2023).
-   Checked in every edition: subclasses = category, categories = total. STATE.110 equals STATE_GOV_WAGES_EXPENDITURE on all
-   12 common months. January-May 2026, state budget: 14 519 bn in all, wages 1 866, interest 1 930, transfers to individuals 3 157.
-2. RESOURCE_PAYMENTS_YTD: «табл 4» -- mineral extraction tax, excess profit tax, bonuses, rent tax, PSA share, historical
-   costs of the non-oil sector (NON_OIL_SUBSOIL), export duties on crude and oil products; OIL_SECTOR_NF and OIL_TOTAL from
-   NF_OIL_DIRECT_TAXES_YTD for the months the National Fund statement covers. January-September 2025: non-oil subsoil
-   payments 858 bn against 4 061 bn for the oil sector; January-May 2026: non-oil MET 838 bn (386 bn by March). EXPORT_DUTY_CRUDE
-   equals the scalar OIL_EXPORT_DUTY on all 12 common months. NOT ОКЭД 06 / 07: «oil sector» is the Government's list of
-   producers, the rest lumps metal ores, coal, uranium and gas; income tax and VAT of mining companies are outside.
-Both start with the 12 editions archived in the repository (2025-02 … 2026-05) -- built offline, the gov.kz listing is not
-reachable from the development sandbox -- and grow with every run; earlier years need backfill_minfin_bulletins.py --dims.
-The order that defined the classification (Minfin order 403 of 18.09.2014) was replaced in April 2025 (order 180); the new
-text was not found on the Minfin site and the classification here is read from the bulletin's own tables.
-
-Tests: tests/test_minfin_classification.py (6 + 1 cross-source).
 
 ## 2026-11-13 — budget receipts by every classification code (BUDGET_RECEIPTS_BY_CODE_YTD) (user: «Есть ли поступления в разрезе налогов?», «Да, подключи»)
 
@@ -634,3 +606,18 @@ conflicts; not pushing». The step is now `scripts/ci/commit_and_push.sh` (tests
 - A conflict is not resolved by choosing a side: the run's files are a function of the code it started from, so «main's version» of a data file
   can undo the run's new month and «the run's version» can undo a code change that main made (an older fetcher's output with newer tests).
 Permissions: `actions: write` for the dispatch. Merging while a run is going stays something to avoid (a repeat costs another run).
+
+## 2026-12-03 — a host that is down costs seconds, not hours; an outage no longer counts against the failure limit (audit item 2)
+
+`data.nationalbank.kz` accepted no connections from 28 November. Its 167 series each waited out a 30-second connect timeout in turn, so the runs took
+2 h 23 min – 3 h 05 min (run 114, with the API up: 51 minutes), and the failure limit was close: 168 failed datasets of about 1 134 attempted is 14.8 %
+against the 20 % at which the run is discarded (run 115 was, at 28 %).
+
+- `lib/preflight.py`, called first in `update_all.main`: two probes (10 s, 10 s apart) of `data.nationalbank.kz`; a host that answers with any status is
+  up. For a silent host every later request raises `HostUnreachable` at once (the guard sits on `requests.Session.request`, so `requests.get` too) and the
+  fetcher ends as after a timeout -- «error», previous data kept. Other hosts and the other fetchers of the NBK updater (workbooks on nationalbank.kz) run as
+  before. The host is probed again at most every 10 minutes and used again as soon as it answers.
+- `failure_gate` leaves failures that carry the marker «unreachable at the start of the run» out of both the failed and the attempted count (they are still listed
+  and still announced): one host being down is neither a shared-code bug nor a reason to drop the data of the other sources.
+- Not the removed `host_breaker` (2026-11-30): that paused a host after three failures in the middle of a run and counted the skipped fetches as failures.
+  Tests: `tests/test_preflight.py` (fast failure, other hosts untouched, return of a host, two probes, the gate: 167 outage failures of 467 pass, 100 real failures fail).
