@@ -23,6 +23,9 @@ from __future__ import annotations
 
 import csv
 import gzip
+import hashlib
+import io
+import itertools
 import json
 import re
 from datetime import date
@@ -38,6 +41,7 @@ DICT_ROOT = REPO_ROOT / "dictionaries"
 PROCESSED_ROOT = REPO_ROOT / "data" / "processed" / "dims"
 METADATA_ROOT = REPO_ROOT / "metadata"
 UNIFIED_PATH = REPO_ROOT / "data" / "unified" / "macro_dims_long.csv.gz"
+CONTENT_DATES_PATH = METADATA_ROOT / "dims_content_dates.json"
 
 NATIONAL = "national"
 PROCESSED_COLUMNS = ["date", "region", "item_code", "item_name", "value", "transformation"]
@@ -233,37 +237,87 @@ def detect_revisions(dataset_id: str, source: str, old_records: list[dict], new_
 
 # ---------------------------------------------------------------- unified layer
 
-def build_long(datasets: list[dict]) -> list[dict]:
+def content_fingerprint(records: list[dict]) -> str:
+    """A short hash of what a dataset says (not of when it was fetched)."""
+    h = hashlib.sha256()
+    for r in sorted(records, key=lambda r: (r["item_code"], r["region"], r["date"])):
+        h.update("|".join(str(r.get(k, "")) for k in ("date", "region", "item_code", "item_name", "value", "transformation")).encode("utf-8") + b"\n")
+    return h.hexdigest()[:16]
+
+
+def build_long(datasets: list[dict], content_dates_path: Path | None = None, today: date | None = None) -> list[dict]:
+    """The rows of every dataset. With `content_dates_path`, `source_version` and `last_updated` are the date the dataset's
+    content last changed (kept in that JSON file: {dataset: {sha, changed}}), not the date of the run -- a run that
+    re-downloads the same figures leaves the rows as they were. Without it they are the metadata's download and update dates."""
+    today = today or date.today()
+    registry, registry_before = {}, {}
+    if content_dates_path is not None and content_dates_path.exists():
+        registry_before = json.loads(content_dates_path.read_text(encoding="utf-8"))
+        registry = {k: dict(v) for k, v in registry_before.items()}
     rows: list[dict] = []
     for ds in datasets:
         meta_path = METADATA_ROOT / ds["agency"] / f"{ds['id'].lower()}.json"
         meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
-        for rec in load_processed(ds["id"]):
+        records = load_processed(ds["id"])
+        version, updated = meta.get("download_date"), meta.get("last_update_date")
+        if content_dates_path is not None:
+            fp = content_fingerprint(records)
+            if registry.get(ds["id"], {}).get("sha") != fp:
+                registry[ds["id"]] = {"sha": fp, "changed": today.isoformat()}
+            version = updated = registry[ds["id"]]["changed"]
+        for rec in records:
             rows.append({
                 "date": rec["date"], "country": ds.get("country", "KZ"), "region": rec["region"], "frequency": ds["frequency"],
                 "variable": ds["id"], "item_code": rec["item_code"], "item_name": rec["item_name"],
                 "value": rec["value"], "unit": ds["unit"], "source": ds["agency"],
-                "source_version": meta.get("download_date"), "transformation": rec.get("transformation", "level"),
-                "last_updated": meta.get("last_update_date"),
+                "source_version": version, "transformation": rec.get("transformation", "level"),
+                "last_updated": updated,
             })
+    if content_dates_path is not None and registry != registry_before:
+        content_dates_path.parent.mkdir(parents=True, exist_ok=True)
+        content_dates_path.write_text(json.dumps(registry, indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
     rows.sort(key=lambda r: (r["variable"], r["item_code"], r["region"], r["date"]))
     return rows
 
 
 def open_unified(path: Path, mode: str = "r"):
     """Open the unified item-level file for text I/O — gzip-compressed when its name ends in
-    .gz (the committed form since 2026-09-23: 217 597 rows were 61 MB uncompressed, past
-    GitHub's recommended file size, and the file is rewritten by every daily run)."""
+    .gz (the committed form since 2026-09-23: 2.9 million rows are 744 MB uncompressed, past
+    GitHub's file size limit; write_long_csv writes it as one gzip member per dataset)."""
     if str(path).endswith(".gz"):
         return gzip.open(path, mode + "t", newline="", encoding="utf-8")
     return path.open(mode, newline="", encoding="utf-8")
 
 
+def _gzip_member(text: str) -> bytes:
+    """One gzip member with no timestamp and no file name: the same text gives the same bytes on every run."""
+    buf = io.BytesIO()
+    with gzip.GzipFile(filename="", mode="wb", fileobj=buf, compresslevel=9, mtime=0) as gz:
+        gz.write(text.encode("utf-8"))
+    return buf.getvalue()
+
+
 def write_long_csv(rows: list[dict], path: Path | None = None) -> Path:
+    """The unified item-level file. A .gz file is written as one gzip member per dataset (`variable`), without timestamps:
+    gzip.open and pandas read the members as one stream, and a dataset that did not change is the same bytes as before,
+    which Git then stores once (a single stream rewritten by every run cost 16-24 MB of history each time)."""
     path = path or UNIFIED_PATH
     path.parent.mkdir(parents=True, exist_ok=True)
-    with open_unified(path, "w") as f:
-        writer = csv.DictWriter(f, fieldnames=LONG_COLUMNS)
-        writer.writeheader()
-        writer.writerows(rows)
+
+    def render(chunk, header: bool) -> str:
+        out = io.StringIO(newline="")
+        writer = csv.DictWriter(out, fieldnames=LONG_COLUMNS)
+        if header:
+            writer.writeheader()
+        writer.writerows(chunk)
+        return out.getvalue()
+
+    if str(path).endswith(".gz"):
+        groups = [list(g) for _, g in itertools.groupby(rows, key=lambda r: r["variable"])] or [[]]
+        with open(path, "wb") as f:
+            for i, chunk in enumerate(groups):
+                f.write(_gzip_member(render(chunk, header=(i == 0))))
+    else:
+        with open_unified(path, "w") as f:
+            f.write(render(rows, header=True))
     return path

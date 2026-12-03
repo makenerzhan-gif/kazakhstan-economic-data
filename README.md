@@ -149,7 +149,7 @@ Energy Outlook), `scripts/update_dims.py` (fetcher chosen by each dataset's
 (HS-prefix groups summed over the regional blocks, national total re-checked every
 month), `scripts/fetchers/wb.py`,
 `scripts/fetchers/eia.py`, `scripts/lib/dims.py`, `data/processed/dims/<id>.csv`,
-and `data/unified/macro_dims_long.csv.gz` (gzip-compressed — 217 597 rows are 61 MB plain;
+and `data/unified/macro_dims_long.csv.gz` (gzip-compressed — 2.9 million rows are 744 MB plain, 24 MB gzipped; one gzip member per dataset, no timestamps, so a dataset that did not change is the same bytes as in the last run and Git stores only what changed; `source_version` and `last_updated` are the date the dataset's content last changed, kept in `metadata/dims_content_dates.json`;
 `macro_long`'s columns plus `item_code`,
 `item_name`; `region` is `national` for the country row, a code from
 `dictionaries/regions.csv` for a region, and `world` — with `country` WLD — for
