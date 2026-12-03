@@ -4091,6 +4091,116 @@ indicators:
     observation_type: period_total
     observation_evidence: "колонка отчётного месяца, не накопление"
 
+  - id: OIL_PRODUCTION_ANNUAL
+    name_ru: "Добыча нефти, включая газовый конденсат, годовая с 1991 г."
+    name_en: "Crude Oil Production including Gas Condensate, annual from 1991"
+    agency: bns
+    frequency: annual
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "БНС (Талдау 701608) 2000–2002 и с 2009 г.; для остальных лет — Energy Institute (совпадает с БНС до округления EI в годах, где есть оба)"
+
+  - id: OIL_PRODUCTION_EI
+    name_ru: "Добыча нефти по Energy Institute, годовая с 1985 г."
+    name_en: "Oil Production, Energy Institute Statistical Review, annual from 1985"
+    agency: bns
+    frequency: annual
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "Energy Institute Statistical Review 2026, переменная oilprod_mt (млн т × 1000); контрольный ряд для сверки определений"
+
+  - id: REFINED_PRODUCTS_OUTPUT
+    name_ru: "Выпуск продуктов переработки нефти, всего"
+    name_en: "Petroleum Products Output, total"
+    agency: bns
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "месячный выпуск за месяц (Талдау 701608, период «месяц»), не накопление"
+
+  - id: GASOLINE_OUTPUT
+    name_ru: "Выпуск моторного бензина"
+    name_en: "Motor Gasoline Output"
+    agency: bns
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "месячный выпуск за месяц (Талдау 701608, период «месяц»), не накопление"
+
+  - id: DIESEL_OUTPUT
+    name_ru: "Выпуск дизельного топлива"
+    name_en: "Diesel Fuel Output"
+    agency: bns
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "месячный выпуск за месяц (Талдау 701608, период «месяц»), не накопление"
+
+  - id: JET_FUEL_OUTPUT
+    name_ru: "Выпуск керосина, включая реактивное топливо"
+    name_en: "Kerosene and Jet Fuel Output"
+    agency: bns
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "месячный выпуск за месяц (Талдау 701608, период «месяц»), не накопление"
+
+  - id: FUEL_OIL_OUTPUT
+    name_ru: "Выпуск мазута"
+    name_en: "Fuel Oil Output"
+    agency: bns
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "месячный выпуск за месяц (Талдау 701608, период «месяц»), не накопление"
+
+  - id: REFINING_RATIO
+    name_ru: "Выпуск нефтепродуктов к добыче нефти (прокси переработки)"
+    name_en: "Petroleum Products Output to Oil Production (refining proxy)"
+    agency: bns
+    frequency: monthly
+    unit: "% of oil production"
+    category: production
+    source_status: confirmed
+    observation_type: period_ratio
+    observation_evidence: "единица: отношение двух месячных потоков одного периода (Талдау 701608)"
+
+  - id: GAS_PRODUCTION
+    name_ru: "Добыча природного газа (валовая)"
+    name_en: "Natural Gas Production, gross"
+    agency: bns
+    frequency: monthly
+    unit: "million cubic metres"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "месячный выпуск за месяц (Талдау 701608, период «месяц»), не накопление"
+
+  - id: GAS_PRODUCTION_ASSOCIATED
+    name_ru: "Добыча попутного нефтяного газа"
+    name_en: "Associated Petroleum Gas Production"
+    agency: bns
+    frequency: monthly
+    unit: "million cubic metres"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "месячный выпуск за месяц (Талдау 701608, период «месяц»), не накопление"
+
   - id: INDUSTRIAL_OUTPUT
     name_ru: "Объём промышленного производства"
     name_en: "Industrial Output"

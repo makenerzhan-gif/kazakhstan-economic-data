@@ -704,3 +704,19 @@ issues:
       In every other year but 2026 (see ind_prod_mom_not_revised) the cumulative index stays within 0.5 point of
       that mean (tests/test_ind_prod_consistency.py). Which of the two April 2017 figures is off is not stated.
     advice: Treat January-April 2017 of the cumulative index as doubtful; the values are exactly what Taldau serves.
+
+  - id: refined_products_total_2022_2023
+    kind: inconsistent
+    variable: REFINED_PRODUCTS_OUTPUT
+    observations:
+      - {date: "2022-05-01", value: 2659.4}
+      - {date: "2022-06-01", value: 2599.1}
+      - {date: "2022-07-01", value: 2354.8}
+      - {date: "2023-01-01", value: 2578.3}
+    evidence: >
+      Taldau 701608, «Продукты переработки нефти в общем объёме» (term 4659584). In every other month of 2020-2026 the
+      total is 1.35-1.7 times the sum of its four named products (gasoline, diesel, fuel oil, jet fuel); in these four
+      months it is 2.1-2.2 times, with the components at their usual level (2022-05: 2659.4 against 1265.7 for the four).
+      The neighbouring months run at 1 600-1 850 (2022-04: 1719.2, 2022-08: 1808.5, 2023-02: 1588.6).
+    advice: >
+      Treat the four months as missing in REFINED_PRODUCTS_OUTPUT and REFINING_RATIO (32-44 % there against a median of 22 %); the product series (GASOLINE_OUTPUT, DIESEL_OUTPUT, FUEL_OIL_OUTPUT, JET_FUEL_OUTPUT) are unaffected.

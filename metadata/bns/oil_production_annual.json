@@ -1,0 +1,21 @@
+{
+  "source": "bns",
+  "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
+  "dataset_id": "taldau-index-701608+energy-institute",
+  "indicator_id": "OIL_PRODUCTION_ANNUAL",
+  "indicator_name": "Crude Oil Production including Gas Condensate, annual from 1991",
+  "description": "Добыча нефти, включая газовый конденсат, годовая с 1991 г.",
+  "frequency": "annual",
+  "unit": "thousand tonnes",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Thousand tonnes. Crude oil including gas condensate, calendar year. BNS (Taldau 701608) for 2000, 2001, 2002, 2009 onward; Energy Institute Statistical Review 2026 (data/raw/resource_history/manual_uploads) for 1991-2008 except the BNS years: 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2003, 2004, 2005, 2006, 2007, 2008. EI's own series equals BNS to its rounding (10 thousand tonnes) in 2000-2002 and 2009-2024; for 2025 EI reads 99 375.6 and BNS 99 556.6.",
+  "publication_date": null,
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
+  "period_start": "1991-12-31",
+  "period_end": "2025-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

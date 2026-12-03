@@ -1,0 +1,21 @@
+{
+  "source": "bns",
+  "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
+  "dataset_id": "taldau-index-701608",
+  "indicator_id": "REFINING_RATIO",
+  "indicator_name": "Petroleum Products Output to Oil Production (refining proxy)",
+  "description": "Выпуск нефтепродуктов к добыче нефти (прокси переработки)",
+  "frequency": "monthly",
+  "unit": "% of oil production",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Per cent: REFINED_PRODUCTS_OUTPUT / OIL_PRODUCTION x 100 (Taldau 701608, both from the same table), from 2014-01. Proxy only -- the crude actually refined is not published by BNS or JODI. The products total carries source errors in 2022-05..07 and 2023-01 (config/source_issues.yaml, refined_products_total_2022_2023), which show as ratios of 31-44 % against a usual 16-25 %.",
+  "publication_date": null,
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
+  "period_start": "2014-01-01",
+  "period_end": "2026-10-01",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}
