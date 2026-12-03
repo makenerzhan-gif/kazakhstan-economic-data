@@ -1,7 +1,7 @@
 {
   "source": "imf",
-  "source_url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/+/KAZ.*.*.USD.A",
-  "dataset_id": "IMF.STA/BOP/KAZ.*.*.USD.A",
+  "source_url": "",
+  "dataset_id": "",
   "indicator_id": "IMF_BOP_ANNUAL",
   "indicator_name": "Kazakhstan balance of payments (IMF BOP, BPM6), all standard components, annual",
   "description": "Платёжный баланс Казахстана (МВФ, РПБ6), все стандартные компоненты, годовой",

@@ -1,180 +1,178 @@
 # Update report — 2026-12-03
 
-Run timestamp: 2026-12-03T11:21:22.551343
+Run timestamp: 2026-12-03T17:49:26.274809
 Unified dataset updated: True
 Tests passed: True
 Cross-source checks failed: 0
 
 ## Failed this run — previous data kept
 
-- **nbk/BASE_RATE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data/base-rate?from=2000-01-01&to=2027-12-03 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f7f8aa0>, 'Connection to data.nationalbank.kz timed out. (c
-- **nbk/FX_RESERVES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=34&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f440b60>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/NATIONAL_FUND_ASSETS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=34&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f442060>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/REER**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f443380>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/NEER**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f443bf0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=353&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f458530>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LENDING_RATE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=27&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f4595b0>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/LOAN_RATE_ISSUED_LEGAL_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68a4b0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOAN_RATE_ISSUED_INDIVIDUAL_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360507d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/NATIONAL_FUND_TRANSFERS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=470&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136052f00>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/KASE_USD_VOLUME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360519d0>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/REMITTANCES_SENT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=408&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136050b30>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REMITTANCES_RECEIVED**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=408&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68b620>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/INFLATION_EXPECTATIONS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=305&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68b3e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/BUSINESS_ACTIVITY_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=339&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136051c70>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/NON_CASH_PAYMENTS_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=303&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360521e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/CAPITAL_ADEQUACY_RATIO**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136052db0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/NPL_RATIO**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360511c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOANS_TO_ECONOMY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136051c10>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/FDI_NET_INFLOW**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=337&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68b4a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/GOV_SECURITIES_MEUKAM**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=430&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68bdd0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/IIP_NET**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360525a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/IIP_ASSETS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136051700>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/IIP_LIABILITIES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136050ad0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/CURRENT_ACCOUNT_BALANCE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360522a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/BOP_GOODS_BALANCE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011370>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/BOP_SERVICES_BALANCE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0120f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/BOP_PRIMARY_INCOME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0107a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/BOP_SECONDARY_INCOME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0125d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXCHANGE_RATE_CNY_KASE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f013320>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/KASE_CNY_VOLUME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0136b0>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/KASE_EUR_VOLUME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011d60>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/KASE_RUB_VOLUME**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012930>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/PAYMENTS_TOTAL_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012660>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PAYMENT_CARDS_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011ee0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/CASHLESS_PAYMENTS_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f305400>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/CASH_WITHDRAWALS_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26f650>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REMITTANCES_SENT_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=412&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0119a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REMITTANCES_RECEIVED_COUNT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=412&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0120c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/BANK_ROA**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f010e30>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/BANK_ROE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0121e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PENSION_FUND_ASSETS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=25&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0133b0>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/INSURANCE_PREMIUMS_GENERAL**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=132&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011520>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/INSURANCE_PREMIUMS_LIFE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=132&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f010890>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PENSION_PAYMENTS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=29&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f010f80>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/RESERVES_IMPORT_COVER**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=469&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012f30>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PRODUCTION_VOLUME_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=365&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0119d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PRODUCTION_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=365&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151318b4440>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/DEMAND_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26f530>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/DEMAND_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011a60>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOAN_RATE_ACCEPTABLE_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011ee0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOAN_RATE_ACCEPTABLE_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011070>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOAN_TERM_ACCEPTABLE_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f013f80>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOAN_TERM_ACCEPTABLE_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011700>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/INVENTORIES_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=362&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0105f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/INVENTORIES_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=362&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0119d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/IMPORT_PRICE_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012d20>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/IMPORT_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f305130>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RAW_MATERIALS_PRICE_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151318b42c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0139b0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/CAPACITY_UTILIZATION**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=369&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0111c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/FINISHED_GOODS_PRICE_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012c90>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26c080>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/OVERDUE_ACCOUNTS_PAYABLE_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f307680>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/OVERDUE_ACCOUNTS_RECEIVABLE_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26ea20>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/OVERDUE_BANK_LOANS_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f013dd0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/ENTERPRISE_DEBT_BURDEN**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=392&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f010710>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXPORTERS_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=368&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0129c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/IMPORTERS_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=368&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f307680>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PAYMENTS_TOTAL_VALUE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3078f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/CASHLESS_PAYMENTS_VALUE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0135c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/CASH_WITHDRAWALS_VALUE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011e80>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PAYMENT_CARDS_VALUE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012630>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26df40>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3042c0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3062a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26ffb0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/HOUSEHOLD_DEPOSITS_SAVING_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011490>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/HOUSEHOLD_DEPOSITS_SAVING_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011a60>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOANS_BUSINESS_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f013f50>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOANS_BUSINESS_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f306f00>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOANS_INDIVIDUALS_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f305af0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOANS_INDIVIDUALS_FX**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012d20>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOANS_MICROFINANCE_INDIVIDUALS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373ad0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOANS_MICROFINANCE_BUSINESS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371250>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_LONG_TERM**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373d40>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_SHORT_TERM**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f372f60>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PRIVATE_EXTERNAL_DEBT_INTERCOMPANY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370f50>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370590>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/GOLD_BULLION_SALES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=476&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370c50>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REMITTANCES_SENT_USD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3732f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REMITTANCES_SENT_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371850>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REMITTANCES_SENT_RUB**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3733b0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REMITTANCES_RECEIVED_USD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3736b0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REMITTANCES_RECEIVED_KZT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3704d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REMITTANCES_RECEIVED_RUB**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370440>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_GOV_LOANS_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f372f30>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_BANKS_LOANS_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff1100>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_BANKS_SECURITIES_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373500>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_OTHER_SECURITIES_LT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373650>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/GOV_SECURITIES_SECONDARY_NBK_NOTES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=16&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373e60>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/EXCHANGE_RATE_EUR_OTC**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373b30>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/EXCHANGE_RATE_RUB_OTC**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373ef0>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/EXCHANGE_RATE_USD_OTC**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff17c0>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/FX_OTC_VOLUME_USD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370200>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/FX_OTC_VOLUME_EUR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f372930>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/FX_OTC_VOLUME_RUB**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373230>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/OFC_NET_FOREIGN_ASSETS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373410>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/OFC_CLAIMS_ON_NONRESIDENTS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff07d0>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/OFC_LIABILITIES_TO_NONRESIDENTS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff0680>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371010>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370a40>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_CENTRAL_BANK**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370800>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_BANKS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371a60>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_OTHER_SECTORS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff0a40>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370620>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371970>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370ce0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371f40>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3707d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_GOV_GUARANTEED**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff38f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_LOANS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373170>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3725a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_TRADE_CREDITS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3731a0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3718e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_SDR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff2a50>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff1820>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=348&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373f50>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RESERVES_AND_NATIONAL_FUND**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3720f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RESERVES_AND_NF_IMPORT_COVER**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3710d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RESERVES_AND_NF_GDP_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373e00>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/NATIONAL_FUND_GDP_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff32f0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RESERVE_ASSETS_GDP_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff3a10>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/FINANCIAL_ACCOUNT_BALANCE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370ad0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/BOP_OVERALL_BALANCE_GDP_SHARE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373d10>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/INFLATION_TARGET**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data/indicators?from=2000-01-01&to=2026-12-03 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f372990>, 'Connection to data.nationalbank.kz timed out. (
-- **nbk/RER_USD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373f20>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RER_RUB**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff1ca0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RER_EUR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff2c30>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RER_CNY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373440>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/REER_EX_OIL**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371c70>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/NEER_EX_OIL**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370a40>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **ecb/EA_DEPOSIT_RATE**: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?format=csvdata
-- **nbk/CAPACITY_UTILIZATION_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=369&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f4ebbf0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=346&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3be030>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOANS_BY_CREDITOR_TYPE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512ee84680>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=470&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512ee85250>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/NBK_MONETARY_SURVEY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=50&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151365e6b10>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f1d9a60>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/FINISHED_GOODS_PRICE_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f1db1d0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f1dab70>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f1dbf80>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/DEMAND_EXPECTATIONS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151364c0fb0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/PRICE_FACTORS_BY_SECTOR**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=384&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151364c0c50>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/EXCHANGE_RATES_OFFICIAL_MONTHLY**: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-- **nbk/PENSION_FUND_FLOWS_YTD**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=25&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0b0350>, 'Connection to data.nationalbank.kz timed out. (connect tim
-- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=286&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151362a3d10>, 'Connection to data.nationalbank.kz timed out. (connect t
-- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=287&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151362a1280>, 'Connection to data.nationalbank.kz timed out. (connect t
-- **nbk/LOANS_ISSUED_BY_INDUSTRY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=493&page=0&pageSize=5000&startDate=2026-06-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151245f29c0>, 'Connection to data.nationalbank.kz 
-- **nbk/LOANS_ISSUED_BY_PURPOSE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=493&page=0&pageSize=5000&startDate=2026-06-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715126bae030>, 'Connection to data.nationalbank.kz 
-- **nbk/LOANS_STOCK_BY_INDUSTRY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=488&page=0&pageSize=5000&startDate=2026-06-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715107e93cb0>, 'Connection to data.nationalbank.kz 
-- **nbk/LOANS_STOCK_BY_PURPOSE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=488&page=0&pageSize=5000&startDate=2026-06-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151053c8b60>, 'Connection to data.nationalbank.kz 
-- **nbk/LOAN_PORTFOLIO_QUALITY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=47&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151053c9c10>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=430&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151053cbcb0>, 'Connection to data.nationalbank.kz timed out. (connect t
-- **nbk/LOAN_RATES_BY_PURPOSE**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=27&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151366186e0>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/LOAN_RATES_BY_MATURITY**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512ef12540>, 'Connection to data.nationalbank.kz timed out. (connect t
-- **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=17&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512ef12e70>, 'Connection to data.nationalbank.kz timed out. (connect ti
-- **nbk/GOV_SECURITIES_SECONDARY_MARKET**: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=16&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71510d646fc0>, 'Connection to data.nationalbank.kz timed out. (connect ti
+- **nbk/BASE_RATE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FX_RESERVES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NATIONAL_FUND_ASSETS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REER**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NEER**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LENDING_RATE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_RATE_ISSUED_LEGAL_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_RATE_ISSUED_INDIVIDUAL_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NATIONAL_FUND_TRANSFERS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/KASE_USD_VOLUME**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INFLATION_EXPECTATIONS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BUSINESS_ACTIVITY_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NON_CASH_PAYMENTS_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CAPITAL_ADEQUACY_RATIO**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NPL_RATIO**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_TO_ECONOMY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FDI_NET_INFLOW**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/GOV_SECURITIES_MEUKAM**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IIP_NET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IIP_ASSETS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IIP_LIABILITIES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CURRENT_ACCOUNT_BALANCE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BOP_GOODS_BALANCE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BOP_SERVICES_BALANCE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BOP_PRIMARY_INCOME**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BOP_SECONDARY_INCOME**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXCHANGE_RATE_CNY_KASE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/KASE_CNY_VOLUME**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/KASE_EUR_VOLUME**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/KASE_RUB_VOLUME**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PAYMENTS_TOTAL_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PAYMENT_CARDS_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASHLESS_PAYMENTS_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASH_WITHDRAWALS_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BANK_ROA**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BANK_ROE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PENSION_FUND_ASSETS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INSURANCE_PREMIUMS_GENERAL**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INSURANCE_PREMIUMS_LIFE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PENSION_PAYMENTS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RESERVES_IMPORT_COVER**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRODUCTION_VOLUME_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRODUCTION_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/DEMAND_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/DEMAND_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_RATE_ACCEPTABLE_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_RATE_ACCEPTABLE_FX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_TERM_ACCEPTABLE_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_TERM_ACCEPTABLE_FX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INVENTORIES_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INVENTORIES_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORT_PRICE_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORT_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RAW_MATERIALS_PRICE_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CAPACITY_UTILIZATION**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OVERDUE_ACCOUNTS_PAYABLE_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OVERDUE_ACCOUNTS_RECEIVABLE_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OVERDUE_BANK_LOANS_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/ENTERPRISE_DEBT_BURDEN**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXPORTERS_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORTERS_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PAYMENTS_TOTAL_VALUE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASHLESS_PAYMENTS_VALUE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASH_WITHDRAWALS_VALUE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PAYMENT_CARDS_VALUE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_FX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_FX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/HOUSEHOLD_DEPOSITS_SAVING_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/HOUSEHOLD_DEPOSITS_SAVING_FX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_BUSINESS_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_BUSINESS_FX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_INDIVIDUALS_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_INDIVIDUALS_FX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_MICROFINANCE_INDIVIDUALS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_MICROFINANCE_BUSINESS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_LONG_TERM**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_SHORT_TERM**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRIVATE_EXTERNAL_DEBT_INTERCOMPANY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/GOLD_BULLION_SALES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_USD**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_USD**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_GOV_LOANS_LT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_BANKS_LOANS_LT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_BANKS_SECURITIES_LT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_OTHER_SECURITIES_LT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/GOV_SECURITIES_SECONDARY_NBK_NOTES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXCHANGE_RATE_EUR_OTC**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXCHANGE_RATE_RUB_OTC**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXCHANGE_RATE_USD_OTC**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FX_OTC_VOLUME_USD**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FX_OTC_VOLUME_EUR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FX_OTC_VOLUME_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OFC_NET_FOREIGN_ASSETS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OFC_CLAIMS_ON_NONRESIDENTS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OFC_LIABILITIES_TO_NONRESIDENTS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_CENTRAL_BANK**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_BANKS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_OTHER_SECTORS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_GOV_GUARANTEED**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_LOANS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_TRADE_CREDITS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_SDR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RESERVES_AND_NATIONAL_FUND**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RESERVES_AND_NF_IMPORT_COVER**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RESERVES_AND_NF_GDP_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NATIONAL_FUND_GDP_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RESERVE_ASSETS_GDP_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINANCIAL_ACCOUNT_BALANCE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BOP_OVERALL_BALANCE_GDP_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INFLATION_TARGET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RER_USD**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RER_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RER_EUR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RER_CNY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REER_EX_OIL**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NEER_EX_OIL**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CAPACITY_UTILIZATION_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (probed again, still no answer; not requested)
+- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_BY_CREDITOR_TYPE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NBK_MONETARY_SURVEY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/DEMAND_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRICE_FACTORS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PENSION_FUND_FLOWS_YTD**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_ISSUED_BY_INDUSTRY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_ISSUED_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_STOCK_BY_INDUSTRY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_STOCK_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_PORTFOLIO_QUALITY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_RATES_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_RATES_BY_MATURITY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/GOV_SECURITIES_SECONDARY_MARKET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 
 ## Series with no new observations for longer than their frequency allows
 
@@ -194,10 +192,6 @@ The source answered, but its newest observation is old: it may have stopped publ
 - **bns/TOURISM_OUTBOUND_TRIPS** (annual): last observation 2024-12-31, 702 days ago
 - **bns/TOURISM_INBOUND_NIGHTS** (annual): last observation 2024-12-31, 702 days ago
 - **bns/POVERTY_HEADCOUNT** (annual): last observation 2024-12-31, 702 days ago
-- **bns/FUEL_PRICE_DIESEL_WINTER** (monthly): last observation 2026-04-01, 246 days ago
-- **bns/FUEL_PRICE_AI92** (monthly): last observation 2026-06-01, 185 days ago
-- **bns/FUEL_PRICE_AI95** (monthly): last observation 2026-06-01, 185 days ago
-- **bns/FUEL_PRICE_DIESEL_SUMMER** (monthly): last observation 2026-06-01, 185 days ago
 - **bns/SNA_AGGREGATES** (annual): last observation 2024-12-31, 702 days ago
 - **bns/HH_EXPENDITURE_BOTTOM_TOP_DECILE** (annual): last observation 2024-12-31, 702 days ago
 - **bns/INFORMAL_EMPLOYMENT_SHARE** (annual): last observation 2024-12-31, 702 days ago
@@ -229,8 +223,12 @@ The source answered, but its newest observation is old: it may have stopped publ
 - bns/REAL_WAGE_INDEX_FINANCE: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
 - bns/AVG_WAGE_EDUCATION: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
 - bns/REAL_WAGE_INDEX_EDUCATION: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/FUEL_PRICE_DIESEL_WINTER: last 2026-04-01 — Taldau index 703115 (FUEL_PRICES_BY_CITY) has no month after 2026-06; its only segment, dictionaries 67+82, ends there (checked 2026-11-22 and 2026-12-03). Petrol and diesel price indices continue in the CPI detail (cpi_
 - bns/RETAIL_TRADE_INDEX_FOOD_MONTHLY: last 2026-04-01 — Taldau index 702041's monthly slice ends 2026-04 (117.41) and has not been loaded since (checked 2026-11-13); the BNS trade bulletin gives food / non-food only year-to-date (January-October 2026: 111.9 / 100.9).
 - bns/RETAIL_TRADE_INDEX_NONFOOD_MONTHLY: last 2026-04-01 — Taldau index 702041's monthly slice ends 2026-04 (100.20) and has not been loaded since (checked 2026-11-13); the BNS trade bulletin gives food / non-food only year-to-date.
+- bns/FUEL_PRICE_AI92: last 2026-06-01 — Taldau index 703115 (FUEL_PRICES_BY_CITY) has no month after 2026-06; its only segment, dictionaries 67+82, ends there (checked 2026-11-22 and 2026-12-03). Petrol and diesel price indices continue in the CPI detail (cpi_
+- bns/FUEL_PRICE_AI95: last 2026-06-01 — Taldau index 703115 (FUEL_PRICES_BY_CITY) has no month after 2026-06; its only segment, dictionaries 67+82, ends there (checked 2026-11-22 and 2026-12-03). Petrol and diesel price indices continue in the CPI detail (cpi_
+- bns/FUEL_PRICE_DIESEL_SUMMER: last 2026-06-01 — Taldau index 703115 (FUEL_PRICES_BY_CITY) has no month after 2026-06; its only segment, dictionaries 67+82, ends there (checked 2026-11-22 and 2026-12-03). Petrol and diesel price indices continue in the CPI detail (cpi_
 - minfin/NF_OIL_CIT_YTD: last 2026-06-01 — Minfin has posted no «Отчёт о поступлениях и использовании Национального фонда» after the edition «на 1 июля 2026» (doc 1066025, posted 2026-09-14); the editions for 1 May and 1 June 2026 were never posted either (checke
 - minfin/NF_EXCESS_PROFIT_TAX_YTD: last 2026-06-01 — Minfin has posted no «Отчёт о поступлениях и использовании Национального фонда» after the edition «на 1 июля 2026» (doc 1066025, posted 2026-09-14); the editions for 1 May and 1 June 2026 were never posted either (checke
 - minfin/NF_BONUSES_YTD: last 2026-06-01 — Minfin has posted no «Отчёт о поступлениях и использовании Национального фонда» after the edition «на 1 июля 2026» (doc 1066025, posted 2026-09-14); the editions for 1 May and 1 June 2026 were never posted either (checke
@@ -276,7 +274,7 @@ The source answered, but its newest observation is old: it may have stopped publ
 
 ## Revisions of stored history
 
-7 series changed values that were already stored (636 observations; metadata/revisions/).
+11 series changed values that were already stored (644 observations; metadata/revisions/).
 
 ### Seldom revised (fewer than 5 earlier dates): 4
 
@@ -285,376 +283,57 @@ The source answered, but its newest observation is old: it may have stopped publ
 - **WB_COMMODITY_PRICES_MONTHLY**: 7 observations, 2026-10-01..2026-10-01, largest change 2.74%; revised on 2 earlier dates
 - **OIL_PRODUCTION**: 6 observations, 2025-05-01..2025-10-01, largest change 0.34%; revised on 0 earlier dates
 
-### Revised routinely: 3
+### Revised routinely: 7
 
-NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
+NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KASE_INDICES (4), OUTPUT_GAP (2), KZ_EUROBOND_SPREAD (1), MONETARY_CONDITIONS (1), YIELD_CURVE_SPREADS (1)
 
 ## Warnings
 
-11792 in all: jump 10448, gap 1078, not listed 167, other 70, not re-downloaded 29. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
+11863 in all: jump 10465, gap 1108, not listed 168, other 62, not re-downloaded 60. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
 
-### New this run: 441 in 51 datasets
+### New this run: 47 in 3 datasets
 
-- **bns/REFINED_PRODUCTS_OUTPUT**
-  - Unexpected jump of 54.7% in value between 2022-04-01 (1719.2) and 2022-05-01 (2659.4).
-- **bns/GASOLINE_OUTPUT**
-  - Unexpected jump of 58.8% in value between 2023-07-01 (328.4) and 2023-08-01 (521.5).
-- **bns/DIESEL_OUTPUT**
-  - Unexpected jump of 61.8% in value between 2024-04-01 (321.3) and 2024-05-01 (519.8).
-  - Unexpected jump of 64.3% in value between 2023-07-01 (326.8) and 2023-08-01 (537.0).
-- **bns/JET_FUEL_OUTPUT**
-  - Unexpected jump of 86.1% in value between 2026-04-01 (51.8) and 2026-05-01 (96.4).
-  - Unexpected jump of 106.5% in value between 2023-07-01 (32.1) and 2023-08-01 (66.3).
-  - Unexpected jump of 51.6% in value between 2023-04-01 (41.3) and 2023-05-01 (62.6).
-  - Unexpected jump of 60.1% in value between 2021-05-01 (36.8) and 2021-06-01 (58.9).
-  - Unexpected jump of 54.4% in value between 2021-02-01 (37.9) and 2021-03-01 (58.5).
-  - Unexpected jump of 76.1% in value between 2019-06-01 (34.3) and 2019-07-01 (60.4).
-- **bns/FUEL_OIL_OUTPUT**
-  - Unexpected jump of 75.2% in value between 2016-03-01 (168.3) and 2016-04-01 (294.9).
-- **bns/REFINING_RATIO**
-  - Unexpected jump of 54.6% in value between 2023-07-01 (17.11) and 2023-08-01 (26.46).
-  - Unexpected jump of 50.0% in value between 2022-12-01 (21.57) and 2023-01-01 (32.36).
-- **bns/INVESTMENT_OIL_GAS**
-  - Unexpected jump of 62.3% in value between 2017-12-31 (2374466.917) and 2018-12-31 (3852730.9).
-  - Unexpected jump of 66.2% in value between 2004-12-31 (390272.136) and 2005-12-31 (648758.968).
-- **bns/INVESTMENT_OIL_GAS_VOLUME_INDEX**
-  - Gap of 731 days between 2011-12-31 and 2013-12-31 is outside expected range for frequency=annual (350-380d).
-  - Gap of 730 days between 2008-12-31 and 2010-12-31 is outside expected range for frequency=annual (350-380d).
-  - Unexpected jump of 61.6% in value between 2008-12-31 (83.0) and 2010-12-31 (134.1).
-  - Unexpected jump of 62.9% in value between 2004-12-31 (96.6) and 2005-12-31 (157.4).
-- **bns/PPI_OIL_EXTRACTION_DEC_ANNUAL**
-  - Unexpected jump of 132.0% in value between 2020-12-31 (77.5) and 2021-12-31 (179.8).
-  - Unexpected jump of 169.3% in value between 2008-12-31 (61.2) and 2009-12-31 (164.8).
-  - Unexpected jump of 58.9% in value between 2007-12-31 (148.9) and 2008-12-31 (61.2).
-  - Unexpected jump of 69.6% in value between 2001-12-31 (71.7) and 2002-12-31 (121.6).
-  - Unexpected jump of 54.4% in value between 2000-12-31 (157.1) and 2001-12-31 (71.7).
-  - Unexpected jump of 235.4% in value between 1998-12-31 (78.5) and 1999-12-31 (263.3).
-  - Unexpected jump of 91.6% in value between 1994-12-31 (2238.7) and 1995-12-31 (188.1).
-  - Unexpected jump of 252.1% in value between 1993-12-31 (635.9) and 1994-12-31 (2238.7).
-  - Unexpected jump of 94.1% in value between 1992-12-31 (10773.4) and 1993-12-31 (635.9).
-- **bns/PPI_OIL_EXTRACTION_AVG_ANNUAL**
-  - Unexpected jump of 95.2% in value between 2020-12-31 (76.3) and 2021-12-31 (148.9).
-  - Unexpected jump of 78.9% in value between 2015-12-31 (62.9) and 2016-12-31 (112.5).
-  - Unexpected jump of 92.5% in value between 2009-12-31 (68.4) and 2010-12-31 (131.7).
-  - Unexpected jump of 53.0% in value between 2008-12-31 (145.6) and 2009-12-31 (68.4).
-  - Unexpected jump of 52.2% in value between 1999-12-31 (133.7) and 2000-12-31 (203.5).
-- **bns/GAS_PRODUCTION**
-  - Unexpected jump of 62.3% in value between 2025-06-01 (4835.7) and 2025-07-01 (7847.5).
-- **bns/GAS_PRODUCTION_ASSOCIATED**
-  - Unexpected jump of 52.3% in value between 2026-01-01 (1715.3) and 2026-02-01 (2611.7).
-  - Unexpected jump of 122.2% in value between 2025-06-01 (2550.5) and 2025-07-01 (5668.4).
-  - Unexpected jump of 55.2% in value between 2022-11-01 (2040.6) and 2022-12-01 (3166.2).
-- **minfin/CUSTOMS_DUTIES**
-  - Unexpected jump of 77.4% in own-period contribution between 2026-09-30 (413417.4033538499) and 2026-10-31 (93265.43295709998).
-- **minfin/GOV_SUBSIDIES_EXPENDITURE**
-  - Unexpected jump of 51.3% in own-period contribution between 2026-09-30 (18523.384064540034) and 2026-10-31 (9014.08289595996).
-- **minfin/GOV_FINANCIAL_ASSETS_SOLD**
-  - Unexpected jump of 459.9% in own-period contribution between 2026-09-30 (373.2800000000002) and 2026-10-31 (2090.06).
-- **minfin/STATE_BUDGET_DEFICIT_YTD**
-  - Unexpected jump of 225.3% in own-period contribution between 2026-09-30 (-261907.4304565997) and 2026-10-31 (-851876.27849884).
-- **minfin/STATE_NET_BUDGET_LENDING_YTD**
-  - Unexpected jump of 98.1% in own-period contribution between 2026-09-30 (145987.04044527002) and 2026-10-31 (2749.766488019959).
-- **minfin/STATE_FINANCIAL_ASSETS_BALANCE_YTD**
-  - Unexpected jump of 71.4% in own-period contribution between 2026-09-30 (48083.664141000016) and 2026-10-31 (13751.40817496).
-- **minfin/STATE_TRANSFERS_RECEIVED_YTD**
-  - Unexpected jump of 100.0% in own-period contribution between 2026-09-30 (350000.0) and 2026-10-31 (0.0).
-- **minfin/PROPERTY_TAX**
-  - Unexpected jump of 53.3% in own-period contribution between 2026-09-30 (14434.33505219) and 2026-10-31 (6738.108473430038).
-- **minfin/OIL_EXPORT_DUTY**
-  - Unexpected jump of 89.4% in own-period contribution between 2026-09-30 (366352.61610974) and 2026-10-31 (38734.01198229985).
-- **minfin/NF_OIL_RECEIPTS_ANNUAL**
-  - Unexpected jump of 145.6% in value between 2021-12-31 (2605146.854) and 2022-12-31 (6398366.444).
-  - Unexpected jump of 86.0% in value between 2020-12-31 (1400987.515) and 2021-12-31 (2605146.854).
-  - Unexpected jump of 50.6% in value between 2019-12-31 (2837206.845) and 2020-12-31 (1400987.515).
-  - Unexpected jump of 59.9% in value between 2017-12-31 (2001135.951) and 2018-12-31 (3200814.177).
-  - Unexpected jump of 77.1% in value between 2016-12-31 (1130056.793) and 2017-12-31 (2001135.951).
-  - Unexpected jump of 53.5% in value between 2014-12-31 (3467394.959) and 2015-12-31 (1613152.959).
-  - Unexpected jump of 64.5% in value between 2009-12-31 (1371362.804) and 2010-12-31 (2256345.64).
-  - Gap of 731 days between 2007-12-31 and 2009-12-31 is outside expected range for frequency=annual (350-380d).
-  - Unexpected jump of 54.3% in value between 2006-12-31 (672113.949) and 2007-12-31 (1037094.009).
-  - Unexpected jump of 95.6% in value between 2005-12-31 (343635.415) and 2006-12-31 (672113.949).
-  - Unexpected jump of 184.5% in value between 2004-12-31 (120792.925) and 2005-12-31 (343635.415).
-- **fred/US_NFCI**
-  - Unexpected jump of 50.0% in value between 2022-10-01 (-0.1085) and 2022-11-01 (-0.1628).
-  - Unexpected jump of 208.1% in value between 2020-05-01 (-0.1144) and 2020-06-01 (-0.3525).
-  - Unexpected jump of 146.1% in value between 2020-04-01 (0.2482) and 2020-05-01 (-0.1144).
-  - Unexpected jump of 193.7% in value between 2020-03-01 (0.0845) and 2020-04-01 (0.2482).
-  - Unexpected jump of 118.3% in value between 2020-02-01 (-0.4617) and 2020-03-01 (0.0845).
-  - Unexpected jump of 50.2% in value between 2012-01-01 (-0.2523) and 2012-02-01 (-0.379).
-  - Unexpected jump of 163.9% in value between 2011-12-01 (-0.0956) and 2012-01-01 (-0.2523).
-  - Unexpected jump of 77.8% in value between 2011-08-01 (-0.2245) and 2011-09-01 (-0.0498).
-  - Unexpected jump of 50.9% in value between 2011-07-01 (-0.4574) and 2011-08-01 (-0.2245).
-  - Unexpected jump of 351.8% in value between 2010-06-01 (-0.0382) and 2010-07-01 (-0.1726).
-  - Unexpected jump of 76.0% in value between 2010-05-01 (-0.1593) and 2010-06-01 (-0.0382).
-  - Unexpected jump of 61.3% in value between 2010-04-01 (-0.4116) and 2010-05-01 (-0.1593).
-  - Unexpected jump of 66.5% in value between 2010-02-01 (-0.2055) and 2010-03-01 (-0.3422).
-  - Unexpected jump of 99.6% in value between 2009-12-01 (-0.0927) and 2010-01-01 (-0.185).
-  - Unexpected jump of 6280.0% in value between 2009-11-01 (0.0015) and 2009-12-01 (-0.0927).
-  - Unexpected jump of 97.3% in value between 2009-10-01 (0.0562) and 2009-11-01 (0.0015).
-  - Unexpected jump of 64.6% in value between 2009-09-01 (0.1588) and 2009-10-01 (0.0562).
-  - Unexpected jump of 78.4% in value between 2008-09-01 (1.393) and 2008-10-01 (2.485).
-  - Unexpected jump of 91.9% in value between 2008-08-01 (0.726) and 2008-09-01 (1.393).
-  - Unexpected jump of 54.8% in value between 2008-02-01 (0.606) and 2008-03-01 (0.9383).
-  - ... and 82 more
-- **jodi/OIL_CRUDE_PRODUCTION_JODI**
-  - Gap of 61 days between 2013-10-01 and 2013-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 1127 days between 2009-12-01 and 2013-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 122 days between 2005-08-01 and 2005-12-01 is outside expected range for frequency=monthly (25-40d).
-- **jodi/OIL_NGL_PRODUCTION_JODI**
-  - Unexpected jump of 78.7% in value between 2022-10-01 (607.0) and 2022-11-01 (1085.0).
-  - Unexpected jump of 61.9% in value between 2022-09-01 (375.0) and 2022-10-01 (607.0).
-  - Unexpected jump of 65.7% in value between 2022-08-01 (1093.0) and 2022-09-01 (375.0).
-  - Unexpected jump of 52.1% in value between 2019-10-01 (731.0) and 2019-11-01 (1112.0).
-  - Unexpected jump of 52.4% in value between 2019-08-01 (1074.0) and 2019-09-01 (511.0).
-  - Unexpected jump of 74.5% in value between 2016-05-01 (636.0) and 2016-06-01 (1110.0).
-- **jodi/OIL_EXPORTS_JODI**
-  - Unexpected jump of 80.2% in value between 2019-03-01 (3640.0) and 2019-04-01 (6559.0).
-  - Gap of 610 days between 2014-05-01 and 2016-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 1523 days between 2009-12-01 and 2014-02-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 58.5% in value between 2006-05-01 (11810.0) and 2006-06-01 (4899.0).
-  - Unexpected jump of 128.3% in value between 2006-04-01 (5174.0) and 2006-05-01 (11810.0).
-  - Gap of 61 days between 2005-10-01 and 2005-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 61 days between 2005-03-01 and 2005-05-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 62.9% in value between 2004-10-01 (2933.0) and 2004-11-01 (4779.0).
-  - Unexpected jump of 2481.1% in value between 2004-08-01 (227.0) and 2004-09-01 (5859.0).
-  - Unexpected jump of 94.0% in value between 2004-07-01 (3771.0) and 2004-08-01 (227.0).
-  - Unexpected jump of 1063.9% in value between 2004-06-01 (324.0) and 2004-07-01 (3771.0).
-  - Unexpected jump of 89.8% in value between 2004-05-01 (3165.0) and 2004-06-01 (324.0).
-  - Unexpected jump of 1057.7% in value between 2004-02-01 (310.0) and 2004-03-01 (3589.0).
-  - Unexpected jump of 55.6% in value between 2004-01-01 (698.0) and 2004-02-01 (310.0).
-  - Unexpected jump of 81.3% in value between 2003-12-01 (3737.0) and 2004-01-01 (698.0).
-  - Unexpected jump of 59.8% in value between 2003-11-01 (2339.0) and 2003-12-01 (3737.0).
-  - Unexpected jump of 843.5% in value between 2003-09-01 (368.0) and 2003-10-01 (3472.0).
-  - Unexpected jump of 87.8% in value between 2003-08-01 (3016.0) and 2003-09-01 (368.0).
-  - Unexpected jump of 58.1% in value between 2003-04-01 (1872.0) and 2003-05-01 (2959.0).
-  - Unexpected jump of 71.5% in value between 2002-10-01 (1985.0) and 2002-11-01 (3405.0).
-  - ... and 1 more
-- **jodi/REFINED_PRODUCTS_OUTPUT_JODI**
-  - Gap of 61 days between 2013-10-01 and 2013-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 1127 days between 2009-12-01 and 2013-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 122 days between 2005-08-01 and 2005-12-01 is outside expected range for frequency=monthly (25-40d).
-- **jodi/GASOLINE_OUTPUT_JODI**
-  - Unexpected jump of 59.1% in value between 2023-07-01 (328.0) and 2023-08-01 (522.0).
-  - Gap of 61 days between 2013-10-01 and 2013-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 1127 days between 2009-12-01 and 2013-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 52.7% in value between 2008-10-01 (146.0) and 2008-11-01 (223.0).
-  - Gap of 122 days between 2005-08-01 and 2005-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 73.9% in value between 2005-02-01 (134.0) and 2005-03-01 (233.0).
-- **jodi/DIESEL_OUTPUT_JODI**
-  - Unexpected jump of 61.8% in value between 2024-04-01 (325.0) and 2024-05-01 (526.0).
-  - Unexpected jump of 63.4% in value between 2023-07-01 (331.0) and 2023-08-01 (541.0).
-  - Gap of 61 days between 2013-10-01 and 2013-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 1127 days between 2009-12-01 and 2013-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 122 days between 2005-08-01 and 2005-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 1009.5% in value between 2003-01-01 (21.0) and 2003-02-01 (233.0).
-  - Unexpected jump of 90.0% in value between 2002-12-01 (209.0) and 2003-01-01 (21.0).
-- **jodi/JET_FUEL_OUTPUT_JODI**
-  - Unexpected jump of 84.6% in value between 2026-04-01 (52.0) and 2026-05-01 (96.0).
-  - Unexpected jump of 103.1% in value between 2023-07-01 (32.0) and 2023-08-01 (65.0).
-  - Unexpected jump of 51.2% in value between 2023-04-01 (41.0) and 2023-05-01 (62.0).
-  - Unexpected jump of 59.5% in value between 2021-05-01 (37.0) and 2021-06-01 (59.0).
-  - Unexpected jump of 55.3% in value between 2021-02-01 (38.0) and 2021-03-01 (59.0).
-  - Unexpected jump of 76.5% in value between 2019-06-01 (34.0) and 2019-07-01 (60.0).
-  - Unexpected jump of 233.3% in value between 2018-05-01 (9.0) and 2018-06-01 (30.0).
-  - Unexpected jump of 70.4% in value between 2018-03-01 (27.0) and 2018-04-01 (8.0).
-  - Unexpected jump of 866.7% in value between 2017-05-01 (3.0) and 2017-06-01 (29.0).
-  - Unexpected jump of 81.2% in value between 2017-03-01 (16.0) and 2017-04-01 (3.0).
-  - Unexpected jump of 433.3% in value between 2016-10-01 (3.0) and 2016-11-01 (16.0).
-  - Unexpected jump of 89.3% in value between 2016-09-01 (28.0) and 2016-10-01 (3.0).
-  - Unexpected jump of 55.6% in value between 2016-08-01 (18.0) and 2016-09-01 (28.0).
-  - Unexpected jump of 100.0% in value between 2016-02-01 (12.0) and 2016-03-01 (24.0).
-  - Unexpected jump of 500.0% in value between 2015-04-01 (5.0) and 2015-05-01 (30.0).
-  - Unexpected jump of 61.5% in value between 2015-03-01 (13.0) and 2015-04-01 (5.0).
-- **jodi/FUEL_OIL_OUTPUT_JODI**
-  - Unexpected jump of 75.6% in value between 2016-03-01 (168.0) and 2016-04-01 (295.0).
-  - Gap of 61 days between 2013-10-01 and 2013-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 1127 days between 2009-12-01 and 2013-01-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 57.3% in value between 2006-11-01 (199.0) and 2006-12-01 (313.0).
-  - Gap of 122 days between 2005-08-01 and 2005-12-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 51.4% in value between 2005-04-01 (282.0) and 2005-05-01 (427.0).
-  - Unexpected jump of 62.9% in value between 2004-02-01 (170.0) and 2004-03-01 (277.0).
-  - Unexpected jump of 54.5% in value between 2002-02-01 (165.0) and 2002-03-01 (255.0).
-- **derived/KZT_CARRY_EXCESS_RETURN**
-  - Unexpected jump of 98.6% in value between 2026-10-01 (-26.6882) and 2026-11-01 (-0.3651).
-- **bns/INDUSTRY_PRODUCTION_PHYSICAL_BY_REGION_MONTHLY**
-  - no national node (term not in this index any more?): ['CRUDE_OIL']
-- **nbk/BANKS_GOV_HOLDING_BORROWINGS**
-  - workbooks read: 2025 https://nationalbank.kz/file/download/115563, 2026 https://nationalbank.kz/file/download/140547; 180 earlier dates carried forward from the processed file
-- **gfss/SOCIAL_CONTRIBUTIONS_BY_REGION**
-  - months without a monthly 5-СО file: ['2016-06-01', '2016-12-01', '2022-01-01', '2022-02-01', '2022-03-01', '2022-04-01', '2022-05-01']
-- **minfin/REGIONAL_BUDGETS_YTD**
-  - [BALANCE@ABY] Unexpected jump of 371.2% in value between 2026-09-01 (1111.44208477) and 2026-10-01 (-3014.75547188).
-  - [BALANCE@AST] Unexpected jump of 83.6% in value between 2026-09-01 (53223.03485016) and 2026-10-01 (8752.80873984).
-  - [BALANCE@ATY] Unexpected jump of 117.4% in value between 2026-09-01 (13512.7717619) and 2026-10-01 (-2348.91885495).
-  - [BALANCE@KRG] Unexpected jump of 81.8% in value between 2026-09-01 (-20780.93185578) and 2026-10-01 (-37785.75232133).
-  - [BALANCE@KZL] Unexpected jump of 78.5% in value between 2026-09-01 (16524.74917158) and 2026-10-01 (3550.10958508).
-  - [BALANCE@SHM] Unexpected jump of 78.7% in value between 2026-09-01 (20612.17901954) and 2026-10-01 (36830.63826322).
-  - [BALANCE@SKO] Unexpected jump of 74.5% in value between 2026-09-01 (-8165.25430744) and 2026-10-01 (-14247.54660884).
-  - [BALANCE@ULT] Unexpected jump of 79.5% in value between 2026-09-01 (8814.22743057) and 2026-10-01 (1810.69781916).
-  - [BALANCE@ZHM] Unexpected jump of 69.8% in value between 2026-09-01 (6422.08207881) and 2026-10-01 (10902.59114525).
-  - [BALANCE@ZKO] Unexpected jump of 77.1% in value between 2026-09-01 (-16309.01894586) and 2026-10-01 (-28886.06439031).
-  - [BALANCE] Unexpected jump of 70.6% in value between 2026-09-01 (-257334.61434968) and 2026-10-01 (-438988.72841582).
-  - [EXP.02@SKO] Unexpected jump of 53.0% in value between 2026-09-01 (1276.76245243) and 2026-10-01 (1953.52314904).
-  - [EXP.11@AKT] Unexpected jump of 103.8% in value between 2026-09-01 (5828.1299745) and 2026-10-01 (11878.01052164).
-  - [EXP.11@ATY] Unexpected jump of 143.2% in value between 2026-09-01 (1469.47606557) and 2026-10-01 (3574.21823744).
-  - [EXP.13@ULT] Unexpected jump of 53.9% in value between 2026-09-01 (1451.67655488) and 2026-10-01 (2234.34819097).
-  - [EXP.14@ALA] Unexpected jump of 92.0% in value between 2026-09-01 (2052.57480001) and 2026-10-01 (3940.76497701).
-  - [EXP.14@AST] Unexpected jump of 51.5% in value between 2026-09-01 (2743.5401942) and 2026-10-01 (4157.5699662).
-  - [EXP.14@ATY] Unexpected jump of 152.1% in value between 2026-09-01 (481.6308481) and 2026-10-01 (1213.98625853).
-  - [EXP.14@PVL] Unexpected jump of 62.8% in value between 2026-09-01 (3235.70013691) and 2026-10-01 (5267.51977991).
-  - [EXP.14@SHM] Unexpected jump of 70.0% in value between 2026-09-01 (4168.35012016) and 2026-10-01 (7087.73159566).
-  - ... and 6 more
-- **minfin/RB_QUASIFISCAL_YTD**
-  - [EQUITY] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (25163.47) and 2026-10-01 (0.0).
-  - [EQUITY.DI] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (15000.0) and 2026-10-01 (0.0).
-  - [EQUITY.FAM.DEV_FINANCE] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (15000.0) and 2026-10-01 (0.0).
-  - [EQUITY.IDF] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (15000.0) and 2026-10-01 (0.0).
-  - [EQUITY.INTL_ORG] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (10163.47) and 2026-10-01 (0.0).
-  - [EQUITY.VIA.BAITEREK] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (15000.0) and 2026-10-01 (0.0).
-  - [LOAN] Unexpected jump of 96.4% in own-period contribution between 2026-09-01 (140200.0) and 2026-10-01 (5000.0).
-  - [LOAN.ACC] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (15000.0) and 2026-10-01 (0.0).
-  - [LOAN.DAMU] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (10000.0) and 2026-10-01 (0.0).
-  - [LOAN.DBK] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (35000.0) and 2026-10-01 (0.0).
-  - [LOAN.DI] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (120000.0) and 2026-10-01 (0.0).
-  - [LOAN.FAM.AGRI] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (15000.0) and 2026-10-01 (0.0).
-  - [LOAN.FAM.DEV_FINANCE] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (35000.0) and 2026-10-01 (0.0).
-  - [LOAN.FAM.HOUSING] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (10000.0) and 2026-10-01 (0.0).
-  - [LOAN.FAM.SAMRUK] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (50000.0) and 2026-10-01 (0.0).
-  - [LOAN.FAM.SME] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (10000.0) and 2026-10-01 (0.0).
-  - [LOAN.KTZ] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (50000.0) and 2026-10-01 (0.0).
-  - [LOAN.LOCAL_GOV] Unexpected jump of 75.2% in own-period contribution between 2026-09-01 (20200.0) and 2026-10-01 (5000.0).
-  - [LOAN.OTBASY] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (10000.0) and 2026-10-01 (0.0).
-  - [LOAN.VIA.BAITEREK] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (45000.0) and 2026-10-01 (0.0).
-  - ... and 1 more
-- **krem/TARIFF_DECISIONS**
-  - records by source: {'documents': 3549, 'news': 90, 'electricity caps': 20, 'gas caps': 202}
-  - documents skipped by reason: {'estimate_only': 4, 'kazakh': 67, 'no_date': 143, 'no_service': 16, 'not_a_decision': 689, 'out_of_scope': 65}
-  - news clauses skipped by reason: {'no_region': 24, 'no_verb': 31, 'out_of_scope': 1, 'plan_or_unchanged': 28}
-- **cisstat/CIS_MIGRATION**
-  - DEPARTURES.CIS @TJK 2016-12-31: partner countries sum to 2751, the CIS total is 2753
-  - DEPARTURES @TJK 2016-12-31: CIS + non-CIS = 2759, the international total is 2757
-- **nbk/NBK_OPEN_POSITION**
-  - [DEPOSITS.EOM] Unexpected jump of 52.8% in value between 2026-11-01 (-659.55) and 2026-12-01 (-311.02).
-  - [REVERSE_REPO.AVG] Unexpected jump of 100.0% in value between 2026-11-01 (0.9771) and 2026-12-01 (0.0).
-  - [REVERSE_REPO.AVG] Unexpected jump of 72.3% in value between 2026-10-01 (3.5262) and 2026-11-01 (0.9771).
-- **nbk/NBK_DEPOSIT_AUCTIONS**
-  - [VOLUME] Unexpected jump of 87.2% in value between 2026-11-01 (24833.015) and 2026-12-01 (3166.51).
-  - [N] Unexpected jump of 85.7% in value between 2026-11-01 (21.0) and 2026-12-01 (3.0).
-- **minfin/BUDGET_EXPENDITURE_ECONOMIC_YTD**
-  - [LOCAL.112] Unexpected jump of 293.5% in own-period contribution between 2026-09-01 (3996.7012000000104) and 2026-10-01 (15726.13949999999).
-  - [LOCAL.114] Unexpected jump of 1791.2% in own-period contribution between 2026-09-01 (-0.020400000000000418) and 2026-10-01 (0.34499999999999975).
-  - [LOCAL.153] Unexpected jump of 110.1% in own-period contribution between 2026-09-01 (1153.1448) and 2026-10-01 (2422.3711000000003).
-  - [LOCAL.157] Unexpected jump of 95.1% in own-period contribution between 2026-09-01 (252.00389999999993) and 2026-10-01 (491.71140000000014).
-  - [LOCAL.163] Unexpected jump of 75.9% in own-period contribution between 2026-09-01 (6216.529699999999) and 2026-10-01 (10934.041500000007).
-  - [LOCAL.165] Unexpected jump of 51.1% in own-period contribution between 2026-09-01 (6696.483200000002) and 2026-10-01 (10118.417700000005).
-  - [LOCAL.210] Unexpected jump of 67.2% in own-period contribution between 2026-09-01 (13976.125799999994) and 2026-10-01 (23369.6284).
-  - [LOCAL.212] Unexpected jump of 97.0% in own-period contribution between 2026-09-01 (179.30560000000014) and 2026-10-01 (5.429300000000012).
-  - [LOCAL.213] Unexpected jump of 69.3% in own-period contribution between 2026-09-01 (13796.820100000004) and 2026-10-01 (23364.199200000003).
-  - [LOCAL.338] Unexpected jump of 325672.7% in own-period contribution between 2026-09-01 (0.0011000000004059984) and 2026-10-01 (3.583499999999731).
-  - [LOCAL.350] Unexpected jump of 99.9% in own-period contribution between 2026-09-01 (3583.4401999999973) and 2026-10-01 (4.9703000000008615).
-  - [LOCAL.352] Unexpected jump of 97.2% in own-period contribution between 2026-09-01 (178.01220000000103) and 2026-10-01 (4.9703000000008615).
-  - [LOCAL.359] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (3405.428) and 2026-10-01 (0.0).
-  - [LOCAL.370] Unexpected jump of 7298.6% in own-period contribution between 2026-09-01 (1.544499999999971) and 2026-10-01 (114.27209999999923).
-  - [LOCAL.372] Unexpected jump of 7871.1% in own-period contribution between 2026-09-01 (-1.7300000000000182) and 2026-10-01 (134.4403).
-  - [LOCAL.374] Unexpected jump of 715.9% in own-period contribution between 2026-09-01 (3.2745999999997366) and 2026-10-01 (-20.16820000000007).
-  - [LOCAL.416] Unexpected jump of 87.6% in own-period contribution between 2026-09-01 (105.7752999999999) and 2026-10-01 (13.068300000000022).
-  - [LOCAL.417] Unexpected jump of 395.0% in own-period contribution between 2026-09-01 (0.0660000000000025) and 2026-10-01 (0.32670000000000243).
-  - [LOCAL.419] Unexpected jump of 74.6% in own-period contribution between 2026-09-01 (10045.479399999998) and 2026-10-01 (2551.7814000000035).
-  - [LOCAL.422] Unexpected jump of 68.0% in own-period contribution between 2026-09-01 (5609.792300000001) and 2026-10-01 (1795.9723000000013).
+- **ecb/EA_DEPOSIT_RATE**
+  - Unexpected jump of 100.0% in value between 2022-09-14 (0.75) and 2022-11-02 (1.5).
+  - Unexpected jump of 100.0% in value between 2019-09-18 (-0.5) and 2022-07-27 (0.0).
+  - Unexpected jump of 100.0% in value between 2014-06-11 (-0.1) and 2014-09-10 (-0.2).
+  - Unexpected jump of 100.0% in value between 2011-12-14 (0.25) and 2012-07-11 (0.0).
+  - Unexpected jump of 100.0% in value between 2009-05-13 (0.25) and 2011-04-13 (0.5).
+- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS**
+  - [AGKK.BORROWINGS] Unexpected jump of 156.6% in value between 2026-06-30 (87.509025) and 2026-09-30 (224.549057).
+  - [BRKZ.DEBT_SECURITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.EQUITY] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.FIN_LEASE] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.GOV_SUBSIDIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.LOANS_BANKS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.LOANS_CUSTOMERS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.PARENT_LOANS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.TOTAL_ASSETS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.TOTAL_LIABILITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.CUSTOMER_FUNDS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.DEBT_SECURITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.EQUITY] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.FIN_LEASE] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.GOV_LOANS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.GOV_SUBSIDIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.LOANS_BANKS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.LOANS_CUSTOMERS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.TOTAL_ASSETS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.TOTAL_LIABILITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
   - ... and 10 more
-- **minfin/RESOURCE_PAYMENTS_YTD**
-  - [BONUS_NON_OIL] Unexpected jump of 102.7% in own-period contribution between 2026-09-01 (1336.5761000000002) and 2026-10-01 (-36.566899999999805).
-  - [EXPORT_DUTY_CRUDE] Unexpected jump of 89.4% in own-period contribution between 2026-09-01 (366352.6161) and 2026-10-01 (38734.01190000004).
-  - [MET_NON_OIL] Unexpected jump of 77.3% in own-period contribution between 2026-09-01 (21743.17880000011) and 2026-10-01 (4936.359899999807).
-  - [NON_OIL_SUBSOIL] Unexpected jump of 76.0% in own-period contribution between 2026-09-01 (24136.13870000001) and 2026-10-01 (5789.439599999925).
-  - [RESOURCE_USE_TOTAL] Unexpected jump of 81.0% in own-period contribution between 2026-09-01 (30377.259600000223) and 2026-10-01 (5771.399899999844).
-- **minfin/BUDGET_RECEIPTS_BY_CODE_YTD**
-  - [REP.105114] Unexpected jump of 120.6% in own-period contribution between 2026-09-01 (289.02729999999974) and 2026-10-01 (637.6736000000001).
-  - [REP.105116] Unexpected jump of 955.2% in own-period contribution between 2026-09-01 (2061.5138000000006) and 2026-10-01 (21753.54819999999).
-  - [REP.105279] Unexpected jump of 452.4% in own-period contribution between 2026-09-01 (140.0032000000001) and 2026-10-01 (773.4438).
-  - [REP.1053] Unexpected jump of 86.3% in own-period contribution between 2026-09-01 (27194.339500000002) and 2026-10-01 (3734.59580000001).
-  - [REP.105301] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (3014.294600000001) and 2026-10-01 (-0.008600000001024455).
-  - [REP.105305] Unexpected jump of 102.7% in own-period contribution between 2026-09-01 (1336.5761000000002) and 2026-10-01 (-36.566899999999805).
-  - [REP.105306] Unexpected jump of 77.3% in own-period contribution between 2026-09-01 (21743.17880000011) and 2026-10-01 (4936.359899999807).
-  - [REP.105309] Unexpected jump of 205.9% in own-period contribution between 2026-09-01 (1100.289999999999) and 2026-10-01 (-1165.1885000000002).
-  - [REP.1054] Unexpected jump of 129.7% in own-period contribution between 2026-09-01 (7.890199999999993) and 2026-10-01 (18.126599999999996).
-  - [REP.105431] Unexpected jump of 200.0% in own-period contribution between 2026-09-01 (0.1297) and 2026-10-01 (-0.1297).
-  - [REP.105432] Unexpected jump of 564.7% in own-period contribution between 2026-09-01 (-1.7752000000000017) and 2026-10-01 (8.2492).
-  - [REP.106] Unexpected jump of 75.6% in own-period contribution between 2026-09-01 (422537.0678000001) and 2026-10-01 (102938.99800000014).
-  - [REP.1061] Unexpected jump of 77.4% in own-period contribution between 2026-09-01 (413417.4034000002) and 2026-10-01 (93265.43299999996).
-  - [REP.106102] Unexpected jump of 103.4% in own-period contribution between 2026-09-01 (542.1094999999996) and 2026-10-01 (1102.4877000000006).
-  - [REP.106104] Unexpected jump of 1014.4% in own-period contribution between 2026-09-01 (577.9302000000007) and 2026-10-01 (6440.717).
-  - [REP.106105] Unexpected jump of 1550.4% in own-period contribution between 2026-09-01 (78.02600000000007) and 2026-10-01 (1287.7586999999999).
-  - [REP.106110] Unexpected jump of 89.4% in own-period contribution between 2026-09-01 (366352.6161) and 2026-10-01 (38734.01190000004).
-  - [REP.106112] Unexpected jump of 59.8% in own-period contribution between 2026-09-01 (80.45979999999986) and 2026-10-01 (32.34740000000011).
-  - [REP.106203] Gap of 4322 days between 2014-12-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.106203] Unexpected jump of 97.3% in own-period contribution between 2014-12-01 (0.015) and 2026-10-01 (0.0004).
-  - ... and 10 more
-- **nbk/FDI_GROSS_INFLOW_MINING**
-  - Unexpected jump of 145.1% in value between 2026-01-01 (1486.3653299999999) and 2026-04-01 (-670.3560399999999).
-  - Unexpected jump of 127.0% in value between 2025-10-01 (654.7275099999999) and 2026-01-01 (1486.3653299999999).
-  - Unexpected jump of 176.3% in value between 2025-04-01 (362.88947) and 2025-07-01 (1002.5624199999999).
-  - Unexpected jump of 72.0% in value between 2025-01-01 (1297.05987) and 2025-04-01 (362.88947).
-  - Unexpected jump of 71.6% in value between 2024-07-01 (871.89548) and 2024-10-01 (1496.17694).
-  - Unexpected jump of 4797.5% in value between 2023-10-01 (-49.60741700000006) and 2024-01-01 (2330.29135).
-  - Unexpected jump of 101.6% in value between 2023-07-01 (3069.88579) and 2023-10-01 (-49.60741700000006).
-  - Unexpected jump of 75.4% in value between 2022-10-01 (2014.16583) and 2023-01-01 (3532.26756).
-  - Unexpected jump of 50.3% in value between 2022-07-01 (4055.8354200000003) and 2022-10-01 (2014.16583).
-  - Unexpected jump of 66.4% in value between 2022-04-01 (2437.41257) and 2022-07-01 (4055.8354200000003).
-  - Unexpected jump of 410.6% in value between 2021-10-01 (699.64761) and 2022-01-01 (3572.5809299999996).
-  - Unexpected jump of 79.8% in value between 2021-07-01 (3467.29376) and 2021-10-01 (699.64761).
-  - Unexpected jump of 81.2% in value between 2017-10-01 (2042.61556) and 2018-01-01 (3701.5260699999994).
-  - Unexpected jump of 144.1% in value between 2016-07-01 (1313.56895) and 2016-10-01 (3206.215251).
-  - Unexpected jump of 131.2% in value between 2015-10-01 (518.79565) and 2016-01-01 (1199.6146600000002).
-  - Unexpected jump of 149.4% in value between 2015-04-01 (390.97360999999995) and 2015-07-01 (975.2773099999999).
-  - Unexpected jump of 75.1% in value between 2015-01-01 (1570.0698499999999) and 2015-04-01 (390.97360999999995).
-  - Unexpected jump of 76.8% in value between 2014-10-01 (888.24132) and 2015-01-01 (1570.0698499999999).
-  - Unexpected jump of 67.8% in value between 2014-07-01 (2757.7806299999997) and 2014-10-01 (888.24132).
-  - Unexpected jump of 189.5% in value between 2012-10-01 (788.2836900000001) and 2013-01-01 (2282.00615).
-  - ... and 13 more
-- **nbk/FDI_GROSS_INFLOW_OIL_GAS**
-  - Unexpected jump of 229.6% in value between 2026-01-01 (1180.4156) and 2026-04-01 (-1529.37978).
-  - Unexpected jump of 1732.1% in value between 2025-10-01 (-72.32716) and 2026-01-01 (1180.4156).
-  - Unexpected jump of 97.3% in value between 2025-07-01 (-36.65596) and 2025-10-01 (-72.32716).
-  - Unexpected jump of 88.3% in value between 2025-04-01 (-312.07611) and 2025-07-01 (-36.65596).
-  - Unexpected jump of 130.1% in value between 2025-01-01 (1036.9852) and 2025-04-01 (-312.07611).
-  - Unexpected jump of 2447.1% in value between 2024-07-01 (28.31237) and 2024-10-01 (721.14563).
-  - Unexpected jump of 94.7% in value between 2024-04-01 (530.43106) and 2024-07-01 (28.31237).
-  - Unexpected jump of 71.0% in value between 2024-01-01 (1829.21547) and 2024-04-01 (530.43106).
-  - Unexpected jump of 266.2% in value between 2023-10-01 (-1100.760047) and 2024-01-01 (1829.21547).
-  - Unexpected jump of 143.0% in value between 2023-07-01 (2558.54031) and 2023-10-01 (-1100.760047).
-  - Unexpected jump of 60.8% in value between 2023-04-01 (1590.89736) and 2023-07-01 (2558.54031).
-  - Unexpected jump of 106.0% in value between 2022-10-01 (1337.86061) and 2023-01-01 (2756.62361).
-  - Unexpected jump of 60.9% in value between 2022-07-01 (3417.75388) and 2022-10-01 (1337.86061).
-  - Unexpected jump of 76.3% in value between 2022-04-01 (1938.62856) and 2022-07-01 (3417.75388).
-  - Unexpected jump of 1235.0% in value between 2021-10-01 (216.77269) and 2022-01-01 (2893.89245).
-  - Unexpected jump of 90.3% in value between 2021-07-01 (2234.80476) and 2021-10-01 (216.77269).
-  - Unexpected jump of 92.4% in value between 2017-10-01 (1763.27258) and 2018-01-01 (3393.30835).
-  - Unexpected jump of 388.1% in value between 2016-07-01 (602.14844) and 2016-10-01 (2939.366741).
-  - Unexpected jump of 51.9% in value between 2016-04-01 (1251.57056) and 2016-07-01 (602.14844).
-  - Unexpected jump of 135.7% in value between 2015-04-01 (224.89215) and 2015-07-01 (530.12951).
-  - ... and 17 more
-- **bns/FUEL_PRICE_DIESEL_WINTER**
-  - Gap of 214 days between 2025-04-01 and 2025-11-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 214 days between 2024-04-01 and 2024-11-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 214 days between 2023-04-01 and 2023-11-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 214 days between 2022-04-01 and 2022-11-01 is outside expected range for frequency=monthly (25-40d).
-  - Unexpected jump of 70.3% in value between 2022-04-01 (344.0) and 2022-11-01 (586.0).
-  - Gap of 214 days between 2021-04-01 and 2021-11-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 184 days between 2020-05-01 and 2020-11-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 214 days between 2019-04-01 and 2019-11-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 214 days between 2018-04-01 and 2018-11-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 184 days between 2017-05-01 and 2017-11-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 153 days between 2016-05-01 and 2016-10-01 is outside expected range for frequency=monthly (25-40d).
-  - Gap of 214 days between 2014-04-01 and 2014-11-01 is outside expected range for frequency=monthly (25-40d).
-- **bns/EXPORTS_FUELS_SHARE**
-  - Gap of 61 days between 2022-08-01 and 2022-10-01 is outside expected range for frequency=monthly (25-40d).
-- **bns/EXPORTS_OIL_SHARE**
-  - Gap of 61 days between 2022-08-01 and 2022-10-01 is outside expected range for frequency=monthly (25-40d).
-- **bns/EXPORTS_FUELS_SHARE_ANNUAL**
-  - Gap of 730 days between 2021-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
-- **bns/EXPORTS_OIL_SHARE_ANNUAL**
-  - Gap of 730 days between 2021-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+- **nbk/EXCHANGE_RATES_OFFICIAL_MONTHLY**
+  - [BYN] Gap of 7093 days between 1994-09-01 and 2014-02-01 is outside expected range for frequency=monthly (25-40d).
+  - [BYN] Unexpected jump of 99.8% in value between 1994-09-01 (113625.0) and 2014-02-01 (189.25).
+  - [UZS] Gap of 6301 days between 1996-11-01 and 2014-02-01 is outside expected range for frequency=monthly (25-40d).
+  - [UZS] Unexpected jump of 94.3% in value between 1996-11-01 (1.467273) and 2014-02-01 (0.083).
+  - [TRY] Gap of 3257 days between 1996-02-01 and 2005-01-01 is outside expected range for frequency=monthly (25-40d).
+  - [TRY] Unexpected jump of 90.6% in value between 1996-02-01 (1022.352941) and 2005-01-01 (96.066667).
+  - [UZS] Gap of 548 days between 1994-04-01 and 1995-10-01 is outside expected range for frequency=monthly (25-40d).
+  - [UZS] Unexpected jump of 51.0% in value between 1994-04-01 (3.41) and 1995-10-01 (1.67).
+  - [CHF] Unexpected jump of 52.3% in value between 1994-04-01 (16.479524) and 1994-05-01 (25.104545).
+  - [GBP] Unexpected jump of 52.5% in value between 1994-04-01 (35.107619) and 1994-05-01 (53.535455).
+  - [JPY] Unexpected jump of 50.4% in value between 1994-04-01 (0.228571) and 1994-05-01 (0.343682).
+  - [USD] Unexpected jump of 50.9% in value between 1994-04-01 (23.585714) and 1994-05-01 (35.599545).
 
 ## Per-dataset results
 
@@ -841,7 +520,7 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **bns/GINI_COEFFICIENT_ANNUAL** — fetch+validate+process: ok (downloaded=25, processed=25)
 - **bns/DECILE_INCOME_RATIO_ANNUAL** — fetch+validate+process: ok (downloaded=15, processed=15)
 - **nbk/BASE_RATE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data/base-rate?from=2000-01-01&to=2027-12-03 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f7f8aa0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXCHANGE_RATE** — fetch+validate+process: ok (downloaded=8582, processed=8582, warnings=3)
 - **nbk/EXCHANGE_RATE_AVG** — fetch+validate+process: ok (downloaded=119, processed=119)
 - **nbk/EXCHANGE_RATE_EUR** — fetch+validate+process: ok (downloaded=7245, processed=7245, warnings=3)
@@ -853,176 +532,176 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **nbk/M0** — fetch+validate+process: ok (downloaded=394, processed=394)
 - **nbk/M1** — fetch+validate+process: ok (downloaded=394, processed=394, warnings=2)
 - **nbk/FX_RESERVES** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=34&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f440b60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NATIONAL_FUND_ASSETS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=34&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f442060>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REER** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f443380>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NEER** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f443bf0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/DEPOSITS_TOTAL** — fetch+validate+process: ok (downloaded=394, processed=394, warnings=2)
 - **nbk/EXTERNAL_DEBT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=353&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f458530>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LENDING_RATE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=27&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f4595b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/DEPOSIT_RATE** — fetch+validate+process: ok (downloaded=359, processed=359, warnings=8)
 - **nbk/LOAN_RATE_ISSUED_LEGAL_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68a4b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_RATE_ISSUED_INDIVIDUAL_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360507d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NATIONAL_FUND_TRANSFERS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=470&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136052f00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/KASE_USD_VOLUME** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360519d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_SENT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=408&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136050b30>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=408&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68b620>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INFLATION_EXPECTATIONS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=305&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68b3e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/BUSINESS_ACTIVITY_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=339&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136051c70>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NON_CASH_PAYMENTS_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=303&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360521e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/CAPITAL_ADEQUACY_RATIO** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136052db0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NPL_RATIO** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360511c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_TO_ECONOMY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136051c10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FDI_NET_INFLOW** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=337&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68b4a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOV_SECURITIES_MEUKAM** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=430&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f68bdd0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/IIP_NET** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360525a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/IIP_ASSETS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136051700>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/IIP_LIABILITIES** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=309&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715136050ad0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/CURRENT_ACCOUNT_BALANCE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151360522a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/BOP_GOODS_EXPORTS** — fetch+validate+process: ok (downloaded=106, processed=106)
 - **nbk/BOP_SERVICES_EXPORTS** — fetch+validate+process: ok (downloaded=106, processed=106)
 - **nbk/IIP_PORTFOLIO_LIABILITIES** — fetch+validate+process: ok (downloaded=103, processed=103, warnings=3)
 - **nbk/M3_OTHER_FX_DEPOSITS_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=382, processed=382, warnings=1)
 - **nbk/M3_OTHER_FX_DEPOSITS_NONBANK** — fetch+validate+process: ok (downloaded=382, processed=382, warnings=7)
 - **nbk/BOP_GOODS_BALANCE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011370>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/BOP_SERVICES_BALANCE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0120f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/BOP_PRIMARY_INCOME** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0107a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/BOP_SECONDARY_INCOME** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=324&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0125d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXCHANGE_RATE_CNY_KASE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f013320>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/KASE_CNY_VOLUME** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0136b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/KASE_EUR_VOLUME** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011d60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/KASE_RUB_VOLUME** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=35&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012930>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PAYMENTS_TOTAL_COUNT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012660>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PAYMENT_CARDS_COUNT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011ee0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/CASHLESS_PAYMENTS_COUNT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f305400>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/CASH_WITHDRAWALS_COUNT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=418&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26f650>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_SENT_COUNT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=412&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0119a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_COUNT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=412&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0120c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/BANK_ROA** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f010e30>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/BANK_ROE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=314&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0121e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PENSION_FUND_ASSETS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=25&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0133b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INSURANCE_PREMIUMS_GENERAL** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=132&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011520>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INSURANCE_PREMIUMS_LIFE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=132&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f010890>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PENSION_PAYMENTS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=29&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f010f80>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RESERVES_IMPORT_COVER** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=469&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012f30>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRODUCTION_VOLUME_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=365&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0119d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRODUCTION_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=365&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151318b4440>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/DEMAND_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26f530>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/DEMAND_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011a60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_RATE_ACCEPTABLE_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011ee0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_RATE_ACCEPTABLE_FX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011070>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_TERM_ACCEPTABLE_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f013f80>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_TERM_ACCEPTABLE_FX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=347&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011700>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INVENTORIES_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=362&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0105f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INVENTORIES_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=362&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0119d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/IMPORT_PRICE_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012d20>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/IMPORT_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f305130>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RAW_MATERIALS_PRICE_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151318b42c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0139b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/CAPACITY_UTILIZATION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=369&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0111c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINISHED_GOODS_PRICE_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012c90>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26c080>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/OVERDUE_ACCOUNTS_PAYABLE_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f307680>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/OVERDUE_ACCOUNTS_RECEIVABLE_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26ea20>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/OVERDUE_BANK_LOANS_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=378&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f013dd0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/ENTERPRISE_DEBT_BURDEN** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=392&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f010710>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXPORTERS_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=368&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0129c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/IMPORTERS_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=368&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f307680>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PAYMENTS_TOTAL_VALUE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3078f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/CASHLESS_PAYMENTS_VALUE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0135c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/CASH_WITHDRAWALS_VALUE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011e80>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PAYMENT_CARDS_VALUE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=419&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012630>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26df40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_FX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3042c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/HOUSEHOLD_DEPOSITS_DEMAND_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3062a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/HOUSEHOLD_DEPOSITS_DEMAND_FX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f26ffb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/HOUSEHOLD_DEPOSITS_SAVING_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011490>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/HOUSEHOLD_DEPOSITS_SAVING_FX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=261&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f011a60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_BUSINESS_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f013f50>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_BUSINESS_FX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f306f00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_INDIVIDUALS_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f305af0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_INDIVIDUALS_FX** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f012d20>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/BANK_LOANS_STB_TOTAL** — fetch+validate+process: ok (downloaded=370, processed=370)
 - **nbk/BANK_LOANS_STB_KZT** — fetch+validate+process: ok (downloaded=370, processed=370)
 - **nbk/BANK_LOANS_STB_FX** — fetch+validate+process: ok (downloaded=370, processed=370)
@@ -1033,123 +712,123 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **nbk/BANK_LOANS_STB_BUSINESS** — fetch+validate+process: ok (downloaded=286, processed=286)
 - **nbk/BANK_LOANS_STB_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=286, processed=286)
 - **nbk/LOANS_MICROFINANCE_INDIVIDUALS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373ad0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_MICROFINANCE_BUSINESS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371250>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_LONG_TERM** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373d40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_SHORT_TERM** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f372f60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRIVATE_EXTERNAL_DEBT_INTERCOMPANY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370f50>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=340&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370590>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOLD_BULLION_SALES** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=476&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370c50>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_SENT_USD** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3732f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_SENT_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371850>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_SENT_RUB** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3733b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_USD** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3736b0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_KZT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3704d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_RUB** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=411&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370440>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_GOV_LOANS_LT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f372f30>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_BANKS_LOANS_LT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff1100>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_BANKS_SECURITIES_LT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373500>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_OTHER_SECURITIES_LT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=293&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373650>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOV_SECURITIES_SECONDARY_NBK_NOTES** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=16&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373e60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXCHANGE_RATE_EUR_OTC** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373b30>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXCHANGE_RATE_RUB_OTC** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373ef0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXCHANGE_RATE_USD_OTC** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff17c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FX_OTC_VOLUME_USD** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370200>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FX_OTC_VOLUME_EUR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f372930>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FX_OTC_VOLUME_RUB** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=41&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373230>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/OFC_NET_FOREIGN_ASSETS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373410>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/OFC_CLAIMS_ON_NONRESIDENTS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff07d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/OFC_LIABILITIES_TO_NONRESIDENTS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff0680>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=26&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371010>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370a40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_CENTRAL_BANK** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370800>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_BANKS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371a60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_OTHER_SECTORS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff0a40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=349&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370620>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371970>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_STATE_CONTROLLED** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370ce0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371f40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3707d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_GOV_GUARANTEED** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=350&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff38f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_LOANS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373170>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_DEBT_SECURITIES** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3725a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_TRADE_CREDITS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3731a0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3718e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_SDR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff2a50>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=351&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff1820>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=348&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373f50>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RESERVES_AND_NATIONAL_FUND** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3720f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RESERVES_AND_NF_IMPORT_COVER** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3710d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RESERVES_AND_NF_GDP_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373e00>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NATIONAL_FUND_GDP_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff32f0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RESERVE_ASSETS_GDP_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff3a10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINANCIAL_ACCOUNT_BALANCE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370ad0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/BOP_OVERALL_BALANCE_GDP_SHARE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=485&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373d10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INFLATION_TARGET** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data/indicators?from=2000-01-01&to=2026-12-03 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f372990>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RER_USD** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373f20>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RER_RUB** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff1ca0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RER_EUR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512eff2c30>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RER_CNY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f373440>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REER_EX_OIL** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f371c70>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NEER_EX_OIL** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=299&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f370a40>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **minfin/GOV_REVENUE** — fetch+validate+process: ok (downloaded=12, processed=12)
 - **minfin/GOV_EXPENDITURE** — fetch+validate+process: ok (downloaded=12, processed=12)
 - **minfin/GOV_DEBT** — fetch+validate+process: ok (downloaded=25, processed=25, warnings=6)
@@ -1347,7 +1026,7 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **ardfm/BANK_TOP5_LOANS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **ardfm/BANK_TOP5_DEPOSITS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **wb/OIL_PRICE_BRENT** — fetch+validate+process: ok (downloaded=803, processed=803, warnings=3)
-- **kase/TONIA** — fetch+validate+process: ok (downloaded=6240, processed=6240, warnings=891)
+- **kase/TONIA** — fetch+validate+process: ok (downloaded=6241, processed=6241, warnings=891)
 - **kase/SWAP_1D** — fetch+validate+process: ok (downloaded=2853, processed=2853, warnings=172)
 - **kase/GS_YIELD_3M** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/GS_YIELD_6M** — fetch+validate+process: ok (downloaded=86, processed=86)
@@ -1380,8 +1059,7 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **nbs/CN_GDP_REAL_YOY** — fetch+validate+process: ok (downloaded=135, processed=135)
 - **ecb/EA_HICP_YOY** — fetch+validate+process: ok (downloaded=359, processed=359, warnings=29)
 - **ecb/EA_GDP_REAL** — fetch+validate+process: ok (downloaded=127, processed=127)
-- **ecb/EA_DEPOSIT_RATE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?format=csvdata
+- **ecb/EA_DEPOSIT_RATE** — fetch+validate+process: ok (downloaded=69, processed=69, warnings=5)
 - **jodi/OIL_CRUDE_PRODUCTION_JODI** — fetch+validate+process: ok (downloaded=256, processed=256, warnings=3)
 - **jodi/OIL_NGL_PRODUCTION_JODI** — fetch+validate+process: ok (downloaded=128, processed=128, warnings=6)
 - **jodi/OIL_EXPORTS_JODI** — fetch+validate+process: ok (downloaded=226, processed=226, warnings=21)
@@ -1523,9 +1201,9 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **bns/AGRI_BALANCE** — fetch+validate+process: ok (downloaded=998, processed=998, warnings=31)
 - **bns/ENERGY_BALANCE_TJ** — fetch+validate+process: ok (downloaded=5232, processed=5232, warnings=31)
 - **bns/ENERGY_BALANCE_NATURAL** — fetch+validate+process: ok (downloaded=5118, processed=5118, warnings=31)
-- **bns/INDUSTRY_OUTPUT_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=44397, processed=44397, warnings=31)
+- **bns/INDUSTRY_OUTPUT_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=44397, processed=44397, warnings=32)
 - **bns/INDUSTRY_PRODUCTION_PHYSICAL_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=51036, processed=51036, warnings=32)
-- **bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=65851, processed=65851, warnings=31)
+- **bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=65851, processed=65851, warnings=32)
 - **bns/REGIONAL_PRODUCT_BALANCE** — fetch+validate+process: ok (downloaded=55545, processed=55545, warnings=31)
 - **wb/WB_COMMODITY_PRICES_ANNUAL** — fetch+validate+process: ok (downloaded=4116, processed=4116, warnings=31)
 - **wb/WB_COMMODITY_INDICES_ANNUAL** — fetch+validate+process: ok (downloaded=1056, processed=1056, warnings=31)
@@ -1558,7 +1236,7 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **bns/FIXED_ASSETS_GROSS_BY_ASSET** — fetch+validate+process: ok (downloaded=134, processed=134, warnings=6)
 - **bns/EMPLOYED_BY_SECTION_LONG** — fetch+validate+process: ok (downloaded=407, processed=407, warnings=8)
 - **nbk/CAPACITY_UTILIZATION_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=369&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f4ebbf0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (probed again, still no answer; not requested)
 - **wb/WGI_GE** — fetch+validate+process: ok (downloaded=5373, processed=5373, warnings=32)
 - **wb/WGI_RQ** — fetch+validate+process: ok (downloaded=5374, processed=5374, warnings=32)
 - **wb/WGI_RL** — fetch+validate+process: ok (downloaded=5503, processed=5503, warnings=32)
@@ -1566,7 +1244,7 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **wb/WGI_VA** — fetch+validate+process: ok (downloaded=5488, processed=5488, warnings=32)
 - **wb/WGI_PV** — fetch+validate+process: ok (downloaded=5462, processed=5462, warnings=32)
 - **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=346&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f3be030>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **bns/INCOME_SHARE_BY_DECILE** — fetch+validate+process: ok (downloaded=150, processed=150)
 - **bns/INCOME_SHARE_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=580, processed=580, warnings=20)
 - **bns/INCOME_MEAN_BY_DECILE** — fetch+validate+process: ok (downloaded=40, processed=40)
@@ -1587,80 +1265,78 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **bns/RETAIL_PRICES_AVG_YOY** — fetch+validate+process: ok (downloaded=6762, processed=6762, warnings=2)
 - **bns/CPI_CONTRIBUTION_MOM** — fetch+validate+process: ok (downloaded=3524, processed=3524, warnings=31)
 - **bns/CPI_CONTRIBUTION_YTD** — fetch+validate+process: ok (downloaded=3524, processed=3524, warnings=31)
-- **imf/IMF_BOP_QUARTERLY** — fetch+validate+process: ok (downloaded=88192, processed=88192, warnings=31)
-- **imf/IMF_BOP_ANNUAL** — fetch+validate+process: ok (downloaded=22443, processed=22443, warnings=31)
-- **imf/IMF_IIP_QUARTERLY** — fetch+validate+process: ok (downloaded=43263, processed=43263, warnings=31)
-- **imf/IMF_IIP_ANNUAL** — fetch+validate+process: ok (downloaded=10711, processed=10711, warnings=31)
-- **imf/IMF_GFS_OPERATIONS_KZT** — fetch+validate+process: ok (downloaded=26178, processed=26178, warnings=31)
-- **imf/IMF_GFS_OPERATIONS_PCT_GDP** — fetch+validate+process: ok (downloaded=26302, processed=26302, warnings=31)
-- **imf/IMF_GFS_COFOG_KZT** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=31)
-- **imf/IMF_GFS_COFOG_PCT_GDP** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=31)
-- **imf/IMF_GFS_BALANCE_SHEET_KZT** — fetch+validate+process: ok (downloaded=5185, processed=5185, warnings=31)
-- **imf/IMF_GFS_BALANCE_SHEET_PCT_GDP** — fetch+validate+process: ok (downloaded=5027, processed=5027, warnings=31)
-- **imf/IMF_QGFS_KZT** — fetch+validate+process: ok (downloaded=3514, processed=3514, warnings=31)
-- **wb/WDI_KAZ** — fetch+validate+process: ok (downloaded=34407, processed=34407, warnings=31)
+- **imf/IMF_BOP_QUARTERLY** — fetch+validate+process: ok (downloaded=88192, processed=88192, warnings=32)
+- **imf/IMF_BOP_ANNUAL** — fetch+validate+process: ok (downloaded=22443, processed=22443, warnings=32)
+- **imf/IMF_IIP_QUARTERLY** — fetch+validate+process: ok (downloaded=43263, processed=43263, warnings=32)
+- **imf/IMF_IIP_ANNUAL** — fetch+validate+process: ok (downloaded=10711, processed=10711, warnings=32)
+- **imf/IMF_GFS_OPERATIONS_KZT** — fetch+validate+process: ok (downloaded=26178, processed=26178, warnings=32)
+- **imf/IMF_GFS_OPERATIONS_PCT_GDP** — fetch+validate+process: ok (downloaded=26302, processed=26302, warnings=32)
+- **imf/IMF_GFS_COFOG_KZT** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=32)
+- **imf/IMF_GFS_COFOG_PCT_GDP** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=32)
+- **imf/IMF_GFS_BALANCE_SHEET_KZT** — fetch+validate+process: ok (downloaded=5185, processed=5185, warnings=32)
+- **imf/IMF_GFS_BALANCE_SHEET_PCT_GDP** — fetch+validate+process: ok (downloaded=5027, processed=5027, warnings=32)
+- **imf/IMF_QGFS_KZT** — fetch+validate+process: ok (downloaded=3514, processed=3514, warnings=32)
+- **wb/WDI_KAZ** — fetch+validate+process: ok (downloaded=34407, processed=34407, warnings=32)
 - **nbk/LOANS_BY_CREDITOR_TYPE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=445&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512ee84680>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=470&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512ee85250>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NBK_MONETARY_SURVEY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=50&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151365e6b10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NBK_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=8485, processed=8485, warnings=31)
 - **nbk/BANKS_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=9176, processed=9176, warnings=31)
 - **nbk/BANKING_SYSTEM_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=6761, processed=6761, warnings=31)
 - **nbk/OFC_SURVEY** — fetch+validate+process: ok (downloaded=2068, processed=2068, warnings=31)
 - **nbk/FINANCIAL_SECTOR_SURVEY** — fetch+validate+process: ok (downloaded=893, processed=893, warnings=31)
 - **nbk/BANKS_GOV_HOLDING_BORROWINGS** — fetch+validate+process: ok (downloaded=609, processed=609, warnings=12)
-- **damu/DAMU_SUBSIDISED_LOANS_ANNUAL** — fetch+validate+process: ok (downloaded=6667, processed=6667, warnings=31)
-- **damu/DAMU_SUBSIDISED_LOANS_MONTHLY** — fetch+validate+process: ok (downloaded=3110, processed=3110, warnings=31)
-- **nbk/INFLATION_EXPECTATIONS_SURVEY** — fetch+validate+process: ok (downloaded=22128, processed=22128, warnings=31)
-- **nbk/PROFESSIONAL_FORECASTS_SURVEY** — fetch+validate+process: ok (downloaded=740, processed=740, warnings=31)
+- **damu/DAMU_SUBSIDISED_LOANS_ANNUAL** — fetch+validate+process: ok (downloaded=6667, processed=6667, warnings=32)
+- **damu/DAMU_SUBSIDISED_LOANS_MONTHLY** — fetch+validate+process: ok (downloaded=3110, processed=3110, warnings=32)
+- **nbk/INFLATION_EXPECTATIONS_SURVEY** — fetch+validate+process: ok (downloaded=22128, processed=22128, warnings=32)
+- **nbk/PROFESSIONAL_FORECASTS_SURVEY** — fetch+validate+process: ok (downloaded=740, processed=740, warnings=32)
 - **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f1d9a60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINISHED_GOODS_PRICE_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=387&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f1db1d0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=364&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f1dab70>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=363&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f1dbf80>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/DEMAND_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=366&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151364c0fb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRICE_FACTORS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=384&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151364c0c50>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
-- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: kase_ifrs: no balance sheet read for ['FPKR', 'KZAG']
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS** — fetch+validate+process: ok (downloaded=1964, processed=1964, warnings=32)
 - **bns/IMPORT_PRICE_INDEX_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1611, processed=1611)
 - **bns/IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1611, processed=1611)
 - **bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1575, processed=1575, warnings=2)
 - **bns/IMPORT_PRICE_INDEX_YOY_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=960, processed=960, warnings=1)
-- **nbk/EXCHANGE_RATES_OFFICIAL_MONTHLY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+- **nbk/EXCHANGE_RATES_OFFICIAL_MONTHLY** — fetch+validate+process: ok (downloaded=5322, processed=5322, warnings=12)
 - **comtrade/IMPORTS_BY_PARTNER_COMTRADE** — fetch+validate+process: ok (downloaded=9319, processed=9319, warnings=32)
 - **gfss/SOCIAL_CONTRIBUTIONS_BY_REGION** — fetch+validate+process: ok (downloaded=7215, processed=7215, warnings=32)
 - **nbk/PENSION_FUND_FLOWS_YTD** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=25&page=0&pageSize=500 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512f0b0350>, 'Connection to data.nationalbank.kz timed out. (connect timeout=30)'))
-- **derived/NEER_IMPORT_WEIGHTED** — fetch+validate+process: ok (downloaded=744, processed=744, warnings=1)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **derived/NEER_IMPORT_WEIGHTED** — fetch+validate+process: ok (downloaded=746, processed=746, warnings=1)
 - **derived/NEER_IMPORT_WEIGHTS** — fetch+validate+process: ok (downloaded=1165, processed=1165, warnings=31)
 - **minfin/REGIONAL_BUDGETS_YTD** — fetch+validate+process: ok (downloaded=82978, processed=82978, warnings=84)
 - **minfin/RB_QUASIFISCAL_YTD** — fetch+validate+process: ok (downloaded=8364, processed=8364, warnings=39)
-- **imf/IMF_WEO_WORLD** — fetch+validate+process: ok (downloaded=82757, processed=82757, warnings=31)
+- **imf/IMF_WEO_WORLD** — fetch+validate+process: ok (downloaded=82757, processed=82757, warnings=32)
 - **bns/CPI_WEIGHTS** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=24)
 - **derived/CPI_WEIGHTS_ESTIMATED** — fetch+validate+process: ok (downloaded=85, processed=85, warnings=5)
 - **derived/GVA_VOLUME_INDEX_BY_SECTION_DISCRETE** — fetch+validate+process: ok (downloaded=1729, processed=1729, warnings=31)
-- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3861, processed=3861, warnings=3)
+- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3861, processed=3861, warnings=1)
 - **derived/TARIFF_CHANGE_MONTHS** — fetch+validate+process: ok (downloaded=305, processed=305, warnings=31)
-- **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=1)
-- **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=31)
-- **cisstat/CIS_POPULATION** — fetch+validate+process: ok (downloaded=2814, processed=2814, warnings=12)
-- **cisstat/CIS_MIGRATION** — fetch+validate+process: ok (downloaded=3009, processed=3009, warnings=33)
+- **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=2)
+- **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=32)
+- **cisstat/CIS_POPULATION** — fetch+validate+process: ok (downloaded=2814, processed=2814, warnings=13)
+- **cisstat/CIS_MIGRATION** — fetch+validate+process: ok (downloaded=3009, processed=3009, warnings=32)
 - **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=286&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151362a3d10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FDI_GROSS_INFLOW_BY_COUNTRY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=287&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151362a1280>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_ISSUED_BY_INDUSTRY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=493&page=0&pageSize=5000&startDate=2026-06-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151245f29c0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_ISSUED_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=493&page=0&pageSize=5000&startDate=2026-06-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715126bae030>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **bns/HOUSING_PRICE_INDEX_BY_CITY** — fetch+validate+process: ok (downloaded=17705, processed=17705, warnings=10)
 - **bns/HOUSING_PRICE_M2_BY_CITY** — fetch+validate+process: ok (downloaded=9146, processed=9146, warnings=13)
 - **bns/AGRI_PRODUCER_PRICE_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=17840, processed=17840)
@@ -1670,27 +1346,27 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **bns/LEGAL_ENTITIES_BY_REGION** — fetch+validate+process: ok (downloaded=6959, processed=6959, warnings=21)
 - **bns/WAGE_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=798, processed=798)
 - **nbk/LOANS_STOCK_BY_INDUSTRY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=488&page=0&pageSize=5000&startDate=2026-06-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x715107e93cb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_STOCK_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=488&page=0&pageSize=5000&startDate=2026-06-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151053c8b60>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **imf/IMF_FSI_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=195, processed=195, warnings=1)
 - **nbk/LOAN_PORTFOLIO_QUALITY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=47&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151053c9c10>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=430&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151053cbcb0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **mne/GOV_MACRO_FORECAST_VINTAGES** — fetch+validate+process: ok (downloaded=1248, processed=1248, warnings=6)
 - **nbk/NBK_FORECAST_ROUNDS** — fetch+validate+process: ok (downloaded=245, processed=245, warnings=3)
 - **nbk/NBK_FX_INTERVENTIONS** — fetch+validate+process: ok (downloaded=414, processed=414, warnings=31)
 - **nbk/NBK_OPEN_POSITION** — fetch+validate+process: ok (downloaded=1586, processed=1586, warnings=31)
 - **nbk/NBK_DEPOSIT_AUCTIONS** — fetch+validate+process: ok (downloaded=285, processed=285, warnings=7)
 - **nbk/LOAN_RATES_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=27&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x7151366186e0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_RATES_BY_MATURITY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=486&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512ef12540>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=17&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71512ef12e70>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOV_SECURITIES_SECONDARY_MARKET** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='data.nationalbank.kz', port=443): Max retries exceeded with url: /api/v1/data?formId=16&page=0&pageSize=5000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nationalbank.kz', port=443) at 0x71510d646fc0>, 'Connection to data.nationalbank.kz timed out. (connect timeout=120)'))
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **bns/VACANCIES_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=1779, processed=1779, warnings=31)
 - **bns/EMPLOYEE_SEPARATIONS_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=798, processed=798, warnings=17)
 - **bns/REGISTERED_UNEMPLOYED_SHARE** — fetch+validate+process: ok (downloaded=119, processed=119, warnings=19)
@@ -1698,8 +1374,8 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD** — fetch+validate+process: ok (downloaded=14168, processed=14168, warnings=31)
 - **bns/INVESTMENT_BY_SOURCE_BY_REGION** — fetch+validate+process: ok (downloaded=2455, processed=2455, warnings=31)
 - **kase/KASE_INDICES** — fetch+validate+process: ok (downloaded=1788, processed=1788, warnings=31)
-- **kase/KASE_CORPORATE_BOND_VOLUMES** — fetch+validate+process: ok (downloaded=282, processed=282, warnings=31)
-- **kmg/KMG_OIL_PRODUCTION_AND_TRANSPORT** — fetch+validate+process: ok (downloaded=1281, processed=1281, warnings=31)
+- **kase/KASE_CORPORATE_BOND_VOLUMES** — fetch+validate+process: ok (downloaded=282, processed=282, warnings=32)
+- **kmg/KMG_OIL_PRODUCTION_AND_TRANSPORT** — fetch+validate+process: ok (downloaded=1281, processed=1281, warnings=32)
 - **fao/FAO_FOOD_PRICE_INDEX** — fetch+validate+process: ok (downloaded=2652, processed=2652)
 - **un/UN_WPP_POPULATION** — fetch+validate+process: ok (downloaded=3575, processed=3575, warnings=32)
 - **bns/FREIGHT_BY_MODE_MONTHLY** — fetch+validate+process: ok (downloaded=1521, processed=1521, warnings=31)
@@ -1735,7 +1411,7 @@ NBK_OPEN_POSITION (10), EUROBOND_SPREAD_BY_ISSUE (5), KZ_EUROBOND_SPREAD (1)
 - **nbk/DEPOSITS_BY_CURRENCY** — fetch+validate+process: ok (downloaded=7287, processed=7287, warnings=31)
 - **bns/SOCIAL_FOOD_PRICES_WEEKLY** — fetch+validate+process: ok (downloaded=1457, processed=1457)
 - **bns/SOCIAL_FOOD_PRICES_WEEKLY_2022_2025** — fetch+validate+process: ok (downloaded=3933, processed=3933, warnings=2)
-- **bns/WAGE_ARREARS_QUARTERLY** — fetch+validate+process: ok (downloaded=1126, processed=1126, warnings=31)
+- **bns/WAGE_ARREARS_QUARTERLY** — fetch+validate+process: ok (downloaded=1126, processed=1126, warnings=32)
 - **derived/DOLLARIZATION** — fetch+validate+process: ok (downloaded=1549, processed=1549, warnings=6)
 - **derived/MONEY_MULTIPLIER** — fetch+validate+process: ok (downloaded=1576, processed=1576, warnings=3)
 - **derived/MONEY_VELOCITY** — fetch+validate+process: ok (downloaded=252, processed=252)

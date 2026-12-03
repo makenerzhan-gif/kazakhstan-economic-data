@@ -1,6 +1,6 @@
 {
   "source_url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/FSIC/+/KAZ.S12CFSI.FSI626_CFSI_PT.Q",
-  "downloaded_at": "2026-12-03T11:21:24.685692",
+  "downloaded_at": "2026-12-03T17:50:00.416909",
   "dataflow": "FSIC",
   "version": "+",
   "series_key": "KAZ.S12CFSI.FSI626_CFSI_PT.Q"

@@ -201,7 +201,7 @@
  },
  "EXCHANGE_RATES_OFFICIAL_MONTHLY": {
   "changed": "2026-12-03",
-  "sha": "0d3cd1a14809d34a"
+  "sha": "9f089ce66cc61184"
  },
  "EXPORTS_VALUE_BY_COMMODITY_GROUP": {
   "changed": "2026-12-03",
@@ -685,7 +685,7 @@
  },
  "KASE_INDICES": {
   "changed": "2026-12-03",
-  "sha": "3e45573c3d5c5ad4"
+  "sha": "1783698a858ad4bb"
  },
  "KEI_MONTHLY": {
   "changed": "2026-12-03",
@@ -805,7 +805,7 @@
  },
  "MONETARY_CONDITIONS": {
   "changed": "2026-12-03",
-  "sha": "64f93de558cf777b"
+  "sha": "34cd70f81addfa9a"
  },
  "MONEY_MULTIPLIER": {
   "changed": "2026-12-03",
@@ -845,7 +845,7 @@
  },
  "NEER_IMPORT_WEIGHTED": {
   "changed": "2026-12-03",
-  "sha": "496a8d1c7d6f46ca"
+  "sha": "d53cf7ada7585aaa"
  },
  "NEER_IMPORT_WEIGHTS": {
   "changed": "2026-12-03",
@@ -901,7 +901,7 @@
  },
  "OUTPUT_GAP": {
   "changed": "2026-12-03",
-  "sha": "4324c689d78aae61"
+  "sha": "eb2b8cd106fffe31"
  },
  "PENSION_FUND_FLOWS_YTD": {
   "changed": "2026-12-03",
@@ -1277,6 +1277,6 @@
  },
  "YIELD_CURVE_SPREADS": {
   "changed": "2026-12-03",
-  "sha": "d33dcd402436ce77"
+  "sha": "d31b013196389220"
  }
 }
