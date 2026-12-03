@@ -1,43 +1,7 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — a faster daily run; dollarisation and yield-curve spreads» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — stale series explained, a skipped bulletin, parallel updaters, PR tests, dashboard; eleven new datasets (the «сделай все» request)» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
-
-## 2026-11-13 — stale series explained, a skipped bulletin, parallel updaters, PR tests, dashboard; eleven new datasets (the «сделай все» request)
-
-**Found and fixed**: the Statistical Bulletin posted 2026-11-05 is titled «Statistical Bulletin …» (capital B); nine
-case-sensitive title tests in minfin.py skipped it, so every bulletin series stood one edition behind.
-
-**Stale series** (scripts/lib/staleness.py): a report section and an Actions warning for series whose newest observation is
-older than the frequency allows (daily 20, monthly 150, quarterly 330, annual 700 days). The 30 found: in 29 the source has
-nothing newer (15 NF_*_YTD -- Minfin has posted no National Fund statement after 1 July 2026; five NBK form-314 bank ratios
-frozen since 2024-04 and already superseded; retail food / non-food on Taldau to 2026-04; IMF CTOT to 2026-05; FSI_ROA / ROE
-to 2025-Q4; passenger turnover, doctors, beds); NBK_DEBT is blank at the source from 2026-01. Each says why in
-config/indicators.yaml (`stale_ok`, or the `lifecycle` it had) and is listed quietly; a new unexplained one raises the warning.
-
-**Run**: BNS, NBK, Minfin and the small agencies in separate processes (update_all.PARALLEL_GROUPS; UPDATE_ALL_SERIAL=1 for
-the old order); model_data/ rebuilt and tested at the end of the run, the previous panel restored on any failure;
-docs/dashboard.html rebuilt (scripts/build_dashboard.py: ten charts, six tiles); logs/ no longer committed.
-**CI**: tests.yml runs pytest on every pull request; update.yml opens an issue (label pipeline-run) when a run or a dataset fails.
-
-**New derived datasets**: MONEY_MULTIPLIER, MONEY_VELOCITY, LABOUR_COST_INDICATORS (unit labour cost, productivity, real wage,
-profit balance to GDP), REAL_SOCIAL_STANDARDS (real MZP and minimum pension, Kaitz index); DOLLARIZATION gains all deposits,
-legal entities and individuals from 1998 (68.8 % of deposits in FX at 2016-01-01, 18.7 % at 2026-10-01).
-
-**New data**:
-1. DEPOSITS_BY_CURRENCY (fetchers/nbk_deposits.py): the NBK deposits page records, 346 months from 1997-12, by currency and
-   holder. Open-data form 62 is not used -- its legal-entity rows disagree with the page for 2022 and at the latest date.
-2. SOCIAL_FOOD_PRICES_WEEKLY (2026 basket, 31 items) and SOCIAL_FOOD_PRICES_WEEKLY_2022_2025 (19 items): Taldau 703112,
-   weekly period; taldau_regional now reads `frequency: weekly` (each ISO week dated its Wednesday) and `national_only`.
-3. WAGE_ARREARS_QUARTERLY: overdue and total wage payables of large and medium enterprises, 2015 Q1 on (Taldau 703173 / 703172).
-4. Annual budget plan, eight scalars (STATE_BUDGET_*_PLAN, REPUBLICAN_BUDGET_*_PLAN: revenue, tax revenue, expenditure,
-   deficit) from the bulletin's «табл 2»; parsed offline from 12 archived editions, the first run is the live check.
-Already in the pipeline: Government accounts with the NBK (NBK_SURVEY_HISTORY item CB.n_d_a_minus_obligation, 3.9 trn KZT at
-2026-11-01) and monthly physical output (INDUSTRY_PRODUCTION_PHYSICAL_BY_REGION_MONTHLY). Not found in machine-readable
-form: housing purchase-sale deals (only a monthly news text). Not connected: the period plan from Minfin's monthly budget
-execution report; the National Fund oil taxes from the cash-control-account report.
-
-Tests: tests/test_run_speed.py, tests/test_analytics.py, tests/test_new_sources_2026_11c.py (904 in all).
 
 ## 2026-11-13 — tax receipts by economic activity: no KGD table exists; the Audit Chamber's structure and BNS environmental taxes connected instead
 
@@ -650,3 +614,21 @@ KZT): `data/reference/nf_annual_reports_2004_2007.csv` (65 values), identities i
   over their annual volumes); from 1 Jul 2006 the direct taxes of oil-sector enterprises. A series across 2005/2006 needs a note on that.
 - Not found: reports for 2001-2003 (an adilet draft decree exists for 2001 only; a 2013 article says the 2003 report was never published) and 2008.
   Annual 2001-2003 receipts remain unavailable from open sources.
+
+## 2026-12-03 — NF_OIL_RECEIPTS_ANNUAL (2004-2025) and the annual producer price index of oil and gas extraction (1992-2025)
+
+- **`NF_OIL_RECEIPTS_ANNUAL`** (minfin, million KZT, annual): the taxes of oil-sector enterprises credited to the National Fund. 2004-2007: the annual
+  reports (decrees 1640/2005, 173/2006, 343/2007, 630/2008; `data/reference/nf_annual_reports_2004_2007.csv`): 120.8, 343.6, 672.1, 1 037.1 bn KZT.
+  2008 is **missing** (the royalty of that year is in no open source; the seven taxes of KGD without it would understate). 2009-2017: the sum of the
+  seven `NF_*_YTD` taxes in December (1 371.4 bn in 2009, 3 467.4 bn in 2014, 1 130.1 bn in 2016); 2018 onward: `NF_OIL_DIRECT_TAXES_YTD` of the Minfin
+  report as of 1 January (6 398.4 bn in 2022, 3 725.2 bn in 2025). The seven taxes equal the Minfin total to rounding in all eight years 2018-2025.
+  Not one definition throughout: in 2004-2005 the fund received official transfers equal to the excess of the raw-material sector's receipts
+  over their annual volumes (corporate income tax, royalty, PSA share only), from 1 July 2006 the taxes themselves. The fetcher reads gov.kz (403 from the
+  session's sandbox, as on 30 Nov), so the processed file was written once from the stored `NF_*_YTD` series; the next scheduled run recomputes it
+  from the Minfin reports (`tests/test_nf_oil_receipts_annual.py` runs the whole fetcher on those stored series).
+- **`PPI_OIL_EXTRACTION_DEC_ANNUAL`** (1992-2025, December against the previous December) and **`PPI_OIL_EXTRACTION_AVG_ANNUAL`** (1998-2025, the year
+  against the previous year): stat.gov.kz element 1626, sheet «ИЦП_ВЭД», the row «Добыча сырой нефти и природного газа» in the two blocks
+  (`fetchers/bns_oil_sector.py::parse_ppi_oil_annual`). December of `PPI_OIL_EXTRACTION_YOY` equals the annual December index in 2011-2025. 1992 reads
+  10 773.4 and 1993 635.9 (hyperinflation, as published); 2021 179.8 (Dec/Dec), 2025 86.4 (Dec/Dec) and 96.7 (year on year).
+  The annual average-on-average index is another definition than the mean of the twelve monthly indices (2022: 137.6 against 140.3).
+- Not done: the share of oil receipts in budget revenue (the fund's receipts are outside the state budget; the denominator needs a decision).

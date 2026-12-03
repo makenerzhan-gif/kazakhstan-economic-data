@@ -121,3 +121,44 @@ def test_a_share_of_two_lines_is_ratio_in_percent_and_needs_twelve_months(monkey
     assert [r["value"] for r in update_derived.derive(ind, rows) if r["date"] == "2016-01-01"] == [25.0]
     ind["derived_from"]["annual"] = True
     assert update_derived.derive(ind, rows) == [{"date": "2015-12-31", "value": 50.0, "transformation": "level"}]
+
+
+def _ppi_workbook(oil_row_avg=True):
+    import io
+    import openpyxl
+    years = list(range(1992, 2026))                                             # the sheet's 34 columns
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    ws.title = s.PPI_ANNUAL_SHEET
+    ws.append(["title"])
+    ws.append([None] * 33 + ["в процентах"])
+    ws.append([None] + [str(y) for y in years])
+    ws.append([s.PPI_BLOCKS["dec"]])
+    ws.append(["Промышленная продукция"] + [1.0] * 34)
+    ws.append([s.PPI_OIL_ROW + " "] + [110.7 if y == 1996 else 114.0 if y == 1997 else 78.5 if y == 1998 else 100.0 for y in years])
+    ws.append([s.PPI_BLOCKS["avg"]])
+    ws.append(["Промышленная продукция"] + ["…" if y < 1998 else 100.8 for y in years])
+    if oil_row_avg:
+        ws.append([s.PPI_OIL_ROW + " "] + ["…" if y < 1998 else 95.9 if y == 1998 else 101.0 for y in years])
+    buf = io.BytesIO()
+    wb.save(buf)
+    return buf.getvalue()
+
+
+def test_annual_ppi_blocks_are_read_by_their_headers_and_the_dots_are_not_values():
+    parsed = s.parse_ppi_oil_annual(_ppi_workbook())
+    assert len(parsed["dec"]) == 34 and parsed["dec"]["1996-12-31"] == 110.7 and parsed["dec"]["1998-12-31"] == 78.5
+    assert min(parsed["avg"]) == "1998-12-31" and len(parsed["avg"]) == 28 and parsed["avg"]["1998-12-31"] == 95.9
+
+
+def test_a_missing_oil_row_is_a_structural_change():
+    with pytest.raises(validation.StructuralChangeError):
+        s.parse_ppi_oil_annual(_ppi_workbook(oil_row_avg=False))
+
+
+def test_annual_ppi_covers_1992_and_1998_and_december_equals_the_monthly_year_on_year():
+    dec, avg = _series("bns", "ppi_oil_extraction_dec_annual"), _series("bns", "ppi_oil_extraction_avg_annual")
+    assert min(dec) == "1992-12-31" and min(avg) == "1998-12-31" and max(dec) == max(avg)
+    monthly = _series("bns", "ppi_oil_extraction_yoy")
+    for year in range(2011, 2026):
+        assert abs(dec[f"{year}-12-31"] - monthly[f"{year}-12-01"]) < 0.06, year

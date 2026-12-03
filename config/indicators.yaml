@@ -4586,6 +4586,32 @@ indicators:
     observation_type: period_total
     observation_evidence: "JODI-Oil World Database: месячный поток (KTONS), не накопление"
 
+  - id: PPI_OIL_EXTRACTION_DEC_ANNUAL
+    name_ru: "Индекс цен производителей, добыча сырой нефти и природного газа (ОКЭД 06), декабрь к декабрю, год, с 1992 г."
+    name_en: "Producer price index, crude oil and natural gas extraction, December on December, annual, from 1992"
+    agency: bns
+    frequency: annual
+    unit: "index, previous December = 100"
+    category: prices
+    source_status: confirmed
+    observation_type: comparison_index
+    observation_evidence: "элемент 1626, лист «ИЦП_ВЭД»: «На конец периода к декабрю предыдущего года», в процентах"
+    comparison_basis: yoy
+    comparison_basis_evidence: "декабрь к декабрю предыдущего года -- то же, что тот же месяц прошлого года для декабря"
+
+  - id: PPI_OIL_EXTRACTION_AVG_ANNUAL
+    name_ru: "Индекс цен производителей, добыча сырой нефти и природного газа (ОКЭД 06), год к предыдущему году, с 1998 г."
+    name_en: "Producer price index, crude oil and natural gas extraction, year on previous year, annual, from 1998"
+    agency: bns
+    frequency: annual
+    unit: "index, previous year = 100"
+    category: prices
+    source_status: confirmed
+    observation_type: comparison_index
+    observation_evidence: "элемент 1626, лист «ИЦП_ВЭД»: «К предыдущему году», в процентах"
+    comparison_basis: yoy
+    comparison_basis_evidence: "единица: к предыдущему году"
+
   - id: INDUSTRIAL_OUTPUT
     name_ru: "Объём промышленного производства"
     name_en: "Industrial Output"
@@ -5279,6 +5305,17 @@ indicators:
     cumulation: year_to_date
     observation_evidence: "Отчёт МФ о поступлениях и использовании Национального фонда «на 1 <месяц>» = январь–предыдущий месяц; сумма двух строк отчёта: прямые налоги + другие поступления нефтяного сектора"
     stale_ok: "Minfin has posted no «Отчёт о поступлениях и использовании Национального фонда» after the edition «на 1 июля 2026» (doc 1066025, posted 2026-09-14); the editions for 1 May and 1 June 2026 were never posted either (checked 2026-11-13 under activities 7294 and 9394 and by title). No other published source carries this line monthly."
+
+  - id: NF_OIL_RECEIPTS_ANNUAL
+    name_ru: "Налоги нефтяного сектора, поступившие в Национальный фонд, за год, с 2004 г."
+    name_en: "Oil-sector taxes credited to the National Fund, annual, from 2004"
+    agency: minfin
+    frequency: annual
+    unit: "million KZT"
+    category: fiscal
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "отчёты о формировании и использовании Национального фонда (указы 2005-2008 гг.) и декабрьские значения нарастающих итогов NF_*_YTD: поток за календарный год"
 
   - id: NF_PRIVATIZATION_YTD
     name_ru: "Поступления в Национальный фонд от приватизации и передачи активов в конкурентную среду, нарастающим итогом с начала года, помесячно"

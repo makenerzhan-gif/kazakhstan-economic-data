@@ -1,0 +1,21 @@
+{
+  "source": "bns",
+  "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
+  "dataset_id": "taldau-index-element-1626",
+  "indicator_id": "PPI_OIL_EXTRACTION_AVG_ANNUAL",
+  "indicator_name": "Producer price index, crude oil and natural gas extraction, year on previous year, annual, from 1998",
+  "description": "Индекс цен производителей, добыча сырой нефти и природного газа (ОКЭД 06), год к предыдущему году, с 1998 г.",
+  "frequency": "annual",
+  "unit": "index, previous year = 100",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Index, the year against the previous year = 100: producer prices in ОКЭД 06, stat.gov.kz element 1626 (sheet «ИЦП_ВЭД», block «К предыдущему году»), 1998 onward («…» before). Not the mean of twelve monthly year-on-year indices (2022: 137.6 against 140.3), another definition.",
+  "publication_date": null,
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
+  "period_start": "1998-12-31",
+  "period_end": "2025-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}
