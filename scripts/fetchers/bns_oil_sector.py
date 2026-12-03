@@ -17,6 +17,10 @@ on month and against the same month of the previous year, from 2011-01.
 """
 from __future__ import annotations
 
+import io
+
+import openpyxl
+
 from fetchers import bns, bns_oil_gas as g
 from lib import validation
 
@@ -112,3 +116,56 @@ def _ppi(cmp_term: str, indicator_id: str, what: str):
 
 fetch_ppi_oil_extraction_mom = _ppi(PPI_MOM, "PPI_OIL_EXTRACTION_MOM", "previous month")
 fetch_ppi_oil_extraction_yoy = _ppi(PPI_YOY, "PPI_OIL_EXTRACTION_YOY", "same month of the previous year")
+
+
+# --- annual producer price index of ОКЭД 06 from 1992: stat.gov.kz element 1626, sheet «ИЦП_ВЭД» ---------------------------------------
+PPI_ANNUAL_URL = "https://stat.gov.kz/api/iblock/element/1626/file/ru/"
+PPI_ANNUAL_SHEET = "ИЦП_ВЭД"
+PPI_OIL_ROW = "Добыча сырой нефти и природного газа"
+PPI_BLOCKS = {"dec": "На конец периода к декабрю предыдущего года", "avg": "К предыдущему году"}
+
+
+def parse_ppi_oil_annual(content: bytes) -> dict[str, dict[str, float]]:
+    """{'dec': {date: index}, 'avg': {date: index}} of the oil and gas row in the two blocks of the sheet: December against the
+    previous December (1992-) and the year against the previous year (1998-; «…» before is not a value). Dated 31 December."""
+    wb = openpyxl.load_workbook(io.BytesIO(content), read_only=True, data_only=True)
+    if PPI_ANNUAL_SHEET not in wb.sheetnames:
+        raise validation.StructuralChangeError(f"STRUCTURAL CHANGE DETECTED in bns/PPI_OIL_EXTRACTION annual: no sheet {PPI_ANNUAL_SHEET!r} in element 1626 ({wb.sheetnames})")
+    rows = [list(r) for r in wb[PPI_ANNUAL_SHEET].iter_rows(values_only=True)]
+    year_row = next((r for r in rows if sum(1 for c in r if str(c).strip().isdigit() and 1990 < int(str(c).strip()) < 2100) >= 20), None)
+    if year_row is None:
+        raise validation.StructuralChangeError("STRUCTURAL CHANGE DETECTED in bns/PPI_OIL_EXTRACTION annual: no row of years in element 1626")
+    out: dict[str, dict[str, float]] = {}
+    for key, header in PPI_BLOCKS.items():
+        start = next((i for i, r in enumerate(rows) if r and isinstance(r[0], str) and r[0].strip() == header), None)
+        row = next((r for r in rows[start + 1:start + 60] if r and isinstance(r[0], str) and r[0].strip() == PPI_OIL_ROW), None) if start is not None else None
+        if row is None:
+            raise validation.StructuralChangeError(f"STRUCTURAL CHANGE DETECTED in bns/PPI_OIL_EXTRACTION annual: no row {PPI_OIL_ROW!r} under {header!r} in element 1626")
+        values = {}
+        for year, cell in zip(year_row, row):
+            if str(year).strip().isdigit() and isinstance(cell, (int, float)):
+                values[f"{int(str(year).strip())}-12-31"] = float(cell)
+        out[key] = values
+    return out
+
+
+def _ppi_annual(key: str, indicator_id: str, note: str):
+    def fetch() -> tuple[list[dict], dict]:
+        content = bns._download(PPI_ANNUAL_URL)
+        bns._save_raw(indicator_id, content, "xlsx", {"source_url": PPI_ANNUAL_URL, "element_id": 1626})
+        values = parse_ppi_oil_annual(content)[key]
+        _need(values, indicator_id, "ОКЭД 06 annual producer prices")
+        return _records(values), _manifest("element-1626", "annual", note)
+    fetch.__name__ = f"fetch_{indicator_id.lower()}"
+    return fetch
+
+
+fetch_ppi_oil_extraction_dec_annual = _ppi_annual(
+    "dec", "PPI_OIL_EXTRACTION_DEC_ANNUAL",
+    "Index, December against the previous December = 100: producer prices in ОКЭД 06 «Добыча сырой нефти и природного газа», stat.gov.kz "
+    "element 1626 (sheet «ИЦП_ВЭД», block «На конец периода к декабрю предыдущего года»), 1992 onward; 1992-1996 are the years of high inflation "
+    "(1992: 10 773.4). December of the monthly PPI_OIL_EXTRACTION_YOY equals it in 2011-2025.")
+fetch_ppi_oil_extraction_avg_annual = _ppi_annual(
+    "avg", "PPI_OIL_EXTRACTION_AVG_ANNUAL",
+    "Index, the year against the previous year = 100: producer prices in ОКЭД 06, stat.gov.kz element 1626 (sheet «ИЦП_ВЭД», block «К предыдущему "
+    "году»), 1998 onward («…» before). Not the mean of twelve monthly year-on-year indices (2022: 137.6 against 140.3), another definition.")
