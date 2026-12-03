@@ -734,3 +734,17 @@ issues:
       For 2017 take GVA_MINING_OIL (06 + 09 from 4445, 5 996 816.0); treat GVA_MINING_OIL_06 in 2017 as missing or
       lower by the 4445 difference only with the 09 split known (it is not published for that vintage).
 
+  - id: jodi_2017_05_copied_april
+    kind: error
+    variable: OIL_CRUDE_PRODUCTION_JODI
+    observations:
+      - {date: "2017-05-01", value: 5985.0}
+      - {date: "2017-04-01", value: 5985.0}
+    evidence: >
+      data/raw/jodi/jodi_kz_ktons.csv: in 2017-05 the six production and refinery flows (crude 5985, NGL 1113, gasoline 206,
+      gas/diesel 335, residual fuel 216, jet kerosene 3, all products 1219 thousand tonnes) are the same numbers as in 2017-04,
+      while 2017-03 and 2017-06 differ (6242 and 6001 for crude). BNS has 6169.8 for oil with condensate in 2017-05; crude + NGL
+      of JODI is 1.84 % below it. Exports (5374 in April, 5781 in May) are not repeated.
+    advice: >
+      Treat 2017-05 as missing in OIL_CRUDE_PRODUCTION_JODI, OIL_NGL_PRODUCTION_JODI and the five *_OUTPUT_JODI series.
+

@@ -633,3 +633,23 @@ now also scalars (`derived_from`, no new download):
   reference CSV for earlier years). 1995-2014 is UN Comtrade (`data/reference/comtrade_kz_exports_fuels.csv`, request in its
   README); 2015 on is BNS. 2022 is missing in both annual series because the BNS sets lack 2022-09. Fuels were 25.0 % of
   exports in 1995, 76.4 % in 2014, 67.7 % in 2015, 54.5 % in 2025; crude 15.2 %, 67.5 %, 58.3 %, 50.5 %.
+
+## 2026-12-03 — JODI-Oil: crude and condensate apart, crude exports, refinery output (8 indicators, new agency `jodi`)
+
+`fetchers/jodi.py`, `data/raw/jodi/` (README there): Kazakhstan's monthly oil statistics as reported to the Joint Organisations
+Data Initiative, thousand tonnes, from 2002. History from the all-years archives (23.6 and 58.8 MB, one-off), a run refreshes the
+current year's two annual files (about 27 MB; last year's too until March) and keeps the stored rows if JODI is down.
+
+- `OIL_CRUDE_PRODUCTION_JODI` (2002-), `OIL_NGL_PRODUCTION_JODI` (2016-): crude without condensate, and NGL = gas condensate.
+  Crude + NGL equals BNS's `OIL_PRODUCTION` in the 128 months 2016-01..2026-08 to a mean of 0.03 % (largest 1.84 %, 2017-05).
+  NGL before 2016 is partial (585 and 251 thousand tonnes in 2014 and 2015) and is not taken. Condensate 2016-2025: 11.6-13.3 Mt a year,
+  12 672 in 2025; crude 65.6 -> 86.6 Mt (2016 -> 2025).
+- `OIL_EXPORTS_JODI` (2002-): crude exports, volume. Against `OIL_EXPORTS_VOLUME` of BNS the median ratio is 0.996 (range 0.90-1.02).
+- `REFINED_PRODUCTS_OUTPUT_JODI`, `GASOLINE_`, `DIESEL_`, `JET_FUEL_`, `FUEL_OIL_OUTPUT_JODI`: refinery gross output from 2002
+  (jet from 2014-02), the long history of the BNS-based series. JODI's total does **not** show the spikes of BNS's total in
+  2022-05..07 and 2023-01 (it is 32-36 % below BNS there) -- the second source for `refined_products_total_2022_2023`.
+  Diesel is 6-17 % above BNS's in 2015-2016 (definitions differ).
+- Source error registered, values kept: JODI's May 2017 production and refinery values repeat April 2017 in all seven flows
+  (`jodi_2017_05_copied_april`).
+- Gaps as published: crude production 2005-09..11, 2010-01..2012-12, 2013-11 (41 months); the same for the products; exports 71 months.
+- Not taken: refinery intake (JODI's REFINOBS for Kazakhstan is a constant and one tonnage value), demand and stocks flows.

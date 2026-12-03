@@ -4498,6 +4498,94 @@ indicators:
     derived_from: {dataset: EXPORTS_VALUE_BY_COMMODITY_GROUP, item: CRUDE_OIL, over: TOTAL, region: national, annual: true, before: {file: data/reference/comtrade_kz_exports_fuels.csv, numerator: hs2709_usd, denominator: total_usd}}
     derived_note: "Сумма двенадцати месяцев БНС за год (год с пропущенным месяцем не берётся: в обоих наборах нет 2022-09), 2015 и позже; 1995-2014 -- UN Comtrade (экспорт, таможенный режим C00, файл data/reference/comtrade_kz_exports_fuels.csv, запрос и расхождения в UPDATE_LOG 2026-12-03). С 2015 по 2019 и с 2023 Comtrade совпадает с БНС до десятых процента; в 2020-2022 общий итог Comtrade занижен на 12-14 %, поэтому для этих лет Comtrade не используется."
 
+  - id: OIL_CRUDE_PRODUCTION_JODI
+    name_ru: "Добыча сырой нефти без газового конденсата (JODI)"
+    name_en: "Crude Oil Production excluding Condensate (JODI)"
+    agency: jodi
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "JODI-Oil World Database: месячный поток (KTONS), не накопление"
+
+  - id: OIL_NGL_PRODUCTION_JODI
+    name_ru: "Добыча газового конденсата, NGL (JODI), с 2016"
+    name_en: "Gas Condensate (NGL) Production (JODI), from 2016"
+    agency: jodi
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "JODI-Oil World Database: месячный поток (KTONS), не накопление"
+
+  - id: OIL_EXPORTS_JODI
+    name_ru: "Экспорт сырой нефти, объём (JODI)"
+    name_en: "Crude Oil Exports, Volume (JODI)"
+    agency: jodi
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "JODI-Oil World Database: месячный поток (KTONS), не накопление"
+
+  - id: REFINED_PRODUCTS_OUTPUT_JODI
+    name_ru: "Выпуск нефтепродуктов на НПЗ, всего (JODI)"
+    name_en: "Refinery Output, all products (JODI)"
+    agency: jodi
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "JODI-Oil World Database: месячный поток (KTONS), не накопление"
+
+  - id: GASOLINE_OUTPUT_JODI
+    name_ru: "Выпуск бензина на НПЗ (JODI)"
+    name_en: "Refinery Output, Gasoline (JODI)"
+    agency: jodi
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "JODI-Oil World Database: месячный поток (KTONS), не накопление"
+
+  - id: DIESEL_OUTPUT_JODI
+    name_ru: "Выпуск дизельного топлива на НПЗ (JODI)"
+    name_en: "Refinery Output, Gas/Diesel Oil (JODI)"
+    agency: jodi
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "JODI-Oil World Database: месячный поток (KTONS), не накопление"
+
+  - id: JET_FUEL_OUTPUT_JODI
+    name_ru: "Выпуск авиакеросина на НПЗ (JODI)"
+    name_en: "Refinery Output, Jet Kerosene (JODI)"
+    agency: jodi
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "JODI-Oil World Database: месячный поток (KTONS), не накопление"
+
+  - id: FUEL_OIL_OUTPUT_JODI
+    name_ru: "Выпуск мазута на НПЗ (JODI)"
+    name_en: "Refinery Output, Residual Fuel Oil (JODI)"
+    agency: jodi
+    frequency: monthly
+    unit: "thousand tonnes"
+    category: production
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "JODI-Oil World Database: месячный поток (KTONS), не накопление"
+
   - id: INDUSTRIAL_OUTPUT
     name_ru: "Объём промышленного производства"
     name_en: "Industrial Output"
