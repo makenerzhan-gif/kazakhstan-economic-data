@@ -402,3 +402,55 @@ def test_regional_labour_tables_have_no_missing_year():
                   "EMPLOYEES_BY_REGION", "SELF_EMPLOYED_BY_REGION", "UNEMPLOYMENT_RATE_BY_REGION"):
         years = sorted({int(r["date"][:4]) for r in dims.load_processed(ds_id) if r.get("region") == dims.NATIONAL})
         assert years == list(range(years[0], years[-1] + 1)), ds_id
+
+
+# ----------------------------------------------------------------------------- unified file: stable bytes, content dates
+
+def _long_rows():
+    base = {"country": "KZ", "region": "national", "frequency": "annual", "unit": "u", "source": "bns", "source_version": "2026-12-03",
+            "transformation": "level", "last_updated": "2026-12-03", "item_name": "n"}
+    return [{**base, "date": "2025-12-31", "variable": v, "item_code": c, "value": x}
+            for v, c, x in (("A_SET", "x", 1.5), ("A_SET", "y", 2.5), ("B_SET", "x", 3.5))]
+
+
+def test_gz_unified_is_one_member_per_dataset_without_timestamps_and_reads_as_one_stream(tmp_path):
+    import gzip
+    rows = _long_rows()
+    p1 = dims.write_long_csv(rows, tmp_path / "a.csv.gz")
+    p2 = dims.write_long_csv(rows, tmp_path / "b.csv.gz")
+    assert p1.read_bytes() == p2.read_bytes()                                  # no mtime, no name: the same rows, the same bytes
+    assert p1.read_bytes()[4:8] == b"\x00\x00\x00\x00"
+    with gzip.open(p1, "rt", encoding="utf-8", newline="") as f:
+        lines = f.read().split("\r\n")
+    assert lines[0].startswith("date,country,region") and sum(1 for ln in lines if ln.startswith("date,country")) == 1
+    assert len([ln for ln in lines if ln]) == 4
+    import pandas as pd
+    assert len(pd.read_csv(p1)) == 3
+
+
+def test_one_dataset_changing_changes_only_its_member(tmp_path):
+    rows = _long_rows()
+    changed = [dict(r) for r in rows]
+    changed[2]["value"] = 9.5                                                  # B_SET only
+    one = dims.write_long_csv(rows, tmp_path / "1.csv.gz").read_bytes()
+    two = dims.write_long_csv(changed, tmp_path / "2.csv.gz").read_bytes()
+    first = dims.write_long_csv(rows[:2], tmp_path / "first.csv.gz").read_bytes()    # A_SET alone = the first member of the full file
+    assert one.startswith(first) and two.startswith(first) and one != two
+
+
+def test_content_dates_move_only_when_the_content_does(tmp_path, monkeypatch):
+    from datetime import date
+    data = {"A_SET": [{"date": "2025-12-31", "region": "national", "item_code": "x", "item_name": "n", "value": "1.5", "transformation": "level"}]}
+    monkeypatch.setattr(dims, "load_processed", lambda i: [dict(r) for r in data[i]])
+    monkeypatch.setattr(dims, "METADATA_ROOT", tmp_path / "meta")
+    cfg = [{"id": "A_SET", "agency": "bns", "frequency": "annual", "unit": "u"}]
+    reg = tmp_path / "dates.json"
+    first = dims.build_long(cfg, content_dates_path=reg, today=date(2026, 12, 3))
+    again = dims.build_long(cfg, content_dates_path=reg, today=date(2026, 12, 6))          # same figures re-downloaded
+    assert first[0]["last_updated"] == again[0]["last_updated"] == first[0]["source_version"] == "2026-12-03"
+    before = reg.read_text(encoding="utf-8")
+    data["A_SET"][0]["value"] = "1.6"                                                      # the source revised the value
+    later = dims.build_long(cfg, content_dates_path=reg, today=date(2026, 12, 9))
+    assert later[0]["last_updated"] == "2026-12-09" and reg.read_text(encoding="utf-8") != before
+    plain = dims.build_long(cfg)                                                           # without a registry: the metadata's dates
+    assert plain[0]["last_updated"] is None

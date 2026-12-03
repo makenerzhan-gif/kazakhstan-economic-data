@@ -632,3 +632,21 @@ KZT): `data/reference/nf_annual_reports_2004_2007.csv` (65 values), identities i
   10 773.4 and 1993 635.9 (hyperinflation, as published); 2021 179.8 (Dec/Dec), 2025 86.4 (Dec/Dec) and 96.7 (year on year).
   The annual average-on-average index is another definition than the mean of the twelve monthly indices (2022: 137.6 against 140.3).
 - Not done: the share of oil receipts in budget revenue (the fund's receipts are outside the state budget; the denominator needs a decision).
+
+## 2026-12-03 — the repository stops growing by 23 MB a run: stable bytes in macro_dims_long.csv.gz
+
+Audit of the pipeline (2026-12-03): `.git` was 1.5 GB after 2.3 months, 934 MB of it (67 %) 57 versions of `data/unified/macro_dims_long.csv.gz`
+(16-24 MB each). Two causes, both fixed (`lib/dims.py`):
+
+- 98 % of the 2.88 million rows carried today's date in `source_version` and `last_updated` (taken from the metadata of every dataset the run
+  touched), so every run changed nearly every row. They now hold **the date the dataset's content last changed**, from `metadata/dims_content_dates.json`
+  ({dataset: sha, changed}; the hash is of the processed rows, so a re-download of the same figures changes nothing). The first build stamps all 320
+  datasets with 2026-12-03. `model_sync` quotes the field as «обновлено <date>»: it now means the last change of the data, not the last run;
+  the run's own date stays in `metadata/<agency>/<id>.json` and in `reports/`.
+- The gzip stream carried a timestamp and was one block, which Git cannot delta. It is now one gzip member per dataset with no timestamp or name
+  (`gzip.open`, pandas and R read the members as one stream; the file path and columns are unchanged).
+
+Measured on the real data (git gc --aggressive, two versions of the file): the old format adds **22 968 KB** for the second version; the new one adds
+**84 KB** when three datasets changed and nothing when none did (identical bytes, nothing to commit). The one-off cost is this commit (24 MB).
+The existing history is not rewritten; the rate of growth falls from about 0.4 GB a month to a few MB. README: the file is 744 MB plain
+(the 61 MB in the old text was the size of 217 597 rows).

@@ -143,7 +143,7 @@ def run(run_logger: pipeline_logging.RunLogger, only: set[str] | None = None) ->
 
 
 def build_unified() -> Path:
-    return dims.write_long_csv(dims.build_long(CONFIG["datasets"]))
+    return dims.write_long_csv(dims.build_long(CONFIG["datasets"], content_dates_path=dims.CONTENT_DATES_PATH))
 
 
 if __name__ == "__main__":
