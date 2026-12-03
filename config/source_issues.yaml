@@ -18,6 +18,7 @@
 issues:
   - id: exports_tonnage_2026_06
     kind: error
+    resolved: "BNS corrected the unit slip in the export workbook: June 2026 FLAT_ROLLED reads 199 650.6 t and TOTAL 13 823 249.6 t (checked 2026-12-03); the entry stays as the record of what the first print said."
     variable: EXPORTS_VOLUME_BY_COMMODITY_GROUP
     observations:
       - {date: "2026-06-01", item: FLAT_ROLLED, value: 834661045.5532099}
@@ -30,6 +31,7 @@ issues:
 
   - id: non_oil_deficit_2021
     kind: error
+    resolved: "replaced in the pipeline since 2026-11-24 by the identity deficit - NF transfers - crude oil export duty (2021: -8 049 276 mln KZT); the printed value stays in the raw file."
     variable: NON_OIL_BUDGET_DEFICIT
     observations:
       - {date: "2021-12-31", value: 2526271.2171565}
@@ -130,10 +132,7 @@ issues:
   - id: gas_exports_preliminary
     kind: preliminary
     variable: EXPORTS_VALUE_BY_COMMODITY_GROUP
-    observations:
-      - {date: "2026-06-01", item: NATURAL_GAS, value: 9744.941}
-      - {date: "2026-07-01", item: NATURAL_GAS, value: 4838.264}
-    evidence: April 2026 was first published as 7 763 thousand USD and revised to 140 929; the two latest months again show 5-10% of the usual level.
+    evidence: April 2026 was first published as 7 763 thousand USD and revised to 140 929; June 2026 as 9 745 and revised to 126 275 (checked 2026-12-03); the latest month or two of natural gas exports are routinely a fraction of the usual level at first print.
     advice: Treat the last one or two months of the commodity breakdown as preliminary.
 
   - id: pension_arrears_copy_forward
@@ -226,6 +225,7 @@ issues:
 
   - id: state_non_oil_deficit_2019_2021
     kind: error
+    resolved: "replaced in the pipeline by the identity (2019 -5 509 000, 2020 -8 161 050, 2021 -8 057 811 mln KZT); the printed values stay in the raw file."
     variable: STATE_NON_OIL_DEFICIT
     observations:
       - {date: "2019-12-31", value: 1285306.7183763}
@@ -593,6 +593,7 @@ issues:
 
   - id: nbk_iip_forms_stale_2024_2026
     kind: inconsistent
+    resolved: "IIP_NET now carries the NBK workbook revision (end-2025 -35 639.2, end-2026-Q1 -39 373.9 mln USD, checked 2026-12-03); the entry stays as the record of the superseded form 309 vintage."
     variable: IIP_NET
     also: [IIP_ASSETS, IIP_LIABILITIES]
     observations:

@@ -4406,6 +4406,7 @@ indicators:
     observation_evidence: "Талдау 703115: средняя цена за месяц"
     derived_from: {dataset: FUEL_PRICES_BY_CITY, item: AI92, region: national}
     derived_note: "Набор FUEL_PRICES_BY_CITY (Талдау 703115), национальный уровень, среднемесячная розничная цена."
+    stale_ok: "Taldau index 703115 (FUEL_PRICES_BY_CITY) has no month after 2026-06; its only segment, dictionaries 67+82, ends there (checked 2026-11-22 and 2026-12-03). Petrol and diesel price indices continue in the CPI detail (cpi_detail_mom). Remove when the table resumes."
 
   - id: FUEL_PRICE_AI95
     name_ru: "Средняя розничная цена, бензин АИ-95, тенге за литр"
@@ -4419,6 +4420,7 @@ indicators:
     observation_evidence: "Талдау 703115: средняя цена за месяц"
     derived_from: {dataset: FUEL_PRICES_BY_CITY, item: AI95, region: national}
     derived_note: "Набор FUEL_PRICES_BY_CITY (Талдау 703115), национальный уровень, среднемесячная розничная цена."
+    stale_ok: "Taldau index 703115 (FUEL_PRICES_BY_CITY) has no month after 2026-06; its only segment, dictionaries 67+82, ends there (checked 2026-11-22 and 2026-12-03). Petrol and diesel price indices continue in the CPI detail (cpi_detail_mom). Remove when the table resumes."
 
   - id: FUEL_PRICE_DIESEL_SUMMER
     name_ru: "Средняя розничная цена, дизельное топливо летнее, тенге за литр"
@@ -4432,6 +4434,7 @@ indicators:
     observation_evidence: "Талдау 703115: средняя цена за месяц"
     derived_from: {dataset: FUEL_PRICES_BY_CITY, item: DIESEL_SUMMER, region: national}
     derived_note: "Набор FUEL_PRICES_BY_CITY (Талдау 703115), национальный уровень, среднемесячная розничная цена."
+    stale_ok: "Taldau index 703115 (FUEL_PRICES_BY_CITY) has no month after 2026-06; its only segment, dictionaries 67+82, ends there (checked 2026-11-22 and 2026-12-03). Petrol and diesel price indices continue in the CPI detail (cpi_detail_mom). Remove when the table resumes."
 
   - id: FUEL_PRICE_DIESEL_WINTER
     name_ru: "Средняя розничная цена, дизельное топливо зимнее, тенге за литр"
@@ -4445,6 +4448,7 @@ indicators:
     observation_evidence: "Талдау 703115: средняя цена за месяц"
     derived_from: {dataset: FUEL_PRICES_BY_CITY, item: DIESEL_WINTER, region: national}
     derived_note: "Набор FUEL_PRICES_BY_CITY (Талдау 703115), национальный уровень, среднемесячная розничная цена. Цена публикуется не во все месяцы (с 2014-01 пропущено 62 из 148)."
+    stale_ok: "Taldau index 703115 (FUEL_PRICES_BY_CITY) has no month after 2026-06; its only segment, dictionaries 67+82, ends there (checked 2026-11-22 and 2026-12-03). Petrol and diesel price indices continue in the CPI detail (cpi_detail_mom). Remove when the table resumes."
 
   - id: EXPORTS_FUELS_SHARE
     name_ru: "Доля минерального топлива (раздел 27 ТН ВЭД) в экспорте, месяц"

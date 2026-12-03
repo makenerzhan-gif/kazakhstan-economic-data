@@ -133,4 +133,4 @@ def test_every_known_source_issue_names_a_real_series_and_pins_real_values():
         assert issue.get("advice") and issue.get("evidence"), issue["id"]
         for obs in issue.get("observations") or []:
             float(obs["value"])
-        assert bpk.issue_status(issue) in ("still in the data", "caveat") or "corrected" in bpk.issue_status(issue)
+        assert bpk.issue_status(issue) in ("still in the data", "caveat") or "corrected" in bpk.issue_status(issue) or bpk.issue_status(issue).startswith("resolved --")

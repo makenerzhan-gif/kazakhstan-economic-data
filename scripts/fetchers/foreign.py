@@ -55,6 +55,13 @@ def _get(url: str, *, params=None, data=None, headers=None, attempts: int = 3, t
                 if i == attempts - 1:
                     raise
                 time.sleep(2 * (i + 1))
+            except requests.exceptions.HTTPError as exc:
+                # 5xx and 429 are the server's passing trouble (the ECB answered 503 on 2026-12-03 and the series kept its old data
+                # until the next run); 4xx is the request's fault and retrying does not help.
+                status = exc.response.status_code if exc.response is not None else 0
+                if not (status >= 500 or status == 429) or i == attempts - 1:
+                    raise
+                time.sleep(5 * (i + 1))
     return _CACHE[key]
 
 
