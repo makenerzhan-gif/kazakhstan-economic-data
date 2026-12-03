@@ -1,41 +1,7 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — the budget's economic classification in full, its GFSM bridge, and subsoil payments split oil / non-oil» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — budget receipts by every classification code (BUDGET_RECEIPTS_BY_CODE_YTD) (user: «Есть ли поступления в разрезе налогов?», «Да, подключи»)» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
-
-## 2026-11-13 — budget receipts by every classification code (BUDGET_RECEIPTS_BY_CODE_YTD) (user: «Есть ли поступления в разрезе налогов?», «Да, подключи»)
-
-**What.** `minfin_classification.fetch_receipts` (fetcher `minfin_receipts`) reads every row of the Statistical
-Bulletin's «табл 4» (state budget, items `STATE.*`) and «табл 8 (дох)» (republican budget, `REP.*`): 518 items,
-5 434 rows, 12 editions (2025-02 .. 2026-05, the ones archived in `data/raw/minfin/`). Item code = budget + the
-classification code: `TOTAL`, `REVENUE`, category (1 digit), class (3), subclass (4), specific (6 = the full
-budget code). The code is assembled from merged cells: a row prints only the levels that change, the rest is
-inherited from the rows above; «L01 …» fillers and the numbering row are skipped; the republican sheet is one
-column to the right (found by the numbering row «1 2 3 4»).
-
-**Renumbering.** The 2026 Budget Code inserted «Специальные поступления» as category 4 and moved transfers 4 -> 5,
-repayment of budget loans 5 -> 6, sale of financial assets 6 -> 7. A category is recognised by its name and stored
-under its 2026 number in every year (`RECEIPT_CATEGORIES`); an unknown category name stops the load. Specifics
-are not renumbered; 105316 was reused (environmental fee in 2025, plant-resources fee from 2026; the environmental
-fee is 401101 now), 201907 and 204110 changed meaning inside 2025 — `item_name` is the label of the edition.
-
-**Checks.** In all 24 sheets: specifics = subclass, subclasses = class, classes = category, categories 1-5 =
-«ДОХОДЫ», 1-7 = «ПОСТУПЛЕНИЯ» (`check_receipts`; a break raises StructuralChangeError). Against the scalar layer,
-12 common months each, no difference: STATE.1 = STATE_TAX_REVENUE_YTD, 1011 = STATE_CIT_YTD, 1012 = STATE_PIT_YTD,
-1051 = STATE_VAT_YTD, 1052 = STATE_EXCISE_YTD, 103 = STATE_SOCIAL_TAX_YTD, REVENUE = STATE_BUDGET_REVENUE_YTD,
-5 = STATE_TRANSFERS_RECEIVED_YTD, 106110 = OIL_EXPORT_DUTY; 105306 = RESOURCE_PAYMENTS_YTD/MET_NON_OIL.
-
-**Numbers** (state budget, bn KZT, January-May 2026 / January-November 2025): receipts 12 997.6 / 26 978.4; taxes
-10 934.5 / 20 588.1; CIT 2 792.2 / 5 070.2 (large business 1 990.0 / 3 638.4); PIT 1 181.3 / 2 590.6; VAT
-3 478.3 / 5 809.5 (domestic 1 741.4 / 2 637.3, imports from third countries 902.7 / 1 775.5, from the EAEU
-650.0 / 1 116.6); excises 460.8 / 934.1; non-oil MET 838.1 / 1 092.8; export duty on crude 625.5 / 1 493.3.
-January-March, 2026 against 2025: VAT 1 962.5 against 1 320.6 (+48.6 %, the rate went from 12 to 16 %), domestic
-VAT 1 001.4 against 544.6.
-
-**Limits.** Built offline from the archived editions (gov.kz listing is 403 from the sandbox); the first workflow
-run will read the live listing. No 2025-04, 2025-05, 2025-12, 2026-04; before 2025-02 needs
-`backfill_minfin_bulletins.py`. A line with no receipts is absent, not zero. Oil-sector taxes go to the National
-Fund and are not in these tables. Tests: 5 new in `tests/test_minfin_classification.py`.
 
 ## 2026-11-13 — statutory tax and contribution rates (TAX_RATES) (user: «Поищи ещё ставки по налогам?»)
 
@@ -621,3 +587,23 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   and still announced): one host being down is neither a shared-code bug nor a reason to drop the data of the other sources.
 - Not the removed `host_breaker` (2026-11-30): that paused a host after three failures in the middle of a run and counted the skipped fetches as failures.
   Tests: `tests/test_preflight.py` (fast failure, other hosts untouched, return of a host, two probes, the gate: 167 outage failures of 467 pass, 100 real failures fail).
+
+## 2026-12-03 — small items of the pipeline audit
+
+- **Source issues.** Five entries of `config/source_issues.yaml` showed «no longer in the data -- source corrected? remove the entry». Four are resolved and
+  now say so (`resolved:`; the catalog prints «resolved -- …» and skips the pin check): `exports_tonnage_2026_06` (BNS corrected the unit slip: June 2026
+  FLAT_ROLLED 199 650.6 t, TOTAL 13 823 249.6 t instead of 834.7 and 848.3 Mt), `non_oil_deficit_2021` and `state_non_oil_deficit_2019_2021` (replaced in the
+  pipeline by the identity), `nbk_iip_forms_stale_2024_2026` (IIP_NET carries the NBK workbook revision: end-2025 -35 639.2, 2026-Q1 -39 373.9 mln USD).
+  The fifth, `gas_exports_preliminary`, is a standing caveat, not a pinned error: the pins are dropped and the evidence now has both revisions (April 2026
+  7 763 -> 140 929, June 2026 9 745 -> 126 275 thousand USD).
+- **Fuel prices.** The four `FUEL_PRICE_*` scalars carry the `stale_ok` of their dataset (Taldau 703115 ends in 2026-06), so they no longer head the list of
+  series without new observations.
+- **ECB 503.** `fetchers/foreign._get` retried only connection errors and timeouts; a 503 raised at once (EA_DEPOSIT_RATE on 2026-12-03). It now retries 5xx
+  and 429 (three attempts, 5 and 10 s apart) and still raises at once on 4xx. `tests/test_foreign_get_retry.py`.
+- **Six indicators without `observation_type`** (TOURISM_EMPLOYMENT, ORGANIZATIONS_USING_COMPUTERS, WORKERS_USING_COMPUTERS, WORKERS_USING_INTERNET,
+  HOSPITAL_BEDS, ICT_SPECIALISTS): the Taldau passports of all six (indexes 77237378, 703648, 703675, 703676, 704310, 19096214) were read. None states the
+  moment or period of the measurement (only the definition and «the sample is extended to the population» / «sum of employees and other workers»), so the
+  gap stays a gap -- the field is filled from the source document or not at all.
+- **Left as they are.** The 19 annual BNS series 702 days old (tourism satellite account, SNA aggregates, poverty and others): the 2025 tables are not published
+  yet; the limit of 700 days is for annual series, and these lag by more than a year. The hole of 2022-09 in the exports sets is the registered
+  `trade_national_row_2022_09`.

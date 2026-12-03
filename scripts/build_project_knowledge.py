@@ -150,6 +150,8 @@ def _processed_rows(variable: str) -> list[dict]:
 
 def issue_status(issue: dict) -> str:
     """'still in the data' while every pinned observation holds its recorded value."""
+    if issue.get("resolved"):
+        return f"resolved -- {issue['resolved']}"
     pinned = issue.get("observations") or []
     if not pinned:
         return "caveat"
