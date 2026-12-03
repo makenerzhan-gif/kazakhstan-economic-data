@@ -12,7 +12,12 @@ on:
     # the runs of November 2026 started 8-10 hours after 06:00; an off-peak minute starts closer
     # to its time.
     - cron: "37 5 * * 3,6"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      retry:
+        description: "Set by the workflow itself: this run replaces one whose commit conflicted with a change to main"
+        type: boolean
+        default: false
 
 # One run at a time. Two overlapping runs (the daily one and a manual re-run on
 # 2026-09-15) both edited the same dated manifests and report, and the later one's
@@ -28,6 +33,7 @@ jobs:
     permissions:
       contents: write
       issues: write      # the "Report problems" step opens an issue when datasets fail
+      actions: write     # "Start a fresh run after a conflict" dispatches this workflow once
     steps:
       - uses: actions/checkout@v5
 
@@ -73,56 +79,23 @@ jobs:
             reports/
 
       - name: Commit and push if there are changes
+        id: push
+        # scripts/ci/commit_and_push.sh (tested in tests/test_ci_commit_and_push.py): commits, rebases onto the current origin/main and
+        # pushes, retrying for about half an hour (GitHub outages of 2026-09-04 and 2026-10-07 each cost a run). This job takes up to three
+        # hours; a push to main meanwhile (a merged pull request) can make the rebase conflict, as on 2026-12-03 (run 117 lost its data
+        # that way). A conflict is no longer resolved by picking a side -- the run's files are a function of the code it started from --
+        # the run's commit is kept on a side branch (bot/data-update-<time>) and the next step starts one fresh run on the new main.
+        run: bash scripts/ci/commit_and_push.sh
+
+      - name: Start a fresh run after a conflict
+        # Once: the fresh run is started with retry=true and does not start another. Dispatched events are not blocked by the
+        # GITHUB_TOKEN rule; the concurrency group above queues it behind this run.
+        if: failure() && steps.push.outputs.conflict == 'true' && inputs.retry != true
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "kz-data-bot"
-          git config user.email "actions@users.noreply.github.com"
-          # This repo never uses LFS file locking, but for a github.com remote
-          # git-lfs asks the server to verify locks before every push carrying LFS
-          # objects, and any error there aborts the push. On 2026-10-07 that request
-          # fell into GitHub's 15:06-15:16 UTC outage ("Fatal error: Unable to verify
-          # locks") and the whole run's output was lost. Skip the check.
-          git config lfs.locksverify false
-          # logs/ is not committed (2026-11-13): 1.5 MB a run, 79 MB by then, and the same files
-          # are in this run's diagnostics artifact. The report (reports/) carries what matters.
-          git add data/ metadata/ dictionaries/ project_knowledge/ reports/ model_data/ docs/dashboard.html
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "Automated data update $(date -u +'%Y-%m-%d')"
-            # This job takes ~1.5-2h end to end; a push to main from elsewhere
-            # during that window (a human commit, an overlapping manual run)
-            # makes a plain `git push` fail with "rejected (fetch first)" --
-            # happened for real on 2026-09-04, twice, losing both runs' output.
-            # Rebase onto the current origin/main right before pushing rather
-            # than failing the whole run over a race a replay resolves cleanly
-            # in the common case: this step's own add-list never touches
-            # project_knowledge/UPDATE_LOG.md's content or anything under
-            # scripts/, so a genuine conflict here would mean something worth
-            # a human looking at, not routine noise to suppress.
-            #
-            # The push itself can also fail on GitHub's side (the 2026-10-07 outage
-            # above; git operations were degraded again until ~15:50), so retry for
-            # about half an hour, rebasing again each time in case main moved. A
-            # rebase conflict is not retried: it needs a human, as above.
-            for delay in 0 60 180 600 1200; do
-              sleep "$delay"
-              if ! git pull --rebase origin main; then
-                if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
-                  git rebase --abort
-                  echo "::error::Rebase onto origin/main conflicts; not pushing."
-                  exit 1
-                fi
-                echo "Pull failed; retrying."
-                continue
-              fi
-              if git push; then
-                exit 0
-              fi
-              echo "Push failed; retrying."
-            done
-            echo "::error::Push still failing after 5 attempts."
-            exit 1
-          fi
+          gh workflow run update.yml --ref main -f retry=true
+          echo "Run ${{ github.run_id }}: the commit conflicted with a change to main; kept on branch ${{ steps.push.outputs.branch }}. A fresh run was started on the new main." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Report problems in an issue
         # Runs whatever happened above. Opens an issue (or comments on the open one) when the run

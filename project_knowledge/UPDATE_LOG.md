@@ -1,37 +1,7 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — stale series explained, a skipped bulletin, parallel updaters, PR tests, dashboard; eleven new datasets (the «сделай все» request)» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — tax receipts by economic activity: no KGD table exists; the Audit Chamber's structure and BNS environmental taxes connected instead» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
-
-## 2026-11-13 — tax receipts by economic activity: no KGD table exists; the Audit Chamber's structure and BNS environmental taxes connected instead
-
-**Asked for**: annual tax receipts by ОКЭД from the State Revenue Committee (КГД), 2018-2025, with section B and its divisions 05-09.
-**Result: not published.** Points checked on 2026-11-13 (details in config/sources.yaml, TAX_RECEIPTS_BY_OKED):
-1. gov.kz, project kgd: title searches «ОКЭД», «видам экономической деятельности», «отрасл» return nothing; direction 655
-   «Статистика» holds receipts by budget code, by region and by month (activities 88070, 83555, 59629, 87705, 87371, 87372 …);
-   the files opened have no activity breakdown. «Среднеотраслевое значение КНН» has ОКЭД divisions 05-09 but ratios, not receipts.
-2. portal.kgd.gov.kz: 403 content pages read, nothing by ОКЭД; every old kgd.gov.kz URL redirects to the portal's home page.
-   web.archive.org was NOT reachable from the sandbox, so an archived file is not excluded.
-3. data.egov.kz: taxpayer registers and the tax calendar only.
-4. Minfin Statistical Bulletin (49 sheets): revenue by budget code only.
-
-**Connected** (scripts/fetchers/tax_by_industry.py):
-- TAX_STRUCTURE_BY_INDUSTRY: the Supreme Audit Chamber's chart «Структура налоговых поступлений бюджета (ГБ+НФ) в разрезе
-  отраслей экономики» (source Minfin), six groups, 2017-2025, transcribed from the PDFs' text into
-  config/tax_structure_by_industry.yaml. Mining: 40.9 (2017), 47.0, 43.1, 29.6, 35.7, 46.2, 36.3, 34.2, 31.2 % (2025).
-  The fetcher adds CONSOLIDATED_TAX = December of STATE_TAX_REVENUE_YTD + NF_OIL_DIRECT_TAXES_YTD -- equal to the Chamber's
-  totals for 2023-2025 (23 469.6, 23 509.5, 26 913.4 bn KZT) -- and <GROUP>.RECEIPTS = share x total, an estimate
-  (mining 5 213 bn in 2018, 9 814 in 2022, 8 397 in 2025; the Chamber's text says 9.8 and 8.5 trn for 2022 and 2023).
-- ENVIRONMENTAL_TAXES_BY_OKED: BNS environmental-tax account by ОКЭД section (element 478740), 2016-2025, four tax groups.
-  Mining 2 861.8 bn KZT in 2025 (68 % of all environmental taxes), 27-35 % of the mining receipts estimated above: it
-  covers the rent tax, excises and the mineral extraction tax, not income tax or VAT.
-Reconciliations: sections + other payers = total on every sheet and year (enforced, tolerance 0.1 %); the four groups = the
-total sheet; direct oil taxes to the National Fund are 44-65 % of the mining estimate (2018-2025).
-**Not available anywhere found**: the split of mining into oil and gas (06) and metal ores (07). The Chamber's 2024
-conclusion has a non-ОКЭД «oil sector / ore-mining sector» table (7 194.3 / 2 038.5 bn in 2023) that does not reconcile
-with the chart and is not connected.
-
-Tests: tests/test_tax_by_industry.py (5 + 1 cross-source).
 
 ## 2026-11-13 — the budget's economic classification in full, its GFSM bridge, and subsoil payments split oil / non-oil
 
@@ -650,3 +620,17 @@ Measured on the real data (git gc --aggressive, two versions of the file): the o
 **84 KB** when three datasets changed and nothing when none did (identical bytes, nothing to commit). The one-off cost is this commit (24 MB).
 The existing history is not rewritten; the rate of growth falls from about 0.4 GB a month to a few MB. README: the file is 744 MB plain
 (the 61 MB in the old text was the size of 217 597 rows).
+
+## 2026-12-03 — a conflicting bot commit is kept on a side branch and the run is repeated once (audit item 3)
+
+Run 117 (scheduled, 05:32 UTC) loaded everything and then lost the data: its commit conflicted with four pull requests merged to main during
+its three hours (`macro_long.csv`, `macro_wide.csv`, the `bns_oil_production` manifests), and the step ended with «Rebase onto origin/main
+conflicts; not pushing». The step is now `scripts/ci/commit_and_push.sh` (tests: `tests/test_ci_commit_and_push.py`, throw-away repositories):
+
+- no conflict: as before (rebase onto origin/main, push, retry for about half an hour);
+- conflict: the rebase is aborted, the run's commit is pushed to the branch `bot/data-update-<time>` (nothing is lost, main is not touched),
+  the step exits 2 and the next step dispatches `update.yml` once with `retry=true` on the current main (the concurrency group queues it behind
+  the first run; a run started with `retry=true` does not start another).
+- A conflict is not resolved by choosing a side: the run's files are a function of the code it started from, so «main's version» of a data file
+  can undo the run's new month and «the run's version» can undo a code change that main made (an older fetcher's output with newer tests).
+Permissions: `actions: write` for the dispatch. Merging while a run is going stays something to avoid (a repeat costs another run).
