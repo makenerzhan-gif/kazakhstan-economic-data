@@ -1,0 +1,21 @@
+{
+  "source": "bns",
+  "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
+  "dataset_id": "taldau-index-701608",
+  "indicator_id": "JET_FUEL_OUTPUT",
+  "indicator_name": "Kerosene and Jet Fuel Output",
+  "description": "Выпуск керосина, включая реактивное топливо",
+  "frequency": "monthly",
+  "unit": "thousand tonnes",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Thousand tonnes. Kerosene including jet fuel from 2019-01. Taldau 701608 («Произведено продукции в натуральном выражении»), national; the table is kept in two segments, 2014-2019 and 2020 onward, laid end to end.",
+  "publication_date": null,
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
+  "period_start": "2019-01-01",
+  "period_end": "2026-10-01",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

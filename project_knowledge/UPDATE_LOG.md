@@ -1,51 +1,7 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-07 — 22 item-level datasets: housing prices, loans by industry and purpose, NBK operations, gross FDI, price chains, forecasts (the «11 пунктов» request)» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-09 — the second batch of missing indicators: loan rates by purpose, securities market, vacancies, investment by source, KASE, KMG, FAO, UN population, transport by mode, consumer sentiment (the «сделай все» request)» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
-
-## 2026-11-09 — the second batch of missing indicators: loan rates by purpose, securities market, vacancies, investment by source, KASE, KMG, FAO, UN population, transport by mode, consumer sentiment (the «сделай все» request)
-
-Item-level datasets 265 -> 282. New fetchers: fetchers/kase_dims.py (KASE indices from the TradingView feed, corporate
-bond volumes from the news API), fetchers/kmg.py (the KazMunayGas quarterly databook), fetchers/world_misc.py (FAO, UN WPP);
-nbk_cube gained "" codes (a field contributing nothing to the item), `distinct` rates datasets and `field_aliases`;
-bns_dims a `year_rows_months` layout; nbk_expectations derives the consumer sentiment index.
-
-1. **Oil by project**: KMG_OIL_PRODUCTION_AND_TRANSPORT (KMG databook, 2015 Q1 on): production by asset in KMG's share and
-   Tengiz / Kashagan / Karachaganak at 100 % from the shares (2025: 39.0 / 17.9 / 10.9 mln t); transport by КазТрансОйл,
-   the Kazakhstan-China pipeline, МунайТас and the CPC; export / transit / domestic shares. Field-level monthly output
-   (Ministry of Energy briefings, gov.kz answers 403 from the sandbox) and crude exports by route (KazTransOil press
-   texts, CPC annual releases) are not machine-readable and stay out.
-2. **Business tendency surveys**: BNS discontinued them after 2024 Q4 (last release 15.01.2025); not connected. The NBK
-   enterprise survey stays the live source.
-3. **Labour market, high frequency**: VACANCIES_BY_REGION_QUARTERLY (Taldau 703008 vacancies, 702998 hires),
-   EMPLOYEE_SEPARATIONS_BY_REGION_QUARTERLY (703003), REGISTERED_UNEMPLOYED_SHARE (monthly, national),
-   REGISTERED_UNEMPLOYED (annual). Wage arrears: no live BNS series since 2016.
-4. **Government securities**: GOV_SECURITIES_PRIMARY_AUCTIONS (form 17) and GOV_SECURITIES_SECONDARY_MARKET (form 16),
-   monthly volumes by instrument and term from 2022-12 (NBK notes 942 107 mln KZT placed in August 2026).
-5. **Loan rates**: LOAN_RATES_BY_PURPOSE (form 27, 2022 on; mortgage 10.69 %, consumer 22.29 % in August 2026; by
-   enterprise size and maturity), LOAN_RATES_BY_MATURITY (form 486, 1997 on, six maturity buckets).
-6. **KASE**: KASE_INDICES (INDEX_KASE from 2000, KASE_TR, KASE_BMY / KASE_BMC corporate bond indices from 2017, MM_INDEX,
-   CAPBILLS_KZT; monthly average and end of month), KASE_CORPORATE_BOND_VOLUMES (primary / secondary, 2019 on).
-7. **Trade in services**: by type already in IMF_BOP_QUARTERLY (CD_T.S*, DB_T.S*); NBK forms 447 / 448 (by country) are
-   empty on the API. Nothing added.
-8. **Tax arrears**: kgd.gov.kz is gone; the new portal has only a semi-annual xlsx with the national total (1.07 trn KZT at
-   01.01.2026, 1.18 trn at 01.07.2026) and no tax or regional split. Not connected; Minfin remains the source for receipts.
-9. **Investment by source of financing**: INVESTMENT_BY_SOURCE_BY_REGION_YTD (Taldau 701827, dictionary 459, 2018-01 on,
-   by region) and INVESTMENT_BY_SOURCE_BY_REGION (annual 2003-2025). The five sources add up to the total; the GDP model's
-   hand-entered budget investment (manual_inputs iok_budget_private_split) is the January first release, the annual
-   revised figures are 2.7 % (2024) and 1.5 % (2025) higher.
-10. **FAO_FOOD_PRICE_INDEX**: nominal FFPI and five sub-indices, 1990-01 on (September 2026 135.6).
-11. **UN_WPP_POPULATION**: WPP 2024 for Kazakhstan, every variant, sex, 0-14 / 15-64 / 65+, fertility, life expectancy,
-    net migration, 1950-2100 (medium 2050: 26.5 mln).
-12. **High-frequency activity**: FREIGHT_BY_MODE_MONTHLY and FREIGHT_TURNOVER_BY_MODE_MONTHLY (BNS 445258 / 3885, rail,
-    road, pipeline, air, sea, inland water, discrete months from 2007-01; rail from 2025 excludes empty wagons -- source
-    issue freight_rail_empty_wagons_2025). Electricity consumption (KEGOC map, a snapshot without history), rail loading
-    (КТЖ texts) and fiscal-receipt data (none published) stay out.
-13. **Consumer confidence**: the NBK's «Индекс потребительских настроений» is reproduced from the household survey the
-    pipeline already fetches (INFLATION_EXPECTATIONS_SURVEY items CSI, CSI.CURRENT, CSI.EXPECTATIONS, CSI.Q9 … Q25):
-    May 2022 104.1, December 2023 115.7, October 2025 99.1 as published; monthly 2016-2025, quarterly from 2026.
-
-Tests: tests/test_new_sources_2026_11b.py (11 + 1 cross-source).
 
 ## 2026-11-10 — derived analytics (block A) and 17 new sources (block B)
 
@@ -646,3 +602,51 @@ All twelve datasets read again and gain September 2026 (exports 7 895.6 mln USD,
 also revised its preliminary January-August 2026 figures -- the revisions recorded today are the source's, all
 inside 2026: e.g. natural gas exports in June 2026 from 9.7 to 126.3 mln USD (total exports of the month +117 mln).
 Nothing before 2026 changed; the history guard reports nothing.
+
+## 2026-12-03 — Oil, refined products and gas: monthly history from Taldau, annual oil from 1991 (11 indicators)
+
+First batch of the oil-sector list. All BNS figures come from Taldau 701608 («Произведено продукции в натуральном
+выражении»), which the table keeps in two segments (2014-2019, 2020 onward; `fetchers/bns_oil_gas.py`).
+
+- `OIL_PRODUCTION` was 13 months accumulated from the monthly bulletin (2025-05..). It is now 166 months from 2013-01:
+  2014 onward Taldau 701608, 2013 the sum of crude and condensate of the predecessor index 702142 (0.07 % under the
+  annual figure), the bulletin only for months after Taldau's last. October 2026 is 8 556.7 in both. The six stored
+  bulletin months 2025-05..10 are replaced by Taldau's, 0.13-0.34 % lower (2025-05: 8 338.7 -> 8 327.7; 2025-10:
+  8 034.7 -> 8 007.4) -- recorded in `metadata/revisions/oil_production_revisions.jsonl`. 2010-2012
+  monthly is not published anywhere open (annual 2009-2012: 76 482.6, 79 684.8, 80 060.9, 79 224.5).
+- `OIL_PRODUCTION_ANNUAL` (1991-2025, thousand tonnes): BNS where Taldau has the year (2000-2002, 2009 onward), the
+  Energy Institute figure otherwise; which years come from EI is in the metadata note. EI equals BNS to its rounding
+  in all 16 shared years but 2025 (EI 99 375.6 = the sum of the twelve months, BNS annual 99 556.6, revised).
+  `OIL_PRODUCTION_EI` (1985-2025) is EI alone, the cross-check series; it is a manual file
+  (`data/raw/resource_history/manual_uploads`, energyinst.org refuses automated requests).
+- Monthly months do not add up exactly to the revised annual figure: 2021 -0.23 %, 2022 -0.12 %, 2024 -0.21 %,
+  2025 -0.18 %; 2014-2020 and 2023 within 0.03 %. `tests/test_oil_gas.py` allows 0.3 %.
+- New monthly series: `REFINED_PRODUCTS_OUTPUT`, `GASOLINE_OUTPUT`, `FUEL_OIL_OUTPUT` (2014-01), `DIESEL_OUTPUT`
+  (2015-01), `JET_FUEL_OUTPUT` (2019-01), `GAS_PRODUCTION` (gross, 2014-01, million m3), `GAS_PRODUCTION_ASSOCIATED`
+  (2015-01). Crude refined (the input of the refineries) is published by neither BNS nor JODI, so `REFINING_RATIO`
+  is products output over oil production -- a proxy, and named so in its metadata.
+- Source problem registered, values kept: the products total is 2.1-2.2 times its four components in 2022-05..07 and
+  2023-01 (usually 1.35-1.7) -- `config/source_issues.yaml`, `refined_products_total_2022_2023`.
+- Not available automatically and not added: crude and condensate apart before JODI (next batch), re-injected gas
+  (not in Taldau), proved reserves of EI/OPEC (energyinst.org, opec.org refuse requests; BNS SEEA 2014-2024 is in
+  `natural_resources`).
+
+## 2026-12-03 — GVA of the oil-and-gas sector as scalar series (7 indicators, from BNS 4445 and 5931)
+
+The BNS publication «Динамика нефтегазового и сырьевого секторов» (element 4445, updated 2026-07-31) was already read
+as the item-level datasets `OIL_GAS_SECTOR_GVA`, `_VOLUME_INDEX`, `_GDP_SHARE` (2010-2025); the oil-sector series are
+now also scalars (`derived_from`, no new download):
+
+- `GVA_OIL_GAS_SECTOR` (+ `_GDP_SHARE`, `_VOLUME_INDEX`): the whole «нефтегазовый сектор», 24 106 408.2 million KZT in
+  2025, 15.1 % of GDP (25.3 % in 2010). It is wider than extraction: ОКЭД 06 and 09, refining, pipeline and rail/road/sea
+  transport of oil and gas, wholesale and retail of crude, gas and fuels, oilfield services, pipeline construction
+  (`dictionaries/oil_gas_sectors.csv`).
+- `GVA_MINING_OIL` (+ `_GDP_SHARE`, `_VOLUME_INDEX`): lines 06 and 09 together as BNS prints them, 12 445 154.7 million
+  KZT in 2025 (7.8 % of GDP; 16.5 % in 2010).
+- `GVA_MINING_OIL_06`: the pure ОКЭД 06 line of element 5931, 2013-2025 (11 690 403.1 in 2025). Before 2010 BNS
+  publishes no oil-and-gas split of value added at all (4439 has section B only, 1998-2009).
+- 5931 and 4445 agree to the decimal in 2016 and 2018 (06 + 09), and not in 2017: 5 865 536.8 against 5 996 816.0, the
+  section B of that sheet is 176 863.7 lower than 4439's. 5931's 2017 column is a stale vintage -- registered in
+  `config/source_issues.yaml` (`gva_oil_06_2017`), values kept.
+- Shares recomputed from `GDP_NOMINAL_ANNUAL` agree with the published ones to 0.25 pp at most (GDP vintages differ).
+  `tests/test_gva_oil_gas.py`.

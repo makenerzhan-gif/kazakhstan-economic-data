@@ -1840,7 +1840,7 @@ def _industry_publication_elements() -> list[int]:
     return ids
 
 
-def fetch_oil_production() -> tuple[list[dict], dict]:
+def _fetch_oil_production_bulletin() -> tuple[list[dict], dict]:
     """Crude oil and gas condensate output, thousand tonnes, monthly.
 
     Accumulated across runs -- see the block comment above for why (the source

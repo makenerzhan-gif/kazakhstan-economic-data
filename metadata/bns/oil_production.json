@@ -1,7 +1,7 @@
 {
   "source": "bns",
-  "source_url": "https://stat.gov.kz/ru/industries/business-statistics/stat-industrial-production/",
-  "dataset_id": "osnovnye-pokazateli-promyshlennosti/sheet-3/neft-vklyuchaya-kondensat",
+  "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
+  "dataset_id": "taldau-index-701608",
   "indicator_id": "OIL_PRODUCTION",
   "indicator_name": "Crude Oil Production including Gas Condensate",
   "description": "Добыча нефти, включая газовый конденсат",
@@ -9,13 +9,13 @@
   "unit": "thousand tonnes",
   "currency": "",
   "geography": "Kazakhstan (national)",
-  "methodology": "Thousand tonnes. Crude oil including gas condensate, from the monthly BNS publication 'Основные показатели работы промышленности', sheet 3 (output in physical terms). Each edition reports one month, and the site keeps only about three editions online, so this series is ACCUMULATED across runs and grows month by month. Element ids are resolved from the page each run rather than hardcoded, because editions are republished under new ids.",
+  "methodology": "Thousand tonnes. Crude oil including gas condensate. 2014 onward: Taldau 701608 (national, two segments laid end to end); 2013: crude plus condensate of Taldau 702142 (0.07 % below the annual 81 786.7 of 701608); months after Taldau's last one: the monthly BNS bulletin «Основные показатели работы промышленности», sheet 3. Crude and condensate apart: JODI series (OIL_CRUDE_PRODUCTION_JODI, OIL_NGL_PRODUCTION_JODI).",
   "publication_date": null,
-  "last_update_date": "2026-11-30",
-  "download_date": "2026-11-30",
-  "period_start": "2025-05-01",
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
+  "period_start": "2013-01-01",
   "period_end": "2026-10-01",
   "next_update_date": null,
   "transformation": "level",
-  "revision_status": "original"
+  "revision_status": "revised"
 }

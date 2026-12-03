@@ -1,0 +1,21 @@
+{
+  "source": "bns",
+  "source_url": "https://www.energyinst.org/statistical-review",
+  "dataset_id": "energy_institute_2026_kazakhstan_narrow.csv",
+  "indicator_id": "OIL_PRODUCTION_EI",
+  "indicator_name": "Oil Production, Energy Institute Statistical Review, annual from 1985",
+  "description": "Добыча нефти по Energy Institute, годовая с 1985 г.",
+  "frequency": "annual",
+  "unit": "thousand tonnes",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Thousand tonnes (EI: million tonnes, two decimals). Crude oil including condensate and NGL as EI defines production. Manual download (energyinst.org refuses automated requests), Statistical Review 2026, years 1985-2025.",
+  "publication_date": null,
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
+  "period_start": "1985-12-31",
+  "period_end": "2025-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}
