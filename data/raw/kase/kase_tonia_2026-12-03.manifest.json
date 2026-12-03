@@ -1,0 +1,11 @@
+{
+  "downloaded_at": "2026-12-03T11:27:03.241483",
+  "raw_file": "kase_tonia_2026-12-03.json",
+  "source_url": "https://kase.kz/tv-charts/indicators/history",
+  "params": {
+    "symbol": "TONIA",
+    "resolution": "D",
+    "from": 0,
+    "to": 1796383621
+  }
+}

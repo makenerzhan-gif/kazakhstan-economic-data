@@ -1,6 +1,6 @@
 {
   "source": "minfin",
-  "source_url": "https://www.gov.kz/uploads/2026/11/5/db7a8e6b2e94b950a0c53a4f0cd83e2796a2631e9dcc0ba8de34b0c84c148df2_original.1144917.xlsx",
+  "source_url": "https://www.gov.kz/uploads/2026/12/1/f712b8be6593fb098fe1acc716cd950e8f7d1b4b3047e4ed8eabe4a08813e7dd_original.1143948.xlsx",
   "dataset_id": "statistical-bulletin/табл 20 кв/state-budget/Депозиттік корпорациялар",
   "indicator_id": "BUDGET_FINANCING_BANKS",
   "indicator_name": "State Budget Financing by Deposit Corporations",
@@ -11,8 +11,8 @@
   "geography": "Kazakhstan (national)",
   "methodology": "Million KZT, flow during the quarter. Financing provided by DEPOSIT CORPORATIONS (banks) -- who is actually funding the deficit, from the counterparty-sector table.",
   "publication_date": null,
-  "last_update_date": "2026-11-30",
-  "download_date": "2026-11-30",
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
   "period_start": "2023-01-01",
   "period_end": "2026-07-01",
   "next_update_date": null,

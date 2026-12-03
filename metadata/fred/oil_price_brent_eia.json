@@ -11,10 +11,10 @@
   "geography": "WLD",
   "methodology": "USD per barrel, Europe Brent spot price FOB (EIA), monthly average of trading days. FRED series DCOILBRENTEU.",
   "publication_date": null,
-  "last_update_date": "2026-11-30",
-  "download_date": "2026-11-30",
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
   "period_start": "1987-05-01",
-  "period_end": "2026-10-01",
+  "period_end": "2026-11-01",
   "next_update_date": null,
   "transformation": "level",
   "revision_status": "original"

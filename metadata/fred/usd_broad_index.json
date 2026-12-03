@@ -11,10 +11,10 @@
   "geography": "United States",
   "methodology": "Index Jan 2006 = 100, Federal Reserve nominal broad U.S. dollar index (goods and services), monthly average; a rise = stronger dollar. FRED series DTWEXBGS.",
   "publication_date": null,
-  "last_update_date": "2026-11-30",
-  "download_date": "2026-11-30",
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
   "period_start": "2006-01-01",
-  "period_end": "2026-10-01",
+  "period_end": "2026-11-01",
   "next_update_date": null,
   "transformation": "level",
   "revision_status": "original"

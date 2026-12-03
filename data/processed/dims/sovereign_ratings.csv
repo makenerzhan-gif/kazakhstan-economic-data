@@ -721,6 +721,8 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,SP.OUTLOOK,"S&P Global Ratings: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
 2026-11-01,national,SP.RATING,"S&P Global Ratings: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",13.0,level
 2026-11-01,national,SP.OUTLOOK,"S&P Global Ratings: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
+2026-12-01,national,SP.RATING,"S&P Global Ratings: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",13.0,level
+2026-12-01,national,SP.OUTLOOK,"S&P Global Ratings: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
 1996-11-01,national,MOODYS.RATING,"Moody's: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",9.0,level
 1996-11-01,national,MOODYS.OUTLOOK,"Moody's: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
 1996-12-01,national,MOODYS.RATING,"Moody's: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",9.0,level
@@ -1443,6 +1445,8 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,MOODYS.OUTLOOK,"Moody's: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
 2026-11-01,national,MOODYS.RATING,"Moody's: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",14.0,level
 2026-11-01,national,MOODYS.OUTLOOK,"Moody's: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
+2026-12-01,national,MOODYS.RATING,"Moody's: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",14.0,level
+2026-12-01,national,MOODYS.OUTLOOK,"Moody's: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
 1996-11-01,national,FITCH.RATING,"Fitch Ratings: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",9.0,level
 1996-11-01,national,FITCH.OUTLOOK,"Fitch Ratings: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
 1996-12-01,national,FITCH.RATING,"Fitch Ratings: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",9.0,level
@@ -2165,6 +2169,8 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,FITCH.OUTLOOK,"Fitch Ratings: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
 2026-11-01,national,FITCH.RATING,"Fitch Ratings: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",13.0,level
 2026-11-01,national,FITCH.OUTLOOK,"Fitch Ratings: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
+2026-12-01,national,FITCH.RATING,"Fitch Ratings: рейтинг (шкала 1-21, BBB-/Baa3 = 12)",13.0,level
+2026-12-01,national,FITCH.OUTLOOK,"Fitch Ratings: прогноз (+1 позитивный / пересмотр на повышение, 0 стабильный, -1 негативный)",0.0,level
 1996-11-01,national,AVG.RATING_OUTLOOK,Среднее трёх агентств: рейтинг + прогноз/3,9.0,level
 1996-12-01,national,AVG.RATING_OUTLOOK,Среднее трёх агентств: рейтинг + прогноз/3,9.0,level
 1997-01-01,national,AVG.RATING_OUTLOOK,Среднее трёх агентств: рейтинг + прогноз/3,9.0,level
@@ -2526,3 +2532,4 @@ date,region,item_code,item_name,value,transformation
 2026-09-01,national,AVG.RATING_OUTLOOK,Среднее трёх агентств: рейтинг + прогноз/3,13.3333,level
 2026-10-01,national,AVG.RATING_OUTLOOK,Среднее трёх агентств: рейтинг + прогноз/3,13.3333,level
 2026-11-01,national,AVG.RATING_OUTLOOK,Среднее трёх агентств: рейтинг + прогноз/3,13.3333,level
+2026-12-01,national,AVG.RATING_OUTLOOK,Среднее трёх агентств: рейтинг + прогноз/3,13.3333,level
