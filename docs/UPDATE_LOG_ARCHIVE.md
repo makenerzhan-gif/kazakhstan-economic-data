@@ -1,4 +1,4 @@
-# Update Log — archive (2026-08-30 .. 2026-11-09)
+# Update Log — archive (2026-08-30 .. 2026-11-10)
 
 Older entries of project_knowledge/UPDATE_LOG.md, moved here on 2026-09-26 and 2026-09-27 so the Claude Project's
 context holds only the recent log. Oldest first; nothing edited.
@@ -5962,3 +5962,45 @@ bns_dims a `year_rows_months` layout; nbk_expectations derives the consumer sent
     May 2022 104.1, December 2023 115.7, October 2025 99.1 as published; monthly 2016-2025, quarterly from 2026.
 
 Tests: tests/test_new_sources_2026_11b.py (11 + 1 cross-source).
+
+## 2026-11-10 — derived analytics (block A) and 17 new sources (block B)
+
+**A. Analytics derived by this repository** (scripts/fetchers/analytics.py, agency `derived`, computed in update_dims from the
+processed files of the same run; not published by any source -- every note says how):
+1. CORE_INFLATION_MEASURES: trimmed means (15 % / 30 %), weighted median, diffusion indices over 21 CPI components with the
+   2022 BNS weights held fixed; the components' weighted mean tracks the published CPI (correlation 0.982 m/m, 0.992 y/y).
+   October 2026: trimmed mean 9.0 %, median 8.5 %, CPI 9.2 % y/y.
+2. MONETARY_CONDITIONS: real ex-ante (household expectations) and ex-post base rate, real TONIA, MCI = real-rate gap
+   + 1/3 x REER gap (2016+ means). September 2026 real ex-ante rate 4.1 %.
+3. OUTPUT_GAP: HP, one-sided HP, Hamilton (h=8, p=4), unobserved components on SA real GDP; 2026 Q2 +2.2 … +7.3 % (mean
+   +4.2 %) -- the BNS SA series jumps 6.5 % q/q in 2026 Q2. Potential growth (HP) 5.2 % a year.
+4. CREDIT_GAP: credit-to-GDP 25.1 %, Basel gap (one-sided HP, lambda 400 000) +3.8 pp, credit impulse -0.35 pp (2026 Q2).
+5. FISCAL_STANCE: non-oil GDP, oil-gas share 15.5 %, non-oil balance -8.7 % of non-oil GDP, fiscal impulse -1.0 pp (2025).
+
+**B. New data**:
+6. FRED (monthly means): VIX, USD_BROAD_INDEX, USD_EME_INDEX, US_BAA_SPREAD (Moody's Baa less 10y; the ICE BofA HY spread
+   is licensed for internal use and FRED keeps only three years of it), US_NFCI.
+7. IMF PCPS: URANIUM_PRICE (1992 on, 72.47 USD/lb in 2026-09), CHROMIUM_PRICE, MANGANESE_PRICE. PCPS now also carries
+   Brent (POILBRE): sources.yaml corrected; OIL_PRICE_BRENT stays World Bank.
+8. SOVEREIGN_RATINGS: 61 actions of S&P, Moody's, Fitch since 1996 (config/sovereign_ratings.yaml), monthly notch and outlook.
+9. Social standards: SOCIAL_STANDARDS (MRP, MZP, legislated VPM, minimum and base pension by effective month, from 1999;
+   config/social_standards.yaml) and SUBSISTENCE_MINIMUM_BY_REGION (BNS price-based, Taldau 704492, 2011 on; from 2025 under
+   region dictionary 4843 -- taldau_regional segments now take national_term, region_pos, item_pos and items; items take
+   measure_id).
+10. Enterprises: ENTERPRISE_PROFIT_LOSS_QUARTERLY (profit and loss by NACE section and region, large and medium, 2015 Q1 on;
+    2026 Q2 balance 6 114 bn KZT) and ENTERPRISE_LOSS_MAKING_SHARE_QUARTERLY (31.1 %).
+11. Labour: INFORMAL_EMPLOYMENT_SHARE (annual 2012-2024, 12.0 % in 2024; no quarterly series exists) and
+    UNPRODUCTIVE_SELF_EMPLOYED_SHARE (quarterly 2020 on, 7.3 %).
+12. Sector accounts: SECTOR_ACCOUNTS (new bns_dims layout sector_accounts, bulletin 358455, 2010-2024: disposable income,
+    consumption, saving, GFCF, net lending by sector; household saving rate -10.2 % in 2024) and NET_LENDING_BY_SECTOR
+    (Taldau 701002, 1993-2024).
+13. Agriculture: LIVESTOCK_STOCK_MONTHLY and LIVESTOCK_PRODUCTION_MONTHLY (head, slaughter, milk, eggs by region).
+14. FUEL_PRICES_BY_CITY: AI-92/95/98, diesel, LPG in 21 cities, 2011 on (AI-92 240 KZT/l in 2026-06).
+15. Quasi-state debt: EXTERNAL_DEBT_STATE_CONTROLLED (+ guaranteed part; NBK form 350, quarterly 2014 on, 29.3 bn USD at
+    2026-07-01) and QUASI_STATE_DEBT_ANNUAL (Supreme Audit Chamber total 29.19 trn KZT in 2025; Samruk-Kazyna, Baiterek,
+    KMG borrowings from IFRS). Minfin publishes no quasi-state table.
+16. Tax expenditures: no published series (only officials' totals); not added.
+
+Fix: Minfin's 2026-10-01 debt edition is listed only under activity 565; the debt fetchers now take both listings.
+
+Tests: tests/test_analytics.py (6), tests/test_new_sources_2026_11c.py (11).

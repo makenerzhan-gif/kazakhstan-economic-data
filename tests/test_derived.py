@@ -49,7 +49,10 @@ def test_every_derived_indicator_points_at_a_real_dataset_and_has_no_fetcher_of_
                                           "GDP_NOMINAL", "GDP_NOMINAL_Q", "GDP_NOMINAL_ANNUAL", "GDP_REAL_SA", "GDP_EX_MINING_REAL_SA", "CONSUMPTION_HH_REAL_SA",
                                           "GFCF_REAL_SA", "EXPORTS_GS_REAL_SA", "IMPORTS_GS_REAL_SA",
                                           "GVA_OIL_GAS_SECTOR", "GVA_OIL_GAS_SECTOR_GDP_SHARE", "GVA_OIL_GAS_SECTOR_VOLUME_INDEX",
-                                          "GVA_MINING_OIL", "GVA_MINING_OIL_GDP_SHARE", "GVA_MINING_OIL_VOLUME_INDEX", "GVA_MINING_OIL_06"}
+                                          "GVA_MINING_OIL", "GVA_MINING_OIL_GDP_SHARE", "GVA_MINING_OIL_VOLUME_INDEX", "GVA_MINING_OIL_06",
+                                          "FDI_GROSS_INFLOW_MINING", "FDI_GROSS_INFLOW_OIL_GAS", "FUEL_PRICE_AI92", "FUEL_PRICE_AI95",
+                                          "FUEL_PRICE_DIESEL_SUMMER", "FUEL_PRICE_DIESEL_WINTER",
+                                          "EXPORTS_FUELS_SHARE", "EXPORTS_OIL_SHARE", "EXPORTS_FUELS_SHARE_ANNUAL", "EXPORTS_OIL_SHARE_ANNUAL"}
     for i in derived:
         spec = i["derived_from"]
         assert spec["dataset"] in dims_ids, i["id"]

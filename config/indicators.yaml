@@ -4296,6 +4296,208 @@ indicators:
     derived_from: {dataset: GVA_NOMINAL_INDUSTRY_DIVISIONS, item: '06', region: national}
     derived_note: "Элемент 5931, 2013-2025. Для 2017 г. значение листа 5931 расходится с элементом 4445: 06 + 09 = 5 865 536,8 против 5 996 816,0 (в 2016 и 2018 гг. совпадают до знака) -- config/source_issues.yaml, gva_oil_06_2017."
 
+  - id: INVESTMENT_OIL_GAS
+    name_ru: "Инвестиции в основной капитал в добычу сырой нефти и природного газа (ОКЭД 06)"
+    name_en: "Fixed capital investment in crude oil and natural gas extraction (ОКЭД 06)"
+    agency: bns
+    frequency: annual
+    unit: "million KZT"
+    category: investment
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "Талдау 701830, вид 06, год: поток за год, тенге ÷ 10^6; пять видов раздела B в сумме дают B"
+
+  - id: INVESTMENT_OIL_GAS_VOLUME_INDEX
+    name_ru: "Индекс физического объёма инвестиций в основной капитал, добыча нефти и газа (ОКЭД 06)"
+    name_en: "Fixed capital investment, physical volume index, ОКЭД 06"
+    agency: bns
+    frequency: annual
+    unit: "index, previous year = 100"
+    category: investment
+    source_status: confirmed
+    observation_type: comparison_index
+    observation_evidence: "Талдау 701852, вид 06, в % к прошлому году"
+    comparison_basis: yoy
+    comparison_basis_evidence: "единица: в % к прошлому году; 2009 и 2012 в таблице нет"
+
+  - id: EMPLOYEES_OIL_GAS
+    name_ru: "Списочная численность работников, добыча сырой нефти и природного газа (ОКЭД 06), год"
+    name_en: "Payroll headcount of employees, crude oil and gas extraction (ОКЭД 06), annual"
+    agency: bns
+    frequency: annual
+    unit: "persons"
+    category: labor
+    source_status: confirmed
+    observation_type: period_average
+    observation_evidence: "Талдау 702894 «Списочная численность работников в среднем за отчетный период»"
+
+  - id: EMPLOYEES_OIL_GAS_QUARTERLY
+    name_ru: "Списочная численность работников, добыча сырой нефти и природного газа (ОКЭД 06), квартал"
+    name_en: "Payroll headcount of employees, crude oil and gas extraction (ОКЭД 06), quarterly"
+    agency: bns
+    frequency: quarterly
+    unit: "persons"
+    category: labor
+    source_status: confirmed
+    observation_type: period_average
+    observation_evidence: "Талдау 702894 «Списочная численность работников в среднем за отчетный период», квартал"
+
+  - id: PPI_OIL_EXTRACTION_MOM
+    name_ru: "Индекс цен производителей, добыча сырой нефти и природного газа (ОКЭД 06), к предыдущему месяцу"
+    name_en: "Producer price index, crude oil and natural gas extraction, month on month"
+    agency: bns
+    frequency: monthly
+    unit: "index, previous month = 100"
+    category: prices
+    source_status: confirmed
+    observation_type: comparison_index
+    observation_evidence: "Талдау 703039, узел ОКЭД 15697864, к предыдущему месяцу"
+    comparison_basis: mom
+    comparison_basis_evidence: "единица: предыдущий месяц = 100"
+
+  - id: PPI_OIL_EXTRACTION_YOY
+    name_ru: "Индекс цен производителей, добыча сырой нефти и природного газа (ОКЭД 06), к тому же месяцу прошлого года"
+    name_en: "Producer price index, crude oil and natural gas extraction, year on year"
+    agency: bns
+    frequency: monthly
+    unit: "index, same month previous year = 100"
+    category: prices
+    source_status: confirmed
+    observation_type: comparison_index
+    observation_evidence: "Талдау 703039, узел ОКЭД 15697864, к тому же месяцу предыдущего года"
+    comparison_basis: yoy
+    comparison_basis_evidence: "единица: тот же месяц прошлого года = 100"
+
+  - id: FDI_GROSS_INFLOW_MINING
+    name_ru: "Валовый приток ПИИ в горнодобывающую промышленность и разработку карьеров (секция B)"
+    name_en: "Gross FDI inflow into mining and quarrying (section B)"
+    agency: nbk
+    frequency: quarterly
+    unit: "million USD"
+    category: international
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "название формы 286: 'over the period, mln. USD'"
+    derived_from: {dataset: FDI_GROSS_INFLOW_BY_INDUSTRY, item: B, region: national}
+    derived_note: "Набор FDI_GROSS_INFLOW_BY_INDUSTRY (форма 286 Нацбанка, формат BPM6), поток за квартал, дата — начало квартала. Может быть отрицательным: так публикует Нацбанк."
+
+  - id: FDI_GROSS_INFLOW_OIL_GAS
+    name_ru: "Валовый приток ПИИ в добычу сырой нефти и природного газа (ОКЭД 06)"
+    name_en: "Gross FDI inflow into crude oil and natural gas extraction (ОКЭД 06)"
+    agency: nbk
+    frequency: quarterly
+    unit: "million USD"
+    category: international
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "название формы 286: 'over the period, mln. USD'"
+    derived_from: {dataset: FDI_GROSS_INFLOW_BY_INDUSTRY, item: B.OIL_GAS, region: national}
+    derived_note: "Набор FDI_GROSS_INFLOW_BY_INDUSTRY (форма 286 Нацбанка, формат BPM6), поток за квартал, дата — начало квартала. Квартал может быть отрицательным (2026Q2: -1 529,4)."
+
+  - id: FUEL_PRICE_AI92
+    name_ru: "Средняя розничная цена, бензин АИ-92, тенге за литр"
+    name_en: "Average retail price, AI-92 petrol, KZT per litre"
+    agency: bns
+    frequency: monthly
+    unit: "KZT per litre"
+    category: prices
+    source_status: confirmed
+    observation_type: period_average
+    observation_evidence: "Талдау 703115: средняя цена за месяц"
+    derived_from: {dataset: FUEL_PRICES_BY_CITY, item: AI92, region: national}
+    derived_note: "Набор FUEL_PRICES_BY_CITY (Талдау 703115), национальный уровень, среднемесячная розничная цена."
+
+  - id: FUEL_PRICE_AI95
+    name_ru: "Средняя розничная цена, бензин АИ-95, тенге за литр"
+    name_en: "Average retail price, AI-95 petrol, KZT per litre"
+    agency: bns
+    frequency: monthly
+    unit: "KZT per litre"
+    category: prices
+    source_status: confirmed
+    observation_type: period_average
+    observation_evidence: "Талдау 703115: средняя цена за месяц"
+    derived_from: {dataset: FUEL_PRICES_BY_CITY, item: AI95, region: national}
+    derived_note: "Набор FUEL_PRICES_BY_CITY (Талдау 703115), национальный уровень, среднемесячная розничная цена."
+
+  - id: FUEL_PRICE_DIESEL_SUMMER
+    name_ru: "Средняя розничная цена, дизельное топливо летнее, тенге за литр"
+    name_en: "Average retail price, summer diesel, KZT per litre"
+    agency: bns
+    frequency: monthly
+    unit: "KZT per litre"
+    category: prices
+    source_status: confirmed
+    observation_type: period_average
+    observation_evidence: "Талдау 703115: средняя цена за месяц"
+    derived_from: {dataset: FUEL_PRICES_BY_CITY, item: DIESEL_SUMMER, region: national}
+    derived_note: "Набор FUEL_PRICES_BY_CITY (Талдау 703115), национальный уровень, среднемесячная розничная цена."
+
+  - id: FUEL_PRICE_DIESEL_WINTER
+    name_ru: "Средняя розничная цена, дизельное топливо зимнее, тенге за литр"
+    name_en: "Average retail price, winter diesel, KZT per litre"
+    agency: bns
+    frequency: monthly
+    unit: "KZT per litre"
+    category: prices
+    source_status: confirmed
+    observation_type: period_average
+    observation_evidence: "Талдау 703115: средняя цена за месяц"
+    derived_from: {dataset: FUEL_PRICES_BY_CITY, item: DIESEL_WINTER, region: national}
+    derived_note: "Набор FUEL_PRICES_BY_CITY (Талдау 703115), национальный уровень, среднемесячная розничная цена. Цена публикуется не во все месяцы (с 2014-01 пропущено 62 из 148)."
+
+  - id: EXPORTS_FUELS_SHARE
+    name_ru: "Доля минерального топлива (раздел 27 ТН ВЭД) в экспорте, месяц"
+    name_en: "Share of mineral fuels (HS chapter 27) in exports, monthly"
+    agency: bns
+    frequency: monthly
+    unit: "% of total exports (value)"
+    category: trade
+    source_status: confirmed
+    observation_type: period_ratio
+    observation_evidence: "отношение двух потоков одного периода (стоимость экспорта, тыс. долл. США)"
+    derived_from: {dataset: EXPORTS_VALUE_BY_HS_CHAPTER, item: HS27, over: TOTAL, region: national}
+    derived_note: "Стоимость экспорта по БНС (элемент 446905), 2015-01 и позже. Глава 27: нефть, нефтепродукты, газ, уголь, электроэнергия."
+
+  - id: EXPORTS_OIL_SHARE
+    name_ru: "Доля сырой нефти (ТН ВЭД 2709) в экспорте, месяц"
+    name_en: "Share of crude oil (HS 2709) in exports, monthly"
+    agency: bns
+    frequency: monthly
+    unit: "% of total exports (value)"
+    category: trade
+    source_status: confirmed
+    observation_type: period_ratio
+    observation_evidence: "отношение двух потоков одного периода (стоимость экспорта, тыс. долл. США)"
+    derived_from: {dataset: EXPORTS_VALUE_BY_COMMODITY_GROUP, item: CRUDE_OIL, over: TOTAL, region: national}
+    derived_note: "Стоимость экспорта по БНС (элемент 446905), 2015-01 и позже. Позиция 2709 включает газовый конденсат."
+
+  - id: EXPORTS_FUELS_SHARE_ANNUAL
+    name_ru: "Доля минерального топлива (раздел 27 ТН ВЭД) в экспорте, год, с 1995 г."
+    name_en: "Share of mineral fuels (HS chapter 27) in exports, annual, from 1995"
+    agency: bns
+    frequency: annual
+    unit: "% of total exports (value)"
+    category: trade
+    source_status: confirmed
+    observation_type: period_ratio
+    observation_evidence: "отношение двух потоков одного периода (стоимость экспорта, тыс. долл. США)"
+    derived_from: {dataset: EXPORTS_VALUE_BY_HS_CHAPTER, item: HS27, over: TOTAL, region: national, annual: true, before: {file: data/reference/comtrade_kz_exports_fuels.csv, numerator: hs27_usd, denominator: total_usd}}
+    derived_note: "Сумма двенадцати месяцев БНС за год (год с пропущенным месяцем не берётся: в обоих наборах нет 2022-09), 2015 и позже; 1995-2014 -- UN Comtrade (экспорт, таможенный режим C00, файл data/reference/comtrade_kz_exports_fuels.csv, запрос и расхождения в UPDATE_LOG 2026-12-03). С 2015 по 2019 и с 2023 Comtrade совпадает с БНС до десятых процента; в 2020-2022 общий итог Comtrade занижен на 12-14 %, поэтому для этих лет Comtrade не используется."
+
+  - id: EXPORTS_OIL_SHARE_ANNUAL
+    name_ru: "Доля сырой нефти (ТН ВЭД 2709) в экспорте, год, с 1995 г."
+    name_en: "Share of crude oil (HS 2709) in exports, annual, from 1995"
+    agency: bns
+    frequency: annual
+    unit: "% of total exports (value)"
+    category: trade
+    source_status: confirmed
+    observation_type: period_ratio
+    observation_evidence: "отношение двух потоков одного периода (стоимость экспорта, тыс. долл. США)"
+    derived_from: {dataset: EXPORTS_VALUE_BY_COMMODITY_GROUP, item: CRUDE_OIL, over: TOTAL, region: national, annual: true, before: {file: data/reference/comtrade_kz_exports_fuels.csv, numerator: hs2709_usd, denominator: total_usd}}
+    derived_note: "Сумма двенадцати месяцев БНС за год (год с пропущенным месяцем не берётся: в обоих наборах нет 2022-09), 2015 и позже; 1995-2014 -- UN Comtrade (экспорт, таможенный режим C00, файл data/reference/comtrade_kz_exports_fuels.csv, запрос и расхождения в UPDATE_LOG 2026-12-03). С 2015 по 2019 и с 2023 Comtrade совпадает с БНС до десятых процента; в 2020-2022 общий итог Comtrade занижен на 12-14 %, поэтому для этих лет Comtrade не используется."
+
   - id: INDUSTRIAL_OUTPUT
     name_ru: "Объём промышленного производства"
     name_en: "Industrial Output"

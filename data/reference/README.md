@@ -65,3 +65,12 @@ December on December, TOTAL: 1991 247.1, 1992 3060.8, 1993 2265.0, 1994 1258.3, 
 1996 128.7, 1997 111.2, 1998 101.9, 1999 117.8, 2000 109.8; FOOD: 1991 204.7, 1992 2108.3,
 1993 2297.1, 1994 1155.7, 1995 158.7, 1999 120.6; NONFOOD: 1992 3897.8, 1993 1795.6, 1994
 1159.9, 1995 133.5; SERVICES: 1992 3019.7, 1993 4143.4, 1994 2522.6, 1995 258.0.
+
+## comtrade_kz_exports_fuels.csv (2026-12-03)
+
+Kazakhstan's exports (UN Comtrade, public preview API, flow X, reporter 398, customs code C00, partner World), value in
+USD: all goods (`total_usd`), HS chapter 27 mineral fuels (`hs27_usd`) and HS 2709 crude oil (`hs2709_usd`), 1995-2025.
+Request: `https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=398&period=<year>&flowCode=X&cmdCode=TOTAL,27,2709&customsCode=C00&motCode=0&partner2Code=0&partnerCode=0`.
+Read by `EXPORTS_FUELS_SHARE_ANNUAL` / `EXPORTS_OIL_SHARE_ANNUAL` for 1995-2014 only. Where BNS has the year the two agree to
+0.3 points in 2015-2019 and 2023-2025; in 2020-2022 Comtrade's total is 12-14 % below BNS's (2020: 41 874 against 47 541
+million USD), so from 2015 the BNS sums are used.

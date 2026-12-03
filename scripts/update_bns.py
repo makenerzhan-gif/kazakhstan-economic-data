@@ -18,7 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib import periods, metadata, pipeline_logging, processed_store, revisions, validation  # noqa: E402
 from fetchers import bns as bns_fetchers  # noqa: E402
-from fetchers import bns_oil_gas  # noqa: E402
+from fetchers import bns_oil_gas, bns_oil_sector  # noqa: E402
 
 AGENCY = "bns"
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -117,6 +117,12 @@ FETCHERS = {
     "JET_FUEL_OUTPUT": bns_oil_gas.fetch_jet_fuel_output,
     "FUEL_OIL_OUTPUT": bns_oil_gas.fetch_fuel_oil_output,
     "REFINING_RATIO": bns_oil_gas.fetch_refining_ratio,
+    "INVESTMENT_OIL_GAS": bns_oil_sector.fetch_investment_oil_gas,
+    "INVESTMENT_OIL_GAS_VOLUME_INDEX": bns_oil_sector.fetch_investment_oil_gas_volume_index,
+    "EMPLOYEES_OIL_GAS": bns_oil_sector.fetch_employees_oil_gas,
+    "EMPLOYEES_OIL_GAS_QUARTERLY": bns_oil_sector.fetch_employees_oil_gas_quarterly,
+    "PPI_OIL_EXTRACTION_MOM": bns_oil_sector.fetch_ppi_oil_extraction_mom,
+    "PPI_OIL_EXTRACTION_YOY": bns_oil_sector.fetch_ppi_oil_extraction_yoy,
     "GAS_PRODUCTION": bns_oil_gas.fetch_gas_production,
     "GAS_PRODUCTION_ASSOCIATED": bns_oil_gas.fetch_gas_production_associated,
     "INDUSTRIAL_OUTPUT": bns_fetchers.fetch_industrial_output,
@@ -261,6 +267,12 @@ INDICATOR_IDS = [
     "JET_FUEL_OUTPUT",
     "FUEL_OIL_OUTPUT",
     "REFINING_RATIO",
+    "INVESTMENT_OIL_GAS",
+    "INVESTMENT_OIL_GAS_VOLUME_INDEX",
+    "EMPLOYEES_OIL_GAS",
+    "EMPLOYEES_OIL_GAS_QUARTERLY",
+    "PPI_OIL_EXTRACTION_MOM",
+    "PPI_OIL_EXTRACTION_YOY",
     "GAS_PRODUCTION",
     "GAS_PRODUCTION_ASSOCIATED",
     "INDUSTRIAL_OUTPUT",

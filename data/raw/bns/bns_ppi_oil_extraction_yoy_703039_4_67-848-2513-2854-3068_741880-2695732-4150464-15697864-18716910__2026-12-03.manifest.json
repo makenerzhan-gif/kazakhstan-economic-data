@@ -1,0 +1,19 @@
+{
+  "downloaded_at": "2026-12-03T08:25:18.299446",
+  "raw_file": "bns_ppi_oil_extraction_yoy_703039_4_67-848-2513-2854-3068_741880-2695732-4150464-15697864-18716910__2026-12-03.json",
+  "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
+  "index_id": "703039",
+  "request_body": {
+    "p_parent_id": "",
+    "p_index_id": "703039",
+    "p_keyword": "",
+    "p_period_id": "4",
+    "p_measure_id": "7",
+    "p_term_id": "741880",
+    "p_terms": "741880,2695732,4150464,15697864,18716910",
+    "p_dicIds": "67,848,2513,2854,3068",
+    "idx": "0",
+    "filter": "[{\"property\":null,\"value\":null}]",
+    "id": ""
+  }
+}
