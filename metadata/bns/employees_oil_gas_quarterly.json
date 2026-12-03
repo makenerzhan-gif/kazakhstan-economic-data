@@ -1,0 +1,21 @@
+{
+  "source": "bns",
+  "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
+  "dataset_id": "taldau-index-702894",
+  "indicator_id": "EMPLOYEES_OIL_GAS_QUARTERLY",
+  "indicator_name": "Payroll headcount of employees, crude oil and gas extraction (ОКЭД 06), quarterly",
+  "description": "Списочная численность работников, добыча сырой нефти и природного газа (ОКЭД 06), квартал",
+  "frequency": "quarterly",
+  "unit": "persons",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Persons, average for the quarter: payroll headcount of enterprises in ОКЭД 06 (Taldau 702894), 2015Q1 onward. Monthly 2011-2014 exists in the same table and is not taken.",
+  "publication_date": null,
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
+  "period_start": "2015-01-01",
+  "period_end": "2026-04-01",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

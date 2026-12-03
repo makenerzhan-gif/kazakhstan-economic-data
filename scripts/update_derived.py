@@ -36,9 +36,48 @@ def derived_indicators(path: Path = INDICATORS_PATH) -> list[dict]:
     return [i for i in yaml.safe_load(path.read_text(encoding="utf-8"))["indicators"] if i.get("derived_from")]
 
 
+def derive_share(ind: dict, dims_records: list[dict]) -> list[dict]:
+    """A share, in per cent: `item` over `over` of the same dataset and region, month by month; with `annual: true`
+    the sums of the twelve months of a year (a year with a month missing in either line is left out), dated 31
+    December. `before: {file, numerator, denominator}` (a CSV under the repository, a `year` column) supplies the
+    years before the dataset's first, as numerator / denominator."""
+    spec = ind["derived_from"]
+    region = spec.get("region", dims.NATIONAL)
+    lines: dict[str, dict[str, Decimal]] = {spec["item"]: {}, spec["over"]: {}}
+    for r in dims_records:
+        if r["item_code"] in lines and (r.get("region") or dims.NATIONAL) == region and r.get("value") not in (None, ""):
+            lines[r["item_code"]][r["date"]] = Decimal(str(r["value"]))
+    num, den = lines[spec["item"]], lines[spec["over"]]
+    out = []
+    if spec.get("annual"):
+        by_year: dict[str, list[str]] = {}
+        for d in sorted(set(num) & set(den)):
+            by_year.setdefault(d[:4], []).append(d)
+        for year, months in by_year.items():
+            if len(months) == 12:
+                out.append({"date": f"{year}-12-31", "value": float(round(100 * sum(num[m] for m in months) / sum(den[m] for m in months), 2)),
+                            "transformation": "level"})
+        first = out[0]["date"][:4] if out else "9999"
+        before = spec.get("before")
+        if before:
+            with open(REPO_ROOT / before["file"], encoding="utf-8") as f:
+                for row in csv.DictReader(f):
+                    if row["year"] < first and row[before["numerator"]] and row[before["denominator"]]:
+                        out.append({"date": f"{row['year']}-12-31", "transformation": "level",
+                                    "value": float(round(100 * Decimal(row[before["numerator"]]) / Decimal(row[before["denominator"]]), 2))})
+    else:
+        for d in sorted(set(num) & set(den)):
+            if den[d]:
+                out.append({"date": d, "value": float(round(100 * num[d] / den[d], 2)), "transformation": "level"})
+    out.sort(key=lambda r: r["date"])
+    return out
+
+
 def derive(ind: dict, dims_records: list[dict]) -> list[dict]:
     """The scalar records for one indicator from its dataset's processed rows."""
     spec = ind["derived_from"]
+    if spec.get("over"):
+        return derive_share(ind, dims_records)
     region = spec.get("region", dims.NATIONAL)
     # Decimal, not float: 16804418.1 * 1e6 in floats is 16804418100000.002, and that noise
     # was being logged as a "revision" of GDP_NOMINAL and stored in ELECTRICITY_PRODUCTION.

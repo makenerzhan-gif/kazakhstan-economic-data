@@ -21,6 +21,7 @@ carried the same October 2026 figure, 8 556.7.
 """
 from __future__ import annotations
 
+import calendar
 import csv
 import json
 import re
@@ -55,27 +56,30 @@ EI_FILE = Path(__file__).resolve().parents[2] / "data" / "raw" / "resource_histo
 
 
 def _root_values(index_id: str, period_id: str, dic_ids: str, terms: str, indicator_id: str,
-                 measure_id: str = "1") -> dict[str, float]:
-    """The national node's values of one Taldau segment, keyed by ISO date (month start for monthly
-    periods, 31 December for annual ones). An empty dict is a segment the table does not carry."""
-    body = {"p_parent_id": "", "p_index_id": index_id, "p_keyword": "", "p_period_id": period_id,
-            "p_measure_id": measure_id, "p_term_id": bns.NATIONAL_TERM_ID, "p_terms": terms,
-            "p_dicIds": dic_ids, "idx": "0", "filter": '[{"property":null,"value":null}]', "id": ""}
+                 measure_id: str = "1", *, node_id: str = bns.NATIONAL_TERM_ID, parent_id: str = "",
+                 pos: str = "0", root_term: str = bns.NATIONAL_TERM_ID) -> dict[str, float]:
+    """One node's values of a Taldau segment, keyed by ISO date: month start for monthly periods, period end
+    otherwise. By default the national root; with `parent_id` the children of that node are requested (dimension
+    at position `pos`, rooted at `root_term`) and `node_id` picks one of them. An empty dict is a segment the
+    table does not carry."""
+    body = {"p_parent_id": parent_id, "p_index_id": index_id, "p_keyword": "", "p_period_id": period_id,
+            "p_measure_id": measure_id, "p_term_id": root_term, "p_terms": terms,
+            "p_dicIds": dic_ids, "idx": pos, "filter": '[{"property":null,"value":null}]', "id": ""}
     resp = requests.post(bns.TALDAU_TREE_DATA_URL, data=body,
                          headers={**bns.HEADERS, "X-Requested-With": "XMLHttpRequest"}, timeout=60)
     resp.raise_for_status()
-    raw_name = re.sub(r"\W+", "-", f"{indicator_id}_{index_id}_{period_id}_{dic_ids}_{terms}").strip("-")
+    raw_name = re.sub(r"\W+", "-", f"{indicator_id}_{index_id}_{period_id}_{dic_ids}_{terms}_{parent_id}").strip("-")
     bns._save_raw(raw_name, resp.content, "json", {
         "source_url": bns.TALDAU_TREE_DATA_URL, "index_id": index_id, "request_body": body})
     nodes = json.loads(resp.content)
-    root = next((n for n in nodes if n.get("id") == bns.NATIONAL_TERM_ID), None)
+    root = next((n for n in nodes if n.get("id") == node_id), None)
     if root is None:
         if not nodes:
             return {}
         raise validation.StructuralChangeError("\n".join([
             f"STRUCTURAL CHANGE DETECTED in bns/{indicator_id}",
-            f"WHAT CHANGED: no tree node with id={bns.NATIONAL_TERM_ID!r} in the response",
-            "EXPECTED: the national root node",
+            f"WHAT CHANGED: no tree node with id={node_id!r} in the response",
+            "EXPECTED: the node the series is read from",
             f"ACTUAL: {[n.get('id') for n in nodes]}",
             f"ACTION REQUIRED: inspect {bns.TALDAU_TREE_DATA_URL} (index_id={index_id}, terms={terms}) "
             "and update scripts/fetchers/bns_oil_gas.py"]))
@@ -90,7 +94,8 @@ def _root_values(index_id: str, period_id: str, dic_ids: str, terms: str, indica
             continue
         if not 1 <= month <= 12:
             continue
-        out[f"{year:04d}-{month:02d}-01" if period_id == PERIOD_MONTH else f"{year:04d}-{month:02d}-31"] = v
+        day = 1 if period_id == PERIOD_MONTH else calendar.monthrange(year, month)[1]
+        out[f"{year:04d}-{month:02d}-{day:02d}"] = v
     return out
 
 

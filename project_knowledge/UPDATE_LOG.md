@@ -1,49 +1,7 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-09 — the second batch of missing indicators: loan rates by purpose, securities market, vacancies, investment by source, KASE, KMG, FAO, UN population, transport by mode, consumer sentiment (the «сделай все» request)» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-10 — derived analytics (block A) and 17 new sources (block B)» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
-
-## 2026-11-10 — derived analytics (block A) and 17 new sources (block B)
-
-**A. Analytics derived by this repository** (scripts/fetchers/analytics.py, agency `derived`, computed in update_dims from the
-processed files of the same run; not published by any source -- every note says how):
-1. CORE_INFLATION_MEASURES: trimmed means (15 % / 30 %), weighted median, diffusion indices over 21 CPI components with the
-   2022 BNS weights held fixed; the components' weighted mean tracks the published CPI (correlation 0.982 m/m, 0.992 y/y).
-   October 2026: trimmed mean 9.0 %, median 8.5 %, CPI 9.2 % y/y.
-2. MONETARY_CONDITIONS: real ex-ante (household expectations) and ex-post base rate, real TONIA, MCI = real-rate gap
-   + 1/3 x REER gap (2016+ means). September 2026 real ex-ante rate 4.1 %.
-3. OUTPUT_GAP: HP, one-sided HP, Hamilton (h=8, p=4), unobserved components on SA real GDP; 2026 Q2 +2.2 … +7.3 % (mean
-   +4.2 %) -- the BNS SA series jumps 6.5 % q/q in 2026 Q2. Potential growth (HP) 5.2 % a year.
-4. CREDIT_GAP: credit-to-GDP 25.1 %, Basel gap (one-sided HP, lambda 400 000) +3.8 pp, credit impulse -0.35 pp (2026 Q2).
-5. FISCAL_STANCE: non-oil GDP, oil-gas share 15.5 %, non-oil balance -8.7 % of non-oil GDP, fiscal impulse -1.0 pp (2025).
-
-**B. New data**:
-6. FRED (monthly means): VIX, USD_BROAD_INDEX, USD_EME_INDEX, US_BAA_SPREAD (Moody's Baa less 10y; the ICE BofA HY spread
-   is licensed for internal use and FRED keeps only three years of it), US_NFCI.
-7. IMF PCPS: URANIUM_PRICE (1992 on, 72.47 USD/lb in 2026-09), CHROMIUM_PRICE, MANGANESE_PRICE. PCPS now also carries
-   Brent (POILBRE): sources.yaml corrected; OIL_PRICE_BRENT stays World Bank.
-8. SOVEREIGN_RATINGS: 61 actions of S&P, Moody's, Fitch since 1996 (config/sovereign_ratings.yaml), monthly notch and outlook.
-9. Social standards: SOCIAL_STANDARDS (MRP, MZP, legislated VPM, minimum and base pension by effective month, from 1999;
-   config/social_standards.yaml) and SUBSISTENCE_MINIMUM_BY_REGION (BNS price-based, Taldau 704492, 2011 on; from 2025 under
-   region dictionary 4843 -- taldau_regional segments now take national_term, region_pos, item_pos and items; items take
-   measure_id).
-10. Enterprises: ENTERPRISE_PROFIT_LOSS_QUARTERLY (profit and loss by NACE section and region, large and medium, 2015 Q1 on;
-    2026 Q2 balance 6 114 bn KZT) and ENTERPRISE_LOSS_MAKING_SHARE_QUARTERLY (31.1 %).
-11. Labour: INFORMAL_EMPLOYMENT_SHARE (annual 2012-2024, 12.0 % in 2024; no quarterly series exists) and
-    UNPRODUCTIVE_SELF_EMPLOYED_SHARE (quarterly 2020 on, 7.3 %).
-12. Sector accounts: SECTOR_ACCOUNTS (new bns_dims layout sector_accounts, bulletin 358455, 2010-2024: disposable income,
-    consumption, saving, GFCF, net lending by sector; household saving rate -10.2 % in 2024) and NET_LENDING_BY_SECTOR
-    (Taldau 701002, 1993-2024).
-13. Agriculture: LIVESTOCK_STOCK_MONTHLY and LIVESTOCK_PRODUCTION_MONTHLY (head, slaughter, milk, eggs by region).
-14. FUEL_PRICES_BY_CITY: AI-92/95/98, diesel, LPG in 21 cities, 2011 on (AI-92 240 KZT/l in 2026-06).
-15. Quasi-state debt: EXTERNAL_DEBT_STATE_CONTROLLED (+ guaranteed part; NBK form 350, quarterly 2014 on, 29.3 bn USD at
-    2026-07-01) and QUASI_STATE_DEBT_ANNUAL (Supreme Audit Chamber total 29.19 trn KZT in 2025; Samruk-Kazyna, Baiterek,
-    KMG borrowings from IFRS). Minfin publishes no quasi-state table.
-16. Tax expenditures: no published series (only officials' totals); not added.
-
-Fix: Minfin's 2026-10-01 debt edition is listed only under activity 565; the debt fetchers now take both listings.
-
-Tests: tests/test_analytics.py (6), tests/test_new_sources_2026_11c.py (11).
 
 ## 2026-11-13 — a faster daily run; dollarisation and yield-curve spreads
 
@@ -650,3 +608,28 @@ now also scalars (`derived_from`, no new download):
   `config/source_issues.yaml` (`gva_oil_06_2017`), values kept.
 - Shares recomputed from `GDP_NOMINAL_ANNUAL` agree with the published ones to 0.25 pp at most (GDP vintages differ).
   `tests/test_gva_oil_gas.py`.
+
+## 2026-12-03 — Oil-sector second batch: investment, headcount, producer prices, FDI, fuel prices, export shares (18 indicators)
+
+- **Investment in ОКЭД 06** (`INVESTMENT_OIL_GAS`, 2003-2025, million KZT; `INVESTMENT_OIL_GAS_VOLUME_INDEX`, 2004-2025
+  without 2009 and 2012): Taldau 701830 / 701852, the 06 child of section B (`fetchers/bns_oil_sector.py`, children of
+  node 447279 requested with `parent_id`). 06 is 52.7 % (2025) to 85.7 % (2018) of section B. The break in `INVESTMENT`
+  between 2016-2018 and 2019-2022 named in the request is not in the repository (only seven rounding revisions of 2016-2022
+  in `metadata/revisions/investment_revisions.jsonl`), so no note on it was added; send the source if it exists.
+- **Headcount** (`EMPLOYEES_OIL_GAS` annual from 2018, `EMPLOYEES_OIL_GAS_QUARTERLY` from 2015Q1): Taldau 702894, the
+  payroll headcount of enterprises in 06 (about 49 000), not the employed of the labour-force survey; the two series differ at the
+  year's end (2025: 49 216 against 48 773 in Q4). The «1.1 million» estimate of the ministry has no counterpart in BNS data and
+  was not found anywhere in the repository.
+- **Producer prices of 06** (`PPI_OIL_EXTRACTION_MOM`, `_YOY`, 2011-01..2026-10): Taldau 703039. Twelve monthly indices chained
+  equal the year-on-year index to 0.25 points at most (test); December-on-December equals stat.gov.kz 1626 in all 15 years.
+- **FDI** (`FDI_GROSS_INFLOW_MINING`, `FDI_GROSS_INFLOW_OIL_GAS`, quarterly 2005-2026Q2, million USD): derived from the
+  item-level form 286 (`B`, `B.OIL_GAS`); 2025Q4 and 2026Q2 oil-and-gas inflow is negative (-72.3, -1 529.4), as NBK publishes.
+  Before 2005 an older file (BPM5, `nationalbank.kz/file/download/18215`, 1993-2004) exists whose 2005-2012 values differ from the
+  current series (2012: 22 469 against 28 885 million USD in total), so it is not spliced.
+- **Fuel prices** (`FUEL_PRICE_AI92`, `_AI95`, `_DIESEL_SUMMER`, `_DIESEL_WINTER`): the national rows of `FUEL_PRICES_BY_CITY`
+  (Taldau 703115) as scalars, up to 2026-06 (diesel winter to 2026-04, 62 of 148 months missing).
+- **Export shares** (`EXPORTS_FUELS_SHARE` HS27, `EXPORTS_OIL_SHARE` HS2709, monthly 2015-01..2026-09; `_ANNUAL` 1995-2025):
+  a new `over:` form of `derived_from` (a ratio of two lines of one dataset, `annual: true` sums twelve months, `before:` a
+  reference CSV for earlier years). 1995-2014 is UN Comtrade (`data/reference/comtrade_kz_exports_fuels.csv`, request in its
+  README); 2015 on is BNS. 2022 is missing in both annual series because the BNS sets lack 2022-09. Fuels were 25.0 % of
+  exports in 1995, 76.4 % in 2014, 67.7 % in 2015, 54.5 % in 2025; crude 15.2 %, 67.5 %, 58.3 %, 50.5 %.

@@ -1,0 +1,19 @@
+{
+  "downloaded_at": "2026-12-03T08:25:04.129575",
+  "raw_file": "bns_investment_oil_gas_701830_7_68-859-776-90-59-459_741880-741885-741917-741927-741907-807855_447279_2026-12-03.json",
+  "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
+  "index_id": "701830",
+  "request_body": {
+    "p_parent_id": "447279",
+    "p_index_id": "701830",
+    "p_keyword": "",
+    "p_period_id": "7",
+    "p_measure_id": "1",
+    "p_term_id": "741885",
+    "p_terms": "741880,741885,741917,741927,741907,807855",
+    "p_dicIds": "68,859,776,90,59,459",
+    "idx": "1",
+    "filter": "[{\"property\":null,\"value\":null}]",
+    "id": ""
+  }
+}
