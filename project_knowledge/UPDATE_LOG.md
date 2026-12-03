@@ -630,3 +630,23 @@ First batch of the oil-sector list. All BNS figures come from Taldau 701608 («�
 - Not available automatically and not added: crude and condensate apart before JODI (next batch), re-injected gas
   (not in Taldau), proved reserves of EI/OPEC (energyinst.org, opec.org refuse requests; BNS SEEA 2014-2024 is in
   `natural_resources`).
+
+## 2026-12-03 — GVA of the oil-and-gas sector as scalar series (7 indicators, from BNS 4445 and 5931)
+
+The BNS publication «Динамика нефтегазового и сырьевого секторов» (element 4445, updated 2026-07-31) was already read
+as the item-level datasets `OIL_GAS_SECTOR_GVA`, `_VOLUME_INDEX`, `_GDP_SHARE` (2010-2025); the oil-sector series are
+now also scalars (`derived_from`, no new download):
+
+- `GVA_OIL_GAS_SECTOR` (+ `_GDP_SHARE`, `_VOLUME_INDEX`): the whole «нефтегазовый сектор», 24 106 408.2 million KZT in
+  2025, 15.1 % of GDP (25.3 % in 2010). It is wider than extraction: ОКЭД 06 and 09, refining, pipeline and rail/road/sea
+  transport of oil and gas, wholesale and retail of crude, gas and fuels, oilfield services, pipeline construction
+  (`dictionaries/oil_gas_sectors.csv`).
+- `GVA_MINING_OIL` (+ `_GDP_SHARE`, `_VOLUME_INDEX`): lines 06 and 09 together as BNS prints them, 12 445 154.7 million
+  KZT in 2025 (7.8 % of GDP; 16.5 % in 2010).
+- `GVA_MINING_OIL_06`: the pure ОКЭД 06 line of element 5931, 2013-2025 (11 690 403.1 in 2025). Before 2010 BNS
+  publishes no oil-and-gas split of value added at all (4439 has section B only, 1998-2009).
+- 5931 and 4445 agree to the decimal in 2016 and 2018 (06 + 09), and not in 2017: 5 865 536.8 against 5 996 816.0, the
+  section B of that sheet is 176 863.7 lower than 4439's. 5931's 2017 column is a stale vintage -- registered in
+  `config/source_issues.yaml` (`gva_oil_06_2017`), values kept.
+- Shares recomputed from `GDP_NOMINAL_ANNUAL` agree with the published ones to 0.25 pp at most (GDP vintages differ).
+  `tests/test_gva_oil_gas.py`.

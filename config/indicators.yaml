@@ -4201,6 +4201,101 @@ indicators:
     observation_type: period_total
     observation_evidence: "месячный выпуск за месяц (Талдау 701608, период «месяц»), не накопление"
 
+  - id: GVA_OIL_GAS_SECTOR
+    name_ru: "ВДС нефтегазового сектора, в текущих ценах"
+    name_en: "GVA of the oil-and-gas sector, current prices"
+    agency: bns
+    frequency: annual
+    unit: "million KZT"
+    category: national_accounts
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "лист «ВДС» элемента 4445: строка «Нефтегазовый сектор», столбцы «YYYY год»"
+    derived_from: {dataset: OIL_GAS_SECTOR_GVA, item: OIL_GAS, region: national}
+    derived_note: "Элемент 4445 «Динамика нефтегазового и сырьевого секторов» (31.07.2026), 2010-2025, ОКЭД НК РК 03-2019. Сектор шире добычи: добыча сырой нефти и газа и техуслуги (06, 09), нефтепереработка, трубопроводный и иной транспорт нефти и газа, оптовая и розничная торговля нефтью, газом и топливом, нефтепромысловые услуги и строительство трубопроводов (состав — config/dictionaries/oil_gas_sectors.csv)."
+
+  - id: GVA_OIL_GAS_SECTOR_GDP_SHARE
+    name_ru: "Доля нефтегазового сектора в ВВП"
+    name_en: "Oil-and-gas sector GVA, % of GDP"
+    agency: bns
+    frequency: annual
+    unit: "% of GDP"
+    category: national_accounts
+    source_status: confirmed
+    observation_type: period_ratio
+    observation_evidence: "лист «Структура» элемента 4445: строка «Нефтегазовый сектор», доля в ВВП, %"
+    derived_from: {dataset: OIL_GAS_SECTOR_GDP_SHARE, item: OIL_GAS, region: national}
+    derived_note: "Элемент 4445 «Динамика нефтегазового и сырьевого секторов» (31.07.2026), 2010-2025, ОКЭД НК РК 03-2019. Как опубликовано, один знак после запятой."
+
+  - id: GVA_OIL_GAS_SECTOR_VOLUME_INDEX
+    name_ru: "Индекс физического объёма ВДС нефтегазового сектора"
+    name_en: "Oil-and-gas sector GVA, volume index"
+    agency: bns
+    frequency: annual
+    unit: "index, previous year = 100"
+    category: national_accounts
+    source_status: confirmed
+    observation_type: comparison_index
+    observation_evidence: "лист «ИФО ВДС» элемента 4445: строка «Нефтегазовый сектор», в % к прошлому году"
+    comparison_basis: yoy
+    comparison_basis_evidence: "в % к прошлому году (лист «ИФО ВДС» элемента 4445)"
+    derived_from: {dataset: OIL_GAS_SECTOR_VOLUME_INDEX, item: OIL_GAS, region: national}
+    derived_note: "Элемент 4445 «Динамика нефтегазового и сырьевого секторов» (31.07.2026), 2010-2025, ОКЭД НК РК 03-2019."
+
+  - id: GVA_MINING_OIL
+    name_ru: "ВДС добычи сырой нефти и газа и технических услуг в горнодобыче (виды 06 и 09), в текущих ценах"
+    name_en: "GVA of crude oil and gas extraction with mining support services (ОКЭД 06 and 09), current prices"
+    agency: bns
+    frequency: annual
+    unit: "million KZT"
+    category: national_accounts
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "лист «ВДС» элемента 4445: строка «Добыча сырой нефти и природного газа; технические услуги в области горнодобывающей промышленности»"
+    derived_from: {dataset: OIL_GAS_SECTOR_GVA, item: OIL_GAS_06_09, region: national}
+    derived_note: "Элемент 4445 «Динамика нефтегазового и сырьевого секторов» (31.07.2026), 2010-2025, ОКЭД НК РК 03-2019. Виды 06 и 09 вместе (так публикует БНС); чистый вид 06 с 2013 г. — GVA_MINING_OIL_06."
+
+  - id: GVA_MINING_OIL_GDP_SHARE
+    name_ru: "Доля добычи нефти и газа с техуслугами (06, 09) в ВВП"
+    name_en: "Crude oil and gas extraction with mining support (06, 09), % of GDP"
+    agency: bns
+    frequency: annual
+    unit: "% of GDP"
+    category: national_accounts
+    source_status: confirmed
+    observation_type: period_ratio
+    observation_evidence: "лист «Структура» элемента 4445, та же строка, доля в ВВП, %"
+    derived_from: {dataset: OIL_GAS_SECTOR_GDP_SHARE, item: OIL_GAS_06_09, region: national}
+    derived_note: "Элемент 4445 «Динамика нефтегазового и сырьевого секторов» (31.07.2026), 2010-2025, ОКЭД НК РК 03-2019."
+
+  - id: GVA_MINING_OIL_VOLUME_INDEX
+    name_ru: "Индекс физического объёма ВДС добычи нефти и газа с техуслугами (06, 09)"
+    name_en: "Crude oil and gas extraction with mining support (06, 09), GVA volume index"
+    agency: bns
+    frequency: annual
+    unit: "index, previous year = 100"
+    category: national_accounts
+    source_status: confirmed
+    observation_type: comparison_index
+    observation_evidence: "лист «ИФО ВДС» элемента 4445, та же строка, в % к прошлому году"
+    comparison_basis: yoy
+    comparison_basis_evidence: "в % к прошлому году (лист «ИФО ВДС» элемента 4445)"
+    derived_from: {dataset: OIL_GAS_SECTOR_VOLUME_INDEX, item: OIL_GAS_06_09, region: national}
+    derived_note: "Элемент 4445 «Динамика нефтегазового и сырьевого секторов» (31.07.2026), 2010-2025, ОКЭД НК РК 03-2019."
+
+  - id: GVA_MINING_OIL_06
+    name_ru: "ВДС вида 06 «Добыча сырой нефти и природного газа», в текущих ценах"
+    name_en: "GVA of ОКЭД 06 crude oil and natural gas extraction, current prices"
+    agency: bns
+    frequency: annual
+    unit: "million KZT"
+    category: national_accounts
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "лист «2013-2018гг.» и следующие элемента 5931 (ВДС по отраслям промышленности в разрезе регионов), строка «Добыча сырой нефти и природного газа», Республика Казахстан"
+    derived_from: {dataset: GVA_NOMINAL_INDUSTRY_DIVISIONS, item: '06', region: national}
+    derived_note: "Элемент 5931, 2013-2025. Для 2017 г. значение листа 5931 расходится с элементом 4445: 06 + 09 = 5 865 536,8 против 5 996 816,0 (в 2016 и 2018 гг. совпадают до знака) -- config/source_issues.yaml, gva_oil_06_2017."
+
   - id: INDUSTRIAL_OUTPUT
     name_ru: "Объём промышленного производства"
     name_en: "Industrial Output"

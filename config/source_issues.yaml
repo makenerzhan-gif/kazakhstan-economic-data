@@ -720,3 +720,17 @@ issues:
       The neighbouring months run at 1 600-1 850 (2022-04: 1719.2, 2022-08: 1808.5, 2023-02: 1588.6).
     advice: >
       Treat the four months as missing in REFINED_PRODUCTS_OUTPUT and REFINING_RATIO (32-44 % there against a median of 22 %); the product series (GASOLINE_OUTPUT, DIESEL_OUTPUT, FUEL_OIL_OUTPUT, JET_FUEL_OUTPUT) are unaffected.
+
+  - id: gva_oil_06_2017
+    kind: inconsistent
+    variable: GVA_MINING_OIL_06
+    observations:
+      - {date: "2017-12-31", value: 5538309.8}
+    evidence: >
+      Element 5931 (sheet 2013-2018) gives for 2017: section B 7 244 830.7, ОКЭД 06 5 538 309.8, 09 327 227.0 (06 + 09 =
+      5 865 536.8). Elements 4439/4445 give B 7 421 694.4 and 06 + 09 5 996 816.0 -- 176 863.7 and 131 279.2 more. For
+      2016 and 2018 the 06 + 09 of 5931 equals 4445 to the decimal, so the 2017 column of 5931 is a stale vintage.
+    advice: >
+      For 2017 take GVA_MINING_OIL (06 + 09 from 4445, 5 996 816.0); treat GVA_MINING_OIL_06 in 2017 as missing or
+      lower by the 4445 difference only with the 09 split known (it is not published for that vintage).
+

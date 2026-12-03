@@ -38880,6 +38880,12 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2010-12-31,KZ,national,annual,GRADUATES_HIRED,13922.0,persons,bns,2026-11-30,level,2026-11-30
 2010-12-31,KZ,national,annual,GROSS_ACCUMULATION,5535370899999.999,KZT,bns,2026-11-30,level,2026-11-30
 2010-12-31,KZ,national,annual,GROSS_OUTPUT,36357713000000.0,KZT,bns,2026-11-30,level,2026-11-30
+2010-12-31,KZ,national,annual,GVA_MINING_OIL,3587145.0,million KZT,bns,2026-11-30,level,2026-12-03
+2010-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,16.5,% of GDP,bns,2026-11-30,level,2026-12-03
+2010-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,107.1,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2010-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,5518483.4,million KZT,bns,2026-11-30,level,2026-12-03
+2010-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,25.3,% of GDP,bns,2026-11-30,level,2026-12-03
+2010-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,111.9,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2010-12-31,KZ,national,annual,HOURS_WORKED,5726.047437,million man-hours,bns,2026-11-30,level,2026-11-30
 2010-12-31,KZ,national,annual,HOUSEHOLD_CONSUMPTION,9721099600000.0,KZT,bns,2026-11-30,level,2026-11-30
 2010-12-31,KZ,national,annual,IMF_CPI_EOP_INDEX,49.6,index,imf,2026-11-30,level,2026-11-30
@@ -41664,6 +41670,12 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2011-12-31,KZ,national,annual,GRADUATES_HIRED,16804.0,persons,bns,2026-11-30,level,2026-11-30
 2011-12-31,KZ,national,annual,GROSS_ACCUMULATION,6495378500000.0,KZT,bns,2026-11-30,level,2026-11-30
 2011-12-31,KZ,national,annual,GROSS_OUTPUT,45446908900000.0,KZT,bns,2026-11-30,level,2026-11-30
+2011-12-31,KZ,national,annual,GVA_MINING_OIL,4216969.8,million KZT,bns,2026-11-30,level,2026-12-03
+2011-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,14.9,% of GDP,bns,2026-11-30,level,2026-12-03
+2011-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,100.7,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2011-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,7167934.4,million KZT,bns,2026-11-30,level,2026-12-03
+2011-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,25.2,% of GDP,bns,2026-11-30,level,2026-12-03
+2011-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,105.5,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2011-12-31,KZ,national,annual,HOURS_WORKED,5895.040359,million man-hours,bns,2026-11-30,level,2026-11-30
 2011-12-31,KZ,national,annual,HOUSEHOLD_CONSUMPTION,11692755200000.0,KZT,bns,2026-11-30,level,2026-11-30
 2011-12-31,KZ,national,annual,IMF_CPI_EOP_INDEX,53.3,index,imf,2026-11-30,level,2026-11-30
@@ -44490,6 +44502,12 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2012-12-31,KZ,national,annual,GRADUATES_HIRED,11628.0,persons,bns,2026-11-30,level,2026-11-30
 2012-12-31,KZ,national,annual,GROSS_ACCUMULATION,7825026200000.0,KZT,bns,2026-11-30,level,2026-11-30
 2012-12-31,KZ,national,annual,GROSS_OUTPUT,49657988400000.0,KZT,bns,2026-11-30,level,2026-11-30
+2012-12-31,KZ,national,annual,GVA_MINING_OIL,4460496.6,million KZT,bns,2026-11-30,level,2026-12-03
+2012-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,14.4,% of GDP,bns,2026-11-30,level,2026-12-03
+2012-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,99.8,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2012-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,8012707.8,million KZT,bns,2026-11-30,level,2026-12-03
+2012-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,25.9,% of GDP,bns,2026-11-30,level,2026-12-03
+2012-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,100.0,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2012-12-31,KZ,national,annual,HOURS_WORKED,6146.298146,million man-hours,bns,2026-11-30,level,2026-11-30
 2012-12-31,KZ,national,annual,HOUSEHOLD_CONSUMPTION,13659206600000.0,KZT,bns,2026-11-30,level,2026-11-30
 2012-12-31,KZ,national,annual,IMF_CPI_EOP_INDEX,56.5,index,imf,2026-11-30,level,2026-11-30
@@ -47450,6 +47468,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2013-12-31,KZ,national,annual,GRADUATES_HIRED,20157.0,persons,bns,2026-11-30,level,2026-11-30
 2013-12-31,KZ,national,annual,GROSS_ACCUMULATION,8844818400000.0,KZT,bns,2026-11-30,level,2026-11-30
 2013-12-31,KZ,national,annual,GROSS_OUTPUT,56160882300000.0,KZT,bns,2026-11-30,level,2026-11-30
+2013-12-31,KZ,national,annual,GVA_MINING_OIL,4587144.1,million KZT,bns,2026-11-30,level,2026-12-03
+2013-12-31,KZ,national,annual,GVA_MINING_OIL_06,4352072.800000001,million KZT,bns,2026-11-30,level,2026-12-03
+2013-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,12.8,% of GDP,bns,2026-11-30,level,2026-12-03
+2013-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,103.2,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2013-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,7544508.7,million KZT,bns,2026-11-30,level,2026-12-03
+2013-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,21.2,% of GDP,bns,2026-11-30,level,2026-12-03
+2013-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,95.2,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2013-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1754.3,hours per employee,bns,2026-11-30,level,2026-11-30
 2013-12-31,KZ,national,annual,HOUSEHOLD_CONSUMPTION,17616589200000.0,KZT,bns,2026-11-30,level,2026-11-30
 2013-12-31,KZ,national,annual,HOUSING_INVESTMENT,497860909000.0,KZT,bns,2026-11-30,level,2026-11-30
@@ -50750,6 +50775,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2014-12-31,KZ,national,annual,GRADUATES_HIRED,28248.0,persons,bns,2026-11-30,level,2026-11-30
 2014-12-31,KZ,national,annual,GROSS_ACCUMULATION,10232495400000.0,KZT,bns,2026-11-30,level,2026-11-30
 2014-12-31,KZ,national,annual,GROSS_OUTPUT,61860129600000.0,KZT,bns,2026-11-30,level,2026-11-30
+2014-12-31,KZ,national,annual,GVA_MINING_OIL,5008162.1,million KZT,bns,2026-11-30,level,2026-12-03
+2014-12-31,KZ,national,annual,GVA_MINING_OIL_06,4707645.8,million KZT,bns,2026-11-30,level,2026-12-03
+2014-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,12.7,% of GDP,bns,2026-11-30,level,2026-12-03
+2014-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,99.1,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2014-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,7925074.3,million KZT,bns,2026-11-30,level,2026-12-03
+2014-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,19.9,% of GDP,bns,2026-11-30,level,2026-12-03
+2014-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,99.0,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2014-12-31,KZ,national,annual,HOSPITAL_BEDS,105219.0,units,bns,2026-11-30,level,2026-11-30
 2014-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,60.41,per 10000 population,bns,2026-11-30,level,2026-11-30
 2014-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1736.1,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -54348,6 +54380,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2015-12-31,KZ,national,annual,GRADUATES_HIRED,31406.0,persons,bns,2026-11-30,level,2026-11-30
 2015-12-31,KZ,national,annual,GROSS_ACCUMULATION,11409909500000.0,KZT,bns,2026-11-30,level,2026-11-30
 2015-12-31,KZ,national,annual,GROSS_OUTPUT,63958086200000.0,KZT,bns,2026-11-30,level,2026-11-30
+2015-12-31,KZ,national,annual,GVA_MINING_OIL,4214793.1,million KZT,bns,2026-11-30,level,2026-12-03
+2015-12-31,KZ,national,annual,GVA_MINING_OIL_06,3917033.9,million KZT,bns,2026-11-30,level,2026-12-03
+2015-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,10.3,% of GDP,bns,2026-11-30,level,2026-12-03
+2015-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,97.6,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2015-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,7139733.2,million KZT,bns,2026-11-30,level,2026-12-03
+2015-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,17.3,% of GDP,bns,2026-11-30,level,2026-12-03
+2015-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,99.5,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2015-12-31,KZ,national,annual,HOSPITAL_BEDS,102489.0,units,bns,2026-11-30,level,2026-11-30
 2015-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,58.0,per 10000 population,bns,2026-11-30,level,2026-11-30
 2015-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1718.861,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -58083,6 +58122,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2016-12-31,KZ,national,annual,GRADUATES_HIRED,29964.0,persons,bns,2026-11-30,level,2026-11-30
 2016-12-31,KZ,national,annual,GROSS_ACCUMULATION,13070935700000.0,KZT,bns,2026-11-30,level,2026-11-30
 2016-12-31,KZ,national,annual,GROSS_OUTPUT,74731304600000.0,KZT,bns,2026-11-30,level,2026-11-30
+2016-12-31,KZ,national,annual,GVA_MINING_OIL,4882288.4,million KZT,bns,2026-11-30,level,2026-12-03
+2016-12-31,KZ,national,annual,GVA_MINING_OIL_06,4557556.899999999,million KZT,bns,2026-11-30,level,2026-12-03
+2016-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,10.4,% of GDP,bns,2026-11-30,level,2026-12-03
+2016-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,97.0,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2016-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,8498204.4,million KZT,bns,2026-11-30,level,2026-12-03
+2016-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,18.2,% of GDP,bns,2026-11-30,level,2026-12-03
+2016-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,102.3,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2016-12-31,KZ,national,annual,HOSPITAL_BEDS,100079.0,units,bns,2026-11-30,level,2026-11-30
 2016-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,55.9,per 10000 population,bns,2026-11-30,level,2026-11-30
 2016-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1804.653,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -61827,6 +61873,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2017-12-31,KZ,national,annual,GRADUATES_HIRED,29259.0,persons,bns,2026-11-30,level,2026-11-30
 2017-12-31,KZ,national,annual,GROSS_ACCUMULATION,14330178900000.0,KZT,bns,2026-11-30,level,2026-11-30
 2017-12-31,KZ,national,annual,GROSS_OUTPUT,95418867600000.0,KZT,bns,2026-11-30,level,2026-11-30
+2017-12-31,KZ,national,annual,GVA_MINING_OIL,5996816.0,million KZT,bns,2026-11-30,level,2026-12-03
+2017-12-31,KZ,national,annual,GVA_MINING_OIL_06,5538309.8,million KZT,bns,2026-11-30,level,2026-12-03
+2017-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,11.1,% of GDP,bns,2026-11-30,level,2026-12-03
+2017-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,110.0,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2017-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,9847272.9,million KZT,bns,2026-11-30,level,2026-12-03
+2017-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,18.2,% of GDP,bns,2026-11-30,level,2026-12-03
+2017-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,107.4,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2017-12-31,KZ,national,annual,HOSPITAL_BEDS,99465.0,units,bns,2026-11-30,level,2026-11-30
 2017-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,54.78,per 10000 population,bns,2026-11-30,level,2026-11-30
 2017-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1951.406,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -65769,6 +65822,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2018-12-31,KZ,national,annual,GRADUATES_HIRED,24001.0,persons,bns,2026-11-30,level,2026-11-30
 2018-12-31,KZ,national,annual,GROSS_ACCUMULATION,15614509700000.0,KZT,bns,2026-11-30,level,2026-11-30
 2018-12-31,KZ,national,annual,GROSS_OUTPUT,102753424600000.0,KZT,bns,2026-11-30,level,2026-11-30
+2018-12-31,KZ,national,annual,GVA_MINING_OIL,7529215.9,million KZT,bns,2026-11-30,level,2026-12-03
+2018-12-31,KZ,national,annual,GVA_MINING_OIL_06,7175268.3,million KZT,bns,2026-11-30,level,2026-12-03
+2018-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,12.2,% of GDP,bns,2026-11-30,level,2026-12-03
+2018-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,104.7,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2018-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,13032164.0,million KZT,bns,2026-11-30,level,2026-12-03
+2018-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,21.1,% of GDP,bns,2026-11-30,level,2026-12-03
+2018-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,108.6,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2018-12-31,KZ,national,annual,HOSPITAL_BEDS,98371.0,units,bns,2026-11-30,level,2026-11-30
 2018-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,53.48,per 10000 population,bns,2026-11-30,level,2026-11-30
 2018-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1839.858,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -69809,6 +69869,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2019-12-31,KZ,national,annual,GRADUATES_HIRED,34139.0,persons,bns,2026-11-30,level,2026-11-30
 2019-12-31,KZ,national,annual,GROSS_ACCUMULATION,19210178500000.0,KZT,bns,2026-11-30,level,2026-11-30
 2019-12-31,KZ,national,annual,GROSS_OUTPUT,111674103000000.0,KZT,bns,2026-11-30,level,2026-11-30
+2019-12-31,KZ,national,annual,GVA_MINING_OIL,7950136.9,million KZT,bns,2026-11-30,level,2026-12-03
+2019-12-31,KZ,national,annual,GVA_MINING_OIL_06,7477955.600000001,million KZT,bns,2026-11-30,level,2026-12-03
+2019-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,11.5,% of GDP,bns,2026-11-30,level,2026-12-03
+2019-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,101.8,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2019-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,14683110.4,million KZT,bns,2026-11-30,level,2026-12-03
+2019-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,21.3,% of GDP,bns,2026-11-30,level,2026-12-03
+2019-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,105.0,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2019-12-31,KZ,national,annual,HOSPITAL_BEDS,96286.0,units,bns,2026-11-30,level,2026-11-30
 2019-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,51.68,per 10000 population,bns,2026-11-30,level,2026-11-30
 2019-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1757.171,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -74078,6 +74145,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-12-31,KZ,national,annual,GRADUATES_HIRED,62410.0,persons,bns,2026-11-30,level,2026-11-30
 2020-12-31,KZ,national,annual,GROSS_ACCUMULATION,20351807200000.0,KZT,bns,2026-11-30,level,2026-11-30
 2020-12-31,KZ,national,annual,GROSS_OUTPUT,109694845800000.0,KZT,bns,2026-11-30,level,2026-11-30
+2020-12-31,KZ,national,annual,GVA_MINING_OIL,6126430.4,million KZT,bns,2026-11-30,level,2026-12-03
+2020-12-31,KZ,national,annual,GVA_MINING_OIL_06,5671490.4,million KZT,bns,2026-11-30,level,2026-12-03
+2020-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,8.6,% of GDP,bns,2026-11-30,level,2026-12-03
+2020-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,95.0,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2020-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,13149035.0,million KZT,bns,2026-11-30,level,2026-12-03
+2020-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,18.6,% of GDP,bns,2026-11-30,level,2026-12-03
+2020-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,94.2,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2020-12-31,KZ,national,annual,HOSPITAL_BEDS,127464.0,units,bns,2026-11-30,level,2026-11-30
 2020-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,67.51,per 10000 population,bns,2026-11-30,level,2026-11-30
 2020-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1755.28,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -78466,6 +78540,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-12-31,KZ,national,annual,GRADUATES_HIRED,83887.0,persons,bns,2026-11-30,level,2026-11-30
 2021-12-31,KZ,national,annual,GROSS_ACCUMULATION,22275240500000.0,KZT,bns,2026-11-30,level,2026-11-30
 2021-12-31,KZ,national,annual,GROSS_OUTPUT,141092181200000.0,KZT,bns,2026-11-30,level,2026-11-30
+2021-12-31,KZ,national,annual,GVA_MINING_OIL,8752828.4,million KZT,bns,2026-11-30,level,2026-12-03
+2021-12-31,KZ,national,annual,GVA_MINING_OIL_06,8296457.8,million KZT,bns,2026-11-30,level,2026-12-03
+2021-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,10.3,% of GDP,bns,2026-11-30,level,2026-12-03
+2021-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,101.1,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2021-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,16457781.3,million KZT,bns,2026-11-30,level,2026-12-03
+2021-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,19.4,% of GDP,bns,2026-11-30,level,2026-12-03
+2021-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,99.6,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2021-12-31,KZ,national,annual,HOSPITAL_BEDS,125034.0,units,bns,2026-11-30,level,2026-11-30
 2021-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,65.4,per 10000 population,bns,2026-11-30,level,2026-11-30
 2021-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1746.847,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -82989,6 +83070,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-12-31,KZ,national,annual,GRADUATES_HIRED,84236.0,persons,bns,2026-11-30,level,2026-11-30
 2022-12-31,KZ,national,annual,GROSS_ACCUMULATION,25916382000000.0,KZT,bns,2026-11-30,level,2026-11-30
 2022-12-31,KZ,national,annual,GROSS_OUTPUT,170926658900000.0,KZT,bns,2026-11-30,level,2026-11-30
+2022-12-31,KZ,national,annual,GVA_MINING_OIL,11662142.6,million KZT,bns,2026-11-30,level,2026-12-03
+2022-12-31,KZ,national,annual,GVA_MINING_OIL_06,11036186.300000003,million KZT,bns,2026-11-30,level,2026-12-03
+2022-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,11.3,% of GDP,bns,2026-11-30,level,2026-12-03
+2022-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,99.6,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2022-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,20172443.5,million KZT,bns,2026-11-30,level,2026-12-03
+2022-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,19.5,% of GDP,bns,2026-11-30,level,2026-12-03
+2022-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,99.2,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2022-12-31,KZ,national,annual,HOSPITAL_BEDS,103689.0,units,bns,2026-11-30,level,2026-11-30
 2022-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,52.46,per 10000 population,bns,2026-11-30,level,2026-11-30
 2022-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1777.229,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -87737,6 +87825,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-12-31,KZ,national,annual,GRADUATES_HIRED,86227.0,persons,bns,2026-11-30,level,2026-11-30
 2023-12-31,KZ,national,annual,GROSS_ACCUMULATION,33631527400000.0,KZT,bns,2026-11-30,level,2026-11-30
 2023-12-31,KZ,national,annual,GROSS_OUTPUT,183415086800000.0,KZT,bns,2026-11-30,level,2026-11-30
+2023-12-31,KZ,national,annual,GVA_MINING_OIL,10887556.7,million KZT,bns,2026-11-30,level,2026-12-03
+2023-12-31,KZ,national,annual,GVA_MINING_OIL_06,10224147.4,million KZT,bns,2026-11-30,level,2026-12-03
+2023-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,9.1,% of GDP,bns,2026-11-30,level,2026-12-03
+2023-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,106.4,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2023-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,20172249.5,million KZT,bns,2026-11-30,level,2026-12-03
+2023-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,16.9,% of GDP,bns,2026-11-30,level,2026-12-03
+2023-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,104.2,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2023-12-31,KZ,national,annual,HOSPITAL_BEDS,106347.91,units,bns,2026-11-30,level,2026-11-30
 2023-12-31,KZ,national,annual,HOSPITAL_BEDS_PER_10K,53.08,per 10000 population,bns,2026-11-30,level,2026-11-30
 2023-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1777.296,hours per employee,bns,2026-11-30,level,2026-11-30
@@ -92621,6 +92716,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-12-31,KZ,national,annual,GRADUATES_HIRED,88743.0,persons,bns,2026-11-30,level,2026-11-30
 2024-12-31,KZ,national,annual,GROSS_ACCUMULATION,37457431100000.0,KZT,bns,2026-11-30,level,2026-11-30
 2024-12-31,KZ,national,annual,GROSS_OUTPUT,206264410500000.0,KZT,bns,2026-11-30,level,2026-11-30
+2024-12-31,KZ,national,annual,GVA_MINING_OIL,11116580.0,million KZT,bns,2026-11-30,level,2026-12-03
+2024-12-31,KZ,national,annual,GVA_MINING_OIL_06,10431261.1,million KZT,bns,2026-11-30,level,2026-12-03
+2024-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,8.1,% of GDP,bns,2026-11-30,level,2026-12-03
+2024-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,97.9,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2024-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,22129702.1,million KZT,bns,2026-11-30,level,2026-12-03
+2024-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,16.3,% of GDP,bns,2026-11-30,level,2026-12-03
+2024-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,104.7,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2024-12-31,KZ,national,annual,HOSPITAL_BEDS,104989.0,units,bns,2026-11-30,level,2026-11-30
 2024-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1838.508,hours per employee,bns,2026-11-30,level,2026-11-30
 2024-12-31,KZ,national,annual,HOURS_WORKED,6938.9286,million man-hours,bns,2026-11-30,level,2026-11-30
@@ -97583,6 +97685,13 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-12-31,KZ,national,annual,GRADUATES_HIRED,44644.0,persons,bns,2026-11-30,level,2026-11-30
 2025-12-31,KZ,national,annual,GROSS_ACCUMULATION,45016860600000.0,KZT,bns,2026-11-30,level,2026-11-30
 2025-12-31,KZ,national,annual,GROSS_OUTPUT,244197701500000.0,KZT,bns,2026-11-30,level,2026-11-30
+2025-12-31,KZ,national,annual,GVA_MINING_OIL,12445154.7,million KZT,bns,2026-11-30,level,2026-12-03
+2025-12-31,KZ,national,annual,GVA_MINING_OIL_06,11690403.1,million KZT,bns,2026-11-30,level,2026-12-03
+2025-12-31,KZ,national,annual,GVA_MINING_OIL_GDP_SHARE,7.8,% of GDP,bns,2026-11-30,level,2026-12-03
+2025-12-31,KZ,national,annual,GVA_MINING_OIL_VOLUME_INDEX,113.1,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
+2025-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR,24106408.2,million KZT,bns,2026-11-30,level,2026-12-03
+2025-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_GDP_SHARE,15.1,% of GDP,bns,2026-11-30,level,2026-12-03
+2025-12-31,KZ,national,annual,GVA_OIL_GAS_SECTOR_VOLUME_INDEX,108.9,"index, previous year = 100",bns,2026-11-30,level,2026-12-03
 2025-12-31,KZ,national,annual,HOSPITAL_BEDS,105699.0,units,bns,2026-11-30,level,2026-11-30
 2025-12-31,KZ,national,annual,HOURS_PER_EMPLOYEE,1835.395,hours per employee,bns,2026-11-30,level,2026-11-30
 2025-12-31,KZ,national,annual,HOURS_WORKED,7027.8486,million man-hours,bns,2026-11-30,level,2026-11-30
