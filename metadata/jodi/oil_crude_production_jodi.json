@@ -1,0 +1,21 @@
+{
+  "source": "jodi",
+  "source_url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/",
+  "dataset_id": "jodi-primary-CRUDEOIL-INDPROD",
+  "indicator_id": "OIL_CRUDE_PRODUCTION_JODI",
+  "indicator_name": "Crude Oil Production excluding Condensate (JODI)",
+  "description": "Добыча сырой нефти без газового конденсата (JODI)",
+  "frequency": "monthly",
+  "unit": "thousand tonnes",
+  "currency": "",
+  "geography": "",
+  "methodology": "Crude oil production, without gas condensate, from 2002; gaps in 2005-09..11, 2010-01..2012-12 and 2013-11. Thousand tonnes, Kazakhstan as reported to JODI-Oil (country-reported, assessment code stored in data/raw/jodi). Months JODI shows as «-», «x» or «N/A» are missing. JODI's May 2017 production and refinery values repeat April 2017 (config/source_issues.yaml, jodi_2017_05_copied_april). Refresh: primary 2026: ok; secondary 2026: ok.",
+  "publication_date": null,
+  "last_update_date": "2026-12-03",
+  "download_date": "2026-12-03",
+  "period_start": "2002-01-01",
+  "period_end": "2026-08-01",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

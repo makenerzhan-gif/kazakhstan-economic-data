@@ -14,6 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib import periods, metadata, pipeline_logging, processed_store, revisions, validation  # noqa: E402
 from fetchers import foreign as foreign_fetchers  # noqa: E402
+from fetchers import jodi as jodi_fetchers  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -42,6 +43,14 @@ FETCHERS = {
     "EA_HICP_YOY": foreign_fetchers.fetch_ea_hicp_yoy,
     "EA_GDP_REAL": foreign_fetchers.fetch_ea_gdp_real,
     "EA_DEPOSIT_RATE": foreign_fetchers.fetch_ea_deposit_rate,
+    "OIL_CRUDE_PRODUCTION_JODI": jodi_fetchers.fetch_oil_crude_production_jodi,
+    "OIL_NGL_PRODUCTION_JODI": jodi_fetchers.fetch_oil_ngl_production_jodi,
+    "OIL_EXPORTS_JODI": jodi_fetchers.fetch_oil_exports_jodi,
+    "REFINED_PRODUCTS_OUTPUT_JODI": jodi_fetchers.fetch_refined_products_output_jodi,
+    "GASOLINE_OUTPUT_JODI": jodi_fetchers.fetch_gasoline_output_jodi,
+    "DIESEL_OUTPUT_JODI": jodi_fetchers.fetch_diesel_output_jodi,
+    "JET_FUEL_OUTPUT_JODI": jodi_fetchers.fetch_jet_fuel_output_jodi,
+    "FUEL_OIL_OUTPUT_JODI": jodi_fetchers.fetch_fuel_oil_output_jodi,
     # Last: built from the partner series written above.
     "FOREIGN_DEMAND_YOY": foreign_fetchers.fetch_foreign_demand_yoy,
     "KZT_USD_RATE_DIFF_ON": foreign_fetchers.fetch_kzt_usd_rate_diff_on,
