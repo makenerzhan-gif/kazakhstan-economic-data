@@ -34,7 +34,7 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from lib import history_guard, pipeline_logging, run_report, staleness, unified  # noqa: E402
+from lib import history_guard, pipeline_logging, preflight, run_report, staleness, unified  # noqa: E402
 import update_bns, update_nbk, update_minfin, update_imf, update_ardfm, update_wb, update_kase, update_foreign  # noqa: E402
 import update_dims, update_derived  # noqa: E402
 import build_project_knowledge, build_calendar, build_dashboard  # noqa: E402
@@ -143,10 +143,15 @@ def build_model_data_safely() -> str | None:
 
 def failure_gate(entries: list) -> tuple[bool, list]:
     """(proceed, failed entries): proceed unless more than MAX_FAILED_SHARE of the
-    datasets attempted this run ended in `error`."""
+    datasets attempted this run ended in `error`. Failures caused by a host that the
+    preflight found down (lib/preflight.py) are returned with the others but do not
+    count -- neither as failed nor as attempted: one host being down is not a reason to drop
+    the data of the other sources (2026-11-30 run 115 was discarded on a share of 28 %)."""
     failed = [e for e in entries if e.status == "error"]
-    attempted = {(e.source, e.dataset) for e in entries}
-    return len(failed) <= MAX_FAILED_SHARE * max(len(attempted), 1), failed
+    outage = [e for e in failed if e.errors and preflight.is_outage(e.errors[0])]
+    counted = [e for e in failed if e not in outage]
+    attempted = {(e.source, e.dataset) for e in entries} - {(e.source, e.dataset) for e in outage}
+    return len(counted) <= MAX_FAILED_SHARE * max(len(attempted), 1), failed
 
 
 def announce_failures(failed: list) -> None:
@@ -210,6 +215,7 @@ def main() -> int:
     # The agencies' scalar updaters read and write only their own files, so they run side by side
     # (PARALLEL_GROUPS); the rest follows in order. update_derived last: its scalar series are
     # written from the item-level datasets.
+    preflight.run()         # one probe of data.nationalbank.kz: when it is down its series fail at once, not after 30 s each
     run_parallel(PARALLEL_GROUPS, logger)
     for module in (update_foreign, update_dims, update_derived):
         module.run(logger)
@@ -224,6 +230,10 @@ def main() -> int:
     if failed:
         print(f"update_all: {len(failed)} dataset(s) failed and keep their previous data; "
               "continuing with the rest.", file=sys.stderr)
+        not_requested = [e for e in failed if e.errors and preflight.is_outage(e.errors[0])]
+        if not_requested:
+            print(f"update_all: {len(not_requested)} of them were not requested at all -- their host did not answer the "
+                  "probe at the start of the run (lib/preflight.py); they are not counted against the failure limit.", file=sys.stderr)
         announce_failures(failed)
 
     indicators = yaml.safe_load((REPO_ROOT / "config" / "indicators.yaml").read_text(encoding="utf-8"))["indicators"]
