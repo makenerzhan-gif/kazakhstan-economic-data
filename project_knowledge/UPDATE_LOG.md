@@ -683,3 +683,12 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   (macro_latest now ends IMF_GDP_GROWTH at 2025, 6.5 %). update_all.py and update_agency.py use it.
 - `model_sync.py` reads both files (`--projections`): the model keeps the whole WEO horizon of IMF_PPP_EXCHANGE_RATE. 1076 tests pass.
 
+## 2026-12-04 -- GOV_DEBT: skipped documents are recorded
+
+- The gap list showed GOV_DEBT missing ten quarters of 2018-2023 (2018Q3..Q4, 2019Q2, 2020Q1..Q4, 2022Q1, 2022Q4, 2023Q4). The run
+  of 2026-12-04 listed 33 debt documents and parsed 25; the eight others (ids 547622, 367079, 260596, 80760, 80683, 52793, 47876,
+  29643) were skipped without a reason (gov.kz answers 403 outside GitHub Actions, so they cannot be read from here).
+- `fetchers/minfin.fetch_gov_debt` now writes each skip to the manifest (`skipped_documents`: id, title, created date, file,
+  reason -- «no 'as of <Month d, yyyy>' line», «no 'Total State and State Guaranteed debt' row», or the download/parse error) and
+  archives the downloaded file as GOV_DEBT_SKIPPED_<id>. The next run's archive is the material for fixing the parser.
+

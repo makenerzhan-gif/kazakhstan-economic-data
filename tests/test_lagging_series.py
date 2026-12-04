@@ -167,3 +167,28 @@ def test_the_mislabelled_q2_2020_gg_file_supplies_2020_q2(monkeypatch):
     assert social == {"2020-03-31": 145.719, "2020-06-30": 392.385}
     balance = {r["date"]: round(r["value"] / 1000, 1) for r in minfin._fetch_gg_row("CSD", "GG_CASH_SURPLUS_DEFICIT")[0]}
     assert balance == {"2020-03-31": -274.7, "2020-06-30": -1608.7}          # the later edition's revised Q1
+
+
+def test_a_skipped_debt_document_is_recorded_with_its_reason_and_file(monkeypatch):
+    """GOV_DEBT: eight of 33 listed documents were skipped on 2026-12-04 without a trace; now each skip carries
+    its title, file and reason in the manifest, and the downloaded file is archived for diagnosis."""
+    import io
+    import openpyxl
+    good = (Path(__file__).resolve().parents[1] / "data" / "raw" / "minfin" / "minfin_gov_debt_2025-10-01_2026-08-30.xlsx").read_bytes()
+    wb = openpyxl.Workbook()
+    wb.active.append(["Государственный долг на 1 января 2019 года", 1.0])
+    bad = io.BytesIO()
+    wb.save(bad)
+    files = {"/good.xlsx": good, "/bad.xlsx": bad.getvalue()}
+    docs = [{"id": 1, "title": "Debt Q3 2025", "created_date": "2025-11-01", "full_text": [{"document": "/good.xlsx"}]},
+            {"id": 2, "title": "Госдолг на 01.01.2019", "created_date": "2019-02-01", "full_text": [{"document": "/bad.xlsx"}]}]
+    saved, manifests = [], []
+    monkeypatch.setattr(minfin, "_debt_documents", lambda: docs)
+    monkeypatch.setattr(minfin, "_download", lambda path: files[path])
+    monkeypatch.setattr(minfin.raw_store, "save_raw_bytes", lambda src, name, day, ext, content: saved.append(name))
+    monkeypatch.setattr(minfin.raw_store, "write_download_manifest", lambda src, name, day, man: manifests.append(man))
+    records, _ = minfin.fetch_gov_debt()
+    assert [r["date"] for r in records] == ["2025-10-01"]
+    detail = manifests[-1]["skipped_documents"]
+    assert detail[0]["id"] == 2 and detail[0]["file"] == "/bad.xlsx" and "Total State and State Guaranteed debt" in detail[0]["reason"]
+    assert "GOV_DEBT_SKIPPED_2" in saved
