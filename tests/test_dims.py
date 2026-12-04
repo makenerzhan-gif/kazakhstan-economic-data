@@ -69,6 +69,8 @@ def test_every_dataset_has_a_fetcher_and_a_known_layout():
             assert ds["table"] in ("annual_prices", "annual_indices", "monthly_prices", "monthly_indices",
                                    "forecast_prices", "forecast_indices")
             assert ds["fallback_url"].startswith("https://thedocs.worldbank.org/") and ds["sheet"]
+        elif key == "eia_intl":
+            assert ds["items"] and all(k.startswith("INTL.") and k.endswith(".M") for k in ds["items"])   # bulk series ids
         elif ds["agency"] == "eia":
             assert ds["sheet"] and ds["items"]
         if ds.get("dictionary") not in (None, "from_table"):

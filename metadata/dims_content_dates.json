@@ -127,6 +127,10 @@
   "changed": "2026-12-03",
   "sha": "367a575fe1113801"
  },
+ "EIA_INTL_KZ_OIL": {
+  "changed": "2026-12-04",
+  "sha": "e706c590239d8f51"
+ },
  "EIA_STEO_KZ_CRUDE": {
   "changed": "2026-12-04",
   "sha": "d849733e7032b27c"

@@ -53,3 +53,12 @@ def test_nothing_is_stale_without_a_reason_on_the_day_of_the_change():
     inds = yaml.safe_load((REPO / "config" / "indicators.yaml").read_text(encoding="utf-8"))["indicators"]
     st = staleness.stale_series(inds, today=date(2026, 12, 4)) + staleness.stale_datasets(today=date(2026, 12, 4))
     assert staleness.unexplained(st) == []
+
+
+def test_a_dataset_with_a_known_long_lag_is_checked_against_its_own_limit(tmp_path):
+    (tmp_path / "lagging.csv").write_text("date,region,item_code,value\n2026-07-01,national,X,1\n", encoding="utf-8")
+    plain = [{"id": "LAGGING", "agency": "eia", "frequency": "monthly"}]
+    own = [{**plain[0], "stale_after_days": 240}]
+    assert [r["id"] for r in staleness.stale_datasets(plain, today=date(2026, 12, 4), processed_root=tmp_path)] == ["LAGGING"]
+    assert staleness.stale_datasets(own, today=date(2026, 12, 4), processed_root=tmp_path) == []
+    assert [r["id"] for r in staleness.stale_datasets(own, today=date(2027, 3, 1), processed_root=tmp_path)] == ["LAGGING"]

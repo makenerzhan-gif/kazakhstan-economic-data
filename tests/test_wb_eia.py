@@ -250,3 +250,38 @@ def test_eia_kazakhstan_crude_agrees_with_jodi_where_both_have_the_month():
         kt = eia_rows[d] * 1e6 * days / 7.33 / 1000
         assert abs(kt / jodi[d] - 1) < 0.03, (d, round(kt), jodi[d])
     assert update_dims.DATASETS["EIA_STEO_KZ_LIQUIDS"]["agency"] == update_dims.DATASETS["EIA_STEO_KZ_CRUDE"]["agency"] == "eia"
+
+
+def test_eia_intl_reads_only_the_wanted_series_and_skips_text_values():
+    lines = [
+        '{"category_id":"1","name":"Kazakhstan","childseries":["INTL.57-1-KAZ-TBPD.M"]}',
+        '{"series_id":"INTL.57-1-KAZ-TBPD.M","name":"Crude","data":[["201002",1550.5],["201001",1540.0],["199112","--"]]}',
+        '{"series_id":"INTL.57-1-USA-TBPD.M","name":"US","data":[["201001",5000.0]]}',
+    ]
+    ds = {"id": "EIA_INTL_KZ_OIL", "items": {"INTL.57-1-KAZ-TBPD.M": "crude"}, "region": "national"}
+    series = eia.intl_series(lines, set(ds["items"]))
+    assert list(series) == ["INTL.57-1-KAZ-TBPD.M"]
+    recs = eia.intl_records(series, ds)
+    assert [(r["date"], r["value"]) for r in recs] == [("2010-01-01", 1540.0), ("2010-02-01", 1550.5)]
+    with pytest.raises(validation.StructuralChangeError):
+        eia.intl_records({}, ds)
+
+
+def test_eia_intl_fills_2010_2012_and_matches_bns_from_2014():
+    """EIA_INTL_KZ_OIL crude incl. condensate: all 36 months of 2010-2012 (absent from BNS online and JODI); at 7.51 barrels per
+    tonne its annual sums are within 2.5 % of BNS's oil_production_annual in 2014-2025, and 5-8 % below it in 2010-2012."""
+    import calendar
+    import csv
+    root = Path(__file__).resolve().parents[1] / "data" / "processed"
+    crude = {r["date"]: float(r["value"]) for r in csv.DictReader(open(root / "dims" / "eia_intl_kz_oil.csv", encoding="utf-8"))
+             if r["item_code"] == "INTL.57-1-KAZ-TBPD.M"}
+    assert all(f"{y}-{m:02d}-01" in crude for y in (2010, 2011, 2012) for m in range(1, 13))
+    annual = {r["date"][:4]: float(r["value"]) for r in csv.DictReader(open(root / "bns" / "oil_production_annual.csv", encoding="utf-8"))}
+
+    def kt(y):
+        return sum(crude[f"{y}-{m:02d}-01"] * 1000 * calendar.monthrange(y, m)[1] for m in range(1, 13)) / 7.51 / 1000
+    for y in range(2014, 2026):
+        assert abs(kt(y) / annual[str(y)] - 1) < 0.025, y
+    for y in (2010, 2011, 2012):
+        assert -0.08 < kt(y) / annual[str(y)] - 1 < -0.05, y
+    assert update_dims.DATASETS["EIA_INTL_KZ_OIL"]["fetcher"] == "eia_intl" and "eia_intl" in update_dims.AGENCY_FETCHERS
