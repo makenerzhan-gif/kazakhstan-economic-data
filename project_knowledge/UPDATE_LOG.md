@@ -627,3 +627,22 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   download and update dates differed). A rebuild with the same figures on a later date leaves the file byte-identical.
   `update_all.py` and `update_agency.py` pass the registry; `tests/test_unified_dataset.py` covers it. 1057 tests pass.
 
+## 2026-12-04 -- audit: general-government quarters, and stale warnings that expire
+
+- **GG_* 2020-Q2 recovered.** Minfin's Q2 2020 general-government file (document 70842) heads its columns «2019/1», «2019/2»;
+  its «2019/1» equals the Q1 2020 file (38360) in taxes, social contributions and interest to every decimal, so it was 2020
+  mislabelled. It was dropped as a header error and 2020-Q2 was missing from GG_TAXES, GG_SOCIAL_CONTRIBUTIONS, GG_INTEREST and
+  GG_CASH_SURPLUS_DEFICIT. `fetchers/minfin.GG_HEADER_YEAR_SHIFT` reads it as 2020: Q2 taxes 1 838.9, social contributions
+  392.4, interest 182.3, cash balance -1 608.7 bn KZT; Q1 takes the later edition's revised cash balance (-274.7 against -381.3).
+  The processed files change at the next run. 2020-Q3/Q4 are in no document. source_issues: `gg_2020_header_year`.
+- **GG_SOCIAL_CONTRIBUTIONS** 2021-Q2 (6.9 bn), 2022-Q4 (54.7 bn) and 2023-Q4 (1 263.0 bn) are out of line with the series. All 24
+  raw files checked: revenue items add up to total revenue exactly, so they are as published. source_issues:
+  `gg_social_contributions_erratic`.
+- **`stale_ok_until`** (lib/staleness.py): a `stale_ok` reason can carry an end date (the next release, or a date to look again);
+  after it the warning comes back by itself. Used for the 19 annual BNS series that repeated the same warning each run, each
+  checked at the source on 2026-12-04: Tourism Satellite Account (10 series; the 2024 edition came out on 30.04.2026, 2025 is due
+  30.04.2027 -- until 2027-05-15); national accounts SNA_AGGREGATES, SECTOR_ACCOUNTS, NET_LENDING_BY_SECTOR (bulletin of
+  22.12.2025; next about 22.12.2026 -- until 2027-01-15); GDP_PER_CAPITA, WHOLESALE_TRADE, RETAIL_TRADE_VOLUME_INDEX,
+  POVERTY_HEADCOUNT, INFORMAL_EMPLOYMENT_SHARE, HH_EXPENDITURE_BOTTOM_TOP_DECILE (Taldau's newest year is 2024, no release date --
+  look again 2027-03-01). SNA_AGGREGATES' note said «years 2010–2025»; the file ends at 2024 (re-read). 1061 tests pass.
+

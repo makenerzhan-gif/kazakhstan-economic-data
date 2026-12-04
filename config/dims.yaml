@@ -1365,7 +1365,7 @@ datasets:
     category: national_accounts
     note: One sheet per year («2022 год» …), items across the «код КАТО» header row, one row per region; «Всего» = TOTAL. 2022–2025 on 2026-09-23.
   - {id: PRODUCTION_ACCOUNT_BY_REGION, name_ru: 'Выпуск, промежуточное потребление, ВДС, чистые налоги и ВРП по регионам', name_en: 'Production account by region: output, intermediate consumption, GVA, net taxes, GRP', agency: bns, element_id: 81478, layout: year_sheets, dictionary: production_account, regions: all, min_items: 5, min_regions: 20, frequency: annual, unit: million KZT, category: national_accounts, note: 'One sheet per year, the five measures across, one row per region. 2022–2025 on 2026-09-23 (sheet «2023 год » carries a trailing space).'}
-  - {id: SNA_AGGREGATES, name_ru: 'Агрегаты системы национальных счетов, годовые', name_en: 'Annual SNA aggregates: GVA, GDP, gross profit, GNI, gross disposable income, gross saving', agency: bns, element_id: 286855, layout: periods_across, sheet_match: ^Динамика, label_col: 0, year_regex: '^\s*(\d{4})', dictionary: sna_aggregates, min_items: 6, frequency: annual, unit: million KZT, category: national_accounts, note: 'Sheet «Динамика агрегатов»: six aggregates down, years 2010–2025 across (the file''s last update 22.12.2025).'}
+  - {id: SNA_AGGREGATES, name_ru: 'Агрегаты системы национальных счетов, годовые', name_en: 'Annual SNA aggregates: GVA, GDP, gross profit, GNI, gross disposable income, gross saving', agency: bns, element_id: 286855, layout: periods_across, sheet_match: ^Динамика, label_col: 0, year_regex: '^\s*(\d{4})', dictionary: sna_aggregates, min_items: 6, frequency: annual, unit: million KZT, category: national_accounts, note: 'Sheet «Динамика агрегатов»: six aggregates down, years 2010–2024 across (the file''s last update 22.12.2025; re-read 2026-12-04).', stale_ok: "BNS's annual national accounts (bulletin «Национальные счета Республики Казахстан», «Динамика агрегатов») come out once a year in late December: the 2010-2024 edition on 22.12.2025, so 2025 is due around 22.12.2026 (checked 2026-12-04).", stale_ok_until: '2027-01-15'}
   - id: LABOUR_PRODUCTIVITY_BY_SECTION_YTD
     name_ru: Производительность труда по видам экономической деятельности, нарастающим итогом
     name_en: Labour productivity by ОКЭД section, year-to-date
@@ -3054,6 +3054,8 @@ datasets:
     unit: "KZT per month per 100 household members"
     category: labour
     note: "Taldau 704518, annual 2001-2024 (food from 2004; 2019 not published there -- left missing). Items D01_* / D10_*: money and consumer expenditure, food, eating out, non-food, services, transfers to other households, taxes, debt repayment. The middle deciles are published for 2024 only and are not taken. 2024 equals the annual edition's table 10."
+    stale_ok: "Taldau has 2024 as the newest year (re-read by run 120, 2026-12-04); BNS has not published 2025 in this table and gives no release date, so this is a date to look again, not a promised release."
+    stale_ok_until: "2027-03-01"
 
   # ---------------------------------------------------------------- sovereign Eurobonds (added 2026-09-26)
   # scripts/fetchers/kase_eurobonds.py: the last KASE settlement-price valuation of each month for
@@ -5393,6 +5395,8 @@ datasets:
     unit: "% of employed"
     category: labour
     note: "Taldau 20612396, labour force survey, annual 2012-2024 (no quarterly series is published). National 2012 26.0, 2015 21.2, 2020 14.0, 2024 12.0; 2024 urban 7.1, rural 20.2."
+    stale_ok: "Taldau has 2024 as the newest year (re-read by run 120, 2026-12-04); BNS has not published 2025 in this table and gives no release date, so this is a date to look again, not a promised release."
+    stale_ok_until: "2027-03-01"
 
   - id: UNPRODUCTIVE_SELF_EMPLOYED_SHARE
     name_ru: "Доля непродуктивно занятых в составе самостоятельно занятого населения по регионам, поквартально, %"
@@ -5440,6 +5444,8 @@ datasets:
     unit: "million KZT"
     category: national_accounts
     note: "Taldau 701002 (BNS integrated economic accounts, balancing item B9), 1993-2024 (general government from 1994). 2024: economy -3 891 934 (rest of the world +3 891 934), non-financial corporations +12 118 456, financial corporations +2 954 564, general government -4 791 309, households -10 329 009, NPISH -309 152 million KZT. Equals the bulletin «Национальные счета РК» (element 358455)."
+    stale_ok: "BNS's annual national accounts (bulletin «Национальные счета Республики Казахстан», «Динамика агрегатов») come out once a year in late December: the 2010-2024 edition on 22.12.2025, so 2025 is due around 22.12.2026 (checked 2026-12-04). Taldau 701002 follows that release."
+    stale_ok_until: "2027-01-15"
 
   - id: LIVESTOCK_STOCK_MONTHLY
     name_ru: "Поголовье скота и птицы (КРС, овцы и козы, лошади, верблюды, свиньи, птица) на конец месяца по регионам, тыс. голов"
@@ -5550,6 +5556,8 @@ datasets:
     unit: "million KZT (HH_SAVING_RATE: %)"
     category: national_accounts
     note: "BNS bulletin «Национальные счета Республики Казахстан (2010-2024гг.)», element 358455 (released 2025-12-22; the next edition will be a new element -- this one then stops updating and the element_id must be changed). One sheet per year, integrated economic accounts; each item is <SNA code>.<sector> (S11 non-financial corporations, S12 financial corporations, S13 general government, S14 households, S15 NPISH, S1 total economy, S2 rest of the world). 2024: household gross disposable income 61 823 778, household final consumption 73 171 015, household gross saving -6 778 304 million KZT; HH_SAVING_RATE (SNA definition, B8g / (B6g + D8)) -10.2 % in 2024, +7.0 % in 2015. B9 equals NET_LENDING_BY_SECTOR (Taldau 701002, from 1993)."
+    stale_ok: "BNS's annual national accounts (bulletin «Национальные счета Республики Казахстан», «Динамика агрегатов») come out once a year in late December: the 2010-2024 edition on 22.12.2025, so 2025 is due around 22.12.2026 (checked 2026-12-04). The new edition is a new element: change element_id then."
+    stale_ok_until: "2027-01-15"
 
   # ---------------------------------------------------------------- new sources of 2026-11-13
   - id: DEPOSITS_BY_CURRENCY

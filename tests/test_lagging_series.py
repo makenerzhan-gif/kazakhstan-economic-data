@@ -149,3 +149,21 @@ def test_the_comparisons_between_publications_are_marked_cross_source():
                test_imf_dims.test_imf_net_iip_is_nbks_one_day_earlier,
                test_nbk_returns_equal_imf_fsi_once_dated_to_their_quarter):
         assert "cross_source" in {m.name for m in getattr(fn, "pytestmark", [])}, fn.__name__
+
+
+def test_the_mislabelled_q2_2020_gg_file_supplies_2020_q2(monkeypatch):
+    """Doc 70842 heads its 2020 columns «2019/1», «2019/2» (config/source_issues.yaml, gg_2020_header_year): read as 2020."""
+    import glob
+    raw = Path(__file__).resolve().parents[1] / "data" / "raw" / "minfin"
+    docs = []
+    for doc_id, created in (("70842", "2020-09-28"), ("38360", "2020-06-01")):
+        path = sorted(glob.glob(str(raw / f"minfin_gg_taxes_{doc_id}_*.xlsx")))[0]
+        docs.append({"id": int(doc_id), "created_date": created, "full_text": [{"document": path}]})
+    monkeypatch.setattr(minfin, "_find_gg_documents", lambda: docs)
+    monkeypatch.setattr(minfin, "_download", lambda path: Path(path).read_bytes())
+    monkeypatch.setattr(minfin.raw_store, "save_raw_bytes", lambda *a, **k: None)
+    monkeypatch.setattr(minfin.raw_store, "write_download_manifest", lambda *a, **k: None)
+    social = {r["date"]: round(r["value"] / 1000, 3) for r in minfin._fetch_gg_row(12, "GG_SOCIAL_CONTRIBUTIONS")[0]}
+    assert social == {"2020-03-31": 145.719, "2020-06-30": 392.385}
+    balance = {r["date"]: round(r["value"] / 1000, 1) for r in minfin._fetch_gg_row("CSD", "GG_CASH_SURPLUS_DEFICIT")[0]}
+    assert balance == {"2020-03-31": -274.7, "2020-06-30": -1608.7}          # the later edition's revised Q1

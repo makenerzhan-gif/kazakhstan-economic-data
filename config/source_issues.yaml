@@ -764,3 +764,36 @@ issues:
     advice: >
       The dates (31 December) are a convention, not a measurement date: do not treat these series as year-end stocks or as annual
       averages. Fill the type only from a document that states it (BNS methodology of the survey or the Taldau passport).
+
+  - id: gg_2020_header_year
+    kind: error
+    resolved: "relabelled in the pipeline since 2026-12-04 (scripts/fetchers/minfin.py, GG_HEADER_YEAR_SHIFT): the two columns are read as 2020-Q1 and 2020-Q2."
+    variable: GG_TAXES
+    also: [GG_SOCIAL_CONTRIBUTIONS, GG_INTEREST, GG_CASH_SURPLUS_DEFICIT]
+    evidence: >
+      Minfin document 70842 (posted 2020-09-28, the Q2 2020 general-government file) heads its columns «2019/1», «2019/2».
+      Its «2019/1» equals the Q1 2020 file (document 38360, posted 2020-06-01) in taxes 2 340.725, social contributions
+      145.719 and interest 214.309 bn KZT to every decimal; revenue (2 893.1 against 2 753.5) and the cash balance (-274.7
+      against -381.3) are revised. Before the fix the file was dropped as a header error and 2020-Q2 was missing: no other
+      document carries it (taxes 1 838.9, social contributions 392.4, interest 182.3, cash balance -1 608.7 bn KZT).
+      2020-Q3 and 2020-Q4 are in no listed document (the Q1 file pre-fills them with zeros, which are dropped).
+    advice: >
+      2020-Q1 of the four GG_* series is the revised figure of document 70842; 2020-Q3 and 2020-Q4 are missing, not zero.
+
+  - id: gg_social_contributions_erratic
+    kind: inconsistent
+    variable: GG_SOCIAL_CONTRIBUTIONS
+    observations:
+      - {date: "2021-04-01", value: 6909.248000000005}
+      - {date: "2022-10-01", value: 54650.42199999993}
+      - {date: "2023-10-01", value: 1262972.539}
+    evidence: >
+      As published in Minfin's quarterly general-government files (IMF GFS, row 12), checked in all 24 raw files on
+      2026-12-04: in every file taxes + social contributions + grants + other revenue equal total revenue exactly, so the
+      parser reads the cells right. The three quarters are out of line with the series: 2021-Q2 6.9 bn KZT between 73.7 and
+      238.5; 2022-Q4 54.7 bn after 507.0 and 529.8; 2023-Q4 1 263.0 bn between 366.1 and 397.5 (2023 total 2 374 bn against
+      1 710 bn in 2024). The files give no note; reclassification between revenue items is the likely cause.
+    advice: >
+      Do not read these quarters as a change in contributions: use annual sums, a dummy, or GG_TAXES + GG_SOCIAL_CONTRIBUTIONS
+      together if the reclassification is with taxes.
+

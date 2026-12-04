@@ -400,6 +400,8 @@ indicators:
     source_status: confirmed
     observation_type: period_ratio
     observation_evidence: "паспорт: отношение к базе (на душу населения)"
+    stale_ok: "Taldau has 2024 as the newest year (re-read by run 120, 2026-12-04); BNS has not published 2025 in this table and gives no release date, so this is a date to look again, not a promised release. BNS's 2025 GDP itself is in GDP_NOMINAL_ANNUAL."
+    stale_ok_until: "2027-03-01"
 
   - id: GDP_DEFLATOR
     name_ru: "Дефлятор ВВП, методом производства"
@@ -1579,6 +1581,8 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "паспорт: поток за период (перепродажа)"
+    stale_ok: "Taldau has 2024 as the newest year (re-read by run 120, 2026-12-04); BNS has not published 2025 in this table and gives no release date, so this is a date to look again, not a promised release. Monthly wholesale turnover continues in WHOLESALE_TRADE_MONTHLY (from 2026-04)."
+    stale_ok_until: "2027-03-01"
 
   - id: RETAIL_TRADE_VOLUME_INDEX
     name_ru: "Индекс физического объема розничной торговли"
@@ -1592,6 +1596,8 @@ indicators:
     observation_evidence: "паспорт: сравнение двух периодов (относительный показатель, характер)"
     comparison_basis: yoy
     comparison_basis_evidence: "единица уже задаёт базу: 'same period previous year=100' / для годовых — 'previous period' есть 'previous year' по определению частоты"
+    stale_ok: "Taldau has 2024 as the newest year (re-read by run 120, 2026-12-04); BNS has not published 2025 in this table and gives no release date, so this is a date to look again, not a promised release. The December year-to-date index (RETAIL_TRADE_INDEX_YTD, 2025: 107.5) is the first print, not this revised annual figure (2024: 109.8 against 111.0)."
+    stale_ok_until: "2027-03-01"
 
   - id: EMISSIONS
     name_ru: "Объем выбросов загрязняющих веществ в атмосферу"
@@ -2940,6 +2946,8 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "паспорт: часть валовой добавленной стоимости — поток СНС"
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: TOURISM_GDP_SHARE
     name_ru: "Доля валовой добавленной стоимости туризма в ВВП"
@@ -2951,6 +2959,8 @@ indicators:
     source_status: confirmed
     observation_type: period_ratio
     observation_evidence: "паспорт: отношение к базе (доля )"
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: TOURISM_EMPLOYMENT
     name_ru: "Численность занятых в отраслях туризма"
@@ -2960,6 +2970,8 @@ indicators:
     unit: "persons"
     category: tourism
     source_status: confirmed
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: TOURISM_EMPLOYMENT_SHARE
     name_ru: "Доля занятых в туризме в общей численности занятых"
@@ -2971,6 +2983,8 @@ indicators:
     source_status: confirmed
     observation_type: period_ratio
     observation_evidence: "паспорт: отношение к базе (доля )"
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: TOURISM_INBOUND_CONSUMPTION
     name_ru: "Потребление, относящееся к въездному туризму"
@@ -2982,6 +2996,8 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "паспорт: поток за период (потребление, относящееся)"
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: TOURISM_OUTBOUND_CONSUMPTION
     name_ru: "Потребление, относящееся к выездному туризму"
@@ -2993,6 +3009,8 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "паспорт: поток за период (потребление, относящееся)"
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: TOURISM_INBOUND_TRIPS
     name_ru: "Количество поездок въездного туризма"
@@ -3004,6 +3022,8 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "паспорт: количество поездок за период"
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: TOURISM_DOMESTIC_TRIPS
     name_ru: "Количество поездок внутреннего туризма"
@@ -3015,6 +3035,8 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "паспорт: количество поездок за период"
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: TOURISM_OUTBOUND_TRIPS
     name_ru: "Количество поездок выездного туризма"
@@ -3026,6 +3048,8 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "паспорт: количество поездок за период"
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: TOURISM_INBOUND_NIGHTS
     name_ru: "Количество проведенных ночей въездного туризма"
@@ -3037,6 +3061,8 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "паспорт: поток за период (количество проведенных ночей)"
+    stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
+    stale_ok_until: "2027-05-15"
 
   - id: LIFE_EXPECTANCY
     name_ru: "Ожидаемая продолжительность жизни при рождении"
@@ -5468,6 +5494,8 @@ indicators:
     source_status: confirmed
     observation_type: period_average
     observation_evidence: "Методика оценки бедности (stat.gov.kz/methodology/36): на основе ВОДХ (выборочное обследование домашних хозяйств по оценке уровня жизни); 'Уровень бедности рассчитывается на квартальной и годовой основе' -- та же выборочная база, что у GINI_COEFFICIENT/POVERTY_DEPTH"
+    stale_ok: "Taldau has 2024 as the newest year (re-read by run 120, 2026-12-04); BNS has not published 2025 in this table and gives no release date, so this is a date to look again, not a promised release."
+    stale_ok_until: "2027-03-01"
 
   - id: MIGRATION_ARRIVALS
     name_ru: "Внешняя миграция по всем потокам - прибытие"

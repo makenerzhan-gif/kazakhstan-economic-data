@@ -596,6 +596,11 @@ def fetch_non_oil_budget_deficit() -> tuple[list[dict], dict]:
 GG_TITLE_RE = re.compile(r"general\s+government|сектору\s+государственного\s+управления", re.IGNORECASE)
 GG_QUARTER_HEADER_RE = re.compile(r"^(\d{4})/(\d)$")
 GG_QUARTER_END_MONTH_DAY = {1: (3, 31), 2: (6, 30), 3: (9, 30), 4: (12, 31)}
+# Documents whose quarter headers carry the wrong year, with the years to add. Doc 70842 (posted 2020-09-28, the
+# Q2 2020 file) heads its columns "2019/1", "2019/2"; its "2019/1" equals the Q1 2020 file's (doc 38360) 2020/1 in
+# taxes (2 340.72 bn KZT), social contributions (145.72) and interest (214.31) to every decimal -- so the columns are
+# 2020/1 and 2020/2, and 2020/2 exists in no other document (config/source_issues.yaml, gg_2020_header_year).
+GG_HEADER_YEAR_SHIFT = {"70842": 1}
 
 
 def _find_gg_documents() -> list[dict]:
@@ -643,8 +648,8 @@ def _gg_coverage_year(doc: dict) -> int:
     """The year a quarterly GG file covers, from its publication date: Q4 comes out in
     March of the next year, Q1-Q3 from June to December of their own. Each file carries only
     that year's quarters, so a quarter labelled with another year is a header error, not
-    data: the Q2 2020 file (id 70842) heads its columns "2019/1", "2019/2", and its first
-    column equals the Q1 2020 file's 2020/1 (2,339,6xx mln KZT of taxes). Pre-filled zeros
+    data. The one such file known, the Q2 2020 file (id 70842, headers "2019/1", "2019/2"), is
+    relabelled by GG_HEADER_YEAR_SHIFT before this check; any other is dropped. Pre-filled zeros
     for quarters not yet reported (the Q1 2020 file's 2020/3 and 2020/4) are not data either."""
     created = str(doc.get("created_date") or "")
     y, m = int(created[:4]), int(created[5:7])
@@ -671,6 +676,9 @@ def _fetch_gg_row(row_code, indicator_id: str) -> tuple[list[dict], dict]:
             skipped.append(str(doc.get("id")))
             continue
         year = _gg_coverage_year(doc)
+        shift = GG_HEADER_YEAR_SHIFT.get(str(doc.get("id")), 0)
+        if shift:
+            records = [{**r, "date": f"{int(r['date'][:4]) + shift:04d}{r['date'][4:]}"} for r in records]
         for r in records:
             if int(r["date"][:4]) != year or r["value"] == 0:
                 dropped.append(f"{doc.get('id')}:{r['date']}={r['value']:g}")

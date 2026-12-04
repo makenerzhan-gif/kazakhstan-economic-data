@@ -24,3 +24,32 @@ def test_every_stopped_dims_dataset_today_has_a_reason():
     """A new stop must be looked at: either fixed or explained with `stale_ok` in config/dims.yaml."""
     st = staleness.stale_datasets(today=date(2026, 11, 22))
     assert staleness.unexplained(st) == []
+
+
+def test_a_reason_with_an_end_date_lapses_after_it(tmp_path):
+    """`stale_ok_until`: the reason holds up to and including that date; after it the warning comes back by itself."""
+    (tmp_path / "a_annual.csv").write_text("date,region,item_code,value\n2024-12-31,national,X,1\n", encoding="utf-8")
+    ds = [{"id": "A_ANNUAL", "agency": "bns", "frequency": "annual",
+           "stale_ok": "the 2025 edition is due on 30.04.2027", "stale_ok_until": "2027-05-15"}]
+    held = staleness.stale_datasets(ds, today=date(2027, 5, 15), processed_root=tmp_path)
+    assert staleness.unexplained(held) == [] and "expected by 2027-05-15" in held[0]["known"]
+    lapsed = staleness.stale_datasets(ds, today=date(2027, 5, 16), processed_root=tmp_path)
+    assert [r["id"] for r in staleness.unexplained(lapsed)] == ["A_ANNUAL"]
+    assert staleness.stale_reason({"stale_ok_until": "2027-05-15"}, date(2027, 1, 1)) is None     # a date alone explains nothing
+
+
+def test_end_dates_in_the_configs_are_dates_and_come_with_a_reason():
+    import yaml
+    for path, key in ((REPO / "config" / "indicators.yaml", "indicators"), (REPO / "config" / "dims.yaml", "datasets")):
+        for entry in yaml.safe_load(path.read_text(encoding="utf-8"))[key]:
+            if "stale_ok_until" in entry:
+                date.fromisoformat(str(entry["stale_ok_until"]))
+                assert entry.get("stale_ok"), entry["id"]
+
+
+def test_nothing_is_stale_without_a_reason_on_the_day_of_the_change():
+    """2026-12-04: the 19 annual BNS series waiting for their 2025 releases are explained until their dates."""
+    import yaml
+    inds = yaml.safe_load((REPO / "config" / "indicators.yaml").read_text(encoding="utf-8"))["indicators"]
+    st = staleness.stale_series(inds, today=date(2026, 12, 4)) + staleness.stale_datasets(today=date(2026, 12, 4))
+    assert staleness.unexplained(st) == []
