@@ -714,3 +714,14 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
     (transformation 'forecast'); about 8 % above BNS's oil with condensate, so it is for growth, not levels.
 - The OPEC+ quotas themselves stay open (no machine-readable source; opec.org answers 403). 1079 tests pass.
 
+## 2026-12-04 -- share of oil receipts in state revenue (OIL_REVENUE_SHARE)
+
+- Denominator chosen by the user (variant A): the state's revenue without double counting = STATE_BUDGET_REVENUE («I. ДОХОДЫ», which
+  includes the transfers the budget receives from the National Fund) minus STATE_TRANSFERS_RECEIVED_YTD in December, plus the oil
+  taxes paid straight into the Fund (NF_OIL_RECEIPTS_ANNUAL). Two shares, as asked: OIL_SHARE (NF oil receipts only) and
+  OIL_SHARE_WITH_DUTY (plus the crude export duty, OIL_EXPORT_DUTY, which is already inside the budget revenue), with the
+  components in bn KZT. Item-level dataset OIL_REVENUE_SHARE, measure `oil_revenue_share` in fetchers/analytics.py.
+- 2013-2025 (the transfers start in 2013). Without / with the duty: 2013 40.6 / 46.9 %, 2016 14.9 / 23.3 %, 2020 12.6 / 17.8 %,
+  2022 29.0 / 36.3 %, 2024 15.0 / 21.3 %, 2025 13.1 / 19.3 %. A lower bound: oil companies' VAT and local taxes stay in the budget
+  uncounted. 1081 tests pass.
+

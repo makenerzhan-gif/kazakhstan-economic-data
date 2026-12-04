@@ -5137,6 +5137,19 @@ datasets:
     category: fiscal
     note: "GDP: sum of the four quarters of QNA_GDP_EXPENDITURE (complete years only); oil-gas sector: OIL_GAS_SECTOR_GVA item OIL_GAS (BNS, gross value added, from 2010); non-oil balance: STATE_NON_OIL_DEFICIT (Minfin, state budget, negative = deficit, from 2013); overall balance: STATE_BUDGET_DEFICIT. Fiscal impulse = minus the change in the non-oil balance ratio (positive = expansion). Not cyclically adjusted and not primary; state budget, not general government."
 
+  - id: OIL_REVENUE_SHARE
+    name_ru: "Доля нефтяных поступлений в доходах государства (госбюджет без трансфертов + Национальный фонд), с вывозной пошлиной и без (расчёт репозитория)"
+    name_en: "Share of oil receipts in total state revenue (state budget less transfers + National Fund), with and without the export duty (computed by this repository)"
+    agency: derived
+    fetcher: analytics
+    measure: oil_revenue_share
+    min_items: 6
+    no_jump_check: ["OIL_SHARE.*", "NF_OIL_RECEIPTS", "OIL_EXPORT_DUTY"]
+    frequency: annual
+    unit: "%, bn KZT"
+    category: fiscal
+    note: "OIL_SHARE = NF_OIL_RECEIPTS_ANNUAL / (STATE_BUDGET_REVENUE - STATE_TRANSFERS_RECEIVED_YTD in December + NF_OIL_RECEIPTS_ANNUAL) x 100. STATE_BUDGET_REVENUE is row «I. ДОХОДЫ» of the Minfin bulletin, which includes the transfers the budget receives (from the National Fund: 4 000 bn KZT in 2023, 5 600 in 2024, 5 250 in 2025); they are taken out so that oil money is not counted twice. OIL_SHARE_WITH_DUTY adds OIL_EXPORT_DUTY (December year-to-date; the crude export duty is a republican budget receipt, already in the denominator) to the numerator. From 2013, the first year of the transfer series. Oil-sector VAT, the local taxes of oil companies and the CIT of oil-service firms stay in the budget and are not counted, so the share is a lower bound. Without / with the duty: 2013 40.6 / 46.9 %, 2016 14.9 / 23.3 %, 2020 12.6 / 17.8 %, 2022 29.0 / 36.3 %, 2024 15.0 / 21.3 %, 2025 13.1 / 19.3 %."
+
   - id: YIELD_CURVE_SPREADS
     name_ru: "Наклон кривой доходности ГЦБ, спреды к базовой ставке, реальная доходность на 10 лет (расчёт репозитория)"
     name_en: "Government yield-curve slopes, spreads to the base rate, real 10-year yield (computed by this repository)"
