@@ -18,6 +18,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from lib import nbk_pages, raw_store, validation  # noqa: E402
+from fetchers import nbk_site_fallback  # noqa: E402
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; KZEconDataPipeline/1.0; +https://github.com/)"}
 SOURCE = "nbk"
@@ -61,7 +62,12 @@ def fetch_base_rate() -> tuple[list[dict], dict]:
     # which is what the note below records. With both: 91 decisions from the
     # introduction of the rate on 2015-09-02 (12%, corridor 7-17), holds included.
     params = {"from": "2000-01-01", "to": (date.today().replace(year=date.today().year + 1)).isoformat()}
-    resp = _download(BASE_RATE_URL, params)
+    try:
+        resp = _download(BASE_RATE_URL, params)
+    except requests.RequestException as exc:
+        if not _api_down(exc):
+            raise
+        return _base_rate_from_site(exc)
     content = resp.content
     today = date.today()
     raw_store.save_raw_bytes(SOURCE, "BASE_RATE", today, "json", content)
@@ -96,6 +102,27 @@ def fetch_base_rate() -> tuple[list[dict], dict]:
         "note": "event-dated (rate valid until the next MPC decision), not literal daily observations",
     }
     return records, manifest
+
+
+def _api_down(exc: Exception) -> bool:
+    """The API did not answer (no connection, timeout, 5xx) -- the case the site fallback is for. A 4xx is an
+    answer: the request or the API changed, and that must surface, not be hidden behind the fallback."""
+    if isinstance(exc, requests.HTTPError):
+        return exc.response is not None and exc.response.status_code >= 500
+    return isinstance(exc, (requests.ConnectionError, requests.Timeout))
+
+
+def _base_rate_from_site(exc: Exception) -> tuple[list[dict], dict]:
+    """BASE_RATE while the API does not answer: the decisions on NBK's schedule page
+    (fetchers/nbk_site_fallback.py), merged into the stored series like the API's."""
+    decisions, urls = nbk_site_fallback.base_rate_decisions(_load_processed_series("BASE_RATE"))
+    records = _merge_accumulated("BASE_RATE", decisions)
+    return records, {
+        "frequency": "irregular", "source_url": urls, "dataset_id": "base-rate (site schedule fallback)",
+        "note": f"event-dated (rate valid until the next MPC decision). The API did not answer ({type(exc).__name__}): "
+                "this run read the decisions of this year and last from NBK's page «График принятия решений по базовой "
+                "ставке», whose dates are the API's effectiveDate (equal on all 81 shared decisions, checked 2026-12-04).",
+    }
 
 
 def _assert_no_isolated_spike(ordered: list[dict]) -> None:
@@ -817,6 +844,22 @@ def _fetch_reserves_natfund_rows() -> list[dict]:
     return all_rows
 
 
+def _reserves_from_site(indicator_id: str, exc: Exception) -> tuple[list[dict], dict]:
+    """FX_RESERVES / NATIONAL_FUND_ASSETS while the API does not answer: the stored series plus the later
+    months of NBK's site table, whole USD million (fetchers/nbk_site_fallback.py)."""
+    stored = _load_processed_series(indicator_id)
+    records = nbk_site_fallback.extend_reserves(indicator_id, stored, nbk_site_fallback.reserves_months(indicator_id))
+    added = [r["date"] for r in records if r["date"] > max(stored)]
+    return records, {
+        "frequency": "monthly", "source_url": nbk_site_fallback.RESERVES_PAGE + "/records",
+        "dataset_id": f"site table, fallback for formId={RESERVES_NATFUND_FORM_ID}",
+        "note": f"USD million. The API did not answer ({type(exc).__name__}): the stored series is kept and "
+                f"{', '.join(added) or 'no month'} added from NBK's site table «Международные резервы и активы Национального "
+                "фонда РК» in whole USD million (equal to the API rounded on all 106 shared months, checked 2026-11-26); "
+                "the API's unrounded figure replaces it when the API answers again.",
+    }
+
+
 def fetch_fx_reserves() -> tuple[list[dict], dict]:
     """Gross international reserves (FX + gold), USD million, monthly.
     Verified live 2026-08-30: class_type='gross international reserves' with no
@@ -824,7 +867,12 @@ def fetch_fx_reserves() -> tuple[list[dict], dict]:
     'assets in cfc') are its breakdown, confirmed to sum to the total for a
     sample date.
     """
-    rows = _fetch_reserves_natfund_rows()
+    try:
+        rows = _fetch_reserves_natfund_rows()
+    except requests.RequestException as exc:
+        if not _api_down(exc):
+            raise
+        return _reserves_from_site("FX_RESERVES", exc)
     today = date.today()
     content = json.dumps(rows, ensure_ascii=False).encode("utf-8")
     raw_store.save_raw_bytes(SOURCE, "FX_RESERVES", today, "json", content)
@@ -859,7 +907,12 @@ def fetch_fx_reserves() -> tuple[list[dict], dict]:
 def fetch_national_fund_assets() -> tuple[list[dict], dict]:
     """National Fund of Kazakhstan -- foreign currency assets, USD million, monthly.
     Same formId=34 as FX_RESERVES (see its docstring). Verified live 2026-08-30."""
-    rows = _fetch_reserves_natfund_rows()
+    try:
+        rows = _fetch_reserves_natfund_rows()
+    except requests.RequestException as exc:
+        if not _api_down(exc):
+            raise
+        return _reserves_from_site("NATIONAL_FUND_ASSETS", exc)
     today = date.today()
     content = json.dumps(rows, ensure_ascii=False).encode("utf-8")
     raw_store.save_raw_bytes(SOURCE, "NATIONAL_FUND_ASSETS", today, "json", content)
