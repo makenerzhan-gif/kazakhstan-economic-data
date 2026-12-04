@@ -115,3 +115,54 @@ def test_a_4xx_from_the_api_is_raised_not_hidden(offline, monkeypatch):
     monkeypatch.setattr(nbk, "_download", gone)
     with pytest.raises(requests.HTTPError):
         nbk.fetch_base_rate()
+
+
+# ---------------------------------------------------------------------------------------------------- effective rates
+
+def _effective_grid():
+    from datetime import datetime
+    rows = json.loads((ROOT / "tests" / "fixtures" / "nbk_effective_rates_monthly_2026.json").read_text(encoding="utf-8"))
+    return [[datetime.fromisoformat(c) if isinstance(c, str) and c[:2] == "20" and "T" in c else c for c in r] for r in rows]
+
+
+def test_the_effective_rates_file_is_found_on_the_page_not_the_methodology():
+    page = (ROOT / "tests" / "fixtures" / "nbk_effective_rates_page.html").read_text(encoding="utf-8")
+    assert fb.effective_file_url(page) == "https://nationalbank.kz/file/download/139263"
+
+
+def test_the_eight_series_are_read_by_their_column_titles():
+    out = fb.parse_effective_monthly(_effective_grid())
+    assert set(out) == set(fb.EFFECTIVE_COLUMNS.values())
+    assert out["REER"]["2026-08-01"] == pytest.approx(132.41040763046175) and out["NEER"]["2026-10-01"] == pytest.approx(90.61869, abs=1e-4)
+    assert "2026-10-01" not in out["REER"]                          # «NA» in the file: not a number, not a zero
+    assert out["RER_USD"]["2026-09-01"] == pytest.approx(127.3091, abs=1e-4)
+
+
+def test_revised_months_take_the_files_figure_and_equal_ones_stay():
+    stored = {"2026-07-01": 128.92813, "2026-08-01": 132.39323, "2026-09-01": 137.71624}
+    stored.update({f"2025-{m:02d}-01": 100.0 + m for m in range(1, 13)})
+    site = dict(stored)
+    site.update({"2026-08-01": 132.41040763046175, "2026-09-01": 137.716241, "2026-10-01": 135.0})
+    out = {r["date"]: r["value"] for r in fb.merge_with_revisions("REER", stored, site)}
+    assert out["2026-08-01"] == 132.41040763046175                  # revised
+    assert out["2026-09-01"] == 137.71624                           # equal to 1e-4: the stored figure stays
+    assert out["2026-10-01"] == 135.0                               # added
+    with pytest.raises(validation.StructuralChangeError):           # a wrong column, not a revision
+        fb.merge_with_revisions("REER", stored, {d: v * 1.5 for d, v in site.items()})
+
+
+def test_effective_rate_fetchers_fall_back_when_the_api_does_not_answer(monkeypatch):
+    def down(*a, **k):
+        raise preflight.HostUnreachable("data.nationalbank.kz unreachable at the start of the run")
+    monkeypatch.setattr(nbk, "_fetch_effective_rate_rows", down)
+    monkeypatch.setattr(nbk, "_fetch_nbk_form_paginated", down)
+    site = fb.parse_effective_monthly(_effective_grid())
+    monkeypatch.setattr(fb, "effective_rates", lambda today=None: (site, "https://nationalbank.kz/file/download/139263"))
+    stored = {"REER": {"2026-08-01": 132.39323, "2026-09-01": 137.71624}, "RER_USD": {"2026-08-01": 123.16133}}
+    monkeypatch.setattr(nbk, "_load_processed_series", lambda ind: dict(stored[ind]))
+    reer, manifest = nbk.fetch_reer()
+    by = {r["date"]: r["value"] for r in reer}
+    assert by["2026-08-01"] == site["REER"]["2026-08-01"] and by["2026-09-01"] == 137.71624     # revised / kept
+    assert by["2026-06-01"] == site["REER"]["2026-06-01"]                                       # a month the store lacked
+    usd, _ = nbk.fetch_rer_usd()
+    assert usd[-1]["date"] == "2026-09-01" and "fallback" in manifest["dataset_id"]

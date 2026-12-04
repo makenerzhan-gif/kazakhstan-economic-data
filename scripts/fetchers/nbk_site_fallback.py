@@ -171,3 +171,93 @@ def extend_reserves(indicator_id: str, stored: dict[str, float], site: dict[str,
     last = max(stored)
     merged = {**stored, **{d: v for d, v in site.items() if d > last}}
     return [{"date": d, "value": v} for d, v in sorted(merged.items())]
+
+
+# ---------------------------------------------------------------------------------------------------- effective rates
+# REER, NEER and the bilateral real rates (formId=299 of the API) are on the page «Индексы эффективных обменных курсов»
+# as one xlsx, «Индексы эффективных обменных курсов тенге», sheet «Ежемесячные»: three blocks side by side, each with its
+# own «Период» column, columns titled РЭОК, РЭОК (без учета торговли нефтью), РОК KZT/CNY|EUR|RUB|USD, НЭОК, НЭОК (без
+# учета торговли нефтью), each an index (Dec 2016 = 100) followed by MoM %. On 2026-12-04 the 381-382 shared months agreed
+# with the stored API series to 1e-4, except 2026-07 and 2026-08 of REER, REER_EX_OIL and RER_RUB, which the file revises
+# (REER 2026-08: 132.4104 against 132.39323).
+EFFECTIVE_PAGE = "https://nationalbank.kz/ru/news/indeksy-effektivnyh-obmennyh-kursov"
+EFFECTIVE_FILE_TITLE = "Индексы эффективных обменных курсов тенге"
+EFFECTIVE_COLUMNS = {"РЭОК": "REER", "РЭОК (без учета торговли нефтью)": "REER_EX_OIL", "РОК KZT/CNY": "RER_CNY",
+                     "РОК KZT/EUR": "RER_EUR", "РОК KZT/RUB": "RER_RUB", "РОК KZT/USD": "RER_USD", "НЭОК": "NEER",
+                     "НЭОК (без учета торговли нефтью)": "NEER_EX_OIL"}
+
+
+def effective_file_url(page_html: str) -> str:
+    """The download link of the indices file on the page (the methodology file beside it is skipped)."""
+    for m in re.finditer(r"file/download/(\d+)", page_html):
+        window = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", page_html[m.start():m.start() + 800])).split())
+        if EFFECTIVE_FILE_TITLE in window and "Методика" not in window[:len(EFFECTIVE_FILE_TITLE) + 40]:
+            return f"https://nationalbank.kz/file/download/{m.group(1)}"
+    raise validation.StructuralChangeError("\n".join([
+        "STRUCTURAL CHANGE DETECTED in nbk/REER (site file)",
+        f"WHAT CHANGED: no download titled «{EFFECTIVE_FILE_TITLE}» on {EFFECTIVE_PAGE}",
+        "ACTION REQUIRED: inspect the page and update scripts/fetchers/nbk_site_fallback.py"]))
+
+
+def parse_effective_monthly(grid: list[list]) -> dict[str, dict[str, float]]:
+    """{indicator id: {first day of month: index}} from the «Ежемесячные» sheet (a list of rows of cell values)."""
+    header = next((i for i, row in enumerate(grid[:10]) if any(" ".join(str(c or "").split()) == "НЭОК" for c in row)), None)
+    if header is None:
+        raise validation.StructuralChangeError("nbk/REER (site file): no header row with «НЭОК» in the first ten rows")
+    columns, period_cols = {}, []
+    for j, cell in enumerate(grid[header]):
+        title = " ".join(str(cell or "").split())
+        if title == "Период":
+            period_cols.append(j)
+        elif title in EFFECTIVE_COLUMNS:
+            left = [p for p in period_cols if p < j]
+            if not left:
+                raise validation.StructuralChangeError(f"nbk/REER (site file): column «{title}» has no «Период» to its left")
+            columns[EFFECTIVE_COLUMNS[title]] = (j, left[-1])
+    missing = sorted(set(EFFECTIVE_COLUMNS.values()) - set(columns))
+    if missing:
+        raise validation.StructuralChangeError(f"nbk/REER (site file): columns not found: {missing}")
+    out: dict[str, dict[str, float]] = {k: {} for k in columns}
+    for row in grid[header + 2:]:
+        for ind, (j, p) in columns.items():
+            when, value = (row[p] if p < len(row) else None), (row[j] if j < len(row) else None)
+            if isinstance(when, (datetime, date)) and isinstance(value, (int, float)):
+                out[ind][f"{when.year:04d}-{when.month:02d}-01"] = float(value)
+    return out
+
+
+def effective_rates(today: date | None = None) -> tuple[dict[str, dict[str, float]], str]:
+    """All eight series from the site file, and its URL (downloaded once per run)."""
+    from fetchers import bns_dims
+    today = today or date.today()
+    if "EFFECTIVE" not in _PAGES:
+        url = effective_file_url(_get(EFFECTIVE_PAGE).text)
+        resp = _get(url)
+        raw_store.save_raw_bytes(SOURCE, "EFFECTIVE_RATES_SITE_FILE", today, "xlsx", resp.content)
+        raw_store.write_download_manifest(SOURCE, "EFFECTIVE_RATES_SITE_FILE", today, {
+            "downloaded_at": datetime.now().isoformat(), "source_url": url, "page": EFFECTIVE_PAGE,
+            "read_by": "REER, NEER, REER_EX_OIL, NEER_EX_OIL, RER_* (fallback while data.nationalbank.kz does not answer)"})
+        sheets = bns_dims._sheets(resp.content)
+        if "Ежемесячные" not in sheets:
+            raise validation.StructuralChangeError(f"nbk/REER (site file): no sheet «Ежемесячные» in {url}; sheets {list(sheets)}")
+        _PAGES["EFFECTIVE"] = (parse_effective_monthly(sheets["Ежемесячные"]), url)
+    return _PAGES["EFFECTIVE"]
+
+
+def merge_with_revisions(indicator_id: str, stored: dict[str, float], site: dict[str, float],
+                         tolerance: float = 1e-4, max_share_differing: float = 0.05, max_gap: float = 0.05) -> list[dict]:
+    """The stored series where the site agrees to `tolerance`; the site's figure where it differs (a revision) and for the
+    months the store lacks. Stops when the two disagree broadly -- more than 3 months and more than 5 % of the shared months,
+    or any month by more than 5 % -- which would mean a wrong column, not a revision."""
+    shared = sorted(set(stored) & set(site))
+    differing = [d for d in shared if abs(stored[d] - site[d]) > tolerance]
+    worst = max((abs(site[d] / stored[d] - 1) for d in differing if stored[d]), default=0.0)
+    if not shared or len(differing) > max(3, max_share_differing * len(shared)) or worst > max_gap:
+        raise validation.StructuralChangeError("\n".join([
+            f"STRUCTURAL CHANGE DETECTED in nbk/{indicator_id} (site file)",
+            f"WHAT CHANGED: {len(differing)} of {len(shared)} shared months differ, the largest by {worst:.1%}",
+            "EXPECTED: the site file equal to the stored API series but for a few revised recent months",
+            "ACTION REQUIRED: check the column mapping in scripts/fetchers/nbk_site_fallback.py"]))
+    merged = dict(stored)
+    merged.update({d: v for d, v in site.items() if d not in stored or d in differing})
+    return [{"date": d, "value": v} for d, v in sorted(merged.items())]
