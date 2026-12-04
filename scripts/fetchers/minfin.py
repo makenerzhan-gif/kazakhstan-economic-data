@@ -282,6 +282,14 @@ EN_MONTHS = {
 }
 
 
+class DebtDocumentSkipped(Exception):
+    """A listed debt document this parser cannot read; carries what was missing and the downloaded bytes."""
+
+    def __init__(self, reason: str, content: bytes | None = None, file_path: str = ""):
+        super().__init__(reason)
+        self.content, self.file_path = content, file_path
+
+
 def _parse_debt_document(doc: dict) -> dict | None:
     """Returns {"date": iso, "value": float} or None if this document's
     structure doesn't match what we expect (logged by the caller as a skip,
@@ -310,7 +318,9 @@ def _parse_debt_document(doc: dict) -> dict | None:
                 target_values = numeric_cells  # [..., tenge_ths, usd_ths] typically
 
     if as_of_date is None or not target_values:
-        return None
+        missing = [what for what, absent in (("an 'as of <Month d, yyyy>' line", as_of_date is None),
+                                             (f"a '{DEBT_TOTAL_LABEL}' row with numbers", not target_values)) if absent]
+        raise DebtDocumentSkipped("no " + " and no ".join(missing), content, file_path)
 
     tenge_thousands = target_values[-2] if len(target_values) >= 2 else target_values[-1]
     # Source reports "Tenge (ths)" (thousand KZT); converted to million KZT here so
@@ -335,10 +345,20 @@ def fetch_gov_debt() -> tuple[list[dict], dict]:
     skipped: list[int] = []
     seen_dates: set[str] = set()
 
+    skipped_detail: list[dict] = []
     for doc in docs:
         try:
             parsed = _parse_debt_document(doc)
-        except Exception:  # noqa: BLE001
+        except Exception as exc:  # noqa: BLE001
+            # Recorded, with the file, so a skipped quarter can be diagnosed from the archive: on 2026-12-04 eight of
+            # 33 listed documents were skipped and GOV_DEBT missed ten quarters of 2018-2023 (DATA_CATALOG gaps).
+            file_path = getattr(exc, "file_path", "") or ((doc.get("full_text") or [{}])[0].get("document") or "")
+            skipped_detail.append({"id": doc["id"], "title": doc.get("title"), "created_date": doc.get("created_date"),
+                                   "file": file_path, "reason": f"{type(exc).__name__}: {exc}"[:300]})
+            content = getattr(exc, "content", None)
+            if content:
+                ext = "xls" if file_path.lower().endswith(".xls") else "xlsx"
+                raw_store.save_raw_bytes(SOURCE, f"GOV_DEBT_SKIPPED_{doc['id']}", today, ext, content)
             parsed = None
         if parsed is None:
             skipped.append(doc["id"])
@@ -364,6 +384,7 @@ def fetch_gov_debt() -> tuple[list[dict], dict]:
     raw_store.write_download_manifest(SOURCE, "GOV_DEBT", today, {
         "downloaded_at": datetime.now().isoformat(),
         "n_documents_listed": len(docs), "n_parsed": len(records), "skipped_document_ids": skipped,
+        "skipped_documents": skipped_detail,
         "source_url": f"{LISTING_URL}?directions={DEBT_DIRECTION_ID}&activities={DEBT_ACTIVITY_ID}",
     })
 
