@@ -339,6 +339,40 @@ def fiscal(ds: dict) -> list[dict]:
     return _records({c: df[c] for c in names}, names)
 
 
+def _december(agency: str, indicator_id: str) -> pd.Series:
+    """{year: value} of the December observations of a series (annual totals and year-to-date flows alike)."""
+    s = scalar(agency, indicator_id)
+    s = s[s.index.month == 12]
+    s.index = s.index.year
+    return s
+
+
+def oil_revenue_share(ds: dict) -> list[dict]:
+    """Share of oil-sector receipts in all revenue of the state: the state budget's own revenue (I. ДОХОДЫ less the transfers
+    it receives, which come from the National Fund) plus the oil-sector taxes the National Fund receives directly. The variant
+    with the duty adds the crude oil export customs duty, an oil-sector receipt of the republican budget that is already inside
+    I. ДОХОДЫ, to the numerator only. Added 2026-12-04 at the user's choice of denominator (variant A, with and without the duty)."""
+    revenue = _december("minfin", "STATE_BUDGET_REVENUE")
+    transfers = _december("minfin", "STATE_TRANSFERS_RECEIVED_YTD")
+    nf_oil = _december("minfin", "NF_OIL_RECEIPTS_ANNUAL")
+    duty = _december("minfin", "OIL_EXPORT_DUTY")
+    df = pd.DataFrame({"rev": revenue, "tr": transfers, "nf": nf_oil, "duty": duty}).dropna(subset=["rev", "tr", "nf"])
+    df["OWN_REVENUE"] = (df.rev - df.tr) / 1000
+    df["TOTAL_REVENUE_WITH_NF"] = (df.rev - df.tr + df.nf) / 1000
+    df["NF_OIL_RECEIPTS"] = df.nf / 1000
+    df["OIL_EXPORT_DUTY"] = df.duty / 1000
+    df["OIL_SHARE"] = df.nf / (df.rev - df.tr + df.nf) * 100
+    df["OIL_SHARE_WITH_DUTY"] = (df.nf + df.duty) / (df.rev - df.tr + df.nf) * 100
+    df.index = pd.to_datetime([f"{y}-12-31" for y in df.index])
+    names = {"OIL_SHARE": "Доля нефтяных поступлений в Национальный фонд в доходах государства (госбюджет без трансфертов + Нацфонд), %",
+             "OIL_SHARE_WITH_DUTY": "То же с вывозной таможенной пошлиной на сырую нефть в числителе, %",
+             "NF_OIL_RECEIPTS": "Налоги нефтяного сектора, поступившие в Национальный фонд, млрд тенге",
+             "OIL_EXPORT_DUTY": "Вывозная таможенная пошлина на сырую нефть, млрд тенге",
+             "OWN_REVENUE": "Доходы государственного бюджета без поступлений трансфертов, млрд тенге",
+             "TOTAL_REVENUE_WITH_NF": "Доходы государства: госбюджет без трансфертов плюс нефтяные поступления в Национальный фонд, млрд тенге"}
+    return _records({c: df[c] for c in names}, names)
+
+
 # ---------------------------------------------------------------- dollarisation, yield-curve spreads (2026-11-13)
 
 def dollarization(ds: dict) -> list[dict]:
@@ -481,7 +515,7 @@ def real_standards(ds: dict) -> list[dict]:
 
 MEASURES = {"dollarization": dollarization, "yield_spreads": yield_spreads, "money_multiplier": money_multiplier,
             "money_velocity": money_velocity, "labour_costs": labour_costs, "real_standards": real_standards, "core_inflation": core_inflation, "monetary_conditions": monetary_conditions, "output_gap": output_gap,
-            "credit": credit, "fiscal": fiscal}
+            "credit": credit, "fiscal": fiscal, "oil_revenue_share": oil_revenue_share}
 
 
 def fetch(ds: dict) -> tuple[list[dict], dict]:

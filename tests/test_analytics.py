@@ -120,3 +120,24 @@ def test_end_of_quarter_dates_the_closing_stock_at_the_quarter_start():
     s = pd.Series([1.0, 2.0, 3.0, 4.0], index=pd.to_datetime(["2026-03-01", "2026-04-01", "2026-07-01", "2026-08-01"]))
     q = analytics._end_of_quarter(s)
     assert list(q.index.strftime("%Y-%m-%d")) == ["2026-01-01", "2026-04-01"] and list(q.values) == [2.0, 3.0]
+
+
+def test_oil_revenue_share_takes_the_nf_transfers_out_of_the_budget_revenue(monkeypatch):
+    """Variant A (2026-12-04): NF oil receipts / (state budget revenue - transfers received + NF oil receipts); the export duty,
+    already inside the budget revenue, joins the numerator of the second share only. Years without the transfers are left out."""
+    data = {"STATE_BUDGET_REVENUE": {2012: 100.0, 2024: 27132.0}, "STATE_TRANSFERS_RECEIVED_YTD": {2024: 5600.0},
+            "NF_OIL_RECEIPTS_ANNUAL": {2012: 50.0, 2024: 3809.0}, "OIL_EXPORT_DUTY": {2024: 1598.0}}
+    monkeypatch.setattr(analytics, "_december", lambda agency, ind: pd.Series(data[ind]))
+    out = {(r["date"][:4], r["item_code"]): r["value"] for r in analytics.oil_revenue_share({"id": "OIL_REVENUE_SHARE"})}
+    assert out[("2024", "OIL_SHARE")] == pytest.approx(3809 / (27132 - 5600 + 3809) * 100, abs=1e-4)
+    assert out[("2024", "OIL_SHARE_WITH_DUTY")] == pytest.approx((3809 + 1598) / (27132 - 5600 + 3809) * 100, abs=1e-4)
+    assert out[("2024", "OWN_REVENUE")] == pytest.approx(21.532) and ("2012", "OIL_SHARE") not in out
+
+
+@pytest.mark.skipif(not (dims.PROCESSED_ROOT / "oil_revenue_share.csv").exists(), reason="processed file absent")
+def test_oil_revenue_share_starts_with_the_transfers_and_stays_a_share():
+    rows = [r for r in dims.load_processed("OIL_REVENUE_SHARE") if r["item_code"].startswith("OIL_SHARE")]
+    assert min(r["date"] for r in rows) == "2013-12-31"
+    assert all(0 < float(r["value"]) < 100 for r in rows)
+    by = {(r["date"][:4], r["item_code"]): float(r["value"]) for r in rows}
+    assert all(by[(y, "OIL_SHARE_WITH_DUTY")] > by[(y, "OIL_SHARE")] for (y, c) in by if c == "OIL_SHARE")
