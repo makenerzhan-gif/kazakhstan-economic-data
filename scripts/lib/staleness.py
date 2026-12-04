@@ -18,6 +18,10 @@ but in a separate, quiet list (`known`), so it is not forgotten and does not rai
   * `stale_ok: "<reason>"` -- the source is late or paused and nothing in the fetcher is wrong
     (Minfin has posted no National Fund statement since 1 July 2026). Remove the key when the
     source resumes: a second stop should be noticed again.
+  * `stale_ok_until: YYYY-MM-DD` next to `stale_ok` (added 2026-12-04) -- the reason holds until that
+    date (the source's next release, or a date to look again when the release date is unknown). After it
+    the series raises the warning again, so an expected release that does not come is noticed; nobody has
+    to remember to remove the key.
 """
 from __future__ import annotations
 
@@ -28,6 +32,19 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 LIMIT_DAYS = {"daily": 20, "monthly": 150, "quarterly": 330, "annual": 700}
 SKIP_CATEGORIES = {"international_projection"}
+
+
+def stale_reason(entry: dict, today: date) -> str | None:
+    """The `stale_ok` reason while it holds: always without `stale_ok_until`, up to and including that date with it."""
+    reason = entry.get("stale_ok")
+    until = entry.get("stale_ok_until")
+    if not reason:
+        return None
+    if until:
+        if today > date.fromisoformat(str(until)):
+            return None
+        return f"{reason} (expected by {until})"
+    return reason
 
 
 def last_date(path: Path) -> date | None:
@@ -52,7 +69,7 @@ def stale_series(indicators: list[dict], today: date | None = None, processed_ro
             continue
         last = last_date(root / ind["agency"] / f"{ind['id'].lower()}.csv")
         if last is not None and (today - last).days > limit:
-            known = ind.get("stale_ok") or (f"{ind['lifecycle']}" + (f", see {ind['superseded_by']}" if ind.get("superseded_by") else "")
+            known = stale_reason(ind, today) or (f"{ind['lifecycle']}" + (f", see {ind['superseded_by']}" if ind.get("superseded_by") else "")
                                             if ind.get("lifecycle") else None)
             out.append({"id": ind["id"], "agency": ind["agency"], "frequency": ind["frequency"],
                         "last": last.isoformat(), "days": (today - last).days, "known": known})
@@ -75,7 +92,7 @@ def stale_datasets(datasets: list[dict] | None = None, today: date | None = None
         last = last_date(root / f"{ds['id'].lower()}.csv")
         if last is not None and (today - last).days > limit:
             out.append({"id": ds["id"], "agency": ds.get("agency", "dims"), "frequency": ds["frequency"],
-                        "last": last.isoformat(), "days": (today - last).days, "known": ds.get("stale_ok")})
+                        "last": last.isoformat(), "days": (today - last).days, "known": stale_reason(ds, today)})
     return sorted(out, key=lambda r: r["last"])
 
 
