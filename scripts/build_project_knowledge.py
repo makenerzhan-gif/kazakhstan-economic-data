@@ -184,6 +184,68 @@ def build_source_issues_section(issues: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
+GAP_FREQUENCIES = {"monthly": 12, "quarterly": 4, "annual": 1}
+
+
+def _period_index(day: str, per_year: int) -> int:
+    """Consecutive integer per period: months, quarters or years (dates are period start or end, either works)."""
+    year, month = int(day[:4]), int(day[5:7])
+    return year * per_year + (month - 1) * per_year // 12
+
+
+def _period_label(index: int, per_year: int) -> str:
+    year, k = divmod(index, per_year)
+    return {12: f"{year}-{k + 1:02d}", 4: f"{year}Q{k + 1}", 1: f"{year}"}[per_year]
+
+
+def series_gaps(days: list[str], per_year: int) -> list[tuple[str, str, int]]:
+    """[(first missing, last missing, length)] for each run of periods missing between a series' first and last observation."""
+    have = sorted({_period_index(d, per_year) for d in days})
+    return [(_period_label(a + 1, per_year), _period_label(b - 1, per_year), b - a - 1) for a, b in zip(have, have[1:]) if b - a > 1]
+
+
+def build_gaps_section(indicators: list[dict], issues: list[dict]) -> str:
+    """Every annual, quarterly or monthly series with periods missing INSIDE its span (not at its ends), from
+    data/processed -- so a model sees the holes without scanning the files. A gap is what the source did not
+    publish or what the pipeline left out on purpose; the reason, where recorded, is in config/source_issues.yaml,
+    the series' note in DATA_DICTIONARY.md, or the series' stale_ok."""
+    flagged = set()
+    for issue in issues:
+        flagged.add(issue["variable"])
+        flagged.update(issue.get("also", []))
+    rows = []
+    for ind in indicators:
+        per_year = GAP_FREQUENCIES.get(ind.get("frequency"))
+        if per_year is None:
+            continue
+        path = REPO_ROOT / "data" / "processed" / ind["agency"] / f"{ind['id'].lower()}.csv"
+        if not path.exists():
+            continue
+        with path.open(encoding="utf-8") as f:
+            days = [r["date"] for r in csv.DictReader(f) if r.get("value") not in (None, "", "nan")]
+        gaps = series_gaps(days, per_year)
+        if not gaps:
+            continue
+        spans = [a if a == b else f"{a}..{b}" for a, b, _ in gaps]
+        shown = ", ".join(spans[:6]) + (f" (+{len(spans) - 6} more)" if len(spans) > 6 else "")
+        rows.append((ind["id"], ind["frequency"], sum(n for *_, n in gaps), shown, "yes" if ind["id"] in flagged else ""))
+    lines = [
+        "",
+        "## Gaps inside series",
+        "",
+        "Periods missing between a series' first and last observation (auto-generated from data/processed; "
+        "missing means not published or deliberately left out, never zero). «In source issues» = an entry in "
+        "the section above names the series; otherwise see the series' note in DATA_DICTIONARY.md.",
+        "",
+        f"{len(rows)} series have gaps.",
+        "",
+        "| Variable | Freq | Periods missing | Where | In source issues |",
+        "|---|---|---|---|---|",
+    ]
+    lines += [f"| {v} | {f} | {n} | {w} | {k} |" for v, f, n, w, k in sorted(rows, key=lambda r: (-r[2], r[0]))]
+    return "\n".join(lines) + "\n"
+
+
 def latest_snapshot(indicators: list[dict]) -> list[dict]:
     """One row per series from data/unified/macro_long.csv: the last observation, the one
     before it and the value a year earlier. The full history is data/unified/ in the repo --
@@ -331,8 +393,9 @@ def main() -> int:
     indicators = load_indicators()
     sources = load_sources()
 
-    (PK / "DATA_CATALOG.md").write_text(build_data_catalog(indicators) + build_source_issues_section(load_source_issues()),
-                                        encoding="utf-8")
+    issues = load_source_issues()
+    (PK / "DATA_CATALOG.md").write_text(build_data_catalog(indicators) + build_source_issues_section(issues)
+                                        + build_gaps_section(indicators, issues), encoding="utf-8")
     (PK / "DATA_DICTIONARY.md").write_text(build_data_dictionary(indicators), encoding="utf-8")
     (PK / "SOURCES.md").write_text(build_sources_md(sources), encoding="utf-8")
     refresh_latest(indicators)

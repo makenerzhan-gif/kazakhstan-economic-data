@@ -663,3 +663,13 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
 - M0-M3 and the monetary base already come from the main site (money records) and are unaffected by the outage. The other 163
   API series still wait for the API. `tests/test_nbk_site_fallback.py` (fixtures trimmed from the pages). 1072 tests pass.
 
+## 2026-12-04 -- gaps inside series listed in DATA_CATALOG.md
+
+- `build_project_knowledge.build_gaps_section`: every annual, quarterly or monthly series with periods missing between its first
+  and last observation, with the missing spans and whether config/source_issues.yaml names it. 95 series on 2026-12-04, led by
+  the JODI series (2010-2012 not reported), seasonal winter diesel prices, the National Fund year-to-date taxes (2003-2006, 2018-05,
+  2018-11, 2026-04..05 not posted by Minfin) and the KZT loan rates of 2007-2014.
+- Checked against the raw API answers, not the pipeline: LOANS_* (form 445) are quarterly at the source until 2023-07 (report
+  dates 2022-01, -04, -07, -10, 2023-01, -04, then monthly); INSURANCE_PREMIUMS_* (form 132) has no report date 2025-02..2025-12 in
+  the answer of 2026-10-22. 1073 tests pass.
+

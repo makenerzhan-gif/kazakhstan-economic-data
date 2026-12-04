@@ -89,3 +89,107 @@ From config/source_issues.yaml (audit 2026-09-25). The values are what the offic
 | TOURISM_EMPLOYMENT (+ ORGANIZATIONS_USING_COMPUTERS, WORKERS_USING_COMPUTERS, WORKERS_USING_INTERNET, ICT_SPECIALISTS) | - | caveat | caveat | The dates (31 December) are a convention, not a measurement date: do not treat these series as year-end stocks or as annual averages. Fill the type only from a document that states it (BNS methodology of the survey or the Taldau passport). |
 | GG_TAXES (+ GG_SOCIAL_CONTRIBUTIONS, GG_INTEREST, GG_CASH_SURPLUS_DEFICIT) | - | error | resolved -- relabelled in the pipeline since 2026-12-04 (scripts/fetchers/minfin.py, GG_HEADER_YEAR_SHIFT): the two columns are read as 2020-Q1 and 2020-Q2. | 2020-Q1 of the four GG_* series is the revised figure of document 70842; 2020-Q3 and 2020-Q4 are missing, not zero. |
 | GG_SOCIAL_CONTRIBUTIONS | 2021-04-01, 2022-10-01, 2023-10-01 | inconsistent | still in the data | Do not read these quarters as a change in contributions: use annual sums, a dummy, or GG_TAXES + GG_SOCIAL_CONTRIBUTIONS together if the reclassification is with taxes. |
+
+## Gaps inside series
+
+Periods missing between a series' first and last observation (auto-generated from data/processed; missing means not published or deliberately left out, never zero). «In source issues» = an entry in the section above names the series; otherwise see the series' note in DATA_DICTIONARY.md.
+
+95 series have gaps.
+
+| Variable | Freq | Periods missing | Where | In source issues |
+|---|---|---|---|---|
+| OIL_EXPORTS_JODI | monthly | 70 | 2005-04, 2005-11, 2010-01..2014-01, 2014-06..2015-12 |  |
+| FUEL_PRICE_DIESEL_WINTER | monthly | 62 | 2014-05..2014-10, 2016-06..2016-09, 2017-06..2017-10, 2018-05..2018-10, 2019-05..2019-10, 2020-06..2020-10 (+5 more) |  |
+| NF_OIL_CIT_YTD | monthly | 42 | 2003-01..2003-07, 2004-01..2004-07, 2005-01..2006-12, 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_PSA_SHARE_YTD | monthly | 42 | 2003-01..2003-07, 2004-01..2004-07, 2005-01..2006-12, 2018-05, 2018-11, 2026-04..2026-05 |  |
+| DIESEL_OUTPUT_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 |  |
+| FUEL_OIL_OUTPUT_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 |  |
+| GASOLINE_OUTPUT_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 |  |
+| NF_BONUSES_YTD | monthly | 40 | 2004-01..2006-12, 2018-05, 2018-11, 2026-04..2026-05 |  |
+| OIL_CRUDE_PRODUCTION_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 | yes |
+| REFINED_PRODUCTS_OUTPUT_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 |  |
+| LOAN_RATE_ISSUED_INDIVIDUAL_KZT | monthly | 23 | 2007-10..2007-11, 2008-08..2008-12, 2009-02..2009-11, 2014-07..2014-12 |  |
+| LOAN_RATE_ISSUED_LEGAL_KZT | monthly | 23 | 2007-10..2007-11, 2008-08..2008-12, 2009-02..2009-11, 2014-07..2014-12 |  |
+| KZ_EUROBOND_SPREAD | monthly | 21 | 2020-11..2022-07 |  |
+| KZ_EUROBOND_YIELD | monthly | 21 | 2020-11..2022-07 |  |
+| LOANS_BUSINESS_FX | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
+| LOANS_BUSINESS_KZT | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
+| LOANS_INDIVIDUALS_FX | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
+| LOANS_INDIVIDUALS_KZT | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
+| LOANS_MICROFINANCE_BUSINESS | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
+| LOANS_MICROFINANCE_INDIVIDUALS | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
+| STATE_CIT_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
+| STATE_EXCISE_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
+| STATE_PIT_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
+| STATE_SOCIAL_TAX_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
+| STATE_TAX_REVENUE_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
+| STATE_VAT_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
+| INSURANCE_PREMIUMS_GENERAL | monthly | 11 | 2025-01..2025-11 |  |
+| INSURANCE_PREMIUMS_LIFE | monthly | 11 | 2025-01..2025-11 |  |
+| GOV_DEBT | quarterly | 10 | 2018Q3..2018Q4, 2019Q2, 2020Q1..2020Q4, 2022Q1, 2022Q4, 2023Q4 |  |
+| TOURISM_EMPLOYMENT | annual | 9 | 2005..2010, 2012..2013, 2015 | yes |
+| TOURISM_GDP_SHARE | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
+| TOURISM_INBOUND_CONSUMPTION | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
+| TOURISM_OUTBOUND_CONSUMPTION | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
+| TOURISM_VALUE_ADDED | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
+| CASHLESS_PAYMENTS_COUNT | monthly | 7 | 2025-09..2026-03 |  |
+| CASHLESS_PAYMENTS_VALUE | monthly | 7 | 2025-09..2026-03 |  |
+| CASH_WITHDRAWALS_COUNT | monthly | 7 | 2025-09..2026-03 |  |
+| CASH_WITHDRAWALS_VALUE | monthly | 7 | 2025-09..2026-03 |  |
+| PAYMENTS_TOTAL_COUNT | monthly | 7 | 2025-09..2026-03 |  |
+| PAYMENTS_TOTAL_VALUE | monthly | 7 | 2025-09..2026-03 |  |
+| PAYMENT_CARDS_COUNT | monthly | 7 | 2025-09..2026-03 |  |
+| PAYMENT_CARDS_VALUE | monthly | 7 | 2025-09..2026-03 |  |
+| NBK_DEBT | quarterly | 6 | 2020Q2..2020Q4, 2021Q2, 2023Q3, 2025Q2 |  |
+| NF_INVESTMENT_INCOME_YTD | monthly | 6 | 2018-05, 2018-11, 2024-12, 2025-12, 2026-04..2026-05 |  |
+| CENTRAL_GOV_DEBT | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
+| CENTRAL_GOV_DEBT_EXTERNAL | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
+| GOV_DEBT_EUROBONDS | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 | yes |
+| GOV_DEBT_EXTERNAL_USD | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
+| LOCAL_GOV_DEBT | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
+| STATE_DEBT_TOTAL | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
+| STATE_GUARANTEED_DEBT | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
+| GINI_COEFFICIENT | quarterly | 4 | 2017Q1..2017Q3, 2021Q2 |  |
+| HOURS_WORKED | annual | 4 | 2013..2016 |  |
+| NF_EXCESS_PROFIT_TAX_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_GUARANTEED_TRANSFER_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_MET_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_OIL_DIRECT_TAXES_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_OIL_OTHER_RECEIPTS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_OIL_RECEIPTS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_PRIVATIZATION_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_PSA_ADDITIONAL_PAYMENT_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_RENT_TAX_EXPORT_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_TARGETED_TRANSFERS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| NF_TRANSFERS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
+| GG_CASH_SURPLUS_DEFICIT | quarterly | 3 | 2020Q2..2020Q4 | yes |
+| GG_INTEREST | quarterly | 3 | 2020Q2..2020Q4 | yes |
+| GG_SOCIAL_CONTRIBUTIONS | quarterly | 3 | 2020Q2..2020Q4 | yes |
+| GG_TAXES | quarterly | 3 | 2020Q2..2020Q4 | yes |
+| GOV_DEBT_DOMESTIC | quarterly | 3 | 2022Q1, 2022Q4, 2023Q4 |  |
+| GOV_DEBT_EXTERNAL | quarterly | 3 | 2022Q1, 2022Q4, 2023Q4 |  |
+| TOURISM_EMPLOYMENT_SHARE | annual | 3 | 2012..2013, 2015 |  |
+| INVESTMENT_OIL_GAS_VOLUME_INDEX | annual | 2 | 2009, 2012 |  |
+| CRUDE_BIRTH_RATE | annual | 1 | 2006 |  |
+| CRUDE_DEATH_RATE | annual | 1 | 2006 |  |
+| EXPORTS_FUELS_SHARE | monthly | 1 | 2022-09 |  |
+| EXPORTS_FUELS_SHARE_ANNUAL | annual | 1 | 2022 |  |
+| EXPORTS_OIL_SHARE | monthly | 1 | 2022-09 |  |
+| EXPORTS_OIL_SHARE_ANNUAL | annual | 1 | 2022 |  |
+| GOLD_BULLION_SALES | quarterly | 1 | 2026Q3 |  |
+| INFANT_MORTALITY_RATE | annual | 1 | 2006 |  |
+| INFLATION_EXPECTATIONS | monthly | 1 | 2022-01 | yes |
+| NF_OIL_RECEIPTS_ANNUAL | annual | 1 | 2008 |  |
+| OIL_EXPORTS_VALUE | monthly | 1 | 2022-09 |  |
+| OIL_EXPORTS_VOLUME | monthly | 1 | 2022-09 |  |
+| PENSION_FUND_ASSETS | monthly | 1 | 2025-09 |  |
+| REAL_WAGE_INDEX | annual | 1 | 2020 |  |
+| RETAIL_TRADE_INDEX_FOOD_MONTHLY | monthly | 1 | 2025-10 |  |
+| RETAIL_TRADE_INDEX_MONTHLY | monthly | 1 | 2025-10 |  |
+| RETAIL_TRADE_INDEX_NONFOOD_MONTHLY | monthly | 1 | 2025-10 |  |
+| RETAIL_TRADE_INDEX_YTD | monthly | 1 | 2025-10 |  |
+| TOURISM_DOMESTIC_TRIPS | annual | 1 | 2021 |  |
+| TOURISM_INBOUND_NIGHTS | annual | 1 | 2021 |  |
+| TOURISM_INBOUND_TRIPS | annual | 1 | 2021 |  |
+| TOURISM_OUTBOUND_TRIPS | annual | 1 | 2021 |  |
+| US_CPI | monthly | 1 | 2025-10 |  |
