@@ -4348,7 +4348,7 @@ def fetch_nf_targeted_transfers_ytd(): return _fetch_nf("NF_TARGETED_TRANSFERS_Y
 def fetch_nf_transfers_ytd(): return _fetch_nf("NF_TRANSFERS_YTD")                              # noqa: E704
 
 
-NF_ANNUAL_REPORTS_PATH = Path(__file__).resolve().parents[2] / "data" / "reference" / "nf_annual_reports_2004_2007.csv"
+NF_ANNUAL_REPORTS_PATH = Path(__file__).resolve().parents[2] / "data" / "reference" / "nf_annual_reports.csv"
 NF_ANNUAL_OIL_TAX_LINES = ("OIL_CIT", "OIL_VAT", "OIL_EXCESS_PROFIT_TAX", "OIL_BONUSES", "OIL_ROYALTY", "OIL_PSA_SHARE",
                            "OIL_RENT_TAX_EXPORT", "OIL_PSA_ADDITIONAL_PAYMENT")
 NF_OIL_TAX_SERIES = ("NF_OIL_CIT_YTD", "NF_EXCESS_PROFIT_TAX_YTD", "NF_BONUSES_YTD", "NF_MET_YTD", "NF_RENT_TAX_EXPORT_YTD",
@@ -4357,9 +4357,9 @@ NF_OIL_TAX_REQUIRED = NF_OIL_TAX_SERIES[:6]       # the additional payment of a 
 
 
 def nf_oil_receipts_annual(reports: dict[int, float], december: dict[str, dict[int, float]], total_taxes: dict[int, float]) -> dict[int, float]:
-    """Million KZT a year. `reports`: year -> sum of the oil-sector tax lines of the annual report (2004-2007); `december`: series ->
+    """Million KZT a year. `reports`: year -> sum of the oil-sector tax lines of the annual report (2001-2002, 2004-2007); `december`: series ->
     {year: December year-to-date value}; `total_taxes`: year -> December value of NF_OIL_DIRECT_TAXES_YTD (the Minfin report's own total).
-    The reports stand for 2004-2007; from 2008 the Minfin total where it exists, else the sum of the seven taxes -- only where the six
+    The reports stand for their years; from 2008 the Minfin total where it exists, else the sum of the seven taxes -- only where the six
     taxes of NF_OIL_TAX_REQUIRED are all there (before 2009 the royalty, which the mineral extraction tax replaced, is missing: 2008 stays
     empty)."""
     out = dict(reports)
@@ -4377,7 +4377,7 @@ def nf_oil_receipts_annual(reports: dict[int, float], december: dict[str, dict[i
 
 
 def fetch_nf_oil_receipts_annual() -> tuple[list[dict], dict]:
-    """Taxes of the oil sector credited to the National Fund, a year, million KZT, 2004 onward (2008 missing)."""
+    """Taxes of the oil sector credited to the National Fund, a year, million KZT, 2001 onward (2003 and 2008 missing)."""
     reports: dict[int, float] = {}
     with NF_ANNUAL_REPORTS_PATH.open(encoding="utf-8") as f:
         for row in csv.DictReader(f):
@@ -4393,17 +4393,18 @@ def fetch_nf_oil_receipts_annual() -> tuple[list[dict], dict]:
         raise validation.StructuralChangeError("\n".join([
             "STRUCTURAL CHANGE DETECTED in minfin/NF_OIL_RECEIPTS_ANNUAL",
             f"WHAT CHANGED: only {len(values)} years could be formed from the annual reports and the December values of the NF series",
-            "ACTION REQUIRED: check data/reference/nf_annual_reports_2004_2007.csv and the NF_* series"]))
+            "ACTION REQUIRED: check data/reference/nf_annual_reports.csv and the NF_* series"]))
     records = [{"date": f"{y:04d}-12-31", "value": round(v, 6)} for y, v in sorted(values.items())]
     return records, {
         "frequency": "annual", "source_url": f"{LISTING_URL}?activities={NF_ACTIVITY_ID}",
-        "dataset_id": "nf-annual-reports-2004-2007+minfin-national-fund-receipts",
+        "dataset_id": "nf-annual-reports-2001-2007+minfin-national-fund-receipts",
         "note": ("Million KZT, calendar year: the taxes of oil-sector enterprises credited to the National Fund (corporate income tax, VAT, excess "
-                 "profit tax, bonuses, royalty, PSA share, rent tax on exports, PSA additional payment). 2004-2007: the annual reports "
-                 "approved by presidential decrees 1640/2005, 173/2006, 343/2007, 630/2008 (data/reference/nf_annual_reports_2004_2007.csv); "
+                 "profit tax, bonuses, royalty, PSA share, rent tax on exports, PSA additional payment). 2001-2002 and 2004-2007: the annual reports "
+                 "approved by presidential decrees 867/2002, 1072/2003, 1640/2005, 173/2006, 343/2007, 630/2008 (data/reference/nf_annual_reports.csv); "
+                 "2003 is missing -- decree 1381/2004 approved that report but it was not published with the decree; "
                  "2008 is missing -- the royalty, replaced by the mineral extraction tax in 2009, is in no open source; 2009-2017: the seven "
                  "taxes of NF_*_YTD in December (KGD history); 2018 onward: NF_OIL_DIRECT_TAXES_YTD of the Minfin report as of 1 January. "
-                 "KGD sums equal the Minfin total to rounding in 2018-2025. NOT one definition throughout: in 2004-2005 the fund received "
+                 "KGD sums equal the Minfin total to rounding in 2018-2025. NOT one definition throughout: in 2001-2005 the fund received "
                  "official transfers equal to the excess of the raw-material sector's receipts over their annual volumes (CIT, royalty and "
                  "PSA share only), from 1 July 2006 the direct taxes themselves."),
     }

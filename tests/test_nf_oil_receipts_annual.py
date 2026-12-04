@@ -1,4 +1,4 @@
-"""NF_OIL_RECEIPTS_ANNUAL (fetchers/minfin.py): the annual reports 2004-2007 followed by the December values of the NF series."""
+"""NF_OIL_RECEIPTS_ANNUAL (fetchers/minfin.py): the annual reports 2001-2002 and 2004-2007 followed by the December values of the NF series."""
 import csv
 import sys
 from pathlib import Path
@@ -30,12 +30,13 @@ def test_the_whole_series_from_the_stored_nf_series(monkeypatch):
     monkeypatch.setattr(minfin, "_fetch_nf", _fake_fetch)
     records, manifest = minfin.fetch_nf_oil_receipts_annual()
     values = {r["date"][:4]: r["value"] for r in records}
-    assert sorted(values) == [str(y) for y in [2004, 2005, 2006, 2007] + list(range(2009, 2026))]
+    assert sorted(values) == [str(y) for y in [2001, 2002, 2004, 2005, 2006, 2007] + list(range(2009, 2026))]
     assert manifest["frequency"] == "annual" and all(r["date"].endswith("-12-31") for r in records)
     assert abs(values["2007"] - 1037094.009) < 1e-6 and abs(values["2005"] - 343635.415) < 1e-6        # the reports, million KZT
     assert abs(values["2006"] - 672113.949) < 1e-6 and abs(values["2004"] - 120792.925) < 1e-6
     assert abs(values["2022"] - 6398366.444) < 1e-3                                                      # the Minfin total
-    assert "2008" not in values
+    assert abs(values["2001"] - 88528.743) < 1e-6 and abs(values["2002"] - 39781.113) < 1e-6        # decrees 867/2002, 1072/2003
+    assert "2003" not in values and "2008" not in values
 
 
 def test_kgd_taxes_sum_to_the_minfin_total_where_both_exist():

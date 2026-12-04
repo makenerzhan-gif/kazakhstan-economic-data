@@ -692,3 +692,15 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   reason -- «no 'as of <Month d, yyyy>' line», «no 'Total State and State Guaranteed debt' row», or the download/parse error) and
   archives the downloaded file as GOV_DEBT_SKIPPED_<id>. The next run's archive is the material for fixing the parser.
 
+## 2026-12-04 -- National Fund annual reports 2001 and 2002 found; 2003 and 2008 not published
+
+- Found by scanning presidential decree numbers by title on zakon.uchet.kz (the adilet mirror with the same document ids; adilet's search
+  needs credentials and search engines do not index these decrees): decree 867 of 7.05.2002 (report for 2001, U020000867_), decree 1072
+  of 21.04.2003 (report for 2002, U030001072_), decree 1381 of 9.06.2004 (report for 2003, U040001381_ -- the base notes that the report
+  was not attached to the decree). No decree on the 2008 report among the decrees of 2009 (nos. 500-990, January-October).
+- Texts in data/raw/nf_reports/; section 1 of 2001 and 2002 added to data/reference/nf_annual_reports.csv (renamed from
+  nf_annual_reports_2004_2007.csv). Both close: 2001 0 + 197 353 993 - 7 546 324 = 189 807 669 = the 2002 opening; 2002 closes at
+  299 110 656 thousand tenge. 2001's oil lines sum to the 88 528 743 thousand of section 3 (above-plan raw-material sector receipts).
+- NF_OIL_RECEIPTS_ANNUAL gains 2001 (88 528.743 mn KZT) and 2002 (39 781.113); 2003 and 2008 stay missing. The processed file changes at
+  the next run. 1078 tests pass.
+
