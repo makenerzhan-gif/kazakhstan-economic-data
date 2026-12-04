@@ -3614,6 +3614,11 @@ indicators:
     unit: "units"
     category: demographic
     source_status: confirmed
+    # Form 26-Сеть (Приложение 26 к приказу МЗ РК от 22.12.2020 № ҚР ДСМ-313/2020, ред. 30.11.2022), таблица 3100:
+    # «Число коек (фактически развернутых + свернутых на ремонт) на конец года»; среднегодовые койки -- отдельная графа.
+    # That the Taldau index 704310 carries the year-end figure and not the average is read from the level (about 105 thousand),
+    # not from its passport (config/source_issues.yaml, observation_type_not_stated).
+    observation_type: point_in_time
 
   - id: HOSPITAL_BEDS_PER_10K
     name_ru: "Число больничных коек на 10 000 населения"
