@@ -66,10 +66,7 @@ def main(argv: list[str]) -> int:
         return 1
 
     indicators = yaml.safe_load((REPO_ROOT / "config" / "indicators.yaml").read_text(encoding="utf-8"))["indicators"]
-    long_rows = unified.build_long(indicators, content_dates_path=unified.CONTENT_DATES_PATH)
-    unified.write_long_csv(long_rows)
-    fieldnames, wide_rows = unified.build_wide(long_rows)
-    unified.write_wide_csv(fieldnames, wide_rows)
+    unified.write_unified(indicators)   # macro_long/macro_wide (observed) + imf_weo_projections.csv
 
     test_result = subprocess.run(
         [sys.executable, "-m", "pytest", str(REPO_ROOT / "tests"), "-q"],

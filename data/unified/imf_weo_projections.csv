@@ -1,0 +1,187 @@
+date,country,region,frequency,variable,value,unit,source,source_version,transformation,last_updated
+2026-12-31,KZ,national,annual,IMF_CPI_EOP_INDEX,191.121841,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_CPI_INDEX,183.924772,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT,0.545133,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT_USD,2169198000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_EXPORT_VOLUME_GROWTH,2.254612,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GDP_DEFLATOR_INDEX,1017.621826,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GDP_GROWTH,4.414725,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_NATIONAL,9347647.731567,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_PPP,48351.163596,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GDP_PPP,996310680000.0,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GDP_WORLD_SHARE_PPP,0.444262,% of world total,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GOV_BALANCE,-1.032288,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GOV_BALANCE_LEVEL,-1988342694000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GOV_DEBT,23.815626,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE,39292514009000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE_RATIO,20.399505,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GOV_NET_DEBT_RATIO,6.592413,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GOV_REVENUE,37304171315000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_GOV_REVENUE_RATIO,19.367216,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_IMPORT_VOLUME_GROWTH,2.47438,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_INFLATION,10.316253,"% change, average consumer prices",imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_INFLATION_EOP,9.400024,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_INVESTMENT_RATIO,28.382869,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_NOMINAL_GDP,192615039068000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_NOMINAL_GDP_USD,397920981000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_POPULATION,20605723.0,persons,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_PPP_EXCHANGE_RATE,193.328289,KZT per international dollar,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_REAL_GDP,18927958715000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_SAVINGS_RATIO,28.928002,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_STRUCTURAL_BALANCE,-1.083469,% of potential GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2026-12-31,KZ,national,annual,IMF_UNEMPLOYMENT,4.561088,%,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_CPI_EOP_INDEX,206.220482,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_CPI_INDEX,198.91656,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT,-0.665572,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT_USD,-2884587000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_EXPORT_VOLUME_GROWTH,6.499815,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GDP_DEFLATOR_INDEX,1099.100564,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GDP_GROWTH,4.882177,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_NATIONAL,10478973.238985,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_PPP,51764.036113,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GDP_PPP,1077835057000.0,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GDP_WORLD_SHARE_PPP,0.450725,% of world total,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GOV_BALANCE,-2.303855,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GOV_BALANCE_LEVEL,-5026874564000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GOV_DEBT,25.140115,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE,46641110604000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE_RATIO,21.375977,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GOV_NET_DEBT_RATIO,7.510228,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GOV_REVENUE,41614236040000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_GOV_REVENUE_RATIO,19.072122,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_IMPORT_VOLUME_GROWTH,7.864644,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_INFLATION,8.151043,"% change, average consumer prices",imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_INFLATION_EOP,7.900008,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_INVESTMENT_RATIO,30.364373,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_NOMINAL_GDP,218194050601000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_NOMINAL_GDP_USD,433399547000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_POPULATION,20822083.0,persons,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_PPP_EXCHANGE_RATE,202.43733,KZT per international dollar,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_REAL_GDP,19852055199000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_SAVINGS_RATIO,29.698801,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_STRUCTURAL_BALANCE,-2.449234,% of potential GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2027-12-31,KZ,national,annual,IMF_UNEMPLOYMENT,4.511495,%,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_CPI_EOP_INDEX,219.418624,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_CPI_INDEX,213.050475,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT,-2.50184,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT_USD,-11400911000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_EXPORT_VOLUME_GROWTH,5.060397,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GDP_DEFLATOR_INDEX,1168.88377,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GDP_GROWTH,3.529889,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_NATIONAL,11423442.621493,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_PPP,54158.56306,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GDP_PPP,1138971036000.0,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GDP_WORLD_SHARE_PPP,0.45185,% of world total,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GOV_BALANCE,-2.483799,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GOV_BALANCE_LEVEL,-5967039583000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GOV_DEBT,26.902825,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE,51482602775000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE_RATIO,21.429791,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GOV_NET_DEBT_RATIO,8.84433,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GOV_REVENUE,45515563192000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_GOV_REVENUE_RATIO,18.945993,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_IMPORT_VOLUME_GROWTH,3.9003,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_INFLATION,7.105449,"% change, average consumer prices",imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_INFLATION_EOP,6.400015,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_INVESTMENT_RATIO,31.462077,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_NOMINAL_GDP,240238469185000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_NOMINAL_GDP_USD,455701051000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_POPULATION,21030304.0,persons,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_PPP_EXCHANGE_RATE,210.925881,KZT per international dollar,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_REAL_GDP,20552810758000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_SAVINGS_RATIO,28.960237,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_STRUCTURAL_BALANCE,-2.098271,% of potential GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2028-12-31,KZ,national,annual,IMF_UNEMPLOYMENT,4.467416,%,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_CPI_EOP_INDEX,231.048518,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_CPI_INDEX,225.447789,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT,-2.620167,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT_USD,-12681657000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_EXPORT_VOLUME_GROWTH,6.47895,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GDP_DEFLATOR_INDEX,1237.263573,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GDP_GROWTH,3.776657,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_NATIONAL,12424136.23631,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_PPP,56704.249073,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GDP_PPP,1204432663000.0,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GDP_WORLD_SHARE_PPP,0.454619,% of world total,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GOV_BALANCE,-2.392257,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GOV_BALANCE_LEVEL,-6313076275000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GOV_DEBT,28.315262,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE,55764595751000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE_RATIO,21.131262,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GOV_NET_DEBT_RATIO,10.12543,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GOV_REVENUE,49451519476000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_GOV_REVENUE_RATIO,18.739004,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_IMPORT_VOLUME_GROWTH,4.7691,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_INFLATION,5.818956,"% change, average consumer prices",imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_INFLATION_EOP,5.300322,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_INVESTMENT_RATIO,32.019647,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_NOMINAL_GDP,263896193551000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_NOMINAL_GDP_USD,484001774000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_POPULATION,21240607.0,persons,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_PPP_EXCHANGE_RATE,219.104149,KZT per international dollar,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_REAL_GDP,21329019895000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_SAVINGS_RATIO,29.39948,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_STRUCTURAL_BALANCE,-2.282272,% of potential GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2029-12-31,KZ,national,annual,IMF_UNEMPLOYMENT,4.423514,%,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_CPI_EOP_INDEX,242.600939,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_CPI_INDEX,237.040451,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT,-2.900772,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT_USD,-15033151000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_EXPORT_VOLUME_GROWTH,5.114724,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GDP_DEFLATOR_INDEX,1308.446162,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GDP_GROWTH,3.720713,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_NATIONAL,13492858.11789,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_PPP,59315.994117,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GDP_PPP,1272506790000.0,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GDP_WORLD_SHARE_PPP,0.45756,% of world total,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GOV_BALANCE,-1.778247,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GOV_BALANCE_LEVEL,-5147356461000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GOV_DEBT,29.014611,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE,59892404424000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE_RATIO,20.690906,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GOV_NET_DEBT_RATIO,10.901284,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GOV_REVENUE,54745047962000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_GOV_REVENUE_RATIO,18.912659,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_IMPORT_VOLUME_GROWTH,4.218226,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_INFLATION,5.142061,"% change, average consumer prices",imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_INFLATION_EOP,4.999998,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_INVESTMENT_RATIO,31.714544,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_NOMINAL_GDP,289462459845000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_NOMINAL_GDP_USD,518246606000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_POPULATION,21453013.0,persons,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_PPP_EXCHANGE_RATE,227.474197,KZT per international dollar,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_REAL_GDP,22122611405000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_SAVINGS_RATIO,28.813773,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_STRUCTURAL_BALANCE,-1.6738,% of potential GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2030-12-31,KZ,national,annual,IMF_UNEMPLOYMENT,4.379307,%,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_CPI_EOP_INDEX,254.73098,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_CPI_INDEX,248.892468,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT,-2.898312,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_CURRENT_ACCOUNT_USD,-16038067000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_EXPORT_VOLUME_GROWTH,3.52863,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GDP_DEFLATOR_INDEX,1376.545547,index,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GDP_GROWTH,3.603221,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_NATIONAL,14560978.673939,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GDP_PER_CAPITA_PPP,61895.83187,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GDP_PPP,1341130603000.0,international dollars,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GDP_WORLD_SHARE_PPP,0.460003,% of world total,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GOV_BALANCE,-1.812066,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GOV_BALANCE_LEVEL,-5717079261000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GOV_DEBT,29.750875,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE,66227692384000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GOV_EXPENDITURE_RATIO,20.991303,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GOV_NET_DEBT_RATIO,11.646199,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GOV_REVENUE,60510613123000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_GOV_REVENUE_RATIO,19.179237,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_IMPORT_VOLUME_GROWTH,2.415219,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_INFLATION,4.999998,"% change, average consumer prices",imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_INFLATION_EOP,4.999998,% change,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_INVESTMENT_RATIO,32.150961,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_NOMINAL_GDP,315500632598000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_NOMINAL_GDP_USD,553358887000.0,USD,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_POPULATION,21667543.0,persons,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_PPP_EXCHANGE_RATE,235.249745,KZT per international dollar,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_REAL_GDP,22919737985000.0,KZT,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_SAVINGS_RATIO,29.252649,% of GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_STRUCTURAL_BALANCE,-1.704662,% of potential GDP,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04
+2031-12-31,KZ,national,annual,IMF_UNEMPLOYMENT,4.33611,%,imf,2026-12-04,IMF WEO estimate/projection (country update 9/24/2026),2026-12-04

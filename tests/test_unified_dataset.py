@@ -51,3 +51,22 @@ def test_content_dates_move_only_when_the_content_does(tmp_path, monkeypatch):
     assert later[0]["last_updated"] == later[0]["source_version"] == "2026-12-09" and reg.read_text(encoding="utf-8") != before
     plain = unified.build_long(cfg)                                                      # without a registry: the metadata's dates
     assert plain[0]["source_version"] == plain[0]["last_updated"] == "2026-12-06"
+
+
+def test_weo_projections_are_kept_out_of_the_observed_files():
+    rows = [{"date": "2025-12-31", "variable": "IMF_GDP_GROWTH", "value": "6.5", "transformation": "level"},
+            {"date": "2026-12-31", "variable": "IMF_GDP_GROWTH", "value": "4.0",
+             "transformation": "IMF WEO estimate/projection (country update 9/24/2026)"},
+            {"date": "2026-11-01", "variable": "CPI", "value": "100.6", "transformation": "level"}]
+    observed, projections = unified.split_projections(rows)
+    assert [r["date"] for r in observed] == ["2025-12-31", "2026-11-01"] and [r["date"] for r in projections] == ["2026-12-31"]
+
+
+def test_the_committed_files_hold_no_projection_and_the_projection_file_holds_only_projections():
+    import csv
+    root = Path(__file__).resolve().parents[1] / "data" / "unified"
+    with (root / "macro_long.csv").open(encoding="utf-8") as f:
+        assert not any(r["transformation"].startswith(unified.PROJECTION_MARK) for r in csv.DictReader(f))
+    with (root / "imf_weo_projections.csv").open(encoding="utf-8") as f:
+        proj = list(csv.DictReader(f))
+    assert proj and all(r["transformation"].startswith(unified.PROJECTION_MARK) and r["variable"].startswith("IMF_") for r in proj)

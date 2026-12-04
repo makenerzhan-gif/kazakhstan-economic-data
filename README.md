@@ -72,6 +72,10 @@ In `macro_long.csv` the columns `source_version` and `last_updated` are the date
 rows byte-identical, so Git stores only the series that changed. The run date of each download stays in
 `metadata/<agency>/<id>.json` (`download_date`).
 
+IMF WEO estimates and projections (the years from the WEO vintage's own year on) are not in `macro_long.csv` /
+`macro_wide.csv`: they are in `data/unified/imf_weo_projections.csv`, same columns, the vintage in `transformation`
+(«IMF WEO estimate/projection (country update 9/24/2026)»). `scripts/model_sync.py` reads both files.
+
 ## Running locally
 
 Requires [Git LFS](https://git-lfs.com/) — `data/raw/bns/*.xlsx` and
