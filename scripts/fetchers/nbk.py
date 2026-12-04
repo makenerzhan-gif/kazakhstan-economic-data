@@ -954,6 +954,22 @@ def fetch_national_fund_assets() -> tuple[list[dict], dict]:
 REER_NEER_FORM_ID = "299"
 
 
+def _effective_rate_from_site(indicator_id: str, exc: Exception) -> tuple[list[dict], dict]:
+    """REER, NEER and the bilateral real rates while the API does not answer: the stored series merged with NBK's site
+    file «Индексы эффективных обменных курсов тенге» (fetchers/nbk_site_fallback.py) -- later months added, revised
+    months taken from the file, a broad disagreement stops the fetch."""
+    site, url = nbk_site_fallback.effective_rates()
+    stored = _load_processed_series(indicator_id)
+    records = nbk_site_fallback.merge_with_revisions(indicator_id, stored, site[indicator_id])
+    added = [r["date"] for r in records if r["date"] > max(stored)]
+    return records, {
+        "frequency": "monthly", "source_url": url, "dataset_id": f"site file, fallback for formId={REER_NEER_FORM_ID}",
+        "note": f"Index, December 2016 = 100. The API did not answer ({type(exc).__name__}): the stored series is merged with "
+                f"NBK's site file «Индексы эффективных обменных курсов тенге» (page {nbk_site_fallback.EFFECTIVE_PAGE}); "
+                f"months added: {', '.join(added) or 'none'}; months the file revises take its figure.",
+    }
+
+
 def _fetch_effective_rate_rows(category: str) -> list[dict]:
     all_rows: list[dict] = []
     page = 0
@@ -972,7 +988,12 @@ def _fetch_effective_rate_rows(category: str) -> list[dict]:
 
 def fetch_reer() -> tuple[list[dict], dict]:
     """Real effective exchange rate (REER) index, including oil trade in the basket weights."""
-    rows = _fetch_effective_rate_rows("Real effective exchange rate")
+    try:
+        rows = _fetch_effective_rate_rows("Real effective exchange rate")
+    except requests.RequestException as exc:
+        if not _api_down(exc):
+            raise
+        return _effective_rate_from_site("REER", exc)
     today = date.today()
     content = json.dumps(rows, ensure_ascii=False).encode("utf-8")
     raw_store.save_raw_bytes(SOURCE, "REER", today, "json", content)
@@ -1019,7 +1040,12 @@ FORM_299_SERIES = {
 
 def _fetch_form_299_series(indicator_id: str) -> tuple[list[dict], dict]:
     category, pair, subcategory = FORM_299_SERIES[indicator_id]
-    rows = _fetch_nbk_form_paginated(REER_NEER_FORM_ID, indicator_id)
+    try:
+        rows = _fetch_nbk_form_paginated(REER_NEER_FORM_ID, indicator_id)
+    except requests.RequestException as exc:
+        if not _api_down(exc):
+            raise
+        return _effective_rate_from_site(indicator_id, exc)
     by_date: dict[str, set] = {}
     for r in rows:
         if (r.get("category") == category and (r.get("fx_currency_pair") or None) == pair
@@ -1072,7 +1098,12 @@ def fetch_neer_ex_oil() -> tuple[list[dict], dict]:
 
 def fetch_neer() -> tuple[list[dict], dict]:
     """Nominal effective exchange rate (NEER) index, including oil trade in the basket weights."""
-    rows = _fetch_effective_rate_rows("The nominal effective exchange rate")
+    try:
+        rows = _fetch_effective_rate_rows("The nominal effective exchange rate")
+    except requests.RequestException as exc:
+        if not _api_down(exc):
+            raise
+        return _effective_rate_from_site("NEER", exc)
     today = date.today()
     content = json.dumps(rows, ensure_ascii=False).encode("utf-8")
     raw_store.save_raw_bytes(SOURCE, "NEER", today, "json", content)

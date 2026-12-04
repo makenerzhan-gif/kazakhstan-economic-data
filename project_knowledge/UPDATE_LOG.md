@@ -725,3 +725,14 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   2022 29.0 / 36.3 %, 2024 15.0 / 21.3 %, 2025 13.1 / 19.3 %. A lower bound: oil companies' VAT and local taxes stay in the budget
   uncounted. 1081 tests pass.
 
+## 2026-12-04 -- NBK site fallback for the effective exchange rates (formId=299)
+
+- REER, NEER, REER_EX_OIL, NEER_EX_OIL and RER_USD/RUB/EUR/CNY read, when data.nationalbank.kz does not answer, the xlsx
+  «Индексы эффективных обменных курсов тенге» of the page «Индексы эффективных обменных курсов» (sheet «Ежемесячные», from 1995-01;
+  columns found by their titles, each with the «Период» column to its left). `nbk_site_fallback.merge_with_revisions`: the stored
+  month stays where the file agrees to 1e-4, the file's figure is taken where it differs (a revision) and for months the store lacks;
+  more than 3 differing months beyond 5 % of the shared ones, or any month off by more than 5 %, stops the fetch (a wrong column).
+- Checked live 2026-12-04 with the API down: no new month on the site yet (REER and the bilateral rates end 2026-09, NEER 2026-10);
+  the file revises 2026-07 and 2026-08 of REER, REER_EX_OIL and RER_RUB (REER 2026-08: 132.4104 against 132.39323), which the
+  next run takes in as revisions. Tests on fixtures trimmed from the page and the file. 1085 tests pass.
+
