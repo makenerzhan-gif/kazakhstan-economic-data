@@ -2461,6 +2461,7 @@ datasets:
     agency: eia
     fetcher: eia_intl
     url: "https://www.eia.gov/opendata/bulk/INTL.zip"
+    stale_after_days: 240     # EIA's monthly international series run 4-5 months behind (November 2026 release ends 2026-07)
     items: {"INTL.57-1-KAZ-TBPD.M": "Нефть, включая конденсат (crude oil including lease condensate), тыс. барр./сутки",
             "INTL.58-1-KAZ-TBPD.M": "Жидкие продукты газопереработки (NGPL), тыс. барр./сутки",
             "INTL.53-1-KAZ-TBPD.M": "Нефть и другие жидкие углеводороды, всего, тыс. барр./сутки"}

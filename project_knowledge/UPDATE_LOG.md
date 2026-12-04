@@ -746,5 +746,8 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   (32 KB), not the 25 MB file. Kept apart from BNS, not spliced.
 - At the 2013-2026 median of 7.51 barrels per tonne: 2014-2025 annual sums within 2.5 % of BNS (2020 -0.06 %, 2025 -0.10 %);
   2008-2013 6-7.5 % below BNS (2010 -7.0 %, 2011 -5.7 %, 2012 -6.9 %), so before 2014 it gives the monthly profile, not the level.
-  Tests on the parser and the comparison. All tests pass.
+  Tests on the parser and the comparison.
+- `stale_after_days` (lib/staleness.py): a dataset's own staleness limit, for a source with a long, permanent publication lag -- EIA's
+  international monthly series run 4-5 months behind (the November 2026 release ends 2026-07, 156 days before 2026-12-04, past the
+  150 days of a monthly series); EIA_INTL_KZ_OIL is checked against 240 days, so a real stop is still noticed. 1088 tests pass.
 

@@ -18,6 +18,9 @@ but in a separate, quiet list (`known`), so it is not forgotten and does not rai
   * `stale_ok: "<reason>"` -- the source is late or paused and nothing in the fetcher is wrong
     (Minfin has posted no National Fund statement since 1 July 2026). Remove the key when the
     source resumes: a second stop should be noticed again.
+  * `stale_after_days: N` (added 2026-12-04) -- the limit of a source whose publication lag is longer than its
+    frequency's and permanent (EIA's International Energy Statistics run 4-5 months behind): the series is checked
+    against N days instead, so a real stop is still noticed.
   * `stale_ok_until: YYYY-MM-DD` next to `stale_ok` (added 2026-12-04) -- the reason holds until that
     date (the source's next release, or a date to look again when the release date is unknown). After it
     the series raises the warning again, so an expected release that does not come is noticed; nobody has
@@ -64,7 +67,7 @@ def stale_series(indicators: list[dict], today: date | None = None, processed_ro
     root = processed_root or REPO_ROOT / "data" / "processed"
     out = []
     for ind in indicators:
-        limit = LIMIT_DAYS.get(ind.get("frequency"))
+        limit = ind.get("stale_after_days") or LIMIT_DAYS.get(ind.get("frequency"))
         if limit is None or ind.get("category") in SKIP_CATEGORIES:
             continue
         last = last_date(root / ind["agency"] / f"{ind['id'].lower()}.csv")
@@ -86,7 +89,7 @@ def stale_datasets(datasets: list[dict] | None = None, today: date | None = None
     root = processed_root or REPO_ROOT / "data" / "processed" / "dims"
     out = []
     for ds in datasets:
-        limit = LIMIT_DAYS.get(ds.get("frequency"))
+        limit = ds.get("stale_after_days") or LIMIT_DAYS.get(ds.get("frequency"))
         if limit is None or ds.get("category") in SKIP_CATEGORIES:
             continue
         last = last_date(root / f"{ds['id'].lower()}.csv")
