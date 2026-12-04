@@ -646,3 +646,20 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   POVERTY_HEADCOUNT, INFORMAL_EMPLOYMENT_SHARE, HH_EXPENDITURE_BOTTOM_TOP_DECILE (Taldau's newest year is 2024, no release date --
   look again 2027-03-01). SNA_AGGREGATES' note said «years 2010–2025»; the file ends at 2024 (re-read). 1061 tests pass.
 
+## 2026-12-04 -- NBK main-site fallback for the base rate, reserves and the National Fund
+
+- data.nationalbank.kz (the NBK open-data API) has not answered since 2026-11-30; nationalbank.kz answers. On 04.12.2026 the MPC kept the
+  base rate at 15.75 % (effective 07.12.2026) -- a decision the pipeline could not take in while the API was down.
+- `scripts/fetchers/nbk_site_fallback.py`, used only when the API does not answer (no connection, timeout, 5xx; a 4xx is raised):
+  - **BASE_RATE** from the page «График принятия решений по базовой ставке 2015–2026» (one page per year, the year's rubric read from
+    the page's links). Its «Дата установления» is the API's effectiveDate: all 12 year pages against the 92 stored decisions agreed on
+    every shared date (81, after reading «27.04 .2021»-style dates), holds included. The fallback reads this year's and last year's
+    pages and stops if a shared date differs.
+  - **FX_RESERVES, NATIONAL_FUND_ASSETS** from the site table «Международные резервы и активы Национального фонда РК» (whole USD
+    million, dated on the first day of the next month like the API; equal to the API rounded on 106 months, checked 2026-11-26).
+    The stored series is kept and only later months are added; the API's unrounded figure replaces them when it answers.
+  - Live check 2026-12-04 with the API down: BASE_RATE gains 2026-12-07 15.75; FX_RESERVES and NATIONAL_FUND_ASSETS gain 2026-11-01
+    (October's stock) 63 947 and 66 972. The processed files change at the next run.
+- M0-M3 and the monetary base already come from the main site (money records) and are unaffected by the outage. The other 163
+  API series still wait for the API. `tests/test_nbk_site_fallback.py` (fixtures trimmed from the pages). 1072 tests pass.
+

@@ -1,0 +1,26 @@
+[
+ {
+  "reporting_date": "2026-07-31 08:00:00",
+  "published_at": "2026-08-28 08:00:00",
+  "gross_international_reserve_volume_million_dollar": 63324,
+  "national_fund_republic_of_kazakhstan_volume_million_dollar": 66121
+ },
+ {
+  "reporting_date": "2026-08-31 00:00:00",
+  "published_at": "2026-09-30 08:00:00",
+  "gross_international_reserve_volume_million_dollar": 70214,
+  "national_fund_republic_of_kazakhstan_volume_million_dollar": 68224
+ },
+ {
+  "reporting_date": "2026-09-30 08:00:00",
+  "published_at": "2026-10-30 08:00:00",
+  "gross_international_reserve_volume_million_dollar": 65881,
+  "national_fund_republic_of_kazakhstan_volume_million_dollar": 66481
+ },
+ {
+  "reporting_date": "2026-10-31 08:00:00",
+  "published_at": "2026-11-30 04:00:00",
+  "gross_international_reserve_volume_million_dollar": 63947,
+  "national_fund_republic_of_kazakhstan_volume_million_dollar": 66972
+ }
+]
