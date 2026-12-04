@@ -749,3 +749,18 @@ issues:
     advice: >
       Treat 2017-05 as missing in OIL_CRUDE_PRODUCTION_JODI, OIL_NGL_PRODUCTION_JODI and the five *_OUTPUT_JODI series.
 
+  - id: observation_type_not_stated
+    kind: caveat
+    variable: TOURISM_EMPLOYMENT
+    also: [ORGANIZATIONS_USING_COMPUTERS, WORKERS_USING_COMPUTERS, WORKERS_USING_INTERNET, ICT_SPECIALISTS]
+    evidence: >
+      These five carry no observation_type: no source document states the moment or period of the measurement. The Taldau
+      passports (indexes 77237378, 703648, 703675, 703676, 19096214) give the definition only. ICT four: form 3-информ «Отчет
+      об использовании ИКТ на предприятиях» (приказ Комитета по статистике МНЭ от 05.02.2020 № 19, ред. 01.01.2026; annual,
+      sample survey extended to the population): only item 2, the headcount, is «на конец отчетного года»; items 4 (organization
+      uses computers), 5 and 11 (workers who use a computer «в рабочее время, по меньшей мере, раз в неделю», with internet) and 29
+      (ICT specialists) name no moment. TOURISM_EMPLOYMENT: table 7 of the Вспомогательный счет туризма (BNS, 2025) counts
+      persons, hours and full-time equivalents from «общегосударственные статистические формы» without naming the form or the moment.
+    advice: >
+      The dates (31 December) are a convention, not a measurement date: do not treat these series as year-end stocks or as annual
+      averages. Fill the type only from a document that states it (BNS methodology of the survey or the Taldau passport).

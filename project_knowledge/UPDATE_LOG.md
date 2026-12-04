@@ -607,3 +607,13 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
 - **Left as they are.** The 19 annual BNS series 702 days old (tourism satellite account, SNA aggregates, poverty and others): the 2025 tables are not published
   yet; the limit of 700 days is for annual series, and these lag by more than a year. The hole of 2022-09 in the exports sets is the registered
   `trade_national_row_2022_09`.
+
+## 2026-12-04 -- observation_type from the BNS forms (1 of 6)
+
+- **HOSPITAL_BEDS = `point_in_time`**: form 26-Сеть (Приложение 26 к приказу МЗ РК от 22.12.2020 № ҚР ДСМ-313/2020, ред. 30.11.2022), table 3100,
+  «Число коек (фактически развернутых + свернутых на ремонт) на конец года»; the average-year beds are a separate column. That Taldau 704310 is the year-end
+  figure is inferred from the level (about 105 thousand), not from its passport.
+- **Five stay without a type** (TOURISM_EMPLOYMENT, ORGANIZATIONS_USING_COMPUTERS, WORKERS_USING_COMPUTERS, WORKERS_USING_INTERNET, ICT_SPECIALISTS): form 3-информ
+  (приказ Комитета по статистике МНЭ от 05.02.2020 № 19, ред. 01.01.2026) names the moment only for the headcount (item 2); table 7 of the tourism satellite
+  account names none. Recorded as `observation_type_not_stated` in config/source_issues.yaml so the reading is not repeated. 1056 tests pass.
+

@@ -92,3 +92,5 @@ From config/source_issues.yaml (audit 2026-09-25). The values are what the offic
  |
 | OIL_CRUDE_PRODUCTION_JODI | 2017-04-01, 2017-05-01 | error | still in the data | Treat 2017-05 as missing in OIL_CRUDE_PRODUCTION_JODI, OIL_NGL_PRODUCTION_JODI and the five *_OUTPUT_JODI series.
  |
+| TOURISM_EMPLOYMENT (+ ORGANIZATIONS_USING_COMPUTERS, WORKERS_USING_COMPUTERS, WORKERS_USING_INTERNET, ICT_SPECIALISTS) | - | caveat | caveat | The dates (31 December) are a convention, not a measurement date: do not treat these series as year-end stocks or as annual averages. Fill the type only from a document that states it (BNS methodology of the survey or the Taldau passport).
+ |
