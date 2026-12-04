@@ -232,3 +232,21 @@ def test_world_datasets_are_registered_with_their_agencies():
     for ds_id, agency in (("WB_COMMODITY_PRICES_ANNUAL", "wb"), ("WB_COMMODITY_PRICE_FORECASTS", "wb"), ("EIA_STEO_PRICES", "eia")):
         assert update_dims.DATASETS[ds_id]["agency"] == agency and update_dims.DATASETS[ds_id]["country"] == "WLD"
     assert set(update_wb.FETCHERS) == set(update_wb.INDICATOR_IDS) == {"OIL_PRICE_BRENT"}
+
+
+def test_eia_kazakhstan_crude_agrees_with_jodi_where_both_have_the_month():
+    """EIA_STEO_KZ_CRUDE (million barrels a day) against OIL_CRUDE_PRODUCTION_JODI (thousand tonnes a month) at 7.33 barrels per
+    tonne: within 3 % in every shared month (2022-01 on); the liquids series is crude + condensate + NGL, so it is above BNS's oil."""
+    import calendar
+    import csv
+    root = Path(__file__).resolve().parents[1] / "data" / "processed"
+    eia_rows = {r["date"]: float(r["value"]) for r in csv.DictReader(open(root / "dims" / "eia_steo_kz_crude.csv", encoding="utf-8"))
+                if r["transformation"] == "level"}
+    jodi = {r["date"]: float(r["value"]) for r in csv.DictReader(open(root / "jodi" / "oil_crude_production_jodi.csv", encoding="utf-8"))}
+    shared = sorted(set(eia_rows) & set(jodi))
+    assert len(shared) >= 48
+    for d in shared:
+        days = calendar.monthrange(int(d[:4]), int(d[5:7]))[1]
+        kt = eia_rows[d] * 1e6 * days / 7.33 / 1000
+        assert abs(kt / jodi[d] - 1) < 0.03, (d, round(kt), jodi[d])
+    assert update_dims.DATASETS["EIA_STEO_KZ_LIQUIDS"]["agency"] == update_dims.DATASETS["EIA_STEO_KZ_CRUDE"]["agency"] == "eia"

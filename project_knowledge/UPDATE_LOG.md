@@ -704,3 +704,13 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
 - NF_OIL_RECEIPTS_ANNUAL gains 2001 (88 528.743 mn KZT) and 2002 (39 781.113); 2003 and 2008 stay missing. The processed file changes at
   the next run. 1078 tests pass.
 
+## 2026-12-04 -- EIA STEO estimates of Kazakhstan's oil output (issue #54, item 15)
+
+- Two item-level datasets on the existing STEO parser (fetchers/eia.py), same workbook as EIA_STEO_PRICES:
+  - EIA_STEO_KZ_CRUDE (table 3d, copr_kz): crude without condensate, million barrels a day, history 2022-01..2026-10 -- the
+    secondary-source estimate of the kind used to monitor OPEC+ quotas. At 7.33 barrels per tonne within 3 % of
+    OIL_CRUDE_PRODUCTION_JODI in every shared month (tested), two months ahead of JODI.
+  - EIA_STEO_KZ_LIQUIDS (table 3c, papr_kz): crude + condensate + NGL, history to 2026-10 and EIA's forecast to 2027-12
+    (transformation 'forecast'); about 8 % above BNS's oil with condensate, so it is for growth, not levels.
+- The OPEC+ quotas themselves stay open (no machine-readable source; opec.org answers 403). 1079 tests pass.
+

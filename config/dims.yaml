@@ -2442,6 +2442,32 @@ datasets:
     category: world_prices
     note: "Table 2 'Energy Prices' of the monthly STEO workbook; months after the release's last historical month carry transformation 'forecast'. The model takes the annual mean (annual: mean)."
 
+  - id: EIA_STEO_KZ_CRUDE
+    name_ru: "Добыча сырой нефти в Казахстане по оценке EIA (Short-Term Energy Outlook), месячная, млн баррелей в сутки"
+    name_en: "Kazakhstan crude oil production, EIA Short-Term Energy Outlook estimate, monthly, million barrels per day"
+    agency: eia
+    url: "https://www.eia.gov/outlooks/steo/xls/STEO_m.xlsx"
+    sheet: "3dtab"
+    items: {copr_kz: "Казахстан, добыча сырой нефти (без конденсата), млн барр./сутки"}
+    region: national
+    frequency: monthly
+    unit: "million barrels per day"
+    category: production
+    note: "Table 3d 'World Crude Oil Production' of the monthly STEO workbook (the OPEC+ block): EIA's estimate of crude oil without condensate, history only (2022-01 on; November 2026 release: to 2026-10). A secondary-source estimate of the kind used to monitor OPEC+ quotas (issue #54, item 15). Converted at 7.33 barrels per tonne it is within about 1 % of OIL_CRUDE_PRODUCTION_JODI (2022-06: 4 823 against 4 897 thousand tonnes; 2026-08: 7 555 against 7 476) and runs two months ahead of JODI."
+
+  - id: EIA_STEO_KZ_LIQUIDS
+    name_ru: "Добыча нефти и других жидких углеводородов в Казахстане по EIA (Short-Term Energy Outlook), месячная: история и прогноз, млн баррелей в сутки"
+    name_en: "Kazakhstan petroleum and other liquids production, EIA Short-Term Energy Outlook, monthly history and forecast, million barrels per day"
+    agency: eia
+    url: "https://www.eia.gov/outlooks/steo/xls/STEO_m.xlsx"
+    sheet: "3ctab"
+    items: {papr_kz: "Казахстан, нефть и другие жидкие углеводороды (с конденсатом и ШФЛУ), млн барр./сутки"}
+    region: national
+    frequency: monthly
+    unit: "million barrels per day"
+    category: production
+    note: "Table 3c 'World Petroleum and Other Liquid Fuels Production' of the monthly STEO workbook: crude, condensate and natural gas liquids. Months after the release's last historical month carry transformation 'forecast' (November 2026 release: history to 2026-10, forecast to 2027-12). About 8 % above BNS's OIL_PRODUCTION (oil with condensate) at 7.33 barrels per tonne -- it also counts gas-plant liquids, and condensate has more barrels per tonne -- so compare growth, not levels."
+
   # ---------------------------------------------------------------- gravity model (added 2026-09-25)
   # scripts/fetchers/gravity.py. Items are ISO 3166 alpha-3 codes; the BNS Russian partner
   # names are mapped by dictionaries/partner_countries.csv (an unknown name stops the dataset).

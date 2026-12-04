@@ -1,0 +1,21 @@
+{
+  "source": "eia",
+  "source_url": "https://www.eia.gov/outlooks/steo/xls/STEO_m.xlsx",
+  "dataset_id": "STEO_m.xlsx#3ctab",
+  "indicator_id": "EIA_STEO_KZ_LIQUIDS",
+  "indicator_name": "Kazakhstan petroleum and other liquids production, EIA Short-Term Energy Outlook, monthly history and forecast, million barrels per day",
+  "description": "Добыча нефти и других жидких углеводородов в Казахстане по EIA (Short-Term Energy Outlook), месячная: история и прогноз, млн баррелей в сутки",
+  "frequency": "monthly",
+  "unit": "million barrels per day",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Table 3c 'World Petroleum and Other Liquid Fuels Production' of the monthly STEO workbook: crude, condensate and natural gas liquids. Months after the release's last historical month carry transformation 'forecast' (November 2026 release: history to 2026-10, forecast to 2027-12). About 8 % above BNS's OIL_PRODUCTION (oil with condensate) at 7.33 barrels per tonne -- it also counts gas-plant liquids, and condensate has more barrels per tonne -- so compare growth, not levels. STEO release: November 2026; last historical month 202610.",
+  "publication_date": "November 2026",
+  "last_update_date": "2026-12-04",
+  "download_date": "2026-12-04",
+  "period_start": "2022-01-01",
+  "period_end": "2027-12-01",
+  "next_update_date": null,
+  "transformation": "level (history) / forecast (months after the last historical month)",
+  "revision_status": "original"
+}
