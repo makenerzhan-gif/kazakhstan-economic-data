@@ -179,7 +179,8 @@ def build_source_issues_section(issues: list[dict]) -> str:
     for issue in issues:
         dates = ", ".join(sorted({o["date"] for o in issue.get("observations") or []})) or "-"
         variable = issue["variable"] + (" (+ " + ", ".join(issue["also"]) + ")" if issue.get("also") else "")
-        lines.append(f"| {variable} | {dates} | {issue['kind']} | {issue_status(issue)} | {issue['advice']} |")
+        cell = lambda text: " ".join(str(text).split()).replace("|", "/")      # one table row: a folded YAML block ends in a newline
+        lines.append(f"| {variable} | {dates} | {issue['kind']} | {cell(issue_status(issue))} | {cell(issue['advice'])} |")
     return "\n".join(lines) + "\n"
 
 

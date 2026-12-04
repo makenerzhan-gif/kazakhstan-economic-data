@@ -134,3 +134,13 @@ def test_every_known_source_issue_names_a_real_series_and_pins_real_values():
         for obs in issue.get("observations") or []:
             float(obs["value"])
         assert bpk.issue_status(issue) in ("still in the data", "caveat") or "corrected" in bpk.issue_status(issue) or bpk.issue_status(issue).startswith("resolved --")
+
+
+def test_source_issue_rows_stay_on_one_line_of_the_catalog_table():
+    """A folded YAML `advice: >` ends in a newline; before 2026-12-04 it split each row of the catalog table in two."""
+    sys.path.insert(0, str(REPO_ROOT / "scripts"))
+    import build_project_knowledge as bpk
+    section = bpk.build_source_issues_section(bpk.load_source_issues())
+    rows = [line for line in section.splitlines() if line.startswith("| ") and not line.startswith("| Variable")]
+    assert rows and all(line.endswith(" |") for line in rows)
+    assert not any(line.strip() == "|" for line in section.splitlines())
