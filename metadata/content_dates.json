@@ -1,0 +1,2530 @@
+{
+ "AGRICULTURE_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "03f497c6482e24c0"
+ },
+ "AVG_WAGE": {
+  "changed": "2026-12-04",
+  "sha": "42be9d8579977ed1"
+ },
+ "AVG_WAGE_1T_QUARTERLY": {
+  "changed": "2026-12-04",
+  "sha": "3ea82fe6a6f03667"
+ },
+ "AVG_WAGE_AGRICULTURE": {
+  "changed": "2026-12-04",
+  "sha": "30519e791559c0cb"
+ },
+ "AVG_WAGE_CONSTRUCTION": {
+  "changed": "2026-12-04",
+  "sha": "550544b91d289924"
+ },
+ "AVG_WAGE_EDUCATION": {
+  "changed": "2026-12-04",
+  "sha": "250679f9798e9491"
+ },
+ "AVG_WAGE_FINANCE": {
+  "changed": "2026-12-04",
+  "sha": "1a79b3620ff2625f"
+ },
+ "AVG_WAGE_MANUFACTURING": {
+  "changed": "2026-12-04",
+  "sha": "7cfd011018de3934"
+ },
+ "AVG_WAGE_MINING": {
+  "changed": "2026-12-04",
+  "sha": "7d4ecfb645076c6e"
+ },
+ "AVG_WAGE_QUARTERLY": {
+  "changed": "2026-12-04",
+  "sha": "887660fd522496ac"
+ },
+ "BANK_ASSETS_GROSS": {
+  "changed": "2026-12-04",
+  "sha": "41a4ba82884008c8"
+ },
+ "BANK_ASSETS_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "5943822b32d71c38"
+ },
+ "BANK_ASSETS_TO_GDP": {
+  "changed": "2026-12-04",
+  "sha": "5cedea159adfb163"
+ },
+ "BANK_CAPITAL_ADEQUACY_K1": {
+  "changed": "2026-12-04",
+  "sha": "254151be69a23f62"
+ },
+ "BANK_CAPITAL_ADEQUACY_K2": {
+  "changed": "2026-12-04",
+  "sha": "82ff168ce3fe8ed4"
+ },
+ "BANK_CLIENT_DEPOSITS": {
+  "changed": "2026-12-04",
+  "sha": "fc1a559b0c2c2949"
+ },
+ "BANK_DEPOSITS_INDIVIDUALS": {
+  "changed": "2026-12-04",
+  "sha": "a1460bff4ff17585"
+ },
+ "BANK_DEPOSITS_INDIVIDUALS_FX_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "020b052bb9364b79"
+ },
+ "BANK_DEPOSITS_LEGAL_ENTITIES": {
+  "changed": "2026-12-04",
+  "sha": "2878f55d2c46ef75"
+ },
+ "BANK_DEPOSITS_TO_GDP": {
+  "changed": "2026-12-04",
+  "sha": "7f762323cc03ed03"
+ },
+ "BANK_LIABILITIES_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "2e8dc471ab875f1e"
+ },
+ "BANK_LIQUID_ASSETS": {
+  "changed": "2026-12-04",
+  "sha": "60237fddfc064ba6"
+ },
+ "BANK_LOANS_CORPORATE": {
+  "changed": "2026-12-04",
+  "sha": "d4d426b16515f50c"
+ },
+ "BANK_LOANS_RETAIL": {
+  "changed": "2026-12-04",
+  "sha": "19cac5810ccc491a"
+ },
+ "BANK_LOANS_SME": {
+  "changed": "2026-12-04",
+  "sha": "bdb9b12654d0e6c0"
+ },
+ "BANK_LOANS_STB_BUSINESS": {
+  "changed": "2026-12-04",
+  "sha": "37b68bae14dc92fc"
+ },
+ "BANK_LOANS_STB_FX": {
+  "changed": "2026-12-04",
+  "sha": "7714feed61dbee9f"
+ },
+ "BANK_LOANS_STB_HOUSEHOLDS": {
+  "changed": "2026-12-04",
+  "sha": "ff264b1624245b4d"
+ },
+ "BANK_LOANS_STB_INDIVIDUALS": {
+  "changed": "2026-12-04",
+  "sha": "b14e93b462732b8b"
+ },
+ "BANK_LOANS_STB_KZT": {
+  "changed": "2026-12-04",
+  "sha": "19fa5504e65f77f1"
+ },
+ "BANK_LOANS_STB_LEGAL_ENTITIES": {
+  "changed": "2026-12-04",
+  "sha": "e061b684e6672ae9"
+ },
+ "BANK_LOANS_STB_LONG_TERM": {
+  "changed": "2026-12-04",
+  "sha": "5c01708f81bd2bac"
+ },
+ "BANK_LOANS_STB_SHORT_TERM": {
+  "changed": "2026-12-04",
+  "sha": "cc141d202cffe9a8"
+ },
+ "BANK_LOANS_STB_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "24e3812956fa8885"
+ },
+ "BANK_LOANS_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "ebe2813037179ade"
+ },
+ "BANK_LOANS_TO_GDP": {
+  "changed": "2026-12-04",
+  "sha": "463bddd46e2f0a26"
+ },
+ "BANK_NET_INCOME": {
+  "changed": "2026-12-04",
+  "sha": "b3d656e7858ea5c9"
+ },
+ "BANK_NPL_90_AMOUNT": {
+  "changed": "2026-12-04",
+  "sha": "938b40033e906c3e"
+ },
+ "BANK_NPL_90_CORPORATE_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "6a60e75839270591"
+ },
+ "BANK_NPL_90_RETAIL_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "6f85d6c9de07a6b9"
+ },
+ "BANK_NPL_90_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "e364d5a6342ff1b8"
+ },
+ "BANK_NPL_90_SME_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "f7a530437af37043"
+ },
+ "BANK_PROVISIONS_IFRS": {
+  "changed": "2026-12-04",
+  "sha": "8938d1089fc42f02"
+ },
+ "BANK_ROA": {
+  "changed": "2026-11-30",
+  "sha": "9643d4277829d8d0"
+ },
+ "BANK_ROA_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "b1e6deb159a4adc8"
+ },
+ "BANK_ROE": {
+  "changed": "2026-11-30",
+  "sha": "8d252df9499d3bfb"
+ },
+ "BANK_ROE_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "b7c767e34e35ee36"
+ },
+ "BANK_SHARE_CAPITAL": {
+  "changed": "2026-12-04",
+  "sha": "a182986f0fac5bc7"
+ },
+ "BANK_TOP5_ASSETS_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "b33c075104535905"
+ },
+ "BANK_TOP5_DEPOSITS_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "bbf7cd99ff8d4833"
+ },
+ "BANK_TOP5_LOANS_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "eac86d716d1a1ddf"
+ },
+ "BASE_RATE": {
+  "changed": "2026-11-30",
+  "sha": "914f395c70ba380c"
+ },
+ "BIRTHS_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "26aa4152128f1710"
+ },
+ "BOP_GOODS_BALANCE": {
+  "changed": "2026-11-30",
+  "sha": "8ff3d1c9080b2938"
+ },
+ "BOP_GOODS_EXPORTS": {
+  "changed": "2026-12-04",
+  "sha": "b3994b1727c2b5cc"
+ },
+ "BOP_OVERALL_BALANCE_GDP_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "9eff0d8c4860d7ec"
+ },
+ "BOP_PRIMARY_INCOME": {
+  "changed": "2026-11-30",
+  "sha": "f92587ce6c0f9d66"
+ },
+ "BOP_SECONDARY_INCOME": {
+  "changed": "2026-11-30",
+  "sha": "6b0818907ad233b1"
+ },
+ "BOP_SERVICES_BALANCE": {
+  "changed": "2026-11-30",
+  "sha": "71f45c36c12ca57f"
+ },
+ "BOP_SERVICES_EXPORTS": {
+  "changed": "2026-12-04",
+  "sha": "1ccd8f3718a6e1e5"
+ },
+ "BUDGET_DEFICIT": {
+  "changed": "2026-12-04",
+  "sha": "43ca3aaf3dc81362"
+ },
+ "BUDGET_FINANCING_BANKS": {
+  "changed": "2026-12-04",
+  "sha": "0501663e8fc7eb2e"
+ },
+ "BUDGET_FINANCING_DOMESTIC": {
+  "changed": "2026-12-04",
+  "sha": "1fc09ce275fa2b4e"
+ },
+ "BUDGET_FINANCING_EXTERNAL": {
+  "changed": "2026-12-04",
+  "sha": "6fdee50bfe3b4fb4"
+ },
+ "BUDGET_FINANCING_INTL_ORGANIZATIONS": {
+  "changed": "2026-12-04",
+  "sha": "a4fe1fb7c1ae467b"
+ },
+ "BUDGET_FINANCING_LONG_TERM_BONDS": {
+  "changed": "2026-12-04",
+  "sha": "03183b69c7d94e0f"
+ },
+ "BUDGET_FINANCING_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "ce950f2ecc96e7de"
+ },
+ "BUSINESS_ACTIVITY_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "d03e27ba083279a4"
+ },
+ "BY_CPI_YOY": {
+  "changed": "2026-12-04",
+  "sha": "8f003ee0b55cadb4"
+ },
+ "CAPACITY_UTILIZATION": {
+  "changed": "2026-11-30",
+  "sha": "453486ced5507e74"
+ },
+ "CAPITAL_ADEQUACY_RATIO": {
+  "changed": "2026-11-30",
+  "sha": "afa8ae79ae8410a8"
+ },
+ "CAPITAL_CONSUMPTION": {
+  "changed": "2026-12-04",
+  "sha": "28ac7fa4f0da4a25"
+ },
+ "CASHLESS_PAYMENTS_COUNT": {
+  "changed": "2026-11-30",
+  "sha": "2852cdb557135841"
+ },
+ "CASHLESS_PAYMENTS_VALUE": {
+  "changed": "2026-11-30",
+  "sha": "a339b6fccb7fb08f"
+ },
+ "CASH_WITHDRAWALS_COUNT": {
+  "changed": "2026-11-30",
+  "sha": "03da6ec6aaed01a5"
+ },
+ "CASH_WITHDRAWALS_VALUE": {
+  "changed": "2026-11-30",
+  "sha": "753a17ba988a32ad"
+ },
+ "CENTRAL_GOV_DEBT": {
+  "changed": "2026-12-04",
+  "sha": "b35f4319214a8a0f"
+ },
+ "CENTRAL_GOV_DEBT_EXTERNAL": {
+  "changed": "2026-12-04",
+  "sha": "a352c6538098e018"
+ },
+ "CHROMIUM_PRICE": {
+  "changed": "2026-12-04",
+  "sha": "bf534971d41e7e10"
+ },
+ "CN_CPI_YOY": {
+  "changed": "2026-12-04",
+  "sha": "25926d694ec3c367"
+ },
+ "CN_GDP_REAL_YOY": {
+  "changed": "2026-12-04",
+  "sha": "6dd427051da1f28a"
+ },
+ "COMMODITY_TERMS_OF_TRADE": {
+  "changed": "2026-12-04",
+  "sha": "a7387935f94e8e62"
+ },
+ "COMMODITY_TERMS_OF_TRADE_FIXED_WEIGHTS": {
+  "changed": "2026-12-04",
+  "sha": "9af02f89c83f25a3"
+ },
+ "COMPENSATION_EMPLOYEES": {
+  "changed": "2026-12-04",
+  "sha": "ab8093d43dde8383"
+ },
+ "COMPUTERS_INTERNET_CONNECTED": {
+  "changed": "2026-12-04",
+  "sha": "229f4650bc846a8e"
+ },
+ "COMPUTERS_IN_ORGANIZATIONS": {
+  "changed": "2026-12-04",
+  "sha": "fd3e57999f2b567f"
+ },
+ "CONSTRUCTION": {
+  "changed": "2026-12-04",
+  "sha": "acdc61ef63c1c170"
+ },
+ "CONSTRUCTION_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "9466ad67c00a29dc"
+ },
+ "CONSTRUCTION_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "b2e7627e920687cc"
+ },
+ "CONSUMPTION_HH_REAL_SA": {
+  "changed": "2026-12-04",
+  "sha": "11624ed85bc70553"
+ },
+ "CORE_CPI_MOM_EX3": {
+  "changed": "2026-12-04",
+  "sha": "fa2450e603f934ce"
+ },
+ "CORE_CPI_MOM_EX7": {
+  "changed": "2026-12-04",
+  "sha": "ee23051a16fd520a"
+ },
+ "CORE_CPI_YOY_EX3": {
+  "changed": "2026-12-04",
+  "sha": "dc85d3faa3ff4893"
+ },
+ "CORE_CPI_YOY_EX7": {
+  "changed": "2026-12-04",
+  "sha": "f9d7841516cb7bbc"
+ },
+ "CORPORATE_TAX": {
+  "changed": "2026-12-04",
+  "sha": "bf46f488bb896832"
+ },
+ "CPI": {
+  "changed": "2026-12-04",
+  "sha": "0d4d2dcd5dcf31f2"
+ },
+ "CPI_FOOD": {
+  "changed": "2026-12-04",
+  "sha": "7b6eee291f74e805"
+ },
+ "CPI_FOOD_YOY": {
+  "changed": "2026-12-04",
+  "sha": "3ac7281d48c5e54f"
+ },
+ "CPI_NONFOOD": {
+  "changed": "2026-12-04",
+  "sha": "540abf3c93d4290a"
+ },
+ "CPI_NONFOOD_YOY": {
+  "changed": "2026-12-04",
+  "sha": "d42286d7c085176b"
+ },
+ "CPI_REGULATED_UTILITIES": {
+  "changed": "2026-12-04",
+  "sha": "8fdfe9e2809b76f7"
+ },
+ "CPI_REGULATED_UTILITIES_YOY": {
+  "changed": "2026-12-04",
+  "sha": "c56c828bbb23e2e5"
+ },
+ "CPI_SERVICES": {
+  "changed": "2026-12-04",
+  "sha": "ff63de0d09a9e510"
+ },
+ "CPI_SERVICES_YOY": {
+  "changed": "2026-12-04",
+  "sha": "c6ae9c94342ef316"
+ },
+ "CPI_UTILITIES": {
+  "changed": "2026-12-04",
+  "sha": "17dead76cbdef063"
+ },
+ "CPI_UTILITIES_YOY": {
+  "changed": "2026-12-04",
+  "sha": "aca752557979b66f"
+ },
+ "CPI_YOY": {
+  "changed": "2026-12-04",
+  "sha": "6adb5ae6a710607c"
+ },
+ "CPI_YTD": {
+  "changed": "2026-12-04",
+  "sha": "60ddfcc05be01819"
+ },
+ "CRUDE_BIRTH_RATE": {
+  "changed": "2026-12-04",
+  "sha": "e9789a863a77558b"
+ },
+ "CRUDE_DEATH_RATE": {
+  "changed": "2026-12-04",
+  "sha": "94364408ebdfc59b"
+ },
+ "CURRENT_ACCOUNT_BALANCE": {
+  "changed": "2026-11-30",
+  "sha": "4cfc6577cd8de065"
+ },
+ "CUSTOMS_DUTIES": {
+  "changed": "2026-12-04",
+  "sha": "22599433e4c3ad9f"
+ },
+ "DEATHS_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "3385a4356da40824"
+ },
+ "DECILE_INCOME_RATIO": {
+  "changed": "2026-12-04",
+  "sha": "ec84a67377e83455"
+ },
+ "DECILE_INCOME_RATIO_ANNUAL": {
+  "changed": "2026-12-04",
+  "sha": "d0a0218e158b753a"
+ },
+ "DEMAND_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "d05192eb506b2185"
+ },
+ "DEMAND_EXPECTATIONS_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "c1ba73f92b991eb1"
+ },
+ "DEPOSITS_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "d6faf04b8866d970"
+ },
+ "DEPOSIT_RATE": {
+  "changed": "2026-12-04",
+  "sha": "832d7bce5bdcbd94"
+ },
+ "DIESEL_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "dc502cfa2c707093"
+ },
+ "DIESEL_OUTPUT_JODI": {
+  "changed": "2026-12-04",
+  "sha": "19448af92743efc5"
+ },
+ "DOCTORS_PER_10K": {
+  "changed": "2026-12-04",
+  "sha": "fd0c4abb7cd2ab78"
+ },
+ "DOCTORS_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "3be2cd5781845f6a"
+ },
+ "EA_DEPOSIT_RATE": {
+  "changed": "2026-12-04",
+  "sha": "3ac1fcc6b4cef504"
+ },
+ "EA_GDP_REAL": {
+  "changed": "2026-12-04",
+  "sha": "11d07768a1b4489c"
+ },
+ "EA_HICP_YOY": {
+  "changed": "2026-12-04",
+  "sha": "9031a9f3c2cfd24e"
+ },
+ "ECOMMERCE_RETAIL_ORDERS": {
+  "changed": "2026-12-04",
+  "sha": "a0e7581e9d0c8a0b"
+ },
+ "ECOMMERCE_SERVICES_VALUE": {
+  "changed": "2026-12-04",
+  "sha": "9e389f3a10cc915a"
+ },
+ "ELECTRICITY_PRODUCTION": {
+  "changed": "2026-12-04",
+  "sha": "ba80d5b073f53e76"
+ },
+ "EMISSIONS": {
+  "changed": "2026-12-04",
+  "sha": "54501b6866fc8ce9"
+ },
+ "EMPLOYED_QUARTERLY": {
+  "changed": "2026-12-04",
+  "sha": "e248928f022ef36a"
+ },
+ "EMPLOYED_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "23fb5810c9d2c68f"
+ },
+ "EMPLOYEES_OIL_GAS": {
+  "changed": "2026-12-04",
+  "sha": "cb3c71c4ae997698"
+ },
+ "EMPLOYEES_OIL_GAS_QUARTERLY": {
+  "changed": "2026-12-04",
+  "sha": "896d57447fd72a8c"
+ },
+ "ENERGY_CONSUMPTION": {
+  "changed": "2026-12-04",
+  "sha": "75add3fb23d15119"
+ },
+ "ENERGY_INTENSITY": {
+  "changed": "2026-12-04",
+  "sha": "785a93b4335008f7"
+ },
+ "ENTERPRISE_DEBT_BURDEN": {
+  "changed": "2026-11-30",
+  "sha": "1a1e7a2bac5a9a51"
+ },
+ "EXCHANGE_RATE": {
+  "changed": "2026-12-04",
+  "sha": "e15cfd5bf039cb0a"
+ },
+ "EXCHANGE_RATE_AVG": {
+  "changed": "2026-12-04",
+  "sha": "9fda20e06bd1f2d3"
+ },
+ "EXCHANGE_RATE_CNY": {
+  "changed": "2026-12-04",
+  "sha": "459cb1fbba1fb746"
+ },
+ "EXCHANGE_RATE_CNY_KASE": {
+  "changed": "2026-11-30",
+  "sha": "19978e072caa6dfb"
+ },
+ "EXCHANGE_RATE_EUR": {
+  "changed": "2026-12-04",
+  "sha": "e18b28930ad5cc17"
+ },
+ "EXCHANGE_RATE_EUR_OTC": {
+  "changed": "2026-11-30",
+  "sha": "4cfada2d4d7fc4c1"
+ },
+ "EXCHANGE_RATE_RUB": {
+  "changed": "2026-12-04",
+  "sha": "eebf300e1328698d"
+ },
+ "EXCHANGE_RATE_RUB_OTC": {
+  "changed": "2026-11-30",
+  "sha": "a8d965d31b25a725"
+ },
+ "EXCHANGE_RATE_USD_OTC": {
+  "changed": "2026-11-30",
+  "sha": "46c086e7212747bf"
+ },
+ "EXCISE_TAX_REVENUE": {
+  "changed": "2026-12-04",
+  "sha": "a96896ecafcd9f33"
+ },
+ "EXPORTERS_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "387538f940c05731"
+ },
+ "EXPORTS": {
+  "changed": "2026-12-04",
+  "sha": "db08694b25530d13"
+ },
+ "EXPORTS_FUELS_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "e99652703d312226"
+ },
+ "EXPORTS_FUELS_SHARE_ANNUAL": {
+  "changed": "2026-12-04",
+  "sha": "c1ba51db431358fb"
+ },
+ "EXPORTS_GS_REAL_SA": {
+  "changed": "2026-12-04",
+  "sha": "b94de0d68edbd504"
+ },
+ "EXPORTS_OIL_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "881cb47854cb066a"
+ },
+ "EXPORTS_OIL_SHARE_ANNUAL": {
+  "changed": "2026-12-04",
+  "sha": "a97eb505906ec068"
+ },
+ "EXPORT_PRICE_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "e3c4f50196503853"
+ },
+ "EXPORT_VOLUME_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "5f18da50d65a6845"
+ },
+ "EXTERNAL_DEBT": {
+  "changed": "2026-11-30",
+  "sha": "ccb3db23ba9bf0cc"
+ },
+ "EXTERNAL_DEBT_BANKS": {
+  "changed": "2026-11-30",
+  "sha": "7a699bf5de889cad"
+ },
+ "EXTERNAL_DEBT_BANKS_LOANS_LT": {
+  "changed": "2026-11-30",
+  "sha": "d44fdf32ad6e402c"
+ },
+ "EXTERNAL_DEBT_BANKS_SECURITIES_LT": {
+  "changed": "2026-11-30",
+  "sha": "49bd5c3a71455b34"
+ },
+ "EXTERNAL_DEBT_CENTRAL_BANK": {
+  "changed": "2026-11-30",
+  "sha": "a8f43f3ebd749be5"
+ },
+ "EXTERNAL_DEBT_CURRENCY_DEPOSITS": {
+  "changed": "2026-11-30",
+  "sha": "bb82eaf02c84e8ef"
+ },
+ "EXTERNAL_DEBT_DEBT_SECURITIES": {
+  "changed": "2026-11-30",
+  "sha": "86cd88e388e524d7"
+ },
+ "EXTERNAL_DEBT_DUE_WITHIN_YEAR": {
+  "changed": "2026-11-30",
+  "sha": "f07e816ac10bc3d0"
+ },
+ "EXTERNAL_DEBT_EX_INTERCOMPANY": {
+  "changed": "2026-11-30",
+  "sha": "afe2ff46d0259e6a"
+ },
+ "EXTERNAL_DEBT_GENERAL_GOVERNMENT": {
+  "changed": "2026-11-30",
+  "sha": "16280e3740002aa6"
+ },
+ "EXTERNAL_DEBT_GOV_GUARANTEED": {
+  "changed": "2026-11-30",
+  "sha": "50e2443aa3d916aa"
+ },
+ "EXTERNAL_DEBT_GOV_LOANS_LT": {
+  "changed": "2026-11-30",
+  "sha": "f931b1b4d69c683f"
+ },
+ "EXTERNAL_DEBT_LOANS": {
+  "changed": "2026-11-30",
+  "sha": "a15549a5df73161c"
+ },
+ "EXTERNAL_DEBT_LONG_TERM": {
+  "changed": "2026-11-30",
+  "sha": "6750966814200187"
+ },
+ "EXTERNAL_DEBT_OTHER_LIABILITIES": {
+  "changed": "2026-11-30",
+  "sha": "bedf3335812bb642"
+ },
+ "EXTERNAL_DEBT_OTHER_SECTORS": {
+  "changed": "2026-11-30",
+  "sha": "0920e4881fc67943"
+ },
+ "EXTERNAL_DEBT_OTHER_SECURITIES_LT": {
+  "changed": "2026-11-30",
+  "sha": "89558e3438db7e96"
+ },
+ "EXTERNAL_DEBT_PRIVATE_SECTOR": {
+  "changed": "2026-11-30",
+  "sha": "97b75ed3cf0a288b"
+ },
+ "EXTERNAL_DEBT_PUBLIC_SECTOR": {
+  "changed": "2026-11-30",
+  "sha": "41cdf61e8f2dd567"
+ },
+ "EXTERNAL_DEBT_SDR": {
+  "changed": "2026-11-30",
+  "sha": "03b0b77a22ee74b9"
+ },
+ "EXTERNAL_DEBT_SHORT_TERM": {
+  "changed": "2026-11-30",
+  "sha": "d8b24f83b9ba3156"
+ },
+ "EXTERNAL_DEBT_STATE_CONTROLLED": {
+  "changed": "2026-11-30",
+  "sha": "5aa12211bee6cadd"
+ },
+ "EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED": {
+  "changed": "2026-11-30",
+  "sha": "c61435763e16b54e"
+ },
+ "EXTERNAL_DEBT_TRADE_CREDITS": {
+  "changed": "2026-11-30",
+  "sha": "99cc26c73918272b"
+ },
+ "FDI_GROSS_INFLOW_MINING": {
+  "changed": "2026-12-04",
+  "sha": "62927722b42be0f3"
+ },
+ "FDI_GROSS_INFLOW_OIL_GAS": {
+  "changed": "2026-12-04",
+  "sha": "e92f8d38604b8212"
+ },
+ "FDI_NET_INFLOW": {
+  "changed": "2026-11-30",
+  "sha": "a7b5446a2f597db2"
+ },
+ "FINAL_ENERGY_CONSUMPTION": {
+  "changed": "2026-12-04",
+  "sha": "310487c08137b0f7"
+ },
+ "FINANCIAL_ACCOUNT_BALANCE": {
+  "changed": "2026-11-30",
+  "sha": "b423efc2f05eead8"
+ },
+ "FINISHED_GOODS_PRICE_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "e4beb570079c33cf"
+ },
+ "FINISHED_GOODS_PRICE_EXPECTATIONS_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "86cfbae6494e32f3"
+ },
+ "FIXED_ASSETS_COMMISSIONED": {
+  "changed": "2026-12-04",
+  "sha": "55c11e620627f3ce"
+ },
+ "FIXED_ASSETS_DEPRECIATION": {
+  "changed": "2026-12-04",
+  "sha": "62ee615c73190073"
+ },
+ "FIXED_ASSETS_GROSS": {
+  "changed": "2026-12-04",
+  "sha": "32ef1ed976c77638"
+ },
+ "FIXED_ASSETS_GROSS_START": {
+  "changed": "2026-12-04",
+  "sha": "f21457ea03bdf6f5"
+ },
+ "FIXED_ASSETS_NET": {
+  "changed": "2026-12-04",
+  "sha": "ad743648f1ff7a26"
+ },
+ "FIXED_ASSETS_RENEWAL": {
+  "changed": "2026-12-04",
+  "sha": "24392f50026c2da8"
+ },
+ "FIXED_ASSETS_WEAR": {
+  "changed": "2026-12-04",
+  "sha": "621e9d73addc35fb"
+ },
+ "FOREIGN_DEMAND_YOY": {
+  "changed": "2026-12-04",
+  "sha": "c76440d725763dc8"
+ },
+ "FREIGHT_CARRIED": {
+  "changed": "2026-12-04",
+  "sha": "45069a6564955f0e"
+ },
+ "FREIGHT_TURNOVER": {
+  "changed": "2026-12-04",
+  "sha": "a2fba78453fc67de"
+ },
+ "FREIGHT_TURNOVER_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "7f7f908f2b224d4f"
+ },
+ "FSI_CAPITAL_ADEQUACY": {
+  "changed": "2026-12-04",
+  "sha": "f7f4048e9626da4c"
+ },
+ "FSI_FX_LOANS_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "7d3503113d41553a"
+ },
+ "FSI_LIQUID_ASSETS": {
+  "changed": "2026-12-04",
+  "sha": "282a9865da0603f4"
+ },
+ "FSI_LIQUID_TO_SHORT_TERM_LIABILITIES": {
+  "changed": "2026-12-04",
+  "sha": "b09821fdc998f28c"
+ },
+ "FSI_NPL_RATIO": {
+  "changed": "2026-12-04",
+  "sha": "926a37e3644e325f"
+ },
+ "FSI_ROA": {
+  "changed": "2026-12-04",
+  "sha": "b5b7c644d3747245"
+ },
+ "FSI_ROE": {
+  "changed": "2026-12-04",
+  "sha": "221495669640bfaa"
+ },
+ "FSI_TIER1_CAPITAL": {
+  "changed": "2026-12-04",
+  "sha": "46421ca083df30f3"
+ },
+ "FUEL_OIL_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "8c8ea99a5fbde2cc"
+ },
+ "FUEL_OIL_OUTPUT_JODI": {
+  "changed": "2026-12-04",
+  "sha": "ada09704fbb1df20"
+ },
+ "FUEL_PRICE_AI92": {
+  "changed": "2026-12-04",
+  "sha": "0aee95c12fd9042d"
+ },
+ "FUEL_PRICE_AI95": {
+  "changed": "2026-12-04",
+  "sha": "d496a9a47a5096cf"
+ },
+ "FUEL_PRICE_DIESEL_SUMMER": {
+  "changed": "2026-12-04",
+  "sha": "5e94a0b6c1c95525"
+ },
+ "FUEL_PRICE_DIESEL_WINTER": {
+  "changed": "2026-12-04",
+  "sha": "1b86275fb936dea5"
+ },
+ "FX_OTC_VOLUME_EUR": {
+  "changed": "2026-11-30",
+  "sha": "fde626066b91b75a"
+ },
+ "FX_OTC_VOLUME_RUB": {
+  "changed": "2026-11-30",
+  "sha": "e0e3beaebc930d0c"
+ },
+ "FX_OTC_VOLUME_USD": {
+  "changed": "2026-11-30",
+  "sha": "2cd3fe0b2b3b034d"
+ },
+ "FX_RESERVES": {
+  "changed": "2026-11-30",
+  "sha": "f469d44fdccd9cf8"
+ },
+ "GASOLINE_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "d1ff54ef45e8c813"
+ },
+ "GASOLINE_OUTPUT_JODI": {
+  "changed": "2026-12-04",
+  "sha": "25596edf17fae636"
+ },
+ "GAS_PRODUCTION": {
+  "changed": "2026-12-04",
+  "sha": "a7f67b496177aa4a"
+ },
+ "GAS_PRODUCTION_ASSOCIATED": {
+  "changed": "2026-12-04",
+  "sha": "dca85df6dde42ffe"
+ },
+ "GDP_DEFLATOR": {
+  "changed": "2026-12-04",
+  "sha": "2c2d66e2a0a980d2"
+ },
+ "GDP_EX_MINING_REAL_SA": {
+  "changed": "2026-12-04",
+  "sha": "0239eff2f40c0bf9"
+ },
+ "GDP_INCOME_METHOD": {
+  "changed": "2026-12-04",
+  "sha": "d3a26eb7a2946dce"
+ },
+ "GDP_NOMINAL": {
+  "changed": "2026-12-04",
+  "sha": "7f27505da9bf4282"
+ },
+ "GDP_NOMINAL_ANNUAL": {
+  "changed": "2026-12-04",
+  "sha": "9147651accdbc8c9"
+ },
+ "GDP_NOMINAL_Q": {
+  "changed": "2026-12-04",
+  "sha": "d51b7b098dd374ed"
+ },
+ "GDP_PER_CAPITA": {
+  "changed": "2026-12-04",
+  "sha": "5b89c1f6d3ee1154"
+ },
+ "GDP_REAL": {
+  "changed": "2026-12-04",
+  "sha": "ca89cbe13d3fbb11"
+ },
+ "GDP_REAL_SA": {
+  "changed": "2026-12-04",
+  "sha": "354e438b8d2c4666"
+ },
+ "GFCF": {
+  "changed": "2026-12-04",
+  "sha": "26521ca798f3f3b6"
+ },
+ "GFCF_REAL_SA": {
+  "changed": "2026-12-04",
+  "sha": "4b8a04d598ac5c83"
+ },
+ "GFCF_VOLUME_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "4b50d0b0aa141b2b"
+ },
+ "GG_CASH_SURPLUS_DEFICIT": {
+  "changed": "2026-12-04",
+  "sha": "ca44670a7ddd4a8c"
+ },
+ "GG_INTEREST": {
+  "changed": "2026-12-04",
+  "sha": "dae6e3ced296e58a"
+ },
+ "GG_SOCIAL_CONTRIBUTIONS": {
+  "changed": "2026-12-04",
+  "sha": "41109f2f8a00c37e"
+ },
+ "GG_TAXES": {
+  "changed": "2026-12-04",
+  "sha": "db7cd5558c72d444"
+ },
+ "GINI_COEFFICIENT": {
+  "changed": "2026-12-04",
+  "sha": "b7ad65b2c1e72c1f"
+ },
+ "GINI_COEFFICIENT_ANNUAL": {
+  "changed": "2026-12-04",
+  "sha": "6236528c9109bfc2"
+ },
+ "GOLD_BULLION_SALES": {
+  "changed": "2026-11-30",
+  "sha": "e5a2afd7da298c95"
+ },
+ "GOV_ACCOUNTS_PAYABLE": {
+  "changed": "2026-12-04",
+  "sha": "b1ff81e8e1d93336"
+ },
+ "GOV_ACCOUNTS_RECEIVABLE": {
+  "changed": "2026-12-04",
+  "sha": "c6ef767ed54b65a7"
+ },
+ "GOV_AUDIT_VIOLATIONS_AMOUNT": {
+  "changed": "2026-12-04",
+  "sha": "9d1925d4c277d685"
+ },
+ "GOV_CAPITAL_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "9c9baf695819ebba"
+ },
+ "GOV_DEBT": {
+  "changed": "2026-12-04",
+  "sha": "7053b0acf56c07ed"
+ },
+ "GOV_DEBT_DOMESTIC": {
+  "changed": "2026-12-04",
+  "sha": "8e843d5622464221"
+ },
+ "GOV_DEBT_EUROBONDS": {
+  "changed": "2026-12-04",
+  "sha": "55be0ef408a20030"
+ },
+ "GOV_DEBT_EXTERNAL": {
+  "changed": "2026-12-04",
+  "sha": "d13fc3c672da99d4"
+ },
+ "GOV_DEBT_EXTERNAL_USD": {
+  "changed": "2026-12-04",
+  "sha": "502f883a5c2fefac"
+ },
+ "GOV_DEBT_SERVICING": {
+  "changed": "2026-12-04",
+  "sha": "2ea2a28db20686d6"
+ },
+ "GOV_DEFENSE_SPENDING": {
+  "changed": "2026-12-04",
+  "sha": "4c3b44a9b9733a8e"
+ },
+ "GOV_EDUCATION_SPENDING": {
+  "changed": "2026-12-04",
+  "sha": "32b15033a5748840"
+ },
+ "GOV_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "66000a7cb9b5c69a"
+ },
+ "GOV_FINANCIAL_ASSETS_SOLD": {
+  "changed": "2026-12-04",
+  "sha": "d98b79e6f12684eb"
+ },
+ "GOV_GENERAL_SERVICES_SPENDING": {
+  "changed": "2026-12-04",
+  "sha": "a19637471b4ff2da"
+ },
+ "GOV_HEALTH_SPENDING": {
+  "changed": "2026-12-04",
+  "sha": "eba448f4e374dd54"
+ },
+ "GOV_PENSIONS_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "1890f05ab9bde36d"
+ },
+ "GOV_PROCUREMENT_TOTAL_VALUE": {
+  "changed": "2026-12-04",
+  "sha": "12e587430b845abe"
+ },
+ "GOV_REVENUE": {
+  "changed": "2026-12-04",
+  "sha": "6657ee48e9f25abc"
+ },
+ "GOV_SECURITIES_MEUKAM": {
+  "changed": "2026-11-30",
+  "sha": "29eccb6f6308ef23"
+ },
+ "GOV_SECURITIES_SECONDARY_NBK_NOTES": {
+  "changed": "2026-11-30",
+  "sha": "468e1d6ba0f288bb"
+ },
+ "GOV_SOCIAL_SPENDING": {
+  "changed": "2026-12-04",
+  "sha": "1d13925cff226f0b"
+ },
+ "GOV_SUBSIDIES_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "ceac291db137d163"
+ },
+ "GOV_TRANSPORT_SPENDING": {
+  "changed": "2026-12-04",
+  "sha": "4c3a7515ff8c9e65"
+ },
+ "GOV_WAGES_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "55376b3d79dc76f7"
+ },
+ "GRADUATES_HIRED": {
+  "changed": "2026-12-04",
+  "sha": "4ad5afe58afb78a1"
+ },
+ "GROSS_ACCUMULATION": {
+  "changed": "2026-12-04",
+  "sha": "db01b72f2d92fca9"
+ },
+ "GROSS_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "48e0c6d2db2678ea"
+ },
+ "GS_YIELD_10Y": {
+  "changed": "2026-12-04",
+  "sha": "d58a62798b920fd0"
+ },
+ "GS_YIELD_1Y": {
+  "changed": "2026-12-04",
+  "sha": "725635ced811a3db"
+ },
+ "GS_YIELD_2Y": {
+  "changed": "2026-12-04",
+  "sha": "1f679dc21c0297a1"
+ },
+ "GS_YIELD_3M": {
+  "changed": "2026-12-04",
+  "sha": "7b842cf24011ba45"
+ },
+ "GS_YIELD_5Y": {
+  "changed": "2026-12-04",
+  "sha": "7801ea5374359689"
+ },
+ "GS_YIELD_6M": {
+  "changed": "2026-12-04",
+  "sha": "5f60f438ea61a699"
+ },
+ "GVA_MINING_OIL": {
+  "changed": "2026-12-04",
+  "sha": "774f8cf9c9f185ed"
+ },
+ "GVA_MINING_OIL_06": {
+  "changed": "2026-12-04",
+  "sha": "eec9a318b237f46f"
+ },
+ "GVA_MINING_OIL_GDP_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "dd98eccdd5c20331"
+ },
+ "GVA_MINING_OIL_VOLUME_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "a950fc21f6fbc7d3"
+ },
+ "GVA_OIL_GAS_SECTOR": {
+  "changed": "2026-12-04",
+  "sha": "5178adadc3218437"
+ },
+ "GVA_OIL_GAS_SECTOR_GDP_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "2a95c744a1a6db55"
+ },
+ "GVA_OIL_GAS_SECTOR_VOLUME_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "fa77e088a31d0096"
+ },
+ "HOSPITAL_BEDS": {
+  "changed": "2026-12-04",
+  "sha": "b708409e631d8ec6"
+ },
+ "HOSPITAL_BEDS_PER_10K": {
+  "changed": "2026-12-04",
+  "sha": "1e5e5fa66fd42bca"
+ },
+ "HOURS_PER_EMPLOYEE": {
+  "changed": "2026-12-04",
+  "sha": "41d4a9ac0623ae54"
+ },
+ "HOURS_WORKED": {
+  "changed": "2026-12-04",
+  "sha": "cf2fe7b1e42228a6"
+ },
+ "HOURS_WORKED_QUARTERLY": {
+  "changed": "2026-12-04",
+  "sha": "d45186b4ba4371cb"
+ },
+ "HOUSEHOLD_CONSUMPTION": {
+  "changed": "2026-12-04",
+  "sha": "21c7ad99271d87cb"
+ },
+ "HOUSEHOLD_DEPOSITS_DEMAND_FX": {
+  "changed": "2026-11-30",
+  "sha": "1f578f7a5458f185"
+ },
+ "HOUSEHOLD_DEPOSITS_DEMAND_KZT": {
+  "changed": "2026-11-30",
+  "sha": "be9c6355b3310660"
+ },
+ "HOUSEHOLD_DEPOSITS_FIXED_TERM_FX": {
+  "changed": "2026-11-30",
+  "sha": "2b998d3b92a4f9c9"
+ },
+ "HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT": {
+  "changed": "2026-11-30",
+  "sha": "7d2ceccb339bacff"
+ },
+ "HOUSEHOLD_DEPOSITS_SAVING_FX": {
+  "changed": "2026-11-30",
+  "sha": "93921e83f4c5b39c"
+ },
+ "HOUSEHOLD_DEPOSITS_SAVING_KZT": {
+  "changed": "2026-11-30",
+  "sha": "2ec74a24fe864df2"
+ },
+ "HOUSING_COMMISSIONED": {
+  "changed": "2026-12-04",
+  "sha": "f16280e2bbca6506"
+ },
+ "HOUSING_INVESTMENT": {
+  "changed": "2026-12-04",
+  "sha": "524a4ce15999dbbe"
+ },
+ "ICT_SPECIALISTS": {
+  "changed": "2026-12-04",
+  "sha": "0cad9cf14e3b4ee9"
+ },
+ "IIP_ASSETS": {
+  "changed": "2026-11-30",
+  "sha": "db4fa2a4867ce8c0"
+ },
+ "IIP_LIABILITIES": {
+  "changed": "2026-11-30",
+  "sha": "2d63dc263716f24e"
+ },
+ "IIP_NET": {
+  "changed": "2026-11-30",
+  "sha": "83da28a56e4403e3"
+ },
+ "IIP_PORTFOLIO_LIABILITIES": {
+  "changed": "2026-12-04",
+  "sha": "573c2dec1222dd37"
+ },
+ "IMF_CPI_EOP_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "f92eb8fa3c98179b"
+ },
+ "IMF_CPI_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "ebdcbeb723344c75"
+ },
+ "IMF_CURRENT_ACCOUNT": {
+  "changed": "2026-12-04",
+  "sha": "82f366a0af255641"
+ },
+ "IMF_CURRENT_ACCOUNT_USD": {
+  "changed": "2026-12-04",
+  "sha": "26a090630fcddd72"
+ },
+ "IMF_EXPORT_VOLUME_GROWTH": {
+  "changed": "2026-12-04",
+  "sha": "281a979aea3b2317"
+ },
+ "IMF_GDP_DEFLATOR_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "1637fe65e6d126e1"
+ },
+ "IMF_GDP_GROWTH": {
+  "changed": "2026-12-04",
+  "sha": "ee9b6c77c16f1b39"
+ },
+ "IMF_GDP_PER_CAPITA_NATIONAL": {
+  "changed": "2026-12-04",
+  "sha": "1bc5778c452ad8d3"
+ },
+ "IMF_GDP_PER_CAPITA_PPP": {
+  "changed": "2026-12-04",
+  "sha": "b0c6bd958ccaefb4"
+ },
+ "IMF_GDP_PPP": {
+  "changed": "2026-12-04",
+  "sha": "eb6bd1824689b131"
+ },
+ "IMF_GDP_WORLD_SHARE_PPP": {
+  "changed": "2026-12-04",
+  "sha": "15c591a13d35f9ff"
+ },
+ "IMF_GOV_BALANCE": {
+  "changed": "2026-12-04",
+  "sha": "3728d8b89b84b83a"
+ },
+ "IMF_GOV_BALANCE_LEVEL": {
+  "changed": "2026-12-04",
+  "sha": "9d384a7c85ec252d"
+ },
+ "IMF_GOV_DEBT": {
+  "changed": "2026-12-04",
+  "sha": "ebd1f518bc4e04f1"
+ },
+ "IMF_GOV_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "463b5b4cc2c9c4cb"
+ },
+ "IMF_GOV_EXPENDITURE_RATIO": {
+  "changed": "2026-12-04",
+  "sha": "0cd597cdcfe82daa"
+ },
+ "IMF_GOV_NET_DEBT_RATIO": {
+  "changed": "2026-12-04",
+  "sha": "32f6cab37c972917"
+ },
+ "IMF_GOV_REVENUE": {
+  "changed": "2026-12-04",
+  "sha": "a8476485f6cc5566"
+ },
+ "IMF_GOV_REVENUE_RATIO": {
+  "changed": "2026-12-04",
+  "sha": "7301f39c5d8d6b68"
+ },
+ "IMF_IMPORT_VOLUME_GROWTH": {
+  "changed": "2026-12-04",
+  "sha": "f856b223c57c14a6"
+ },
+ "IMF_INFLATION": {
+  "changed": "2026-12-04",
+  "sha": "d393701780664d26"
+ },
+ "IMF_INFLATION_EOP": {
+  "changed": "2026-12-04",
+  "sha": "4fd5ea9488be8b74"
+ },
+ "IMF_INVESTMENT_RATIO": {
+  "changed": "2026-12-04",
+  "sha": "5f4be832dba9fc7d"
+ },
+ "IMF_NOMINAL_GDP": {
+  "changed": "2026-12-04",
+  "sha": "e4ca2ccbabfebdb6"
+ },
+ "IMF_NOMINAL_GDP_USD": {
+  "changed": "2026-12-04",
+  "sha": "87b857cbd350c8f4"
+ },
+ "IMF_POPULATION": {
+  "changed": "2026-12-04",
+  "sha": "1f69d5df79b4e15c"
+ },
+ "IMF_PPP_EXCHANGE_RATE": {
+  "changed": "2026-12-04",
+  "sha": "3e0a46798d37c195"
+ },
+ "IMF_REAL_GDP": {
+  "changed": "2026-12-04",
+  "sha": "336d92ddc44115c8"
+ },
+ "IMF_SAVINGS_RATIO": {
+  "changed": "2026-12-04",
+  "sha": "aa688b4af7fcc208"
+ },
+ "IMF_STRUCTURAL_BALANCE": {
+  "changed": "2026-12-04",
+  "sha": "9d518038f997638c"
+ },
+ "IMF_UNEMPLOYMENT": {
+  "changed": "2026-12-04",
+  "sha": "1b0e0f0a01e80475"
+ },
+ "IMPORTERS_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "8793a1d6d12c2b24"
+ },
+ "IMPORTS": {
+  "changed": "2026-12-04",
+  "sha": "4260c5a24d552d53"
+ },
+ "IMPORTS_GS_REAL_SA": {
+  "changed": "2026-12-04",
+  "sha": "645fb2d298d8d272"
+ },
+ "IMPORT_PRICE_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "3e400b64a5aead2b"
+ },
+ "IMPORT_PRICE_EXPECTATIONS_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "3340125eca2057fc"
+ },
+ "IMPORT_PRICE_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "c01a06f4292c455f"
+ },
+ "IMPORT_VOLUME_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "7f98707777108b36"
+ },
+ "INDIVIDUAL_INCOME_TAX": {
+  "changed": "2026-12-04",
+  "sha": "9bd110e88d82a9f3"
+ },
+ "INDUSTRIAL_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "8aa3033647761f4c"
+ },
+ "INDUSTRIAL_PRODUCTION_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "0eb976723ea3ac70"
+ },
+ "IND_PROD": {
+  "changed": "2026-12-04",
+  "sha": "7b019b1a9c6e4be4"
+ },
+ "IND_PROD_ELECTRICITY": {
+  "changed": "2026-12-04",
+  "sha": "71c56e7e986110a2"
+ },
+ "IND_PROD_MANUFACTURING": {
+  "changed": "2026-12-04",
+  "sha": "e9e7003f01e7657e"
+ },
+ "IND_PROD_MINING": {
+  "changed": "2026-12-04",
+  "sha": "642b89d27b28b51d"
+ },
+ "IND_PROD_MONTHLY_MOM": {
+  "changed": "2026-12-04",
+  "sha": "bfc73839ff352d35"
+ },
+ "IND_PROD_MONTHLY_YOY": {
+  "changed": "2026-12-04",
+  "sha": "45ed48601a06dd35"
+ },
+ "IND_PROD_YTD_YOY": {
+  "changed": "2026-12-04",
+  "sha": "291c5071cdddf084"
+ },
+ "INFANT_MORTALITY_RATE": {
+  "changed": "2026-12-04",
+  "sha": "209d449a9640c832"
+ },
+ "INFLATION_EXPECTATIONS": {
+  "changed": "2026-11-30",
+  "sha": "e76e49e288f17604"
+ },
+ "INFLATION_TARGET": {
+  "changed": "2026-11-30",
+  "sha": "5553b3d75675dae7"
+ },
+ "INNOVATION_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "8961350359eb2e36"
+ },
+ "INSURANCE_PREMIUMS_GENERAL": {
+  "changed": "2026-11-30",
+  "sha": "40b44fe790442cae"
+ },
+ "INSURANCE_PREMIUMS_LIFE": {
+  "changed": "2026-11-30",
+  "sha": "1b2b51f317815509"
+ },
+ "INTERMEDIATE_CONSUMPTION": {
+  "changed": "2026-12-04",
+  "sha": "b4a02ea8e72818c8"
+ },
+ "INVENTORIES_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "89a7c5e506115fe1"
+ },
+ "INVENTORIES_EXPECTATIONS_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "8a4c725151dda6a2"
+ },
+ "INVESTMENT": {
+  "changed": "2026-12-04",
+  "sha": "588b04fe3317b7a1"
+ },
+ "INVESTMENT_FIXED_CAPITAL": {
+  "changed": "2026-12-04",
+  "sha": "fe76260127182a2c"
+ },
+ "INVESTMENT_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "ff1505daf221afcd"
+ },
+ "INVESTMENT_OIL_GAS": {
+  "changed": "2026-12-04",
+  "sha": "d891ef588fc89cd8"
+ },
+ "INVESTMENT_OIL_GAS_VOLUME_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "85be848cf850d0bc"
+ },
+ "JET_FUEL_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "3db7d83c814644f5"
+ },
+ "JET_FUEL_OUTPUT_JODI": {
+  "changed": "2026-12-04",
+  "sha": "0d51b29dc6d6ddb7"
+ },
+ "KASE_CNY_VOLUME": {
+  "changed": "2026-11-30",
+  "sha": "e4a0f24bb4b6f463"
+ },
+ "KASE_EUR_VOLUME": {
+  "changed": "2026-11-30",
+  "sha": "c9959e57af14fc12"
+ },
+ "KASE_RUB_VOLUME": {
+  "changed": "2026-11-30",
+  "sha": "77a5606c7fdf8fa7"
+ },
+ "KASE_USD_VOLUME": {
+  "changed": "2026-11-30",
+  "sha": "5c397a4fb62a291a"
+ },
+ "KG_CPI_YOY": {
+  "changed": "2026-12-04",
+  "sha": "9790834bcac2dfe9"
+ },
+ "KZT_CARRY_EXCESS_RETURN": {
+  "changed": "2026-12-04",
+  "sha": "2f309a7afd48537b"
+ },
+ "KZT_USD_RATE_DIFF_10Y": {
+  "changed": "2026-12-04",
+  "sha": "c9cae785996d01b8"
+ },
+ "KZT_USD_RATE_DIFF_1Y": {
+  "changed": "2026-12-04",
+  "sha": "c4aee93f3a54359d"
+ },
+ "KZT_USD_RATE_DIFF_ON": {
+  "changed": "2026-12-04",
+  "sha": "4a5098d734844ae6"
+ },
+ "KZ_EUROBOND_SPREAD": {
+  "changed": "2026-12-04",
+  "sha": "3c6d966a85244c99"
+ },
+ "KZ_EUROBOND_YIELD": {
+  "changed": "2026-12-04",
+  "sha": "7b6d838278ddd2fa"
+ },
+ "LABOR_FORCE": {
+  "changed": "2026-12-04",
+  "sha": "9e3d35d21424e86a"
+ },
+ "LABOR_FORCE_PARTICIPATION_RATE": {
+  "changed": "2026-12-04",
+  "sha": "6e72fdcd571b3c88"
+ },
+ "LABOR_PRODUCTIVITY": {
+  "changed": "2026-12-04",
+  "sha": "d2be8fcd8c6065ce"
+ },
+ "LAND_TAX": {
+  "changed": "2026-12-04",
+  "sha": "fedddc136b41c386"
+ },
+ "LENDING_RATE": {
+  "changed": "2026-11-30",
+  "sha": "158abec089874107"
+ },
+ "LIFE_EXPECTANCY": {
+  "changed": "2026-12-04",
+  "sha": "36a6cb4784ca4e05"
+ },
+ "LOANS_BUSINESS_FX": {
+  "changed": "2026-11-30",
+  "sha": "a2335b8a7d9024be"
+ },
+ "LOANS_BUSINESS_KZT": {
+  "changed": "2026-11-30",
+  "sha": "b1df88f7c7b05c00"
+ },
+ "LOANS_INDIVIDUALS_FX": {
+  "changed": "2026-11-30",
+  "sha": "b1972f611c96cc94"
+ },
+ "LOANS_INDIVIDUALS_KZT": {
+  "changed": "2026-11-30",
+  "sha": "39555a5921a9270b"
+ },
+ "LOANS_MICROFINANCE_BUSINESS": {
+  "changed": "2026-11-30",
+  "sha": "77fcbacdbb4edb2e"
+ },
+ "LOANS_MICROFINANCE_INDIVIDUALS": {
+  "changed": "2026-11-30",
+  "sha": "ec5a39d59ade1197"
+ },
+ "LOANS_TO_ECONOMY": {
+  "changed": "2026-11-30",
+  "sha": "ed3d9bac87973e2e"
+ },
+ "LOAN_RATE_ACCEPTABLE_FX": {
+  "changed": "2026-11-30",
+  "sha": "00323a0e907725a7"
+ },
+ "LOAN_RATE_ACCEPTABLE_KZT": {
+  "changed": "2026-11-30",
+  "sha": "9a7fed49a72ec19e"
+ },
+ "LOAN_RATE_ISSUED_INDIVIDUAL_KZT": {
+  "changed": "2026-11-30",
+  "sha": "80cd3414962fcc69"
+ },
+ "LOAN_RATE_ISSUED_LEGAL_KZT": {
+  "changed": "2026-11-30",
+  "sha": "b0332dfdde1b1e52"
+ },
+ "LOAN_TERM_ACCEPTABLE_FX": {
+  "changed": "2026-11-30",
+  "sha": "8c293ae04e2654b4"
+ },
+ "LOAN_TERM_ACCEPTABLE_KZT": {
+  "changed": "2026-11-30",
+  "sha": "0bfb70a49250f5fa"
+ },
+ "LOCAL_BUDGET_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "b6f4c04cf2e67a7a"
+ },
+ "LOCAL_BUDGET_REVENUE": {
+  "changed": "2026-12-04",
+  "sha": "00f95e6e7c2d0a6d"
+ },
+ "LOCAL_BUDGET_TAX_REVENUE": {
+  "changed": "2026-12-04",
+  "sha": "e45b76fb48bd70c2"
+ },
+ "LOCAL_BUDGET_TRANSFERS": {
+  "changed": "2026-12-04",
+  "sha": "a0ed32e19cdeebab"
+ },
+ "LOCAL_EDUCATION_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "ad9578d3db008403"
+ },
+ "LOCAL_GOV_CAPITAL_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "d99089ac0dfa7555"
+ },
+ "LOCAL_GOV_DEBT": {
+  "changed": "2026-12-04",
+  "sha": "84a4b90aae7d2dcb"
+ },
+ "LOCAL_GOV_SUBSIDIES_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "0b896b1a34aa0ea7"
+ },
+ "LOCAL_GOV_WAGES_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "b38e425f905e0ccd"
+ },
+ "LOCAL_HOUSING_UTILITIES_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "30be3cb0aa64932a"
+ },
+ "LONG_TERM_UNEMPLOYMENT_RATE": {
+  "changed": "2026-12-04",
+  "sha": "3c826c6dfa610583"
+ },
+ "M0": {
+  "changed": "2026-12-04",
+  "sha": "760d8bbab671df53"
+ },
+ "M1": {
+  "changed": "2026-12-04",
+  "sha": "ceb3c1fca6f3086b"
+ },
+ "M2": {
+  "changed": "2026-12-04",
+  "sha": "c1bf857822d4cbca"
+ },
+ "M3": {
+  "changed": "2026-12-04",
+  "sha": "89f6bd88228dc1d7"
+ },
+ "M3_OTHER_FX_DEPOSITS_HOUSEHOLDS": {
+  "changed": "2026-12-04",
+  "sha": "ddee18e98b8db5d0"
+ },
+ "M3_OTHER_FX_DEPOSITS_NONBANK": {
+  "changed": "2026-12-04",
+  "sha": "85ae56912eb24b78"
+ },
+ "MANGANESE_PRICE": {
+  "changed": "2026-12-04",
+  "sha": "7c16f412e971e57f"
+ },
+ "MANUFACTURING_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "822422af4839630e"
+ },
+ "MEDIUM_BUSINESS_GDP_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "f11e82d2bdf1e883"
+ },
+ "MEDIUM_BUSINESS_VALUE_ADDED": {
+  "changed": "2026-12-04",
+  "sha": "422083ea5b313529"
+ },
+ "MIGRATION_ARRIVALS": {
+  "changed": "2026-12-04",
+  "sha": "6f888fc4f7e194a3"
+ },
+ "MIGRATION_DEPARTURES": {
+  "changed": "2026-12-04",
+  "sha": "753a92d6887cc4d7"
+ },
+ "MINING_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "a088b9d192fb4233"
+ },
+ "MONETARY_BASE": {
+  "changed": "2026-12-04",
+  "sha": "c7048963ff3ecdcd"
+ },
+ "NATIONAL_FUND_ASSETS": {
+  "changed": "2026-11-30",
+  "sha": "042bb9870194a9f2"
+ },
+ "NATIONAL_FUND_EQUITIES": {
+  "changed": "2026-12-04",
+  "sha": "e047bc6bae408e70"
+ },
+ "NATIONAL_FUND_GDP_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "bfc0914b94d17619"
+ },
+ "NATIONAL_FUND_GOLD": {
+  "changed": "2026-12-04",
+  "sha": "22c667ec8638f98c"
+ },
+ "NATIONAL_FUND_SAVINGS_BONDS": {
+  "changed": "2026-12-04",
+  "sha": "feac63fb870162c2"
+ },
+ "NATIONAL_FUND_SAVINGS_PORTFOLIO": {
+  "changed": "2026-12-04",
+  "sha": "6358f94d6ff3c7c5"
+ },
+ "NATIONAL_FUND_STABILIZATION_PORTFOLIO": {
+  "changed": "2026-12-04",
+  "sha": "61350ee0893a51cf"
+ },
+ "NATIONAL_FUND_TRANSFERS": {
+  "changed": "2026-11-30",
+  "sha": "9357f3bb331d5ae5"
+ },
+ "NBK_DEBT": {
+  "changed": "2026-12-04",
+  "sha": "e0eb3f5108971501"
+ },
+ "NEER": {
+  "changed": "2026-11-30",
+  "sha": "df04adab2d769cab"
+ },
+ "NEER_EX_OIL": {
+  "changed": "2026-11-30",
+  "sha": "c92c8be260adc3c7"
+ },
+ "NET_BUDGET_LENDING": {
+  "changed": "2026-12-04",
+  "sha": "595513ad822c3a36"
+ },
+ "NET_EXPORTS": {
+  "changed": "2026-12-04",
+  "sha": "8e216f98152c3dc4"
+ },
+ "NET_TAXES_ON_PRODUCTS": {
+  "changed": "2026-12-04",
+  "sha": "9cf0fab1333661a0"
+ },
+ "NF_BONUSES_YTD": {
+  "changed": "2026-12-04",
+  "sha": "fe47aaf173bab0ae"
+ },
+ "NF_EXCESS_PROFIT_TAX_YTD": {
+  "changed": "2026-12-04",
+  "sha": "302ab9bbd6df1df3"
+ },
+ "NF_GUARANTEED_TRANSFER_YTD": {
+  "changed": "2026-12-04",
+  "sha": "7d2c20ad1a60eff5"
+ },
+ "NF_INVESTMENT_INCOME_YTD": {
+  "changed": "2026-12-04",
+  "sha": "4c7da3f968fc8397"
+ },
+ "NF_INVESTMENT_RESULT": {
+  "changed": "2026-12-04",
+  "sha": "582dc68353e43345"
+ },
+ "NF_INVESTMENT_RESULT_FX": {
+  "changed": "2026-12-04",
+  "sha": "cb3dc821a197a593"
+ },
+ "NF_INVESTMENT_RESULT_MANAGEMENT": {
+  "changed": "2026-12-04",
+  "sha": "ff9c236e05d6fa89"
+ },
+ "NF_MET_YTD": {
+  "changed": "2026-12-04",
+  "sha": "5a3177d98c98218e"
+ },
+ "NF_OIL_CIT_YTD": {
+  "changed": "2026-12-04",
+  "sha": "da40a634bba916c0"
+ },
+ "NF_OIL_DIRECT_TAXES_YTD": {
+  "changed": "2026-12-04",
+  "sha": "d6f9d8d438f1cf41"
+ },
+ "NF_OIL_OTHER_RECEIPTS_YTD": {
+  "changed": "2026-12-04",
+  "sha": "01ed25d0eb95bedb"
+ },
+ "NF_OIL_RECEIPTS_ANNUAL": {
+  "changed": "2026-12-04",
+  "sha": "15031bb42af443bd"
+ },
+ "NF_OIL_RECEIPTS_YTD": {
+  "changed": "2026-12-04",
+  "sha": "400d43565748f550"
+ },
+ "NF_PRIVATIZATION_YTD": {
+  "changed": "2026-12-04",
+  "sha": "ca4e0e782b3809c6"
+ },
+ "NF_PSA_ADDITIONAL_PAYMENT_YTD": {
+  "changed": "2026-12-04",
+  "sha": "c1dc32d22879da1f"
+ },
+ "NF_PSA_SHARE_YTD": {
+  "changed": "2026-12-04",
+  "sha": "6d360574b266a922"
+ },
+ "NF_RENT_TAX_EXPORT_YTD": {
+  "changed": "2026-12-04",
+  "sha": "c3ead1bd5c610cd4"
+ },
+ "NF_TARGETED_TRANSFERS_YTD": {
+  "changed": "2026-12-04",
+  "sha": "a3448a9d723a2f4e"
+ },
+ "NF_TRANSFERS_YTD": {
+  "changed": "2026-12-04",
+  "sha": "c7dd7d3c4641e254"
+ },
+ "NON_CASH_PAYMENTS_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "9994ea7dc1360a41"
+ },
+ "NON_OIL_BUDGET_DEFICIT": {
+  "changed": "2026-12-04",
+  "sha": "df108dbc774a0dab"
+ },
+ "NPL_RATIO": {
+  "changed": "2026-11-30",
+  "sha": "4cc2aaccec05f18a"
+ },
+ "OFC_CLAIMS_ON_BANKING_SYSTEM": {
+  "changed": "2026-11-30",
+  "sha": "c43eab9886ecb950"
+ },
+ "OFC_CLAIMS_ON_NONRESIDENTS": {
+  "changed": "2026-11-30",
+  "sha": "586247ad82490247"
+ },
+ "OFC_LIABILITIES_TO_NONRESIDENTS": {
+  "changed": "2026-11-30",
+  "sha": "012b950e90832ca6"
+ },
+ "OFC_NET_FOREIGN_ASSETS": {
+  "changed": "2026-11-30",
+  "sha": "bcbccf04e48d34aa"
+ },
+ "OIL_CRUDE_PRODUCTION_JODI": {
+  "changed": "2026-12-04",
+  "sha": "d42ce9c519e0cbd1"
+ },
+ "OIL_EXPORTS_JODI": {
+  "changed": "2026-12-04",
+  "sha": "b54ba413fd72dad1"
+ },
+ "OIL_EXPORTS_VALUE": {
+  "changed": "2026-12-04",
+  "sha": "01db91d34eda1a1f"
+ },
+ "OIL_EXPORTS_VOLUME": {
+  "changed": "2026-12-04",
+  "sha": "7386efb9dc10743e"
+ },
+ "OIL_EXPORT_DUTY": {
+  "changed": "2026-12-04",
+  "sha": "e53448b554d38a6c"
+ },
+ "OIL_NGL_PRODUCTION_JODI": {
+  "changed": "2026-12-04",
+  "sha": "40a68f1b12365537"
+ },
+ "OIL_PRICE": {
+  "changed": "2026-12-04",
+  "sha": "652726b8021f44d1"
+ },
+ "OIL_PRICE_BRENT": {
+  "changed": "2026-12-04",
+  "sha": "8b777d00077e6f57"
+ },
+ "OIL_PRICE_BRENT_EIA": {
+  "changed": "2026-12-04",
+  "sha": "764f55967b56f585"
+ },
+ "OIL_PRODUCTION": {
+  "changed": "2026-12-04",
+  "sha": "ad22bdbffd3b2512"
+ },
+ "OIL_PRODUCTION_ANNUAL": {
+  "changed": "2026-12-04",
+  "sha": "8b9432d2a199e08f"
+ },
+ "OIL_PRODUCTION_EI": {
+  "changed": "2026-12-04",
+  "sha": "42e1574b5bc03270"
+ },
+ "OIL_PRODUCTS_EXPORT_DUTY": {
+  "changed": "2026-12-04",
+  "sha": "c07813ea31e0de29"
+ },
+ "ORGANIZATIONS_USING_COMPUTERS": {
+  "changed": "2026-12-04",
+  "sha": "51c30f90d1fd79a7"
+ },
+ "OVERDUE_ACCOUNTS_PAYABLE_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "8cf63a81bae5e9cf"
+ },
+ "OVERDUE_ACCOUNTS_RECEIVABLE_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "5bd5e816a87ee4d4"
+ },
+ "OVERDUE_BANK_LOANS_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "f9a7e66e70284ae8"
+ },
+ "PASSENGERS_CARRIED": {
+  "changed": "2026-12-04",
+  "sha": "03323a409c17ea25"
+ },
+ "PASSENGER_TURNOVER": {
+  "changed": "2026-12-04",
+  "sha": "c6f1661613d6d7d9"
+ },
+ "PASSENGER_TURNOVER_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "a98505e95acb3abf"
+ },
+ "PAYMENTS_TOTAL_COUNT": {
+  "changed": "2026-11-30",
+  "sha": "35e03df99f71db9d"
+ },
+ "PAYMENTS_TOTAL_VALUE": {
+  "changed": "2026-11-30",
+  "sha": "f849640f0699acc7"
+ },
+ "PAYMENT_CARDS_COUNT": {
+  "changed": "2026-11-30",
+  "sha": "8cdcc4155e623ab5"
+ },
+ "PAYMENT_CARDS_VALUE": {
+  "changed": "2026-11-30",
+  "sha": "61befa6e965b2a05"
+ },
+ "PENSION_CONTRIBUTIONS_ARREARS": {
+  "changed": "2026-12-04",
+  "sha": "45985bfc5c172e3d"
+ },
+ "PENSION_CONTRIBUTIONS_RECEIVED": {
+  "changed": "2026-12-04",
+  "sha": "b436f858d563757c"
+ },
+ "PENSION_FUND_ASSETS": {
+  "changed": "2026-11-30",
+  "sha": "bbdee1d2fc604f2a"
+ },
+ "PENSION_PAYMENTS": {
+  "changed": "2026-11-30",
+  "sha": "b064fa12172d91c3"
+ },
+ "PER_CAPITA_INCOME": {
+  "changed": "2026-12-04",
+  "sha": "0509d8b58e177558"
+ },
+ "POPULATION_BNS": {
+  "changed": "2026-12-04",
+  "sha": "7d80b38710c63c4f"
+ },
+ "POPULATION_BOY_BNS": {
+  "changed": "2026-12-04",
+  "sha": "8fcb490e4a5c8249"
+ },
+ "POVERTY_DEPTH": {
+  "changed": "2026-12-04",
+  "sha": "eb84c2aa5d3fdec9"
+ },
+ "POVERTY_HEADCOUNT": {
+  "changed": "2026-12-04",
+  "sha": "7e2cd61f48900cac"
+ },
+ "POVERTY_SEVERITY": {
+  "changed": "2026-12-04",
+  "sha": "2860f64377c5c113"
+ },
+ "PPI": {
+  "changed": "2026-12-04",
+  "sha": "19cbfc50b5d45621"
+ },
+ "PPI_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "173329d9025d4d39"
+ },
+ "PPI_OIL_EXTRACTION_AVG_ANNUAL": {
+  "changed": "2026-12-04",
+  "sha": "c29c3d40d2154cda"
+ },
+ "PPI_OIL_EXTRACTION_DEC_ANNUAL": {
+  "changed": "2026-12-04",
+  "sha": "a555a6eafc198a90"
+ },
+ "PPI_OIL_EXTRACTION_MOM": {
+  "changed": "2026-12-04",
+  "sha": "215f004387d00ce2"
+ },
+ "PPI_OIL_EXTRACTION_YOY": {
+  "changed": "2026-12-04",
+  "sha": "7967167b1c088743"
+ },
+ "PPI_YOY_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "2d928d9ccc3eff85"
+ },
+ "PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT": {
+  "changed": "2026-11-30",
+  "sha": "074043f431a18039"
+ },
+ "PRIVATE_EXTERNAL_DEBT_INTERCOMPANY": {
+  "changed": "2026-11-30",
+  "sha": "23e6708b08a38dc5"
+ },
+ "PRODUCTION_EXPECTATIONS_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "d541322b66ada6d7"
+ },
+ "PRODUCTION_VOLUME_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "2dff0a568588aaf5"
+ },
+ "PROPERTY_TAX": {
+  "changed": "2026-12-04",
+  "sha": "c7f0fd350ddc551f"
+ },
+ "RAW_MATERIALS_PRICE_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "895e660722a26898"
+ },
+ "RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX": {
+  "changed": "2026-11-30",
+  "sha": "0bddc766e4125d02"
+ },
+ "REAL_INCOME_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "d4161a6ecd927d9b"
+ },
+ "REAL_WAGE_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "30dbe3a383c6096c"
+ },
+ "REAL_WAGE_INDEX_AGRICULTURE": {
+  "changed": "2026-12-04",
+  "sha": "177b884fb53b0296"
+ },
+ "REAL_WAGE_INDEX_CONSTRUCTION": {
+  "changed": "2026-12-04",
+  "sha": "cba141f4148648b1"
+ },
+ "REAL_WAGE_INDEX_EDUCATION": {
+  "changed": "2026-12-04",
+  "sha": "3bfe5a47874ab77b"
+ },
+ "REAL_WAGE_INDEX_FINANCE": {
+  "changed": "2026-12-04",
+  "sha": "b8ca9d587715bff8"
+ },
+ "REAL_WAGE_INDEX_MANUFACTURING": {
+  "changed": "2026-12-04",
+  "sha": "0eb968e5c4880b17"
+ },
+ "REAL_WAGE_INDEX_MINING": {
+  "changed": "2026-12-04",
+  "sha": "433ccc0195f1c9f1"
+ },
+ "REAL_WAGE_INDEX_QUARTERLY": {
+  "changed": "2026-12-04",
+  "sha": "521991708a5c3914"
+ },
+ "REER": {
+  "changed": "2026-11-30",
+  "sha": "a3a9bc9be0a89dc0"
+ },
+ "REER_EX_OIL": {
+  "changed": "2026-11-30",
+  "sha": "e84643d188b33291"
+ },
+ "REFINED_PRODUCTS_OUTPUT": {
+  "changed": "2026-12-04",
+  "sha": "51eeb7be91b1166b"
+ },
+ "REFINED_PRODUCTS_OUTPUT_JODI": {
+  "changed": "2026-12-04",
+  "sha": "65bb90cd02f287f2"
+ },
+ "REFINING_RATIO": {
+  "changed": "2026-12-04",
+  "sha": "38ae45dec74fb145"
+ },
+ "REMITTANCES_RECEIVED": {
+  "changed": "2026-11-30",
+  "sha": "490e1810d9449644"
+ },
+ "REMITTANCES_RECEIVED_COUNT": {
+  "changed": "2026-11-30",
+  "sha": "b7883c5ad4243a97"
+ },
+ "REMITTANCES_RECEIVED_KZT": {
+  "changed": "2026-11-30",
+  "sha": "ba9f191b0c880741"
+ },
+ "REMITTANCES_RECEIVED_RUB": {
+  "changed": "2026-11-30",
+  "sha": "57874a31f05d1b0b"
+ },
+ "REMITTANCES_RECEIVED_USD": {
+  "changed": "2026-11-30",
+  "sha": "de4fdf875892e968"
+ },
+ "REMITTANCES_SENT": {
+  "changed": "2026-11-30",
+  "sha": "ed476641a873d859"
+ },
+ "REMITTANCES_SENT_COUNT": {
+  "changed": "2026-11-30",
+  "sha": "148b298f0fd294b1"
+ },
+ "REMITTANCES_SENT_KZT": {
+  "changed": "2026-11-30",
+  "sha": "b89884aabae1137f"
+ },
+ "REMITTANCES_SENT_RUB": {
+  "changed": "2026-11-30",
+  "sha": "a43295d0cc429af5"
+ },
+ "REMITTANCES_SENT_USD": {
+  "changed": "2026-11-30",
+  "sha": "5bd537c8d92ade54"
+ },
+ "RENEWABLE_ENERGY_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "6abb2d788db399e0"
+ },
+ "REPUBLICAN_BUDGET_DEFICIT_PLAN": {
+  "changed": "2026-12-04",
+  "sha": "2ab0662553b199b8"
+ },
+ "REPUBLICAN_BUDGET_EXPENDITURE_PLAN": {
+  "changed": "2026-12-04",
+  "sha": "1005c625e9958fde"
+ },
+ "REPUBLICAN_BUDGET_REVENUE_PLAN": {
+  "changed": "2026-12-04",
+  "sha": "5f15bb841493107a"
+ },
+ "REPUBLICAN_BUDGET_TAX_REVENUE_PLAN": {
+  "changed": "2026-12-04",
+  "sha": "1e4ac6c494981fa0"
+ },
+ "RER_CNY": {
+  "changed": "2026-11-30",
+  "sha": "7b2e4529675af8ed"
+ },
+ "RER_EUR": {
+  "changed": "2026-11-30",
+  "sha": "f8e0ad32da1c04e8"
+ },
+ "RER_RUB": {
+  "changed": "2026-11-30",
+  "sha": "d5f5a96e9dac7010"
+ },
+ "RER_USD": {
+  "changed": "2026-11-30",
+  "sha": "a9730e96379390c9"
+ },
+ "RESERVES_AND_NATIONAL_FUND": {
+  "changed": "2026-11-30",
+  "sha": "b18518a872259e54"
+ },
+ "RESERVES_AND_NF_GDP_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "ae0ed0710b7894f5"
+ },
+ "RESERVES_AND_NF_IMPORT_COVER": {
+  "changed": "2026-11-30",
+  "sha": "110ed6d6d5d226e0"
+ },
+ "RESERVES_IMPORT_COVER": {
+  "changed": "2026-11-30",
+  "sha": "41b9154c3594aa54"
+ },
+ "RESERVE_ASSETS_GDP_SHARE": {
+  "changed": "2026-11-30",
+  "sha": "930ffbd18451a0da"
+ },
+ "RETAIL_TRADE": {
+  "changed": "2026-12-04",
+  "sha": "3f8223ab62949431"
+ },
+ "RETAIL_TRADE_INDEX_FOOD_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "358c2d987dd6810b"
+ },
+ "RETAIL_TRADE_INDEX_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "c714e4aabc851621"
+ },
+ "RETAIL_TRADE_INDEX_NONFOOD_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "cdebf2543a7c1275"
+ },
+ "RETAIL_TRADE_INDEX_YTD": {
+  "changed": "2026-12-04",
+  "sha": "854f068eb446c161"
+ },
+ "RETAIL_TRADE_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "210355fe73e5183c"
+ },
+ "RETAIL_TRADE_VOLUME_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "f6a3033aed5f5e3a"
+ },
+ "RUB_USD": {
+  "changed": "2026-12-04",
+  "sha": "f46b0d7b130f4cdc"
+ },
+ "RU_CPI_MOM": {
+  "changed": "2026-12-04",
+  "sha": "dfcf1e652a11a728"
+ },
+ "RU_CPI_YOY": {
+  "changed": "2026-12-04",
+  "sha": "f2e205e17e1f8f54"
+ },
+ "RU_GDP_REAL": {
+  "changed": "2026-12-04",
+  "sha": "e89cc690affc8396"
+ },
+ "RU_KEY_RATE": {
+  "changed": "2026-12-04",
+  "sha": "cf91b99813eb8a1a"
+ },
+ "SMALL_BUSINESS_GDP_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "82807cd16021856f"
+ },
+ "SMALL_BUSINESS_VALUE_ADDED": {
+  "changed": "2026-12-04",
+  "sha": "18ed85ec98deda08"
+ },
+ "SME_GDP_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "979c97c58803d1fb"
+ },
+ "STATE_BUDGET_DEBT_SERVICING": {
+  "changed": "2026-12-04",
+  "sha": "388f4be431ef67cc"
+ },
+ "STATE_BUDGET_DEFICIT": {
+  "changed": "2026-12-04",
+  "sha": "6b9568a8a8afb811"
+ },
+ "STATE_BUDGET_DEFICIT_PLAN": {
+  "changed": "2026-12-04",
+  "sha": "e182a394db3746c1"
+ },
+ "STATE_BUDGET_DEFICIT_Q": {
+  "changed": "2026-12-04",
+  "sha": "dfe6719c6bf71a4d"
+ },
+ "STATE_BUDGET_DEFICIT_YTD": {
+  "changed": "2026-12-04",
+  "sha": "7af490de7d488a8f"
+ },
+ "STATE_BUDGET_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "34b804eb6d427b78"
+ },
+ "STATE_BUDGET_EXPENDITURE_PLAN": {
+  "changed": "2026-12-04",
+  "sha": "eda25312d281c945"
+ },
+ "STATE_BUDGET_EXPENDITURE_Q": {
+  "changed": "2026-12-04",
+  "sha": "c9553bafb51779ca"
+ },
+ "STATE_BUDGET_EXPENDITURE_YTD": {
+  "changed": "2026-12-04",
+  "sha": "e515296d0be5c3e4"
+ },
+ "STATE_BUDGET_REVENUE": {
+  "changed": "2026-12-04",
+  "sha": "3e90cfd1c1ce0534"
+ },
+ "STATE_BUDGET_REVENUE_PLAN": {
+  "changed": "2026-12-04",
+  "sha": "25efcd49e4bebc83"
+ },
+ "STATE_BUDGET_REVENUE_Q": {
+  "changed": "2026-12-04",
+  "sha": "72ee9a0102b49303"
+ },
+ "STATE_BUDGET_REVENUE_YTD": {
+  "changed": "2026-12-04",
+  "sha": "e7759db398c5c9ec"
+ },
+ "STATE_BUDGET_TAX_REVENUE_PLAN": {
+  "changed": "2026-12-04",
+  "sha": "d2fd5f333d83138e"
+ },
+ "STATE_CIT_YTD": {
+  "changed": "2026-12-04",
+  "sha": "4717297a6a694f9d"
+ },
+ "STATE_DEBT_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "c74aa9e3e2916cd5"
+ },
+ "STATE_EXCISE_YTD": {
+  "changed": "2026-12-04",
+  "sha": "c38efe49150a69b1"
+ },
+ "STATE_FINANCIAL_ASSETS_BALANCE_YTD": {
+  "changed": "2026-12-04",
+  "sha": "20ebe615ca6b1d06"
+ },
+ "STATE_GOV_CAPITAL_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "aa1c2ba1f232e481"
+ },
+ "STATE_GOV_SUBSIDIES_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "fb57d9c7a47b1c21"
+ },
+ "STATE_GOV_WAGES_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "f3c784b55fe8525c"
+ },
+ "STATE_GUARANTEED_DEBT": {
+  "changed": "2026-12-04",
+  "sha": "d8493841ffa68a82"
+ },
+ "STATE_NET_BUDGET_LENDING_YTD": {
+  "changed": "2026-12-04",
+  "sha": "6adf161686b3b649"
+ },
+ "STATE_NON_OIL_DEFICIT": {
+  "changed": "2026-12-04",
+  "sha": "9b7be1665186511e"
+ },
+ "STATE_NON_OIL_DEFICIT_YTD": {
+  "changed": "2026-12-04",
+  "sha": "2d4e41cb9623f3fb"
+ },
+ "STATE_PIT_YTD": {
+  "changed": "2026-12-04",
+  "sha": "1056f7567c47f32a"
+ },
+ "STATE_SOCIAL_TAX_YTD": {
+  "changed": "2026-12-04",
+  "sha": "192a1276814c7cee"
+ },
+ "STATE_TAX_REVENUE_YTD": {
+  "changed": "2026-12-04",
+  "sha": "255a0490dd44bb7f"
+ },
+ "STATE_TRANSFERS_RECEIVED_YTD": {
+  "changed": "2026-12-04",
+  "sha": "a726e949e9992494"
+ },
+ "STATE_VAT_YTD": {
+  "changed": "2026-12-04",
+  "sha": "59914f331fba83ad"
+ },
+ "STILLBIRTH_RATE": {
+  "changed": "2026-12-04",
+  "sha": "5a065117195e002a"
+ },
+ "SUBSIDIES": {
+  "changed": "2026-12-04",
+  "sha": "27fa212ea6fc1e7c"
+ },
+ "SUBVENTIONS_REPUBLICAN": {
+  "changed": "2026-12-04",
+  "sha": "c01bc0b935e107d1"
+ },
+ "SWAP_1D": {
+  "changed": "2026-12-04",
+  "sha": "ba2d91eee6024542"
+ },
+ "TAXES_ON_PRODUCTS": {
+  "changed": "2026-12-04",
+  "sha": "33c9ccc608e09ed6"
+ },
+ "TAX_ARREARS_TOTAL": {
+  "changed": "2026-12-04",
+  "sha": "91d956c3f01a8715"
+ },
+ "TAX_REVENUE": {
+  "changed": "2026-12-04",
+  "sha": "4df83426040b39a6"
+ },
+ "TELECOM_SERVICES": {
+  "changed": "2026-12-04",
+  "sha": "fef95622595c1982"
+ },
+ "TONIA": {
+  "changed": "2026-12-04",
+  "sha": "edf3797d2c2bf961"
+ },
+ "TOTAL_CONSUMPTION_EXPENDITURE": {
+  "changed": "2026-12-04",
+  "sha": "2b9f88d9029c0a8a"
+ },
+ "TOTAL_FERTILITY_RATE": {
+  "changed": "2026-12-04",
+  "sha": "b729fb08ac7096af"
+ },
+ "TOURISM_DOMESTIC_TRIPS": {
+  "changed": "2026-12-04",
+  "sha": "64e8b3d85a62b16d"
+ },
+ "TOURISM_EMPLOYMENT": {
+  "changed": "2026-12-04",
+  "sha": "bd452a2a4ff1207a"
+ },
+ "TOURISM_EMPLOYMENT_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "1d1e99b41131f893"
+ },
+ "TOURISM_GDP_SHARE": {
+  "changed": "2026-12-04",
+  "sha": "ceeae87dbee0614b"
+ },
+ "TOURISM_INBOUND_CONSUMPTION": {
+  "changed": "2026-12-04",
+  "sha": "abac7b0c84b0aa39"
+ },
+ "TOURISM_INBOUND_NIGHTS": {
+  "changed": "2026-12-04",
+  "sha": "f21d95d328ffc69a"
+ },
+ "TOURISM_INBOUND_TRIPS": {
+  "changed": "2026-12-04",
+  "sha": "6e48db7f8f99d2ec"
+ },
+ "TOURISM_OUTBOUND_CONSUMPTION": {
+  "changed": "2026-12-04",
+  "sha": "6a547e512c92b5b5"
+ },
+ "TOURISM_OUTBOUND_TRIPS": {
+  "changed": "2026-12-04",
+  "sha": "6f982fd0979ad71c"
+ },
+ "TOURISM_VALUE_ADDED": {
+  "changed": "2026-12-04",
+  "sha": "e9e2c14f37b94292"
+ },
+ "UNDER5_MORTALITY_RATE": {
+  "changed": "2026-12-04",
+  "sha": "bd6598fd067f449c"
+ },
+ "UNEMPLOYED_PERSONS": {
+  "changed": "2026-12-04",
+  "sha": "420f5a571b42e624"
+ },
+ "UNEMPLOYMENT": {
+  "changed": "2026-12-04",
+  "sha": "f848f23e4227aeea"
+ },
+ "URANIUM_PRICE": {
+  "changed": "2026-12-04",
+  "sha": "9dc1eb79db128602"
+ },
+ "USD_BROAD_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "18ddd3e7663b71e7"
+ },
+ "USD_EME_INDEX": {
+  "changed": "2026-12-04",
+  "sha": "64860f2aa7a580a6"
+ },
+ "US_BAA_SPREAD": {
+  "changed": "2026-12-04",
+  "sha": "74e56949aa9bd318"
+ },
+ "US_CPI": {
+  "changed": "2026-12-04",
+  "sha": "61bdc220f1ccb159"
+ },
+ "US_FED_FUNDS": {
+  "changed": "2026-12-04",
+  "sha": "87d92c32e25c8ac2"
+ },
+ "US_GDP_REAL": {
+  "changed": "2026-12-04",
+  "sha": "abb19642fe426ae9"
+ },
+ "US_NFCI": {
+  "changed": "2026-12-04",
+  "sha": "d9197a2d65c5d16a"
+ },
+ "US_TREASURY_10Y": {
+  "changed": "2026-12-04",
+  "sha": "bedbf9795b66a899"
+ },
+ "US_TREASURY_1Y": {
+  "changed": "2026-12-04",
+  "sha": "fd9fb3615f0d4392"
+ },
+ "US_TREASURY_2Y": {
+  "changed": "2026-12-04",
+  "sha": "d87466ba5440f470"
+ },
+ "VAT_REVENUE": {
+  "changed": "2026-12-04",
+  "sha": "df0f10d97433233f"
+ },
+ "VIX": {
+  "changed": "2026-12-04",
+  "sha": "7c3d6f922124bb28"
+ },
+ "WHOLESALE_TRADE": {
+  "changed": "2026-12-04",
+  "sha": "4fd25b3e2a619953"
+ },
+ "WHOLESALE_TRADE_INDEX_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "fc7f7091a309edea"
+ },
+ "WHOLESALE_TRADE_MONTHLY": {
+  "changed": "2026-12-04",
+  "sha": "113c95296decaeea"
+ },
+ "WORKERS_USING_COMPUTERS": {
+  "changed": "2026-12-04",
+  "sha": "4691a40584f47759"
+ },
+ "WORKERS_USING_INTERNET": {
+  "changed": "2026-12-04",
+  "sha": "75dc8db3bf90c462"
+ },
+ "YOUTH_UNEMPLOYMENT_RATE": {
+  "changed": "2026-12-04",
+  "sha": "e17ad0f291e123c8"
+ }
+}
