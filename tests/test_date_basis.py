@@ -144,3 +144,14 @@ def test_source_issue_rows_stay_on_one_line_of_the_catalog_table():
     rows = [line for line in section.splitlines() if line.startswith("| ") and not line.startswith("| Variable")]
     assert rows and all(line.endswith(" |") for line in rows)
     assert not any(line.strip() == "|" for line in section.splitlines())
+
+
+def test_gaps_inside_series_are_found_per_frequency():
+    sys.path.insert(0, str(REPO_ROOT / "scripts"))
+    import build_project_knowledge as bpk
+    assert bpk.series_gaps(["2022-01-01", "2022-04-01", "2022-05-01"], 12) == [("2022-02", "2022-03", 2)]
+    assert bpk.series_gaps(["2020-01-01", "2020-04-01", "2021-01-01"], 4) == [("2020Q3", "2020Q4", 2)]
+    assert bpk.series_gaps(["2004-12-31", "2011-12-31", "2012-12-31"], 1) == [("2005", "2010", 6)]
+    assert bpk.series_gaps(["2024-01-01", "2024-02-01"], 12) == []                  # the ends are not gaps
+    section = bpk.build_gaps_section(bpk.load_indicators(), bpk.load_source_issues())
+    assert "## Gaps inside series" in section and "| OIL_EXPORTS_JODI | monthly |" in section
