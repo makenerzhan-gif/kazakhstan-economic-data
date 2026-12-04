@@ -192,16 +192,16 @@
   "sha": "4c43b585d110aaf0"
  },
  "EUROBOND_SPREAD_BY_ISSUE": {
-  "changed": "2026-12-03",
-  "sha": "156fa757808d683c"
+  "changed": "2026-12-04",
+  "sha": "3e6b922a4888c424"
  },
  "EUROBOND_YTM_BY_ISSUE": {
   "changed": "2026-12-03",
   "sha": "67809c912456f0c9"
  },
  "EXCHANGE_RATES_OFFICIAL_MONTHLY": {
-  "changed": "2026-12-03",
-  "sha": "9f089ce66cc61184"
+  "changed": "2026-12-04",
+  "sha": "9d34dee42a9ed85b"
  },
  "EXPORTS_VALUE_BY_COMMODITY_GROUP": {
   "changed": "2026-12-03",
@@ -844,8 +844,8 @@
   "sha": "9f935623571e640e"
  },
  "NEER_IMPORT_WEIGHTED": {
-  "changed": "2026-12-03",
-  "sha": "d53cf7ada7585aaa"
+  "changed": "2026-12-04",
+  "sha": "940cadd6a191a0f6"
  },
  "NEER_IMPORT_WEIGHTS": {
   "changed": "2026-12-03",
