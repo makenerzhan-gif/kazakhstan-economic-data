@@ -112,3 +112,64 @@ def fetch(ds: dict) -> tuple[list[dict], dict]:
     return records, {"frequency": ds["frequency"], "source_url": url, "dataset_id": f"STEO_m.xlsx#{ds['sheet']}",
                      "note": ds.get("note", "") + f" STEO release: {release}; last historical month {last_historical}.",
                      "release": release, "warnings": [], "transformation": "level (history) / forecast (months after the last historical month)"}
+
+
+# ---------------------------------------------------------------- International Energy Statistics (bulk file)
+# Added 2026-12-04 for the months BNS no longer publishes online (oil with condensate, 2010-2012: neither Taldau,
+# whose oldest index 702142 starts in 2013-01, nor JODI, which has no Kazakh report for those months, carries them).
+# https://www.eia.gov/opendata/bulk/INTL.zip -- open, no key, about 25 MB, refreshed monthly; one JSON object per line,
+# "series_id" like INTL.57-1-KAZ-TBPD.M and "data" as [["YYYYMM", value], ...] (text such as "--" for no value). Only the
+# lines of the series a dataset asks for are archived, not the 25 MB file.
+INTL_URL = "https://www.eia.gov/opendata/bulk/INTL.zip"
+
+
+def intl_series(lines, wanted: set[str]) -> dict[str, dict]:
+    """{series_id: parsed JSON object} for the wanted series ids among the bulk file's lines (category lines have no data)."""
+    import json
+    out = {}
+    for line in lines:
+        if '"series_id"' not in line or not any(f'"{s}"' in line for s in wanted):
+            continue
+        obj = json.loads(line)
+        if obj.get("series_id") in wanted and "data" in obj:
+            out[obj["series_id"]] = obj
+    return out
+
+
+def intl_records(series: dict[str, dict], ds: dict) -> list[dict]:
+    wanted = dict(ds["items"])
+    missing = sorted(set(wanted) - set(series))
+    if missing:
+        _structural(ds, "series ids not found in INTL.txt", sorted(wanted), f"missing {missing}")
+    records = []
+    for sid, obj in series.items():
+        for period, value in obj["data"]:
+            if isinstance(value, (int, float)) and re.fullmatch(r"\d{6}", str(period)):
+                records.append({"date": f"{str(period)[:4]}-{str(period)[4:]}-01", "region": ds.get("region", "national"),
+                                "item_code": sid, "item_name": wanted[sid], "value": float(value)})
+    return sorted(records, key=lambda r: (r["item_code"], r["date"]))
+
+
+def fetch_intl(ds: dict) -> tuple[list[dict], dict]:
+    import io
+    import json
+    import zipfile
+    import requests
+    url = ds.get("url", INTL_URL)
+    resp = requests.get(url, headers=bns.HEADERS, timeout=300)
+    resp.raise_for_status()
+    with zipfile.ZipFile(io.BytesIO(resp.content)) as z:
+        name = next((n for n in z.namelist() if n.upper().endswith(".TXT")), None)
+        if name is None:
+            _structural(ds, "no .txt member in the bulk zip", "INTL.txt", z.namelist())
+        with z.open(name) as f:
+            series = intl_series(io.TextIOWrapper(f, encoding="utf-8"), set(ds["items"]))
+    today = date.today()
+    raw_store.save_raw_bytes(SOURCE, ds["id"], today, "json",
+                             json.dumps({k: series[k] for k in sorted(series)}, ensure_ascii=False, sort_keys=True).encode("utf-8"))
+    raw_store.write_download_manifest(SOURCE, ds["id"], today, {"downloaded_at": datetime.now().isoformat(), "source_url": url,
+                                                                "archived": "only the lines of the dataset's series"})
+    records = intl_records(series, ds)
+    updated = max((series[s].get("last_updated", "") for s in series), default="")
+    return records, {"frequency": ds["frequency"], "source_url": url, "dataset_id": "INTL.zip#" + ",".join(sorted(ds["items"])),
+                     "note": ds.get("note", "") + f" EIA last_updated: {updated}.", "warnings": []}

@@ -1,0 +1,21 @@
+{
+  "source": "eia",
+  "source_url": "https://www.eia.gov/opendata/bulk/INTL.zip",
+  "dataset_id": "INTL.zip#INTL.53-1-KAZ-TBPD.M,INTL.57-1-KAZ-TBPD.M,INTL.58-1-KAZ-TBPD.M",
+  "indicator_id": "EIA_INTL_KZ_OIL",
+  "indicator_name": "Kazakhstan crude oil including lease condensate, NGPL and total liquids production, EIA International Energy Statistics, monthly, thousand barrels per day",
+  "description": "Добыча нефти с конденсатом, ШФЛУ и всех жидких углеводородов в Казахстане по EIA International Energy Statistics, месячная, тыс. баррелей в сутки",
+  "frequency": "monthly",
+  "unit": "thousand barrels per day",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "A secondary source, kept apart from BNS: it is the only open monthly series for 2010-2012, which BNS no longer publishes online (Taldau's oldest monthly oil index starts in 2013-01) and JODI lacks. Crude oil including lease condensate is BNS's «нефть, включая газовый конденсат». Against BNS (oil_production, oil_production_annual) at the 2013-2026 median of 7.51 barrels per tonne: 2014-2026 within 0.1-2 % of the annual totals, but 2008-2013 6-7.5 % below them (2010 -7.0 %, 2011 -5.7 %, 2012 -6.9 %) -- a different conversion or coverage in EIA's older estimates -- so take the month-to-month profile, not the level, before 2014. From 1992-01. EIA last_updated: 2026-11-09T19:39:36-05:00.",
+  "publication_date": null,
+  "last_update_date": "2026-12-04",
+  "download_date": "2026-12-04",
+  "period_start": "1992-01-01",
+  "period_end": "2026-07-01",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

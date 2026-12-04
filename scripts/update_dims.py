@@ -22,7 +22,7 @@ from fetchers import analytics, nbk_deposits, bns_balances, bns_cpi, cisstat, co
 from fetchers import kgd_nf, minfin_classification, tax_by_industry  # noqa: E402
 
 # Keyed by a dataset's `fetcher` when it names one, else by its agency.
-AGENCY_FETCHERS = {"bns": bns_dims.fetch, "bns_trade": bns_trade.fetch, "wb": wb.fetch, "eia": eia.fetch,
+AGENCY_FETCHERS = {"bns": bns_dims.fetch, "bns_trade": bns_trade.fetch, "wb": wb.fetch, "eia": eia.fetch, "eia_intl": eia.fetch_intl,
                    "gravity": gravity.fetch, "taldau": taldau_dims.fetch,
                    "nbk_survey": nbk_dims.fetch, "nbk_debt_schedule": nbk_dims.fetch_debt_schedule,
                    "nbk_classified": nbk_dims.fetch_classified, "nbk_cube": nbk_cube.fetch, "manual_vintages": manual_vintages.fetch, "sovereign_ratings": manual_vintages.fetch_ratings, "manual_table": manual_vintages.fetch_table,
@@ -48,7 +48,7 @@ AGENCY_FETCHERS = {"bns": bns_dims.fetch, "bns_trade": bns_trade.fetch, "wb": wb
                    "cisstat": cisstat.fetch, "analytics": analytics.fetch, "nbk_deposits": nbk_deposits.fetch}
 METHODOLOGY = {"bns": "Bureau of National Statistics official methodology",
                "wb": "World Bank Commodity Markets (Pink Sheet / Commodity Markets Outlook), nominal US dollars",
-               "eia": "U.S. EIA Short-Term Energy Outlook, monthly release",
+               "eia": "U.S. EIA Short-Term Energy Outlook, monthly release; EIA International Energy Statistics (bulk file)",
                "wits": "World Bank WITS TradeStats (UN Comtrade / TRAINS data)",
                "nbk": "National Bank of Kazakhstan, enterprise monitoring survey",
                "kase": "Kazakhstan Stock Exchange settlement-price valuation; issuer financial statements (IFRS and Minfin Form 1) and key indicators",

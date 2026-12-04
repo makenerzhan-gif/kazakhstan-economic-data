@@ -736,3 +736,15 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   the file revises 2026-07 and 2026-08 of REER, REER_EX_OIL and RER_RUB (REER 2026-08: 132.4104 against 132.39323), which the
   next run takes in as revisions. Tests on fixtures trimmed from the page and the file. 1085 tests pass.
 
+## 2026-12-04 -- EIA International Energy Statistics: Kazakhstan's monthly oil from 1992 (EIA_INTL_KZ_OIL)
+
+- BNS's monthly oil with condensate for 2010-2012 is in no open source: Taldau's oldest monthly index (702142) starts in 2013-01,
+  the industry bulletin keeps three editions online, JODI has no Kazakh report for those months. EIA's International Energy
+  Statistics bulk file (https://www.eia.gov/opendata/bulk/INTL.zip, open, 25 MB, monthly) carries crude oil including lease
+  condensate (= BNS's «нефть, включая газовый конденсат»), NGPL and total liquids for Kazakhstan, monthly from 1992-01 to 2026-07.
+- New item-level dataset EIA_INTL_KZ_OIL (fetcher eia_intl in fetchers/eia.py); only the lines of the three series are archived
+  (32 KB), not the 25 MB file. Kept apart from BNS, not spliced.
+- At the 2013-2026 median of 7.51 barrels per tonne: 2014-2025 annual sums within 2.5 % of BNS (2020 -0.06 %, 2025 -0.10 %);
+  2008-2013 6-7.5 % below BNS (2010 -7.0 %, 2011 -5.7 %, 2012 -6.9 %), so before 2014 it gives the monthly profile, not the level.
+  Tests on the parser and the comparison. All tests pass.
+
