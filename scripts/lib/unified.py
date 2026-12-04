@@ -23,6 +23,11 @@ METADATA_ROOT = REPO_ROOT / "metadata"
 # item-level file). Without it every run re-stamped all 105 thousand rows with the run date and Git stored a new
 # 0.8 MB version of macro_long.csv each time.
 CONTENT_DATES_PATH = METADATA_ROOT / "content_dates.json"
+# IMF WEO estimates and projections -- the years from the vintage's own year on, marked by fetchers/imf.py in the
+# `transformation` column -- are not observations: they go to their own file, so that macro_long.csv / macro_wide.csv
+# hold only what was observed (before 2026-12-04 the last value of IMF_GDP_GROWTH in macro_latest.csv was 2031).
+PROJECTION_MARK = "IMF WEO estimate/projection"
+PROJECTIONS_PATH = UNIFIED_ROOT / "imf_weo_projections.csv"
 
 LONG_COLUMNS = [
     "date", "country", "region", "frequency", "variable", "value", "unit",
@@ -91,6 +96,25 @@ def build_long(indicators: list[dict], content_dates_path: Path | None = None, t
         content_dates_path.write_text(json.dumps(registry, indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
     rows.sort(key=lambda r: (r["date"] or "", r["variable"]))
     return rows
+
+
+def split_projections(rows: list[dict]) -> tuple[list[dict], list[dict]]:
+    """(observed rows, projection rows): a row is a projection when its transformation carries PROJECTION_MARK."""
+    observed, projections = [], []
+    for r in rows:
+        (projections if str(r.get("transformation") or "").startswith(PROJECTION_MARK) else observed).append(r)
+    return observed, projections
+
+
+def write_unified(indicators: list[dict], content_dates_path: Path | None = CONTENT_DATES_PATH) -> list[dict]:
+    """macro_long.csv and macro_wide.csv from the observed rows, imf_weo_projections.csv from the projections.
+    Returns the observed rows."""
+    observed, projections = split_projections(build_long(indicators, content_dates_path=content_dates_path))
+    write_long_csv(observed)
+    write_long_csv(projections, PROJECTIONS_PATH)
+    fieldnames, wide_rows = build_wide(observed)
+    write_wide_csv(fieldnames, wide_rows)
+    return observed
 
 
 def write_long_csv(rows: list[dict], path: Path | None = None) -> Path:

@@ -673,3 +673,13 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   dates 2022-01, -04, -07, -10, 2023-01, -04, then monthly); INSURANCE_PREMIUMS_* (form 132) has no report date 2025-02..2025-12 in
   the answer of 2026-10-22. 1073 tests pass.
 
+## 2026-12-04 -- IMF WEO projections moved out of macro_long.csv
+
+- The 31 IMF WEO series carried their whole horizon in macro_long.csv / macro_wide.csv, so the «latest value» of IMF_GDP_GROWTH in
+  latest/macro_latest.csv was the 2031 projection (3.6 %), and any panel built from macro_wide picked up 2026-2031.
+- `lib/unified.write_unified`: rows whose `transformation` carries «IMF WEO estimate/projection» (fetchers/imf.py marks every year
+  from the vintage's COUNTRY_UPDATE_DATE year on; the current vintage is 9/24/2026, so 2026-2031) go to
+  `data/unified/imf_weo_projections.csv` (186 rows, same columns); macro_long.csv and macro_wide.csv keep the observed years
+  (macro_latest now ends IMF_GDP_GROWTH at 2025, 6.5 %). update_all.py and update_agency.py use it.
+- `model_sync.py` reads both files (`--projections`): the model keeps the whole WEO horizon of IMF_PPP_EXCHANGE_RATE. 1076 tests pass.
+

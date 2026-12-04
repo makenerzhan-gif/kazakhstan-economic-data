@@ -143,3 +143,15 @@ def test_region_rows_reads_region_names_as_the_model_spells_them():
     column = ["Среднегодовая численность населения", "Абай", "З-Казахстанская ", "Жетісу", "Туркестанская*", "г. Астана", "г.Шымкент3)", "Абай"]
     rows = model_sync.region_rows(column, first_row=164)
     assert rows == {"ABY": 165, "ZKO": 166, "ZHT": 167, "TRK": 168, "AST": 169, "SHM": 170}
+
+
+def test_the_projection_file_is_read_with_the_observations(tmp_path):
+    """IMF_PPP_EXCHANGE_RATE: the model keeps the whole WEO horizon, which lives in imf_weo_projections.csv."""
+    header = "date,country,region,frequency,variable,value,unit,source,source_version,transformation,last_updated\n"
+    obs = tmp_path / "macro_long.csv"
+    obs.write_text(header + "2025-12-31,KZ,national,annual,IMF_PPP_EXCHANGE_RATE,200.1,x,imf,,level,\n", encoding="utf-8")
+    proj = tmp_path / "imf_weo_projections.csv"
+    proj.write_text(header + "2026-12-31,KZ,national,annual,IMF_PPP_EXCHANGE_RATE,210.5,x,imf,,IMF WEO estimate/projection (country update 9/24/2026),\n",
+                    encoding="utf-8")
+    series = model_sync.load_unified(obs, proj, tmp_path / "absent.csv")
+    assert [o.date for o in series["IMF_PPP_EXCHANGE_RATE"]] == ["2025-12-31", "2026-12-31"]

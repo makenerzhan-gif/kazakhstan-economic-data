@@ -60,6 +60,9 @@ from lib import dims as dimslib  # noqa: E402
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MAP = REPO_ROOT / "config" / "model_map.yaml"
 DEFAULT_UNIFIED = REPO_ROOT / "data" / "unified" / "macro_long.csv"
+# IMF WEO estimates/projections live apart from the observations since 2026-12-04 (lib/unified.split_projections);
+# the model keeps the whole WEO horizon of IMF_PPP_EXCHANGE_RATE, so both files are read.
+DEFAULT_PROJECTIONS = REPO_ROOT / "data" / "unified" / "imf_weo_projections.csv"
 DEFAULT_DIMS = REPO_ROOT / "data" / "unified" / "macro_dims_long.csv.gz"
 APPLIER = REPO_ROOT / "scripts" / "lib" / "excel_apply.ps1"
 ANNUAL_RULES = ("last", "mean", "december", "sum")
@@ -104,16 +107,18 @@ class Check:
 
 # ---------------------------------------------------------------- unified dataset
 
-def load_unified(path: Path) -> dict[str, list[Observation]]:
-    """variable -> observations, sorted by date. Rows with a non-numeric value are skipped."""
+def load_unified(path: Path, *extra: Path) -> dict[str, list[Observation]]:
+    """variable -> observations, sorted by date, from `path` and any `extra` files that exist (the WEO
+    projections). Rows with a non-numeric value are skipped."""
     series: dict[str, list[Observation]] = defaultdict(list)
-    with path.open(encoding="utf-8") as f:
-        for row in csv.DictReader(f):
-            try:
-                value = float(row["value"])
-            except (TypeError, ValueError):
-                continue
-            series[row["variable"]].append(Observation(row["date"], value, row.get("source", ""), row.get("last_updated", "")))
+    for p in (path, *[e for e in extra if e is not None and e.exists()]):
+        with p.open(encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                try:
+                    value = float(row["value"])
+                except (TypeError, ValueError):
+                    continue
+                series[row["variable"]].append(Observation(row["date"], value, row.get("source", ""), row.get("last_updated", "")))
     for obs in series.values():
         obs.sort(key=lambda o: o.date)
     return series
@@ -395,6 +400,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--model", type=Path, help="model workbook (default: model.default_file from the map)")
     ap.add_argument("--map", type=Path, default=DEFAULT_MAP)
     ap.add_argument("--unified", type=Path, default=DEFAULT_UNIFIED)
+    ap.add_argument("--projections", type=Path, default=DEFAULT_PROJECTIONS, help="IMF WEO projections file (read too)")
     ap.add_argument("--dims", type=Path, default=DEFAULT_DIMS)
     ap.add_argument("--only", nargs="*", help="mapping ids to check (default: all)")
     ap.add_argument("--verbose", action="store_true", help="print the ok lines too")
@@ -410,7 +416,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.apply and (args.out is None or args.out.resolve() == model_path.resolve()):
         raise SystemExit("--apply requires --out, and it must differ from the source workbook")
 
-    series = load_unified(args.unified)
+    series = load_unified(args.unified, args.projections)
     dims_series = load_unified_dims(args.dims)
     wb = Workbook(model_path)
     checks = run_checks(cfg, series, wb, dims_series, set(args.only) if args.only else None)
