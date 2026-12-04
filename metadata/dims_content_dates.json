@@ -127,6 +127,14 @@
   "changed": "2026-12-03",
   "sha": "367a575fe1113801"
  },
+ "EIA_STEO_KZ_CRUDE": {
+  "changed": "2026-12-04",
+  "sha": "d849733e7032b27c"
+ },
+ "EIA_STEO_KZ_LIQUIDS": {
+  "changed": "2026-12-04",
+  "sha": "8cd43775cccd65f6"
+ },
  "EIA_STEO_PRICES": {
   "changed": "2026-12-03",
   "sha": "9621bfd57e794641"
