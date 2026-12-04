@@ -23849,8 +23849,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2005-01-01,EA,national,quarterly,EA_GDP_REAL,2612950.61576235,"million EUR, chain-linked 2020",ecb,2026-12-04,level,2026-12-04
 2005-01-01,EA,national,monthly,EA_HICP_YOY,1.9,"% change, same month previous year",ecb,2026-12-04,level,2026-12-04
 2005-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,3864.489991213477,USD million,nbk,2026-11-30,level,2026-11-30
-2005-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,325.17503,million USD,nbk,2026-11-30,level,2026-12-04
-2005-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,280.26615,million USD,nbk,2026-11-30,level,2026-12-04
+2005-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,325.17503,million USD,nbk,2026-12-04,level,2026-12-04
+2005-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,280.26615,million USD,nbk,2026-12-04,level,2026-12-04
 2005-01-01,KZ,national,quarterly,FDI_NET_INFLOW,687.62194,million USD,nbk,2026-11-30,level,2026-11-30
 2005-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,408.144181,USD million,nbk,2026-11-30,level,2026-11-30
 2005-01-01,KZ,national,monthly,FUEL_OIL_OUTPUT_JODI,230.0,thousand tonnes,jodi,2026-12-04,level,2026-12-04
@@ -24452,8 +24452,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2005-04-01,KZ,national,daily,EXCHANGE_RATE_RUB,4.76,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2005-04-01,KZ,national,quarterly,EXTERNAL_DEBT,34256.103505,million USD,nbk,2026-11-30,level,2026-11-30
 2005-04-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,4200.706138476129,USD million,nbk,2026-11-30,level,2026-11-30
-2005-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,510.51162,million USD,nbk,2026-11-30,level,2026-12-04
-2005-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,430.4939,million USD,nbk,2026-11-30,level,2026-12-04
+2005-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,510.51162,million USD,nbk,2026-12-04,level,2026-12-04
+2005-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,430.4939,million USD,nbk,2026-12-04,level,2026-12-04
 2005-04-01,KZ,national,quarterly,FDI_NET_INFLOW,-586.11569,million USD,nbk,2026-11-30,level,2026-11-30
 2005-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1384.938676,USD million,nbk,2026-11-30,level,2026-11-30
 2005-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,60.28636,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -25067,8 +25067,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2005-07-01,KZ,national,daily,EXCHANGE_RATE_RUB,4.71,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2005-07-01,KZ,national,quarterly,EXTERNAL_DEBT,35724.692246,million USD,nbk,2026-11-30,level,2026-11-30
 2005-07-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,4631.371334693322,USD million,nbk,2026-11-30,level,2026-11-30
-2005-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,528.60532,million USD,nbk,2026-11-30,level,2026-12-04
-2005-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,429.81613,million USD,nbk,2026-11-30,level,2026-12-04
+2005-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,528.60532,million USD,nbk,2026-12-04,level,2026-12-04
+2005-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,429.81613,million USD,nbk,2026-12-04,level,2026-12-04
 2005-07-01,KZ,national,quarterly,FDI_NET_INFLOW,683.33019,million USD,nbk,2026-11-30,level,2026-11-30
 2005-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-84.101483,USD million,nbk,2026-11-30,level,2026-11-30
 2005-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,60.911809,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -25684,8 +25684,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2005-10-01,EA,national,monthly,EA_HICP_YOY,2.4,"% change, same month previous year",ecb,2026-12-04,level,2026-12-04
 2005-10-01,KZ,national,quarterly,EXTERNAL_DEBT,38277.611256,million USD,nbk,2026-11-30,level,2026-11-30
 2005-10-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,5606.5682975538675,USD million,nbk,2026-11-30,level,2026-11-30
-2005-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,565.80289,million USD,nbk,2026-11-30,level,2026-12-04
-2005-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,474.89289,million USD,nbk,2026-11-30,level,2026-12-04
+2005-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,565.80289,million USD,nbk,2026-12-04,level,2026-12-04
+2005-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,474.89289,million USD,nbk,2026-12-04,level,2026-12-04
 2005-10-01,KZ,national,quarterly,FDI_NET_INFLOW,1186.38119,million USD,nbk,2026-11-30,level,2026-11-30
 2005-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,584.845981,USD million,nbk,2026-11-30,level,2026-11-30
 2005-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.731544,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -26390,8 +26390,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2006-01-01,EA,national,monthly,EA_HICP_YOY,2.4,"% change, same month previous year",ecb,2026-12-04,level,2026-12-04
 2006-01-01,KZ,national,quarterly,EXTERNAL_DEBT,43428.527753,million USD,nbk,2026-11-30,level,2026-11-30
 2006-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,8102.4299381495,USD million,nbk,2026-11-30,level,2026-11-30
-2006-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,881.40322,million USD,nbk,2026-11-30,level,2026-12-04
-2006-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,760.63102,million USD,nbk,2026-11-30,level,2026-12-04
+2006-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,881.40322,million USD,nbk,2026-12-04,level,2026-12-04
+2006-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,760.63102,million USD,nbk,2026-12-04,level,2026-12-04
 2006-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2323.04707,million USD,nbk,2026-11-30,level,2026-11-30
 2006-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-2893.374924,USD million,nbk,2026-11-30,level,2026-11-30
 2006-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,58.89799,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -27006,8 +27006,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2006-04-01,EA,national,monthly,EA_HICP_YOY,2.4,"% change, same month previous year",ecb,2026-12-04,level,2026-12-04
 2006-04-01,KZ,national,quarterly,EXTERNAL_DEBT,48369.473341,million USD,nbk,2026-11-30,level,2026-11-30
 2006-04-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,8501.910138853738,USD million,nbk,2026-11-30,level,2026-11-30
-2006-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1041.0525,million USD,nbk,2026-11-30,level,2026-12-04
-2006-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,886.94024,million USD,nbk,2026-11-30,level,2026-12-04
+2006-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1041.0525,million USD,nbk,2026-12-04,level,2026-12-04
+2006-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,886.94024,million USD,nbk,2026-12-04,level,2026-12-04
 2006-04-01,KZ,national,quarterly,FDI_NET_INFLOW,1270.70633,million USD,nbk,2026-11-30,level,2026-11-30
 2006-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-2104.066685,USD million,nbk,2026-11-30,level,2026-11-30
 2006-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,62.445573,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -27630,8 +27630,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2006-07-01,EA,national,monthly,EA_HICP_YOY,2.4,"% change, same month previous year",ecb,2026-12-04,level,2026-12-04
 2006-07-01,KZ,national,quarterly,EXTERNAL_DEBT,53969.644947,million USD,nbk,2026-11-30,level,2026-11-30
 2006-07-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,9323.937292669072,USD million,nbk,2026-11-30,level,2026-11-30
-2006-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,693.8726,million USD,nbk,2026-11-30,level,2026-12-04
-2006-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,580.76565,million USD,nbk,2026-11-30,level,2026-12-04
+2006-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,693.8726,million USD,nbk,2026-12-04,level,2026-12-04
+2006-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,580.76565,million USD,nbk,2026-12-04,level,2026-12-04
 2006-07-01,KZ,national,quarterly,FDI_NET_INFLOW,342.92216,million USD,nbk,2026-11-30,level,2026-11-30
 2006-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-946.646455,USD million,nbk,2026-11-30,level,2026-11-30
 2006-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,60.78853,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -28259,8 +28259,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2006-10-01,EA,national,monthly,EA_HICP_YOY,1.6,"% change, same month previous year",ecb,2026-12-04,level,2026-12-04
 2006-10-01,KZ,national,quarterly,EXTERNAL_DEBT,60146.598979,million USD,nbk,2026-11-30,level,2026-11-30
 2006-10-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,8500.695441532864,USD million,nbk,2026-11-30,level,2026-11-30
-2006-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1102.29256,million USD,nbk,2026-11-30,level,2026-12-04
-2006-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,925.47572,million USD,nbk,2026-11-30,level,2026-12-04
+2006-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1102.29256,million USD,nbk,2026-12-04,level,2026-12-04
+2006-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,925.47572,million USD,nbk,2026-12-04,level,2026-12-04
 2006-10-01,KZ,national,quarterly,FDI_NET_INFLOW,2341.4924,million USD,nbk,2026-11-30,level,2026-11-30
 2006-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-5859.3395,USD million,nbk,2026-11-30,level,2026-11-30
 2006-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,61.091672,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -28988,8 +28988,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2007-01-01,KZ,national,daily,EXCHANGE_RATE_RUB,4.82,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2007-01-01,KZ,national,quarterly,EXTERNAL_DEBT,74014.089947,million USD,nbk,2026-11-30,level,2026-11-30
 2007-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,12445.217734314409,USD million,nbk,2026-11-30,level,2026-11-30
-2007-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1241.71018,million USD,nbk,2026-11-30,level,2026-12-04
-2007-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1095.3665,million USD,nbk,2026-11-30,level,2026-12-04
+2007-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1241.71018,million USD,nbk,2026-12-04,level,2026-12-04
+2007-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1095.3665,million USD,nbk,2026-12-04,level,2026-12-04
 2007-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2657.219549,million USD,nbk,2026-11-30,level,2026-11-30
 2007-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1727.743042,USD million,nbk,2026-11-30,level,2026-11-30
 2007-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,61.703601,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -29617,8 +29617,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2007-04-01,EA,national,monthly,EA_HICP_YOY,1.9,"% change, same month previous year",ecb,2026-12-04,level,2026-12-04
 2007-04-01,KZ,national,quarterly,EXTERNAL_DEBT,81905.912897,million USD,nbk,2026-11-30,level,2026-11-30
 2007-04-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,11304.02183591487,USD million,nbk,2026-11-30,level,2026-11-30
-2007-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1714.26195,million USD,nbk,2026-11-30,level,2026-12-04
-2007-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1504.55466,million USD,nbk,2026-11-30,level,2026-12-04
+2007-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1714.26195,million USD,nbk,2026-12-04,level,2026-12-04
+2007-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1504.55466,million USD,nbk,2026-12-04,level,2026-12-04
 2007-04-01,KZ,national,quarterly,FDI_NET_INFLOW,1970.19374,million USD,nbk,2026-11-30,level,2026-11-30
 2007-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-2916.879349,USD million,nbk,2026-11-30,level,2026-11-30
 2007-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,62.979452,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -30256,8 +30256,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2007-07-01,EA,national,monthly,EA_HICP_YOY,1.8,"% change, same month previous year",ecb,2026-12-04,level,2026-12-04
 2007-07-01,KZ,national,quarterly,EXTERNAL_DEBT,92367.908623,million USD,nbk,2026-11-30,level,2026-11-30
 2007-07-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,14887.81144583413,USD million,nbk,2026-11-30,level,2026-11-30
-2007-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1926.16072,million USD,nbk,2026-11-30,level,2026-12-04
-2007-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1804.56527,million USD,nbk,2026-11-30,level,2026-12-04
+2007-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1926.16072,million USD,nbk,2026-12-04,level,2026-12-04
+2007-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1804.56527,million USD,nbk,2026-12-04,level,2026-12-04
 2007-07-01,KZ,national,quarterly,FDI_NET_INFLOW,2057.79863,million USD,nbk,2026-11-30,level,2026-11-30
 2007-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1675.92162,USD million,nbk,2026-11-30,level,2026-11-30
 2007-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,63.937166,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -30902,8 +30902,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2007-10-01,KZ,national,daily,EXCHANGE_RATE_RUB,4.85,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2007-10-01,KZ,national,quarterly,EXTERNAL_DEBT,94248.343097,million USD,nbk,2026-11-30,level,2026-11-30
 2007-10-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,10631.068381232966,USD million,nbk,2026-11-30,level,2026-11-30
-2007-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1242.44084,million USD,nbk,2026-11-30,level,2026-12-04
-2007-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1154.16946,million USD,nbk,2026-11-30,level,2026-12-04
+2007-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1242.44084,million USD,nbk,2026-12-04,level,2026-12-04
+2007-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1154.16946,million USD,nbk,2026-12-04,level,2026-12-04
 2007-10-01,KZ,national,quarterly,FDI_NET_INFLOW,4433.82468,million USD,nbk,2026-11-30,level,2026-11-30
 2007-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,975.076658,USD million,nbk,2026-11-30,level,2026-11-30
 2007-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,68.991487,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -31639,8 +31639,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2008-01-01,KZ,national,daily,EXCHANGE_RATE_RUB,4.92,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2008-01-01,KZ,national,quarterly,EXTERNAL_DEBT,96893.004177,million USD,nbk,2026-11-30,level,2026-11-30
 2008-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,11529.681011720113,USD million,nbk,2026-11-30,level,2026-11-30
-2008-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1928.0346100000002,million USD,nbk,2026-11-30,level,2026-12-04
-2008-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1765.61029,million USD,nbk,2026-11-30,level,2026-12-04
+2008-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1928.0346100000002,million USD,nbk,2026-12-04,level,2026-12-04
+2008-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1765.61029,million USD,nbk,2026-12-04,level,2026-12-04
 2008-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2633.17877,million USD,nbk,2026-11-30,level,2026-11-30
 2008-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1780.609202,USD million,nbk,2026-11-30,level,2026-11-30
 2008-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,66.677524,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -32275,8 +32275,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2008-04-01,KZ,national,daily,EXCHANGE_RATE_RUB,5.14,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2008-04-01,KZ,national,quarterly,EXTERNAL_DEBT,98877.327875,million USD,nbk,2026-11-30,level,2026-11-30
 2008-04-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,11483.766149420193,USD million,nbk,2026-11-30,level,2026-11-30
-2008-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1491.49241,million USD,nbk,2026-11-30,level,2026-12-04
-2008-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1272.05778,million USD,nbk,2026-11-30,level,2026-12-04
+2008-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1491.49241,million USD,nbk,2026-12-04,level,2026-12-04
+2008-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1272.05778,million USD,nbk,2026-12-04,level,2026-12-04
 2008-04-01,KZ,national,quarterly,FDI_NET_INFLOW,3515.50629,million USD,nbk,2026-11-30,level,2026-11-30
 2008-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1425.073239,USD million,nbk,2026-11-30,level,2026-11-30
 2008-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,68.870347,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -32918,8 +32918,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2008-07-01,KZ,national,daily,EXCHANGE_RATE_RUB,5.16,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2008-07-01,KZ,national,quarterly,EXTERNAL_DEBT,101204.662718,million USD,nbk,2026-11-30,level,2026-11-30
 2008-07-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,10399.21655705987,USD million,nbk,2026-11-30,level,2026-11-30
-2008-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,-626.89147,million USD,nbk,2026-11-30,level,2026-12-04
-2008-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-856.9351,million USD,nbk,2026-11-30,level,2026-12-04
+2008-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,-626.89147,million USD,nbk,2026-12-04,level,2026-12-04
+2008-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-856.9351,million USD,nbk,2026-12-04,level,2026-12-04
 2008-07-01,KZ,national,quarterly,FDI_NET_INFLOW,4160.98498,million USD,nbk,2026-11-30,level,2026-11-30
 2008-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-73.275268,USD million,nbk,2026-11-30,level,2026-11-30
 2008-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,67.80397,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -33568,8 +33568,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2008-10-01,KZ,national,daily,EXCHANGE_RATE_RUB,4.72,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2008-10-01,KZ,national,quarterly,EXTERNAL_DEBT,105995.329976,million USD,nbk,2026-11-30,level,2026-11-30
 2008-10-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,10318.871059600064,USD million,nbk,2026-11-30,level,2026-11-30
-2008-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1189.47244,million USD,nbk,2026-11-30,level,2026-12-04
-2008-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1038.6649,million USD,nbk,2026-11-30,level,2026-12-04
+2008-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1189.47244,million USD,nbk,2026-12-04,level,2026-12-04
+2008-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1038.6649,million USD,nbk,2026-12-04,level,2026-12-04
 2008-10-01,KZ,national,quarterly,FDI_NET_INFLOW,4012.08707,million USD,nbk,2026-11-30,level,2026-11-30
 2008-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1451.877691,USD million,nbk,2026-11-30,level,2026-11-30
 2008-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,60.914011,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -34321,8 +34321,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2009-01-01,KZ,national,daily,EXCHANGE_RATE_RUB,4.11,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2009-01-01,KZ,national,quarterly,EXTERNAL_DEBT,107933.377621,million USD,nbk,2026-11-30,level,2026-11-30
 2009-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,9486.76691511402,USD million,nbk,2026-11-30,level,2026-11-30
-2009-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,974.0764300000001,million USD,nbk,2026-11-30,level,2026-12-04
-2009-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1059.28833,million USD,nbk,2026-11-30,level,2026-12-04
+2009-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,974.0764300000001,million USD,nbk,2026-12-04,level,2026-12-04
+2009-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1059.28833,million USD,nbk,2026-12-04,level,2026-12-04
 2009-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2221.32762,million USD,nbk,2026-11-30,level,2026-11-30
 2009-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1171.594212,USD million,nbk,2026-11-30,level,2026-11-30
 2009-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,48.058542,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -34955,8 +34955,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2009-04-01,KZ,national,daily,EXCHANGE_RATE_RUB,4.46,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2009-04-01,KZ,national,quarterly,EXTERNAL_DEBT,104803.672571,million USD,nbk,2026-11-30,level,2026-11-30
 2009-04-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,7645.766969877874,USD million,nbk,2026-11-30,level,2026-11-30
-2009-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1426.3745,million USD,nbk,2026-11-30,level,2026-12-04
-2009-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1270.60407,million USD,nbk,2026-11-30,level,2026-12-04
+2009-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1426.3745,million USD,nbk,2026-12-04,level,2026-12-04
+2009-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1270.60407,million USD,nbk,2026-12-04,level,2026-12-04
 2009-04-01,KZ,national,quarterly,FDI_NET_INFLOW,3008.49898,million USD,nbk,2026-11-30,level,2026-11-30
 2009-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-521.468936,USD million,nbk,2026-11-30,level,2026-11-30
 2009-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,51.743173,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -35596,8 +35596,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2009-07-01,KZ,national,daily,EXCHANGE_RATE_RUB,4.84,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2009-07-01,KZ,national,quarterly,EXTERNAL_DEBT,106675.740478,million USD,nbk,2026-11-30,level,2026-11-30
 2009-07-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,8165.254656614954,USD million,nbk,2026-11-30,level,2026-11-30
-2009-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,888.45745,million USD,nbk,2026-11-30,level,2026-12-04
-2009-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,728.3289,million USD,nbk,2026-11-30,level,2026-12-04
+2009-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,888.45745,million USD,nbk,2026-12-04,level,2026-12-04
+2009-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,728.3289,million USD,nbk,2026-12-04,level,2026-12-04
 2009-07-01,KZ,national,quarterly,FDI_NET_INFLOW,4223.985437,million USD,nbk,2026-11-30,level,2026-11-30
 2009-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1709.920887,USD million,nbk,2026-11-30,level,2026-11-30
 2009-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,55.954995,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -36244,8 +36244,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2009-10-01,KZ,national,daily,EXCHANGE_RATE_RUB,5.03,KZT per RUB,nbk,2026-12-04,level,2026-12-04
 2009-10-01,KZ,national,quarterly,EXTERNAL_DEBT,111527.936479,million USD,nbk,2026-11-30,level,2026-11-30
 2009-10-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,7713.486148059756,USD million,nbk,2026-11-30,level,2026-11-30
-2009-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1712.5940899999998,million USD,nbk,2026-11-30,level,2026-12-04
-2009-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1425.3643,million USD,nbk,2026-11-30,level,2026-12-04
+2009-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1712.5940899999998,million USD,nbk,2026-12-04,level,2026-12-04
+2009-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1425.3643,million USD,nbk,2026-12-04,level,2026-12-04
 2009-10-01,KZ,national,quarterly,FDI_NET_INFLOW,3788.68818,million USD,nbk,2026-11-30,level,2026-11-30
 2009-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-516.254659,USD million,nbk,2026-11-30,level,2026-11-30
 2009-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,54.535975,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -37002,8 +37002,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2010-01-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2363980.7,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2010-01-01,KZ,national,quarterly,EXTERNAL_DEBT,112866.889315,million USD,nbk,2026-11-30,level,2026-11-30
 2010-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,6985.13707915833,USD million,nbk,2026-11-30,level,2026-11-30
-2010-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1560.9428599999999,million USD,nbk,2026-11-30,level,2026-12-04
-2010-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1360.36261,million USD,nbk,2026-11-30,level,2026-12-04
+2010-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1560.9428599999999,million USD,nbk,2026-12-04,level,2026-12-04
+2010-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1360.36261,million USD,nbk,2026-12-04,level,2026-12-04
 2010-01-01,KZ,national,quarterly,FDI_NET_INFLOW,3614.035621,million USD,nbk,2026-11-30,level,2026-11-30
 2010-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1242.347592,USD million,nbk,2026-11-30,level,2026-11-30
 2010-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,52.908726,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -37631,8 +37631,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2010-04-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2428138.9,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2010-04-01,KZ,national,quarterly,EXTERNAL_DEBT,110861.490026,million USD,nbk,2026-11-30,level,2026-11-30
 2010-04-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,7559.412910716865,USD million,nbk,2026-11-30,level,2026-11-30
-2010-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1563.65274,million USD,nbk,2026-11-30,level,2026-12-04
-2010-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1033.49659,million USD,nbk,2026-11-30,level,2026-12-04
+2010-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1563.65274,million USD,nbk,2026-12-04,level,2026-12-04
+2010-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1033.49659,million USD,nbk,2026-12-04,level,2026-12-04
 2010-04-01,KZ,national,quarterly,FDI_NET_INFLOW,2856.68099,million USD,nbk,2026-11-30,level,2026-11-30
 2010-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1821.164568,USD million,nbk,2026-11-30,level,2026-11-30
 2010-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,55.585764,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -38276,8 +38276,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2010-07-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2423203.6,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2010-07-01,KZ,national,quarterly,EXTERNAL_DEBT,113619.656893,million USD,nbk,2026-11-30,level,2026-11-30
 2010-07-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,6952.054259009334,USD million,nbk,2026-11-30,level,2026-11-30
-2010-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,776.7557099999999,million USD,nbk,2026-11-30,level,2026-12-04
-2010-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,779.85872,million USD,nbk,2026-11-30,level,2026-12-04
+2010-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,776.7557099999999,million USD,nbk,2026-12-04,level,2026-12-04
+2010-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,779.85872,million USD,nbk,2026-12-04,level,2026-12-04
 2010-07-01,KZ,national,quarterly,FDI_NET_INFLOW,2611.27724,million USD,nbk,2026-11-30,level,2026-11-30
 2010-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,6490.718657,USD million,nbk,2026-11-30,level,2026-11-30
 2010-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,54.954305,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -38930,8 +38930,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2010-10-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2652692.4,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2010-10-01,KZ,national,quarterly,EXTERNAL_DEBT,111518.69313,million USD,nbk,2026-11-30,level,2026-11-30
 2010-10-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,7087.075389537829,USD million,nbk,2026-11-30,level,2026-11-30
-2010-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2080.85813,million USD,nbk,2026-11-30,level,2026-12-04
-2010-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1566.05914,million USD,nbk,2026-11-30,level,2026-12-04
+2010-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2080.85813,million USD,nbk,2026-12-04,level,2026-12-04
+2010-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1566.05914,million USD,nbk,2026-12-04,level,2026-12-04
 2010-10-01,KZ,national,quarterly,FDI_NET_INFLOW,2468.72261,million USD,nbk,2026-11-30,level,2026-11-30
 2010-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1077.588682,USD million,nbk,2026-11-30,level,2026-11-30
 2010-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.794296,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -39696,8 +39696,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2011-01-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,3183230.8,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2011-01-01,KZ,national,quarterly,EXTERNAL_DEBT,118222.763569,million USD,nbk,2026-11-30,level,2026-11-30
 2011-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,8864.494787355383,USD million,nbk,2026-11-30,level,2026-11-30
-2011-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1629.71366,million USD,nbk,2026-11-30,level,2026-12-04
-2011-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1107.44905,million USD,nbk,2026-11-30,level,2026-12-04
+2011-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1629.71366,million USD,nbk,2026-12-04,level,2026-12-04
+2011-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1107.44905,million USD,nbk,2026-12-04,level,2026-12-04
 2011-01-01,KZ,national,quarterly,FDI_NET_INFLOW,4228.0962,million USD,nbk,2026-11-30,level,2026-11-30
 2011-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-2266.699102,USD million,nbk,2026-11-30,level,2026-11-30
 2011-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,60.663289,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -40367,8 +40367,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2011-04-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2452815.1,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2011-04-01,KZ,national,quarterly,EXTERNAL_DEBT,123359.159137,million USD,nbk,2026-11-30,level,2026-11-30
 2011-04-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,11006.615086755695,USD million,nbk,2026-11-30,level,2026-11-30
-2011-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,62.10650000000003,million USD,nbk,2026-11-30,level,2026-12-04
-2011-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-327.24941,million USD,nbk,2026-11-30,level,2026-12-04
+2011-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,62.10650000000003,million USD,nbk,2026-12-04,level,2026-12-04
+2011-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-327.24941,million USD,nbk,2026-12-04,level,2026-12-04
 2011-04-01,KZ,national,quarterly,FDI_NET_INFLOW,3598.31719,million USD,nbk,2026-11-30,level,2026-11-30
 2011-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,5745.629302,USD million,nbk,2026-11-30,level,2026-11-30
 2011-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,62.730544,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -41050,8 +41050,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2011-07-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2166571.1,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2011-07-01,KZ,national,quarterly,EXTERNAL_DEBT,124897.278808,million USD,nbk,2026-11-30,level,2026-11-30
 2011-07-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,9619.806130254932,USD million,nbk,2026-11-30,level,2026-11-30
-2011-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2436.04145,million USD,nbk,2026-11-30,level,2026-12-04
-2011-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1863.94749,million USD,nbk,2026-11-30,level,2026-12-04
+2011-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2436.04145,million USD,nbk,2026-12-04,level,2026-12-04
+2011-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1863.94749,million USD,nbk,2026-12-04,level,2026-12-04
 2011-07-01,KZ,national,quarterly,FDI_NET_INFLOW,4320.742617,million USD,nbk,2026-11-30,level,2026-11-30
 2011-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,2247.810675,USD million,nbk,2026-11-30,level,2026-11-30
 2011-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,60.358566,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -41746,8 +41746,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2011-10-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2378786.5,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2011-10-01,KZ,national,quarterly,EXTERNAL_DEBT,123708.361986,million USD,nbk,2026-11-30,level,2026-11-30
 2011-10-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,7689.542069542718,USD million,nbk,2026-11-30,level,2026-11-30
-2011-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1318.4685900000002,million USD,nbk,2026-11-30,level,2026-12-04
-2011-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,890.13982,million USD,nbk,2026-11-30,level,2026-12-04
+2011-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1318.4685900000002,million USD,nbk,2026-12-04,level,2026-12-04
+2011-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,890.13982,million USD,nbk,2026-12-04,level,2026-12-04
 2011-10-01,KZ,national,quarterly,FDI_NET_INFLOW,1825.913202,million USD,nbk,2026-11-30,level,2026-11-30
 2011-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,3804.343766,USD million,nbk,2026-11-30,level,2026-11-30
 2011-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,58.20329,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -42558,8 +42558,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2012-01-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2618145.7,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2012-01-01,KZ,national,quarterly,EXTERNAL_DEBT,125320.777887,million USD,nbk,2026-11-30,level,2026-11-30
 2012-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,7867.205424831576,USD million,nbk,2026-11-30,level,2026-11-30
-2012-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2077.23076,million USD,nbk,2026-11-30,level,2026-12-04
-2012-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1717.91974,million USD,nbk,2026-11-30,level,2026-12-04
+2012-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2077.23076,million USD,nbk,2026-12-04,level,2026-12-04
+2012-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1717.91974,million USD,nbk,2026-12-04,level,2026-12-04
 2012-01-01,KZ,national,quarterly,FDI_NET_INFLOW,5752.75145,million USD,nbk,2026-11-30,level,2026-11-30
 2012-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,447.861437,USD million,nbk,2026-11-30,level,2026-11-30
 2012-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,56.070088,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -43248,8 +43248,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2012-04-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2428138.9,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2012-04-01,KZ,national,quarterly,EXTERNAL_DEBT,129154.054921,million USD,nbk,2026-11-30,level,2026-11-30
 2012-04-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,7533.418782680172,USD million,nbk,2026-11-30,level,2026-11-30
-2012-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2629.57075,million USD,nbk,2026-11-30,level,2026-12-04
-2012-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1611.91074,million USD,nbk,2026-11-30,level,2026-12-04
+2012-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2629.57075,million USD,nbk,2026-12-04,level,2026-12-04
+2012-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1611.91074,million USD,nbk,2026-12-04,level,2026-12-04
 2012-04-01,KZ,national,quarterly,FDI_NET_INFLOW,2345.73803,million USD,nbk,2026-11-30,level,2026-11-30
 2012-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,133.54794,USD million,nbk,2026-11-30,level,2026-11-30
 2012-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.8654,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -43933,8 +43933,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2012-07-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2576196.1,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2012-07-01,KZ,national,quarterly,EXTERNAL_DEBT,132535.864969,million USD,nbk,2026-11-30,level,2026-11-30
 2012-07-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,8079.023063735607,USD million,nbk,2026-11-30,level,2026-11-30
-2012-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1819.4185000000002,million USD,nbk,2026-11-30,level,2026-12-04
-2012-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1675.92207,million USD,nbk,2026-11-30,level,2026-12-04
+2012-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1819.4185000000002,million USD,nbk,2026-12-04,level,2026-12-04
+2012-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1675.92207,million USD,nbk,2026-12-04,level,2026-12-04
 2012-07-01,KZ,national,quarterly,FDI_NET_INFLOW,3907.74268,million USD,nbk,2026-11-30,level,2026-11-30
 2012-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,3333.748429,USD million,nbk,2026-11-30,level,2026-11-30
 2012-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,55.783429,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -44637,8 +44637,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2012-10-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2699577.2,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2012-10-01,KZ,national,quarterly,EXTERNAL_DEBT,134414.115527,million USD,nbk,2026-11-30,level,2026-11-30
 2012-10-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,7922.372736139487,USD million,nbk,2026-11-30,level,2026-11-30
-2012-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,788.2836900000001,million USD,nbk,2026-11-30,level,2026-12-04
-2012-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,434.26789,million USD,nbk,2026-11-30,level,2026-12-04
+2012-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,788.2836900000001,million USD,nbk,2026-12-04,level,2026-12-04
+2012-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,434.26789,million USD,nbk,2026-12-04,level,2026-12-04
 2012-10-01,KZ,national,quarterly,FDI_NET_INFLOW,1330.766684,million USD,nbk,2026-11-30,level,2026-11-30
 2012-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1572.061819,USD million,nbk,2026-11-30,level,2026-11-30
 2012-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,58.089121,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -45451,8 +45451,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2013-01-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2489829.4,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2013-01-01,KZ,national,quarterly,EXTERNAL_DEBT,136918.219279,million USD,nbk,2026-11-30,level,2026-11-30
 2013-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,9086.335211072017,USD million,nbk,2026-11-30,level,2026-11-30
-2013-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2282.00615,million USD,nbk,2026-11-30,level,2026-12-04
-2013-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1792.7074,million USD,nbk,2026-11-30,level,2026-12-04
+2013-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2282.00615,million USD,nbk,2026-12-04,level,2026-12-04
+2013-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1792.7074,million USD,nbk,2026-12-04,level,2026-12-04
 2013-01-01,KZ,national,quarterly,FDI_NET_INFLOW,3990.40552,million USD,nbk,2026-11-30,level,2026-11-30
 2013-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1245.46354,USD million,nbk,2026-11-30,level,2026-11-30
 2013-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.526882,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -46186,8 +46186,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2013-04-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2433074.1,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2013-04-01,KZ,national,quarterly,EXTERNAL_DEBT,139691.461465,million USD,nbk,2026-11-30,level,2026-11-30
 2013-04-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,8322.415107087714,USD million,nbk,2026-11-30,level,2026-11-30
-2013-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1912.7569999999998,million USD,nbk,2026-11-30,level,2026-12-04
-2013-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1243.00975,million USD,nbk,2026-11-30,level,2026-12-04
+2013-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1912.7569999999998,million USD,nbk,2026-12-04,level,2026-12-04
+2013-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1243.00975,million USD,nbk,2026-12-04,level,2026-12-04
 2013-04-01,KZ,national,quarterly,FDI_NET_INFLOW,1925.680343,million USD,nbk,2026-11-30,level,2026-11-30
 2013-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1009.997894,USD million,nbk,2026-11-30,level,2026-11-30
 2013-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.378336,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -46930,8 +46930,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2013-07-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2650224.7,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2013-07-01,KZ,national,quarterly,EXTERNAL_DEBT,145554.801486,million USD,nbk,2026-11-30,level,2026-11-30
 2013-07-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,8328.272387194153,USD million,nbk,2026-11-30,level,2026-11-30
-2013-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1443.82917,million USD,nbk,2026-11-30,level,2026-12-04
-2013-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1269.7458,million USD,nbk,2026-11-30,level,2026-12-04
+2013-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1443.82917,million USD,nbk,2026-12-04,level,2026-12-04
+2013-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1269.7458,million USD,nbk,2026-12-04,level,2026-12-04
 2013-07-01,KZ,national,quarterly,FDI_NET_INFLOW,2302.472558,million USD,nbk,2026-11-30,level,2026-11-30
 2013-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,509.07076,USD million,nbk,2026-11-30,level,2026-11-30
 2013-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,53.082852,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -47683,8 +47683,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2013-10-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2929065.9,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2013-10-01,KZ,national,quarterly,EXTERNAL_DEBT,148162.713181,million USD,nbk,2026-11-30,level,2026-11-30
 2013-10-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,9186.042587141754,USD million,nbk,2026-11-30,level,2026-11-30
-2013-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1819.5673,million USD,nbk,2026-11-30,level,2026-12-04
-2013-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1409.92847,million USD,nbk,2026-11-30,level,2026-12-04
+2013-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1819.5673,million USD,nbk,2026-12-04,level,2026-12-04
+2013-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1409.92847,million USD,nbk,2026-12-04,level,2026-12-04
 2013-10-01,KZ,national,quarterly,FDI_NET_INFLOW,2102.441258,million USD,nbk,2026-11-30,level,2026-11-30
 2013-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-471.74938,USD million,nbk,2026-11-30,level,2026-11-30
 2013-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,54.07701,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -48548,8 +48548,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2014-01-01,KZ,national,quarterly,EXPORTS_GS_REAL_SA,2667498.1,"million KZT, average 2010 prices, seasonally adjusted",bns,2026-12-04,"seasonally and calendar adjusted, average 2010 prices, discrete quarter, as published; quarterly national accounts vintage -- see metadata",2026-12-04
 2014-01-01,KZ,national,quarterly,EXTERNAL_DEBT,150032.867457,million USD,nbk,2026-11-30,level,2026-11-30
 2014-01-01,KZ,national,quarterly,EXTERNAL_DEBT_SHORT_TERM,9468.069625827775,USD million,nbk,2026-11-30,level,2026-11-30
-2014-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2258.8574800000006,million USD,nbk,2026-11-30,level,2026-12-04
-2014-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2051.97652,million USD,nbk,2026-11-30,level,2026-12-04
+2014-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2258.8574800000006,million USD,nbk,2026-12-04,level,2026-12-04
+2014-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2051.97652,million USD,nbk,2026-12-04,level,2026-12-04
 2014-01-01,KZ,national,quarterly,FDI_NET_INFLOW,1902.24238,million USD,nbk,2026-11-30,level,2026-11-30
 2014-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,2472.201888,USD million,nbk,2026-11-30,level,2026-11-30
 2014-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,54.443615,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -49336,8 +49336,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2014-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,27122.437964,USD million,nbk,2026-11-30,level,2026-11-30
 2014-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,443.00593,USD million,nbk,2026-11-30,level,2026-11-30
 2014-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,11491.275404,USD million,nbk,2026-11-30,level,2026-11-30
-2014-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2512.845604,million USD,nbk,2026-11-30,level,2026-12-04
-2014-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2435.942374,million USD,nbk,2026-11-30,level,2026-12-04
+2014-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2512.845604,million USD,nbk,2026-12-04,level,2026-12-04
+2014-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2435.942374,million USD,nbk,2026-12-04,level,2026-12-04
 2014-04-01,KZ,national,quarterly,FDI_NET_INFLOW,2916.637745,million USD,nbk,2026-11-30,level,2026-11-30
 2014-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1527.025653,USD million,nbk,2026-11-30,level,2026-11-30
 2014-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,66.561338,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -50156,8 +50156,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2014-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,28824.689542,USD million,nbk,2026-11-30,level,2026-11-30
 2014-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,432.241568,USD million,nbk,2026-11-30,level,2026-11-30
 2014-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,12156.168741,USD million,nbk,2026-11-30,level,2026-11-30
-2014-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2757.7806299999997,million USD,nbk,2026-11-30,level,2026-12-04
-2014-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2328.42278,million USD,nbk,2026-11-30,level,2026-12-04
+2014-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2757.7806299999997,million USD,nbk,2026-12-04,level,2026-12-04
+2014-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2328.42278,million USD,nbk,2026-12-04,level,2026-12-04
 2014-07-01,KZ,national,quarterly,FDI_NET_INFLOW,3815.68426,million USD,nbk,2026-11-30,level,2026-11-30
 2014-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-4413.235227,USD million,nbk,2026-11-30,level,2026-11-30
 2014-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,62.922794,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -51025,8 +51025,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2014-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,28605.579708,USD million,nbk,2026-11-30,level,2026-11-30
 2014-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,428.178,USD million,nbk,2026-11-30,level,2026-11-30
 2014-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,12205.61944,USD million,nbk,2026-11-30,level,2026-11-30
-2014-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,888.24132,million USD,nbk,2026-11-30,level,2026-12-04
-2014-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,485.84195,million USD,nbk,2026-11-30,level,2026-12-04
+2014-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,888.24132,million USD,nbk,2026-12-04,level,2026-12-04
+2014-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,485.84195,million USD,nbk,2026-12-04,level,2026-12-04
 2014-10-01,KZ,national,quarterly,FDI_NET_INFLOW,-145.16807,million USD,nbk,2026-11-30,level,2026-11-30
 2014-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-3236.723093,USD million,nbk,2026-11-30,level,2026-11-30
 2014-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.693319,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -52055,8 +52055,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2015-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,27955.589157,USD million,nbk,2026-11-30,level,2026-11-30
 2015-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,416.327,USD million,nbk,2026-11-30,level,2026-11-30
 2015-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,11931.82402,USD million,nbk,2026-11-30,level,2026-11-30
-2015-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1570.0698499999999,million USD,nbk,2026-11-30,level,2026-12-04
-2015-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1315.91273,million USD,nbk,2026-11-30,level,2026-12-04
+2015-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1570.0698499999999,million USD,nbk,2026-12-04,level,2026-12-04
+2015-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1315.91273,million USD,nbk,2026-12-04,level,2026-12-04
 2015-01-01,KZ,national,quarterly,FDI_NET_INFLOW,524.476384,million USD,nbk,2026-11-30,level,2026-11-30
 2015-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-2314.69423,USD million,nbk,2026-11-30,level,2026-11-30
 2015-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,54.095994,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -52945,8 +52945,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2015-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,23356.125039,USD million,nbk,2026-11-30,level,2026-11-30
 2015-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,529.974,USD million,nbk,2026-11-30,level,2026-11-30
 2015-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,11549.656861,USD million,nbk,2026-11-30,level,2026-11-30
-2015-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,390.97360999999995,million USD,nbk,2026-11-30,level,2026-12-04
-2015-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,224.89215,million USD,nbk,2026-11-30,level,2026-12-04
+2015-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,390.97360999999995,million USD,nbk,2026-12-04,level,2026-12-04
+2015-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,224.89215,million USD,nbk,2026-12-04,level,2026-12-04
 2015-04-01,KZ,national,quarterly,FDI_NET_INFLOW,722.78386,million USD,nbk,2026-11-30,level,2026-11-30
 2015-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1604.457798,USD million,nbk,2026-11-30,level,2026-11-30
 2015-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,45.181589,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -53856,8 +53856,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2015-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,23820.885191,USD million,nbk,2026-11-30,level,2026-11-30
 2015-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,518.607,USD million,nbk,2026-11-30,level,2026-11-30
 2015-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10998.813206,USD million,nbk,2026-11-30,level,2026-11-30
-2015-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,975.2773099999999,million USD,nbk,2026-11-30,level,2026-12-04
-2015-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,530.12951,million USD,nbk,2026-11-30,level,2026-12-04
+2015-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,975.2773099999999,million USD,nbk,2026-12-04,level,2026-12-04
+2015-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,530.12951,million USD,nbk,2026-12-04,level,2026-12-04
 2015-07-01,KZ,national,quarterly,FDI_NET_INFLOW,1393.418327,million USD,nbk,2026-11-30,level,2026-11-30
 2015-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-3208.101348,USD million,nbk,2026-11-30,level,2026-11-30
 2015-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,47.216274,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -54778,8 +54778,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2015-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,22759.748914,USD million,nbk,2026-11-30,level,2026-11-30
 2015-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,475.718,USD million,nbk,2026-11-30,level,2026-11-30
 2015-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10147.058528,USD million,nbk,2026-11-30,level,2026-11-30
-2015-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,518.79565,million USD,nbk,2026-11-30,level,2026-12-04
-2015-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,638.37606,million USD,nbk,2026-11-30,level,2026-12-04
+2015-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,518.79565,million USD,nbk,2026-12-04,level,2026-12-04
+2015-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,638.37606,million USD,nbk,2026-12-04,level,2026-12-04
 2015-10-01,KZ,national,quarterly,FDI_NET_INFLOW,1415.934489,million USD,nbk,2026-11-30,level,2026-11-30
 2015-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-2528.469472,USD million,nbk,2026-11-30,level,2026-11-30
 2015-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.587335,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -55848,8 +55848,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2016-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,20256.144725,USD million,nbk,2026-11-30,level,2026-11-30
 2016-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,665.695,USD million,nbk,2026-11-30,level,2026-11-30
 2016-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,9865.311784,USD million,nbk,2026-11-30,level,2026-11-30
-2016-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1199.6146600000002,million USD,nbk,2026-11-30,level,2026-12-04
-2016-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,947.06142,million USD,nbk,2026-11-30,level,2026-12-04
+2016-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1199.6146600000002,million USD,nbk,2026-12-04,level,2026-12-04
+2016-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,947.06142,million USD,nbk,2026-12-04,level,2026-12-04
 2016-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2434.808394,million USD,nbk,2026-11-30,level,2026-11-30
 2016-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1075.507929,USD million,nbk,2026-11-30,level,2026-11-30
 2016-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,60.178571,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -56774,8 +56774,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2016-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,20051.69609,USD million,nbk,2026-11-30,level,2026-11-30
 2016-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,663.301,USD million,nbk,2026-11-30,level,2026-11-30
 2016-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,9870.285953,USD million,nbk,2026-11-30,level,2026-11-30
-2016-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1488.1966999999997,million USD,nbk,2026-11-30,level,2026-12-04
-2016-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1251.57056,million USD,nbk,2026-11-30,level,2026-12-04
+2016-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1488.1966999999997,million USD,nbk,2026-12-04,level,2026-12-04
+2016-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1251.57056,million USD,nbk,2026-12-04,level,2026-12-04
 2016-04-01,KZ,national,quarterly,FDI_NET_INFLOW,1170.129035,million USD,nbk,2026-11-30,level,2026-11-30
 2016-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-3218.197998,USD million,nbk,2026-11-30,level,2026-11-30
 2016-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.358289,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -57728,8 +57728,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2016-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,22830.472181,USD million,nbk,2026-11-30,level,2026-11-30
 2016-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,651.808,USD million,nbk,2026-11-30,level,2026-11-30
 2016-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10007.533211,USD million,nbk,2026-11-30,level,2026-11-30
-2016-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1313.56895,million USD,nbk,2026-11-30,level,2026-12-04
-2016-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,602.14844,million USD,nbk,2026-11-30,level,2026-12-04
+2016-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1313.56895,million USD,nbk,2026-12-04,level,2026-12-04
+2016-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,602.14844,million USD,nbk,2026-12-04,level,2026-12-04
 2016-07-01,KZ,national,quarterly,FDI_NET_INFLOW,2508.685631,million USD,nbk,2026-11-30,level,2026-11-30
 2016-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-2244.505217,USD million,nbk,2026-11-30,level,2026-11-30
 2016-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,58.217962,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -58685,8 +58685,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2016-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,23141.433792,USD million,nbk,2026-11-30,level,2026-11-30
 2016-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,581.369,USD million,nbk,2026-11-30,level,2026-11-30
 2016-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10152.564477,USD million,nbk,2026-11-30,level,2026-11-30
-2016-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3206.215251,million USD,nbk,2026-11-30,level,2026-12-04
-2016-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2939.366741,million USD,nbk,2026-11-30,level,2026-12-04
+2016-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3206.215251,million USD,nbk,2026-12-04,level,2026-12-04
+2016-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2939.366741,million USD,nbk,2026-12-04,level,2026-12-04
 2016-10-01,KZ,national,quarterly,FDI_NET_INFLOW,2400.693277,million USD,nbk,2026-11-30,level,2026-11-30
 2016-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1358.862254,USD million,nbk,2026-11-30,level,2026-11-30
 2016-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.662292,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -59806,8 +59806,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2017-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,17092.590884,USD million,nbk,2026-11-30,level,2026-11-30
 2017-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,828.339,USD million,nbk,2026-11-30,level,2026-11-30
 2017-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,9877.2484,USD million,nbk,2026-11-30,level,2026-11-30
-2017-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3171.0200270000005,million USD,nbk,2026-11-30,level,2026-12-04
-2017-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2932.887677,million USD,nbk,2026-11-30,level,2026-12-04
+2017-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3171.0200270000005,million USD,nbk,2026-12-04,level,2026-12-04
+2017-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2932.887677,million USD,nbk,2026-12-04,level,2026-12-04
 2017-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2680.605064,million USD,nbk,2026-11-30,level,2026-11-30
 2017-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1608.850635,USD million,nbk,2026-11-30,level,2026-11-30
 2017-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,56.430585,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -60731,8 +60731,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2017-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,22864.450218,USD million,nbk,2026-11-30,level,2026-11-30
 2017-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,823.512,USD million,nbk,2026-11-30,level,2026-11-30
 2017-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,9732.458387,USD million,nbk,2026-11-30,level,2026-11-30
-2017-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2666.041876,million USD,nbk,2026-11-30,level,2026-12-04
-2017-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2472.283946,million USD,nbk,2026-11-30,level,2026-12-04
+2017-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2666.041876,million USD,nbk,2026-12-04,level,2026-12-04
+2017-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2472.283946,million USD,nbk,2026-12-04,level,2026-12-04
 2017-04-01,KZ,national,quarterly,FDI_NET_INFLOW,1690.135638,million USD,nbk,2026-11-30,level,2026-11-30
 2017-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-482.7823,USD million,nbk,2026-11-30,level,2026-11-30
 2017-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.508772,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -61677,8 +61677,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2017-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,25117.067826,USD million,nbk,2026-11-30,level,2026-11-30
 2017-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,716.032,USD million,nbk,2026-11-30,level,2026-11-30
 2017-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,9738.125057,USD million,nbk,2026-11-30,level,2026-11-30
-2017-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2328.4857,million USD,nbk,2026-11-30,level,2026-12-04
-2017-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2445.88216,million USD,nbk,2026-11-30,level,2026-12-04
+2017-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2328.4857,million USD,nbk,2026-12-04,level,2026-12-04
+2017-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2445.88216,million USD,nbk,2026-12-04,level,2026-12-04
 2017-07-01,KZ,national,quarterly,FDI_NET_INFLOW,16.963638,million USD,nbk,2026-11-30,level,2026-11-30
 2017-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-3954.109438,USD million,nbk,2026-11-30,level,2026-11-30
 2017-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,55.37821,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -62634,8 +62634,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2017-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,26324.904053,USD million,nbk,2026-11-30,level,2026-11-30
 2017-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,942.301,USD million,nbk,2026-11-30,level,2026-11-30
 2017-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10225.035771,USD million,nbk,2026-11-30,level,2026-11-30
-2017-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2042.61556,million USD,nbk,2026-11-30,level,2026-12-04
-2017-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1763.27258,million USD,nbk,2026-11-30,level,2026-12-04
+2017-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2042.61556,million USD,nbk,2026-12-04,level,2026-12-04
+2017-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1763.27258,million USD,nbk,2026-12-04,level,2026-12-04
 2017-10-01,KZ,national,quarterly,FDI_NET_INFLOW,326.37649,million USD,nbk,2026-11-30,level,2026-11-30
 2017-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,522.56489,USD million,nbk,2026-11-30,level,2026-11-30
 2017-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,58.599382,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -63767,8 +63767,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2018-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,27326.695555,USD million,nbk,2026-11-30,level,2026-11-30
 2018-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1314.137,USD million,nbk,2026-11-30,level,2026-11-30
 2018-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10150.369911,USD million,nbk,2026-11-30,level,2026-11-30
-2018-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3701.5260699999994,million USD,nbk,2026-11-30,level,2026-12-04
-2018-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3393.30835,million USD,nbk,2026-11-30,level,2026-12-04
+2018-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3701.5260699999994,million USD,nbk,2026-12-04,level,2026-12-04
+2018-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3393.30835,million USD,nbk,2026-12-04,level,2026-12-04
 2018-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2894.61363,million USD,nbk,2026-11-30,level,2026-11-30
 2018-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1246.869276,USD million,nbk,2026-11-30,level,2026-11-30
 2018-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,56.829766,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -64760,8 +64760,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2018-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,27073.457499,USD million,nbk,2026-11-30,level,2026-11-30
 2018-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1319.72,USD million,nbk,2026-11-30,level,2026-11-30
 2018-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10146.201215,USD million,nbk,2026-11-30,level,2026-11-30
-2018-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2993.1047,million USD,nbk,2026-11-30,level,2026-12-04
-2018-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2826.14992,million USD,nbk,2026-11-30,level,2026-12-04
+2018-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2993.1047,million USD,nbk,2026-12-04,level,2026-12-04
+2018-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2826.14992,million USD,nbk,2026-12-04,level,2026-12-04
 2018-04-01,KZ,national,quarterly,FDI_NET_INFLOW,297.32458,million USD,nbk,2026-11-30,level,2026-11-30
 2018-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,770.595905,USD million,nbk,2026-11-30,level,2026-11-30
 2018-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,56.323579,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -65747,8 +65747,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2018-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,26409.291242,USD million,nbk,2026-11-30,level,2026-11-30
 2018-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1506.993,USD million,nbk,2026-11-30,level,2026-11-30
 2018-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10569.360366,USD million,nbk,2026-11-30,level,2026-11-30
-2018-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3163.7375899999997,million USD,nbk,2026-11-30,level,2026-12-04
-2018-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3050.20783,million USD,nbk,2026-11-30,level,2026-12-04
+2018-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3163.7375899999997,million USD,nbk,2026-12-04,level,2026-12-04
+2018-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3050.20783,million USD,nbk,2026-12-04,level,2026-12-04
 2018-07-01,KZ,national,quarterly,FDI_NET_INFLOW,1417.32302,million USD,nbk,2026-11-30,level,2026-11-30
 2018-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-311.972239,USD million,nbk,2026-11-30,level,2026-11-30
 2018-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,56.626309,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -66759,8 +66759,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2018-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,23984.815384,USD million,nbk,2026-11-30,level,2026-11-30
 2018-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1548.293,USD million,nbk,2026-11-30,level,2026-11-30
 2018-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,11111.309497,USD million,nbk,2026-11-30,level,2026-11-30
-2018-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3762.55325,million USD,nbk,2026-11-30,level,2026-12-04
-2018-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2871.36745,million USD,nbk,2026-11-30,level,2026-12-04
+2018-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3762.55325,million USD,nbk,2026-12-04,level,2026-12-04
+2018-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2871.36745,million USD,nbk,2026-12-04,level,2026-12-04
 2018-10-01,KZ,national,quarterly,FDI_NET_INFLOW,-711.502595,million USD,nbk,2026-11-30,level,2026-11-30
 2018-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,984.781808,USD million,nbk,2026-11-30,level,2026-11-30
 2018-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,58.584724,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -67926,8 +67926,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2019-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,22690.590795,USD million,nbk,2026-11-30,level,2026-11-30
 2019-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1590.173,USD million,nbk,2026-11-30,level,2026-11-30
 2019-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10689.887129,USD million,nbk,2026-11-30,level,2026-11-30
-2019-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3571.8557600000004,million USD,nbk,2026-11-30,level,2026-12-04
-2019-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3269.49321,million USD,nbk,2026-11-30,level,2026-12-04
+2019-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3571.8557600000004,million USD,nbk,2026-12-04,level,2026-12-04
+2019-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3269.49321,million USD,nbk,2026-12-04,level,2026-12-04
 2019-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2875.63331,million USD,nbk,2026-11-30,level,2026-11-30
 2019-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,3118.329105,USD million,nbk,2026-11-30,level,2026-11-30
 2019-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,56.301587,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -68923,8 +68923,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2019-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,21801.886344,USD million,nbk,2026-11-30,level,2026-11-30
 2019-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1591.288,USD million,nbk,2026-11-30,level,2026-11-30
 2019-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10572.139184,USD million,nbk,2026-11-30,level,2026-11-30
-2019-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3747.260838,million USD,nbk,2026-11-30,level,2026-12-04
-2019-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3238.544128,million USD,nbk,2026-11-30,level,2026-12-04
+2019-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3747.260838,million USD,nbk,2026-12-04,level,2026-12-04
+2019-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3238.544128,million USD,nbk,2026-12-04,level,2026-12-04
 2019-04-01,KZ,national,quarterly,FDI_NET_INFLOW,-1442.792633,million USD,nbk,2026-11-30,level,2026-11-30
 2019-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,72.483793,USD million,nbk,2026-11-30,level,2026-11-30
 2019-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.539185,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -69938,8 +69938,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2019-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,20946.530459,USD million,nbk,2026-11-30,level,2026-11-30
 2019-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1745.954,USD million,nbk,2026-11-30,level,2026-11-30
 2019-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10647.370747,USD million,nbk,2026-11-30,level,2026-11-30
-2019-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3454.5582099999997,million USD,nbk,2026-11-30,level,2026-12-04
-2019-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3025.16655,million USD,nbk,2026-11-30,level,2026-12-04
+2019-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3454.5582099999997,million USD,nbk,2026-12-04,level,2026-12-04
+2019-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3025.16655,million USD,nbk,2026-12-04,level,2026-12-04
 2019-07-01,KZ,national,quarterly,FDI_NET_INFLOW,817.19235,million USD,nbk,2026-11-30,level,2026-11-30
 2019-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-769.72313,USD million,nbk,2026-11-30,level,2026-11-30
 2019-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.211688,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -70974,8 +70974,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2019-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,20856.757858,USD million,nbk,2026-11-30,level,2026-11-30
 2019-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1417.947,USD million,nbk,2026-11-30,level,2026-11-30
 2019-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10940.649745,USD million,nbk,2026-11-30,level,2026-11-30
-2019-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2909.4009399999995,million USD,nbk,2026-11-30,level,2026-12-04
-2019-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2635.43513,million USD,nbk,2026-11-30,level,2026-12-04
+2019-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2909.4009399999995,million USD,nbk,2026-12-04,level,2026-12-04
+2019-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2635.43513,million USD,nbk,2026-12-04,level,2026-12-04
 2019-10-01,KZ,national,quarterly,FDI_NET_INFLOW,1034.148034,million USD,nbk,2026-11-30,level,2026-11-30
 2019-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1122.727201,USD million,nbk,2026-11-30,level,2026-11-30
 2019-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.105425,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -72199,8 +72199,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,19054.583347,USD million,nbk,2026-11-30,level,2026-11-30
 2020-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1564.101,USD million,nbk,2026-11-30,level,2026-11-30
 2020-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10751.443389,USD million,nbk,2026-11-30,level,2026-11-30
-2020-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2469.83838,million USD,nbk,2026-11-30,level,2026-12-04
-2020-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2144.29531,million USD,nbk,2026-11-30,level,2026-12-04
+2020-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2469.83838,million USD,nbk,2026-12-04,level,2026-12-04
+2020-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2144.29531,million USD,nbk,2026-12-04,level,2026-12-04
 2020-01-01,KZ,national,quarterly,FDI_NET_INFLOW,1126.520761,million USD,nbk,2026-11-30,level,2026-11-30
 2020-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-904.845717,USD million,nbk,2026-11-30,level,2026-11-30
 2020-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,56.230863,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -73276,8 +73276,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,17016.475941,USD million,nbk,2026-11-30,level,2026-11-30
 2020-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1537.684,USD million,nbk,2026-11-30,level,2026-11-30
 2020-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10178.788585,USD million,nbk,2026-11-30,level,2026-11-30
-2020-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1924.4752499999997,million USD,nbk,2026-11-30,level,2026-12-04
-2020-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1472.8327,million USD,nbk,2026-11-30,level,2026-12-04
+2020-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1924.4752499999997,million USD,nbk,2026-12-04,level,2026-12-04
+2020-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1472.8327,million USD,nbk,2026-12-04,level,2026-12-04
 2020-04-01,KZ,national,quarterly,FDI_NET_INFLOW,1425.519844,million USD,nbk,2026-11-30,level,2026-11-30
 2020-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-5205.384567,USD million,nbk,2026-11-30,level,2026-11-30
 2020-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,55.645161,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -74337,8 +74337,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,19055.962026,USD million,nbk,2026-11-30,level,2026-11-30
 2020-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1598.84,USD million,nbk,2026-11-30,level,2026-11-30
 2020-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10573.071964,USD million,nbk,2026-11-30,level,2026-11-30
-2020-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1847.5436699999998,million USD,nbk,2026-11-30,level,2026-12-04
-2020-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1339.33695,million USD,nbk,2026-11-30,level,2026-12-04
+2020-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1847.5436699999998,million USD,nbk,2026-12-04,level,2026-12-04
+2020-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1339.33695,million USD,nbk,2026-12-04,level,2026-12-04
 2020-07-01,KZ,national,quarterly,FDI_NET_INFLOW,165.018106,million USD,nbk,2026-11-30,level,2026-11-30
 2020-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-2786.229651,USD million,nbk,2026-11-30,level,2026-11-30
 2020-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,53.918254,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -75429,8 +75429,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,19842.226717,USD million,nbk,2026-11-30,level,2026-11-30
 2020-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1656.123,USD million,nbk,2026-11-30,level,2026-11-30
 2020-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10741.925848,USD million,nbk,2026-11-30,level,2026-11-30
-2020-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1984.65267,million USD,nbk,2026-11-30,level,2026-12-04
-2020-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1494.32726,million USD,nbk,2026-11-30,level,2026-12-04
+2020-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1984.65267,million USD,nbk,2026-12-04,level,2026-12-04
+2020-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1494.32726,million USD,nbk,2026-12-04,level,2026-12-04
 2020-10-01,KZ,national,quarterly,FDI_NET_INFLOW,952.584054,million USD,nbk,2026-11-30,level,2026-11-30
 2020-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-5088.549054,USD million,nbk,2026-11-30,level,2026-11-30
 2020-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,56.379731,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -76687,8 +76687,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,19922.194239,USD million,nbk,2026-11-30,level,2026-11-30
 2021-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1636.032,USD million,nbk,2026-11-30,level,2026-11-30
 2021-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10553.928062,USD million,nbk,2026-11-30,level,2026-11-30
-2021-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2569.9441899999997,million USD,nbk,2026-11-30,level,2026-12-04
-2021-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2068.42498,million USD,nbk,2026-11-30,level,2026-12-04
+2021-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2569.9441899999997,million USD,nbk,2026-12-04,level,2026-12-04
+2021-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2068.42498,million USD,nbk,2026-12-04,level,2026-12-04
 2021-01-01,KZ,national,quarterly,FDI_NET_INFLOW,206.280745,million USD,nbk,2026-11-30,level,2026-11-30
 2021-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-402.894651,USD million,nbk,2026-11-30,level,2026-11-30
 2021-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.560085,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -77766,8 +77766,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,19844.689914,USD million,nbk,2026-11-30,level,2026-11-30
 2021-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1679.382,USD million,nbk,2026-11-30,level,2026-11-30
 2021-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,10760.266642,USD million,nbk,2026-11-30,level,2026-11-30
-2021-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2986.94305,million USD,nbk,2026-11-30,level,2026-12-04
-2021-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2124.62752,million USD,nbk,2026-11-30,level,2026-12-04
+2021-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2986.94305,million USD,nbk,2026-12-04,level,2026-12-04
+2021-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2124.62752,million USD,nbk,2026-12-04,level,2026-12-04
 2021-04-01,KZ,national,quarterly,FDI_NET_INFLOW,1122.71464,million USD,nbk,2026-11-30,level,2026-11-30
 2021-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-2335.181491,USD million,nbk,2026-11-30,level,2026-11-30
 2021-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.38825,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -78857,8 +78857,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,20596.795374,USD million,nbk,2026-11-30,level,2026-11-30
 2021-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1737.289,USD million,nbk,2026-11-30,level,2026-11-30
 2021-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,11387.497484,USD million,nbk,2026-11-30,level,2026-11-30
-2021-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3467.29376,million USD,nbk,2026-11-30,level,2026-12-04
-2021-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2234.80476,million USD,nbk,2026-11-30,level,2026-12-04
+2021-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3467.29376,million USD,nbk,2026-12-04,level,2026-12-04
+2021-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2234.80476,million USD,nbk,2026-12-04,level,2026-12-04
 2021-07-01,KZ,national,quarterly,FDI_NET_INFLOW,2349.42844,million USD,nbk,2026-11-30,level,2026-11-30
 2021-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-3467.437175,USD million,nbk,2026-11-30,level,2026-11-30
 2021-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,60.872848,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -79976,8 +79976,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,20812.412192,USD million,nbk,2026-11-30,level,2026-11-30
 2021-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,1897.687,USD million,nbk,2026-11-30,level,2026-11-30
 2021-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,11777.725637,USD million,nbk,2026-11-30,level,2026-11-30
-2021-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,699.64761,million USD,nbk,2026-11-30,level,2026-12-04
-2021-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,216.77269,million USD,nbk,2026-11-30,level,2026-12-04
+2021-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,699.64761,million USD,nbk,2026-12-04,level,2026-12-04
+2021-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,216.77269,million USD,nbk,2026-12-04,level,2026-12-04
 2021-10-01,KZ,national,quarterly,FDI_NET_INFLOW,-325.17931,million USD,nbk,2026-11-30,level,2026-11-30
 2021-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,3929.334441,USD million,nbk,2026-11-30,level,2026-11-30
 2021-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,62.597715,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -81283,8 +81283,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,21591.120591,USD million,nbk,2026-11-30,level,2026-11-30
 2022-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2260.34064,USD million,nbk,2026-11-30,level,2026-11-30
 2022-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,11982.176696,USD million,nbk,2026-11-30,level,2026-11-30
-2022-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3572.5809299999996,million USD,nbk,2026-11-30,level,2026-12-04
-2022-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2893.89245,million USD,nbk,2026-11-30,level,2026-12-04
+2022-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3572.5809299999996,million USD,nbk,2026-12-04,level,2026-12-04
+2022-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2893.89245,million USD,nbk,2026-12-04,level,2026-12-04
 2022-01-01,KZ,national,quarterly,FDI_NET_INFLOW,1771.28898,million USD,nbk,2026-11-30,level,2026-11-30
 2022-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,4607.761789,USD million,nbk,2026-11-30,level,2026-11-30
 2022-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,61.536154,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -82403,8 +82403,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,18039.914528,USD million,nbk,2026-11-30,level,2026-11-30
 2022-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2254.786,USD million,nbk,2026-11-30,level,2026-11-30
 2022-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,11952.8878,USD million,nbk,2026-11-30,level,2026-11-30
-2022-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2437.41257,million USD,nbk,2026-11-30,level,2026-12-04
-2022-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1938.62856,million USD,nbk,2026-11-30,level,2026-12-04
+2022-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2437.41257,million USD,nbk,2026-12-04,level,2026-12-04
+2022-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1938.62856,million USD,nbk,2026-12-04,level,2026-12-04
 2022-04-01,KZ,national,quarterly,FDI_NET_INFLOW,403.921307,million USD,nbk,2026-11-30,level,2026-11-30
 2022-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,3314.275075,USD million,nbk,2026-11-30,level,2026-11-30
 2022-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,65.461908,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -83543,8 +83543,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,18302.148183,USD million,nbk,2026-11-30,level,2026-11-30
 2022-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2512.16,USD million,nbk,2026-11-30,level,2026-11-30
 2022-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,13300.960036,USD million,nbk,2026-11-30,level,2026-11-30
-2022-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,4055.8354200000003,million USD,nbk,2026-11-30,level,2026-12-04
-2022-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3417.75388,million USD,nbk,2026-11-30,level,2026-12-04
+2022-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,4055.8354200000003,million USD,nbk,2026-12-04,level,2026-12-04
+2022-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,3417.75388,million USD,nbk,2026-12-04,level,2026-12-04
 2022-07-01,KZ,national,quarterly,FDI_NET_INFLOW,4668.345663,million USD,nbk,2026-11-30,level,2026-11-30
 2022-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,73.270242,USD million,nbk,2026-11-30,level,2026-11-30
 2022-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,65.544584,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -84692,8 +84692,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,18272.162851,USD million,nbk,2026-11-30,level,2026-11-30
 2022-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2403.851,USD million,nbk,2026-11-30,level,2026-11-30
 2022-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,13887.467759,USD million,nbk,2026-11-30,level,2026-11-30
-2022-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2014.16583,million USD,nbk,2026-11-30,level,2026-12-04
-2022-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1337.86061,million USD,nbk,2026-11-30,level,2026-12-04
+2022-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2014.16583,million USD,nbk,2026-12-04,level,2026-12-04
+2022-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1337.86061,million USD,nbk,2026-12-04,level,2026-12-04
 2022-10-01,KZ,national,quarterly,FDI_NET_INFLOW,-301.459891,million USD,nbk,2026-11-30,level,2026-11-30
 2022-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-276.831333,USD million,nbk,2026-11-30,level,2026-11-30
 2022-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,63.669065,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -86032,8 +86032,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,15874.467499,USD million,nbk,2026-11-30,level,2026-11-30
 2023-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2365.699,USD million,nbk,2026-11-30,level,2026-11-30
 2023-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,13303.024927,USD million,nbk,2026-11-30,level,2026-11-30
-2023-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3532.26756,million USD,nbk,2026-11-30,level,2026-12-04
-2023-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2756.62361,million USD,nbk,2026-11-30,level,2026-12-04
+2023-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3532.26756,million USD,nbk,2026-12-04,level,2026-12-04
+2023-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2756.62361,million USD,nbk,2026-12-04,level,2026-12-04
 2023-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2662.456823,million USD,nbk,2026-11-30,level,2026-11-30
 2023-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,367.120334,USD million,nbk,2026-11-30,level,2026-11-30
 2023-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,62.031529,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -87237,8 +87237,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,15764.46715,USD million,nbk,2026-11-30,level,2026-11-30
 2023-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2414.534,USD million,nbk,2026-11-30,level,2026-11-30
 2023-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,14023.608018,USD million,nbk,2026-11-30,level,2026-11-30
-2023-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2074.22613,million USD,nbk,2026-11-30,level,2026-12-04
-2023-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1590.89736,million USD,nbk,2026-11-30,level,2026-12-04
+2023-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2074.22613,million USD,nbk,2026-12-04,level,2026-12-04
+2023-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1590.89736,million USD,nbk,2026-12-04,level,2026-12-04
 2023-04-01,KZ,national,quarterly,FDI_NET_INFLOW,1476.959941,million USD,nbk,2026-11-30,level,2026-11-30
 2023-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1199.841612,USD million,nbk,2026-11-30,level,2026-11-30
 2023-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.702823,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -88444,8 +88444,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,15389.866862,USD million,nbk,2026-11-30,level,2026-11-30
 2023-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2488.337,USD million,nbk,2026-11-30,level,2026-11-30
 2023-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,14744.775798,USD million,nbk,2026-11-30,level,2026-11-30
-2023-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3069.88579,million USD,nbk,2026-11-30,level,2026-12-04
-2023-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2558.54031,million USD,nbk,2026-11-30,level,2026-12-04
+2023-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,3069.88579,million USD,nbk,2026-12-04,level,2026-12-04
+2023-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,2558.54031,million USD,nbk,2026-12-04,level,2026-12-04
 2023-07-01,KZ,national,quarterly,FDI_NET_INFLOW,468.012017,million USD,nbk,2026-11-30,level,2026-11-30
 2023-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,747.108013,USD million,nbk,2026-11-30,level,2026-11-30
 2023-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.480666,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -89585,8 +89585,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,15626.215984,USD million,nbk,2026-11-30,level,2026-11-30
 2023-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2444.374501,USD million,nbk,2026-11-30,level,2026-11-30
 2023-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,14972.01752,USD million,nbk,2026-11-30,level,2026-11-30
-2023-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,-49.60741700000006,million USD,nbk,2026-11-30,level,2026-12-04
-2023-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-1100.760047,million USD,nbk,2026-11-30,level,2026-12-04
+2023-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,-49.60741700000006,million USD,nbk,2026-12-04,level,2026-12-04
+2023-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-1100.760047,million USD,nbk,2026-12-04,level,2026-12-04
 2023-10-01,KZ,national,quarterly,FDI_NET_INFLOW,-1016.17856,million USD,nbk,2026-11-30,level,2026-11-30
 2023-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-1600.300265,USD million,nbk,2026-11-30,level,2026-11-30
 2023-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,58.316039,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -90996,8 +90996,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,15693.367427,USD million,nbk,2026-11-30,level,2026-11-30
 2024-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2772.82959,USD million,nbk,2026-11-30,level,2026-11-30
 2024-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,14512.243598,USD million,nbk,2026-11-30,level,2026-11-30
-2024-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2330.29135,million USD,nbk,2026-11-30,level,2026-12-04
-2024-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1829.21547,million USD,nbk,2026-11-30,level,2026-12-04
+2024-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,2330.29135,million USD,nbk,2026-12-04,level,2026-12-04
+2024-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1829.21547,million USD,nbk,2026-12-04,level,2026-12-04
 2024-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2383.307878,million USD,nbk,2026-11-30,level,2026-11-30
 2024-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-713.875321,USD million,nbk,2026-11-30,level,2026-11-30
 2024-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.501477,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -92214,8 +92214,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,15516.172519,USD million,nbk,2026-11-30,level,2026-11-30
 2024-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2786.00463,USD million,nbk,2026-11-30,level,2026-11-30
 2024-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,14869.846881,USD million,nbk,2026-11-30,level,2026-11-30
-2024-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1674.1452100000001,million USD,nbk,2026-11-30,level,2026-12-04
-2024-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,530.43106,million USD,nbk,2026-11-30,level,2026-12-04
+2024-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1674.1452100000001,million USD,nbk,2026-12-04,level,2026-12-04
+2024-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,530.43106,million USD,nbk,2026-12-04,level,2026-12-04
 2024-04-01,KZ,national,quarterly,FDI_NET_INFLOW,-315.165556,million USD,nbk,2026-11-30,level,2026-11-30
 2024-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1233.791491,USD million,nbk,2026-11-30,level,2026-11-30
 2024-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.216647,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -93435,8 +93435,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,16788.513096,USD million,nbk,2026-11-30,level,2026-11-30
 2024-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2916.52206,USD million,nbk,2026-11-30,level,2026-11-30
 2024-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,15700.051481,USD million,nbk,2026-11-30,level,2026-11-30
-2024-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,871.89548,million USD,nbk,2026-11-30,level,2026-12-04
-2024-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,28.31237,million USD,nbk,2026-11-30,level,2026-12-04
+2024-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,871.89548,million USD,nbk,2026-12-04,level,2026-12-04
+2024-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,28.31237,million USD,nbk,2026-12-04,level,2026-12-04
 2024-07-01,KZ,national,quarterly,FDI_NET_INFLOW,-1515.72186,million USD,nbk,2026-11-30,level,2026-11-30
 2024-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-754.20349,USD million,nbk,2026-11-30,level,2026-11-30
 2024-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.791826,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -94671,8 +94671,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,16690.231006,USD million,nbk,2026-11-30,level,2026-11-30
 2024-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2917.3364,USD million,nbk,2026-11-30,level,2026-11-30
 2024-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,15322.712619,USD million,nbk,2026-11-30,level,2026-11-30
-2024-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1496.17694,million USD,nbk,2026-11-30,level,2026-12-04
-2024-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,721.14563,million USD,nbk,2026-11-30,level,2026-12-04
+2024-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1496.17694,million USD,nbk,2026-12-04,level,2026-12-04
+2024-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,721.14563,million USD,nbk,2026-12-04,level,2026-12-04
 2024-10-01,KZ,national,quarterly,FDI_NET_INFLOW,-347.43038,million USD,nbk,2026-11-30,level,2026-11-30
 2024-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-3588.017666,USD million,nbk,2026-11-30,level,2026-11-30
 2024-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.331976,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -96098,8 +96098,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,16933.540604,USD million,nbk,2026-11-30,level,2026-11-30
 2025-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,2973.9116,USD million,nbk,2026-11-30,level,2026-11-30
 2025-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,14714.626651,USD million,nbk,2026-11-30,level,2026-11-30
-2025-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1297.05987,million USD,nbk,2026-11-30,level,2026-12-04
-2025-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1036.9852,million USD,nbk,2026-11-30,level,2026-12-04
+2025-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1297.05987,million USD,nbk,2026-12-04,level,2026-12-04
+2025-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1036.9852,million USD,nbk,2026-12-04,level,2026-12-04
 2025-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2881.89961,million USD,nbk,2026-11-30,level,2026-11-30
 2025-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,732.744262,USD million,nbk,2026-11-30,level,2026-11-30
 2025-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,57.789382,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -97336,8 +97336,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,17402.447997,USD million,nbk,2026-11-30,level,2026-11-30
 2025-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,3115.21111,USD million,nbk,2026-11-30,level,2026-11-30
 2025-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,16102.417649,USD million,nbk,2026-11-30,level,2026-11-30
-2025-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,362.88947,million USD,nbk,2026-11-30,level,2026-12-04
-2025-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-312.07611,million USD,nbk,2026-11-30,level,2026-12-04
+2025-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,362.88947,million USD,nbk,2026-12-04,level,2026-12-04
+2025-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-312.07611,million USD,nbk,2026-12-04,level,2026-12-04
 2025-04-01,KZ,national,quarterly,FDI_NET_INFLOW,-1953.4107,million USD,nbk,2026-11-30,level,2026-11-30
 2025-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,2114.425759,USD million,nbk,2026-11-30,level,2026-11-30
 2025-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.855072,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -98580,8 +98580,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,18900.410573,USD million,nbk,2026-11-30,level,2026-11-30
 2025-07-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,3194.28263,USD million,nbk,2026-11-30,level,2026-11-30
 2025-07-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,17265.203236,USD million,nbk,2026-11-30,level,2026-11-30
-2025-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1002.5624199999999,million USD,nbk,2026-11-30,level,2026-12-04
-2025-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-36.65596,million USD,nbk,2026-11-30,level,2026-12-04
+2025-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1002.5624199999999,million USD,nbk,2026-12-04,level,2026-12-04
+2025-07-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-36.65596,million USD,nbk,2026-12-04,level,2026-12-04
 2025-07-01,KZ,national,quarterly,FDI_NET_INFLOW,716.250537,million USD,nbk,2026-11-30,level,2026-11-30
 2025-07-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-909.521501,USD million,nbk,2026-11-30,level,2026-11-30
 2025-07-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.542427,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -99848,8 +99848,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,20825.354384,USD million,nbk,2026-11-30,level,2026-11-30
 2025-10-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,3185.64963,USD million,nbk,2026-11-30,level,2026-11-30
 2025-10-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,17166.266974,USD million,nbk,2026-11-30,level,2026-11-30
-2025-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,654.7275099999999,million USD,nbk,2026-11-30,level,2026-12-04
-2025-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-72.32716,million USD,nbk,2026-11-30,level,2026-12-04
+2025-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,654.7275099999999,million USD,nbk,2026-12-04,level,2026-12-04
+2025-10-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-72.32716,million USD,nbk,2026-12-04,level,2026-12-04
 2025-10-01,KZ,national,quarterly,FDI_NET_INFLOW,-2542.090277,million USD,nbk,2026-11-30,level,2026-11-30
 2025-10-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,-3313.188989,USD million,nbk,2026-11-30,level,2026-11-30
 2025-10-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.86199,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -101266,8 +101266,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,25220.827529,USD million,nbk,2026-11-30,level,2026-11-30
 2026-01-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,3283.48508,USD million,nbk,2026-11-30,level,2026-11-30
 2026-01-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,17720.943322,USD million,nbk,2026-11-30,level,2026-11-30
-2026-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1486.3653299999999,million USD,nbk,2026-11-30,level,2026-12-04
-2026-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1180.4156,million USD,nbk,2026-11-30,level,2026-12-04
+2026-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,1486.3653299999999,million USD,nbk,2026-12-04,level,2026-12-04
+2026-01-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,1180.4156,million USD,nbk,2026-12-04,level,2026-12-04
 2026-01-01,KZ,national,quarterly,FDI_NET_INFLOW,2958.03374,million USD,nbk,2026-11-30,level,2026-11-30
 2026-01-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,1583.191703,USD million,nbk,2026-11-30,level,2026-11-30
 2026-01-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,59.006033,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30
@@ -102513,8 +102513,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED,25765.9594,USD million,nbk,2026-11-30,level,2026-11-30
 2026-04-01,KZ,national,quarterly,EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED,3260.25522,USD million,nbk,2026-11-30,level,2026-11-30
 2026-04-01,KZ,national,quarterly,EXTERNAL_DEBT_TRADE_CREDITS,18291.107325,USD million,nbk,2026-11-30,level,2026-11-30
-2026-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,-670.3560399999999,million USD,nbk,2026-11-30,level,2026-12-04
-2026-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-1529.37978,million USD,nbk,2026-11-30,level,2026-12-04
+2026-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_MINING,-670.3560399999999,million USD,nbk,2026-12-04,level,2026-12-04
+2026-04-01,KZ,national,quarterly,FDI_GROSS_INFLOW_OIL_GAS,-1529.37978,million USD,nbk,2026-12-04,level,2026-12-04
 2026-04-01,KZ,national,quarterly,FDI_NET_INFLOW,-2487.406931,million USD,nbk,2026-11-30,level,2026-11-30
 2026-04-01,KZ,national,quarterly,FINANCIAL_ACCOUNT_BALANCE,3843.320169,USD million,nbk,2026-11-30,level,2026-11-30
 2026-04-01,KZ,national,quarterly,FINISHED_GOODS_PRICE_DIFFUSION_INDEX,60.867698,"diffusion index (0-100, 50=neutral)",nbk,2026-11-30,level,2026-11-30

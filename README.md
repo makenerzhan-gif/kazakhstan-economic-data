@@ -67,6 +67,11 @@ config/                                    indicators.yaml, sources.yaml, freque
 .github/workflows/update.yml               scheduled automated run
 ```
 
+In `macro_long.csv` the columns `source_version` and `last_updated` are the date the series' content last changed
+(kept in `metadata/content_dates.json`), not the date of the run: a run that re-downloads the same figures leaves the
+rows byte-identical, so Git stores only the series that changed. The run date of each download stays in
+`metadata/<agency>/<id>.json` (`download_date`).
+
 ## Running locally
 
 Requires [Git LFS](https://git-lfs.com/) — `data/raw/bns/*.xlsx` and

@@ -237,7 +237,7 @@ def main() -> int:
         announce_failures(failed)
 
     indicators = yaml.safe_load((REPO_ROOT / "config" / "indicators.yaml").read_text(encoding="utf-8"))["indicators"]
-    long_rows = unified.build_long(indicators)
+    long_rows = unified.build_long(indicators, content_dates_path=unified.CONTENT_DATES_PATH)
     unified.write_long_csv(long_rows)
     fieldnames, wide_rows = unified.build_wide(long_rows)
     unified.write_wide_csv(fieldnames, wide_rows)

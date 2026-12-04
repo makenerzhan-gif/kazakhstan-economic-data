@@ -617,3 +617,13 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   (приказ Комитета по статистике МНЭ от 05.02.2020 № 19, ред. 01.01.2026) names the moment only for the headcount (item 2); table 7 of the tourism satellite
   account names none. Recorded as `observation_type_not_stated` in config/source_issues.yaml so the reading is not repeated. 1056 tests pass.
 
+## 2026-12-04 -- macro_long.csv no longer rewritten by every run
+
+- Every row of `data/unified/macro_long.csv` carried the run's download date in `source_version` and `last_updated`, so each run
+  rewrote all 105 thousand rows (run 120: 94 354 lines changed, 0.8 MB stored in Git, about 80-100 MB a year) while only a few
+  series had new figures. `lib/unified.build_long` now takes the registry `metadata/content_dates.json` ({indicator: {sha, changed}},
+  as `metadata/dims_content_dates.json` for the item-level file): the two columns are the date the series' content last changed.
+  A series new to the registry starts from its metadata's `last_update_date`, so the switch changed 172 rows once (where the
+  download and update dates differed). A rebuild with the same figures on a later date leaves the file byte-identical.
+  `update_all.py` and `update_agency.py` pass the registry; `tests/test_unified_dataset.py` covers it. 1057 tests pass.
+
