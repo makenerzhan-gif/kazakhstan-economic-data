@@ -751,3 +751,14 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   international monthly series run 4-5 months behind (the November 2026 release ends 2026-07, 156 days before 2026-12-04, past the
   150 days of a monthly series); EIA_INTL_KZ_OIL is checked against 240 days, so a real stop is still noticed. 1088 tests pass.
 
+## 2026-12-05 -- run 121 failed: a revised reserves month; KASE timeouts
+
+- Manual run 121 (2026-12-05, 02:24-04:24 UTC) failed in its tests, so nothing was committed. tests/test_nbk_reserves_history.py
+  compares the processed FX_RESERVES with data/reference/nbk_reserves_history.csv on shared months. The reference was loaded from
+  NBK's page on 2026-11-26 with a preliminary October 2026 stock (2026-11-01: reserves 64 293, National Fund 66 932); NBK revised
+  it on 2026-11-30 (63 947 and 66 972), and the site fallback of PR #64 took the revised figure. Fix: the reference reloaded with
+  scripts/load_nbk_reserves_history.py (one row changed, that month), and the test skips the reference's last three months, which
+  NBK revises after the fact (the API would have broken it the same way). The splice uses only months before 2018.
+- The run took 2 hours because kase.kz answered 504 Gateway Time-out and connect timeouts for TONIA, SWAP_1D, the GS yield curve,
+  KZ_EUROBOND_YIELD and KASE_INDICES (retried before giving up); NBK's API was still down (155 datasets not requested).
+

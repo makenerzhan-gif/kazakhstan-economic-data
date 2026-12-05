@@ -50,11 +50,15 @@ def test_splice_prepends_only_months_before_the_api_and_checks_the_overlap(tmp_p
 
 
 def test_stored_history_equals_the_api_on_every_shared_month():
+    """All shared months but the history file's last three, which NBK revises after the fact: on 2026-11-30 it revised the
+    October 2026 stock (2026-11-01: reserves 64 293 -> 63 947, National Fund 66 932 -> 66 972) after the file was loaded,
+    and the run of 2026-12-05 failed on that month alone. The splice itself only uses months before 2018."""
     hist = {r["date"]: r for r in csv.DictReader(nbk.RESERVES_HISTORY_PATH.open(encoding="utf-8"))}
+    recent = set(sorted(hist)[-3:])
     for ind, col in (("fx_reserves", "fx_reserves"), ("national_fund_assets", "national_fund_assets")):
         with (REPO_ROOT / "data" / "processed" / "nbk" / f"{ind}.csv").open(encoding="utf-8") as f:
             api = {r["date"]: float(r["value"]) for r in csv.DictReader(f) if r["date"] >= "2018-01-01"}
-        shared = [d for d in api if d in hist and hist[d][col]]
+        shared = [d for d in api if d in hist and hist[d][col] and d not in recent]
         assert len(shared) >= 100
         assert all(abs(round(api[d]) - float(hist[d][col])) <= 0.5 for d in shared), ind
 
