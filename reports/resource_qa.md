@@ -1,13 +1,13 @@
-# Контроль качества: природные ресурсы (2026-11-28)
+# Контроль качества: природные ресурсы (2026-12-05)
 
-- **error**: spike 25, unit 24
-- **warning**: break 195, confidential 23, cross_source 71
+- **error**: spike 27, unit 23
+- **warning**: break 195, confidential 23, cross_source 70
 - **info**: gap 116
 
 Скачки (break) по классам: один источник — 87, подтверждён — 24, только этот ряд — 41, частично — 43
 «подтверждён» — тот же скачок есть в другом источнике (вероятно реальная динамика); «только этот ряд» — другие источники стабильны (вероятна смена учёта или ошибка); «частично» — другие источники меняются слабее или разнонаправленно; «один источник» — проверить нечем.
 
-## error (49)
+## error (50)
 
 | Проверка | Показатель | Источник / ряд | Год | Описание |
 |---|---|---|---|---|
@@ -19,13 +19,15 @@
 | spike | coal_prod | USGS /  | 2006 | выброс: 2.64e+04 при 86.6 (2005) и 98.4 (2007) |
 | spike | copper_ore_export | UN Comtrade, зеркало / вес нетто | 2004 | выброс: 236 при 135 (2003) и 138 (2005) |
 | spike | copper_ore_export | UN Comtrade, зеркало / вес нетто | 2014 | выброс: 893 при 538 (2013) и 469 (2015) |
-| spike | copper_ore_export | UN Comtrade, зеркало / вес нетто | 2015 | выброс: 469 при 893 (2014) и 843 (2016) |
 | spike | gold_export_mirror | UN Comtrade, зеркало / вес нетто | 2007 | выброс: 2.96 при 5.42 (2006) и 5.13 (2008) |
 | spike | iron_ore_conc | БНС Талдау / отгружено всего | 2015 | выброс: 0.128 при 0.777 (2014) и 0.696 (2016) |
 | spike | iron_ore_usgs | USGS /  | 2019 | выброс: 22 при 41.9 (2018) и 39 (2020) |
+| spike | lead_export_russia | UN Comtrade, по странам / вес нетто | 2017 | выброс: 0.491 при 2.68 (2016) и 3.09 (2018) |
 | spike | manganese_export | UN Comtrade / вес нетто | 1997 | выброс: 119 при 346 (1996) и 422 (1998) |
 | spike | manganese_export | UN Comtrade / вес нетто | 1999 | выброс: 5.5e+03 при 422 (1998) и 519 (2000) |
 | spike | manganese_export | UN Comtrade / вес нетто | 2017 | выброс: 448 при 217 (2016) и 198 (2018) |
+| spike | manganese_export | UN Comtrade, зеркало / вес нетто | 2017 | выброс: 452 при 175 (2016) и 204 (2018) |
+| spike | manganese_export_russia | UN Comtrade, по странам / вес нетто | 2017 | выброс: 388 при 175 (2016) и 141 (2018) |
 | spike | oil_export_russia | UN Comtrade, по странам / вес нетто | 2024 | выброс: 0.0155 при 0.0337 (2023) и 0.0363 (2025) |
 | spike | oil_products_import | UN Comtrade / вес нетто | 2010 | выброс: 0.726 при 1.58 (2009) и 1.47 (2011) |
 | spike | steel | БНС Талдау / отгружено на внутренний рынок | 2021 | выброс: 50.7 при 107 (2020) и 103 (2022) |
@@ -51,7 +53,6 @@
 | unit | gold_export | UN Comtrade / вес нетто | 1999 | удельная стоимость 0.739 при медиане соседних лет 5.2 — ошибка единиц веса |
 | unit | gold_export | UN Comtrade / вес нетто | 2002 | удельная стоимость 2.4 при медиане соседних лет 9.13 — ошибка единиц веса |
 | unit | gold_export | UN Comtrade / вес нетто | 2017 | удельная стоимость 0.256 при медиане соседних лет 28.9 — ошибка единиц веса |
-| unit | gold_export_mirror | UN Comtrade, зеркало / вес нетто | 2018 | удельная стоимость 11.4 при медиане соседних лет 35.4 — ошибка единиц веса |
 | unit | iron_ore_export | UN Comtrade / вес нетто | 1999 | удельная стоимость 1.1 при медиане соседних лет 20.9 — ошибка единиц веса |
 | unit | lead_export | UN Comtrade / вес нетто | 1999 | удельная стоимость 0.044 при медиане соседних лет 0.479 — ошибка единиц веса |
 | unit | manganese_export | UN Comtrade / вес нетто | 1999 | удельная стоимость 0.00689 при медиане соседних лет 0.0613 — ошибка единиц веса |
@@ -61,7 +62,7 @@
 | unit | titanium_export | UN Comtrade / вес нетто | 1999 | удельная стоимость 0.482 при медиане соседних лет 4.32 — ошибка единиц веса |
 | unit | zinc_export | UN Comtrade / вес нетто | 1999 | удельная стоимость 0.0792 при медиане соседних лет 0.833 — ошибка единиц веса |
 
-## warning (289)
+## warning (288)
 
 | Проверка | Показатель | Источник / ряд | Год | Описание |
 |---|---|---|---|---|
@@ -139,7 +140,7 @@
 | break | gas_flared | Energy Institute /  | 2019 | скачок -30% к 2018 г. без возврата — реальное событие или смена учёта | класс: один источник (сравнить не с чем) |
 | break | gas_flared | Energy Institute /  | 2022 | скачок -43% к 2021 г. без возврата — реальное событие или смена учёта | класс: один источник (сравнить не с чем) |
 | break | gas_gross_prod | USGS /  | 1995 | скачок +30% к 1994 г. без возврата — реальное событие или смена учёта | класс: подтверждён (gas_marketed_prod: Energy Institute +32%) |
-| break | gas_gross_prod | USGS /  | 2007 | скачок +105% к 2006 г. без возврата — реальное событие или смена учёта | класс: частично (gas_dry_prod: EIA +20%; gas_marketed_prod: Energy Institute +13%) |
+| break | gas_gross_prod | USGS /  | 2007 | скачок +105% к 2006 г. без возврата — реальное событие или смена учёта | класс: частично (gas_marketed_prod: Energy Institute +13%; gas_dry_prod: EIA +20%) |
 | break | gas_gross_prod | БНС Талдау / отгружено всего | 2025 | скачок +81% к 2024 г. без возврата — реальное событие или смена учёта | класс: частично (БНС Талдау / производство +16%) |
 | break | gas_gross_prod | БНС Талдау / отгружено на внутренний рынок | 2025 | скачок +99% к 2024 г. без возврата — реальное событие или смена учёта | класс: частично (БНС Талдау / производство +16%) |
 | break | gas_import | EIA /  | 2004 | скачок +34% к 2003 г. без возврата — реальное событие или смена учёта | класс: один источник (сравнить не с чем) |
@@ -279,7 +280,7 @@
 | confidential | titanium_export | UN Comtrade / вес нетто | 2021 | экспорт РК почти нулевой: зеркало 16 — вероятно, данные закрыты |
 | confidential | titanium_export | UN Comtrade / вес нетто | 2022 | экспорт РК почти нулевой: зеркало 14.2; медиана соседних лет 13.6 — вероятно, данные закрыты |
 | confidential | zinc_export | UN Comtrade / вес нетто | 2006 | экспорт РК почти нулевой: зеркало 678 — вероятно, данные закрыты |
-| confidential | zinc_export | UN Comtrade / вес нетто | 2018 | экспорт РК почти нулевой: зеркало 333 — вероятно, данные закрыты |
+| confidential | zinc_export | UN Comtrade / вес нетто | 2018 | экспорт РК почти нулевой: зеркало 334 — вероятно, данные закрыты |
 | confidential | zinc_export | UN Comtrade / вес нетто | 2020 | экспорт РК почти нулевой: зеркало 272 — вероятно, данные закрыты |
 | confidential | zinc_export | UN Comtrade / вес нетто | 2021 | экспорт РК почти нулевой: зеркало 268 — вероятно, данные закрыты |
 | confidential | zinc_export | UN Comtrade / вес нетто | 2022 | экспорт РК почти нулевой: зеркало 237 — вероятно, данные закрыты |
@@ -300,7 +301,6 @@
 | cross_source | coal_export | UN Comtrade, зеркало / UN Comtrade | 2012 | UN Comtrade, зеркало 23.8 vs UN Comtrade 33.7: -29.4% (допуск ±15%); зеркало: импорт партнёров |
 | cross_source | coal_export | EIA / UN Comtrade | 2012 | EIA 27.53 vs UN Comtrade 33.7: -18.3% (допуск ±10%) |
 | cross_source | coal_export | UN Comtrade, зеркало / UN Comtrade | 2013 | UN Comtrade, зеркало 25.38 vs UN Comtrade 30.82: -17.7% (допуск ±15%); зеркало: импорт партнёров |
-| cross_source | coal_export | UN Comtrade, зеркало / UN Comtrade | 2017 | UN Comtrade, зеркало 22.62 vs UN Comtrade 27.53: -17.8% (допуск ±15%); зеркало: импорт партнёров |
 | cross_source | coal_export | EIA / UN Comtrade | 2020 | EIA 23.83 vs UN Comtrade 26.55: -10.2% (допуск ±10%) |
 | cross_source | coal_export | EIA / UN Comtrade | 2021 | EIA 22.03 vs UN Comtrade 28.61: -23.0% (допуск ±10%) |
 | cross_source | coal_export | EIA / UN Comtrade | 2022 | EIA 35.95 vs UN Comtrade 28.65: +25.5% (допуск ±10%) |
@@ -341,9 +341,9 @@
 | cross_source | oil_export | БНС Талдау (отгрузки) / UN Comtrade | 2014 | БНС Талдау (отгрузки) 39.3 vs UN Comtrade 68.22: -42.4% (допуск ±8%); косвенная оценка экспорта по отгрузкам |
 | cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2014 | UN Comtrade, зеркало 45.86 vs UN Comtrade 68.22: -32.8% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
 | cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2015 | UN Comtrade, зеркало 45.8 vs UN Comtrade 63.58: -28.0% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
-| cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2016 | UN Comtrade, зеркало 40.73 vs UN Comtrade 62.28: -34.6% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
-| cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2017 | UN Comtrade, зеркало 49.68 vs UN Comtrade 68.76: -27.7% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
-| cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2018 | UN Comtrade, зеркало 49.16 vs UN Comtrade 69.8: -29.6% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
+| cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2016 | UN Comtrade, зеркало 40.2 vs UN Comtrade 62.28: -35.5% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
+| cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2017 | UN Comtrade, зеркало 49.13 vs UN Comtrade 68.76: -28.6% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
+| cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2018 | UN Comtrade, зеркало 48.73 vs UN Comtrade 69.8: -30.2% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
 | cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2019 | UN Comtrade, зеркало 48.53 vs UN Comtrade 70.01: -30.7% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
 | cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2020 | UN Comtrade, зеркало 48.77 vs UN Comtrade 70.58: -30.9% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |
 | cross_source | oil_export | UN Comtrade, зеркало / UN Comtrade | 2021 | UN Comtrade, зеркало 41.86 vs UN Comtrade 65.71: -36.3% (допуск ±10%); зеркало: импорт партнёров, CIF, транзит |

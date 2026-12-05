@@ -1,5 +1,5 @@
 {
- "started_utc": "2026-11-28T03:16:31.945744+00:00",
+ "started_utc": "2026-12-05T11:55:56.307359+00:00",
  "bns": {
   "listings": [
    {
@@ -243,8 +243,8 @@
   },
   {
    "url": "https://www.oecdnea.org/upload/docs/application/pdf/2026-09/uranium_2026_-_resources_production_and_demand.pdf",
-   "error": "HTTPSConnectionPool(host='www.oecdnea.org', port=443): Max retries exceeded with url: /upload/docs/application/pdf/2026-09/uranium_2026_-_resources_production_and_demand.pdf (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch"
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
  ],
- "finished_utc": "2026-11-28T03:17:55.567547+00:00"
+ "finished_utc": "2026-12-05T11:57:16.565306+00:00"
 }
