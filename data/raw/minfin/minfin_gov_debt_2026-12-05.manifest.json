@@ -1,0 +1,74 @@
+{
+  "downloaded_at": "2026-12-05T14:42:44.786644",
+  "n_documents_listed": 33,
+  "n_parsed": 25,
+  "skipped_document_ids": [
+    547622,
+    367079,
+    260596,
+    80760,
+    80683,
+    52793,
+    47876,
+    29643
+  ],
+  "skipped_documents": [
+    {
+      "id": 547622,
+      "title": "State and State Guaranteed Debt,State Guarantees Debt (Subsidiary Liabilities) (as of October 1, 2023)",
+      "created_date": "2023-11-06T19:09:00.000+00:00",
+      "file": "/uploads/2023/11/6/dd34bf9c8ecd62afffb11f4065e2ae1d_original.18226.xlsx",
+      "reason": "DebtDocumentSkipped: no an 'as of <Month d, yyyy>' line and no a 'Total State and State Guaranteed debt' row with numbers"
+    },
+    {
+      "id": 367079,
+      "title": "State and State Guaranteed Debt, State Guarantees Debt (Subsidiary Liabilities) 01.10.2022",
+      "created_date": "2022-11-04T18:57:00.000+00:00",
+      "file": "/uploads/2022/11/4/e6a3a27f0120b95b45d89d0895a4f5af_original.18231.xlsx",
+      "reason": "DebtDocumentSkipped: no an 'as of <Month d, yyyy>' line and no a 'Total State and State Guaranteed debt' row with numbers"
+    },
+    {
+      "id": 260596,
+      "title": "State and State Guaranteed Debt, State Guarantees Debt (Subsidiary Liabilities)",
+      "created_date": "2022-01-30T16:20:00.000+00:00",
+      "file": "/uploads/2022/2/1/2f9486d0c96d8f0c2d6e01b11efb8407_original.17658.xlsx",
+      "reason": "DebtDocumentSkipped: no an 'as of <Month d, yyyy>' line and no a 'Total State and State Guaranteed debt' row with numbers"
+    },
+    {
+      "id": 80760,
+      "title": "Мемлекеттік және мемлекет кепілдік берген борышы,мемлекет кепілгерліктері бойынша борыш 01.10.2020",
+      "created_date": "2020-10-26T00:00:00.000+00:00",
+      "file": "/uploads/2020/10/26/774a6fb9bef398616cc81af981149228_original.40452.xlsx",
+      "reason": "DebtDocumentSkipped: no an 'as of <Month d, yyyy>' line and no a 'Total State and State Guaranteed debt' row with numbers"
+    },
+    {
+      "id": 80683,
+      "title": "Информация о государственном и гарантированном государством долге, долге по поручительствам государства на 01.10.2020",
+      "created_date": "2020-10-26T00:00:00.000+00:00",
+      "file": "/uploads/2020/12/9/8af39612cd8a9fef15baf0d17a729679_original.114688.xls",
+      "reason": "DebtDocumentSkipped: no an 'as of <Month d, yyyy>' line and no a 'Total State and State Guaranteed debt' row with numbers"
+    },
+    {
+      "id": 52793,
+      "title": "Государственный и гарантированный государством долг, долг по поручительствам государства на 01.07.2020 год",
+      "created_date": "2020-07-28T00:00:00.000+00:00",
+      "file": "/uploads/2020/7/28/5fa484573562f6c1750e540109e94989_original.114688.xls",
+      "reason": "DebtDocumentSkipped: no an 'as of <Month d, yyyy>' line and no a 'Total State and State Guaranteed debt' row with numbers"
+    },
+    {
+      "id": 47876,
+      "title": "Государственный и гарантированный государством долг, долг по поручительствам государства на 01.01.2020 год",
+      "created_date": "2020-07-03T00:00:00.000+00:00",
+      "file": "/uploads/2020/7/3/2ac41a3d9023f36c2942d4be17e6f296_original.43856.xlsx",
+      "reason": "DebtDocumentSkipped: no an 'as of <Month d, yyyy>' line and no a 'Total State and State Guaranteed debt' row with numbers"
+    },
+    {
+      "id": 29643,
+      "title": "Государственный и гарантированный государством долг, долг по поручительствам государства на 01.04.2020",
+      "created_date": "2020-04-29T00:00:00.000+00:00",
+      "file": "/uploads/2020/4/29/cbfa3a8bc13ba74536dd540f55302b76_original.44567.xlsx",
+      "reason": "DebtDocumentSkipped: no an 'as of <Month d, yyyy>' line and no a 'Total State and State Guaranteed debt' row with numbers"
+    }
+  ],
+  "source_url": "https://www.gov.kz/api/v1/public/content-manager/documents?directions=261&activities=14610"
+}

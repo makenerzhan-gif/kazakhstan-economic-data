@@ -162,14 +162,15 @@ Periods missing between a series' first and last observation (auto-generated fro
 | NF_RENT_TAX_EXPORT_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
 | NF_TARGETED_TRANSFERS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
 | NF_TRANSFERS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| GG_CASH_SURPLUS_DEFICIT | quarterly | 3 | 2020Q2..2020Q4 | yes |
-| GG_INTEREST | quarterly | 3 | 2020Q2..2020Q4 | yes |
-| GG_SOCIAL_CONTRIBUTIONS | quarterly | 3 | 2020Q2..2020Q4 | yes |
-| GG_TAXES | quarterly | 3 | 2020Q2..2020Q4 | yes |
 | GOV_DEBT_DOMESTIC | quarterly | 3 | 2022Q1, 2022Q4, 2023Q4 |  |
 | GOV_DEBT_EXTERNAL | quarterly | 3 | 2022Q1, 2022Q4, 2023Q4 |  |
 | TOURISM_EMPLOYMENT_SHARE | annual | 3 | 2012..2013, 2015 |  |
+| GG_CASH_SURPLUS_DEFICIT | quarterly | 2 | 2020Q3..2020Q4 | yes |
+| GG_INTEREST | quarterly | 2 | 2020Q3..2020Q4 | yes |
+| GG_SOCIAL_CONTRIBUTIONS | quarterly | 2 | 2020Q3..2020Q4 | yes |
+| GG_TAXES | quarterly | 2 | 2020Q3..2020Q4 | yes |
 | INVESTMENT_OIL_GAS_VOLUME_INDEX | annual | 2 | 2009, 2012 |  |
+| NF_OIL_RECEIPTS_ANNUAL | annual | 2 | 2003, 2008 |  |
 | CRUDE_BIRTH_RATE | annual | 1 | 2006 |  |
 | CRUDE_DEATH_RATE | annual | 1 | 2006 |  |
 | EXPORTS_FUELS_SHARE | monthly | 1 | 2022-09 |  |
@@ -179,7 +180,6 @@ Periods missing between a series' first and last observation (auto-generated fro
 | GOLD_BULLION_SALES | quarterly | 1 | 2026Q3 |  |
 | INFANT_MORTALITY_RATE | annual | 1 | 2006 |  |
 | INFLATION_EXPECTATIONS | monthly | 1 | 2022-01 | yes |
-| NF_OIL_RECEIPTS_ANNUAL | annual | 1 | 2008 |  |
 | OIL_EXPORTS_VALUE | monthly | 1 | 2022-09 |  |
 | OIL_EXPORTS_VOLUME | monthly | 1 | 2022-09 |  |
 | PENSION_FUND_ASSETS | monthly | 1 | 2025-09 |  |

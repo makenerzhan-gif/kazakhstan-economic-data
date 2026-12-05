@@ -1,0 +1,10 @@
+{
+  "downloaded_at": "2026-12-05T14:53:25.077034",
+  "source_url": "https://www.gov.kz/api/v1/public/content-manager/documents?directions=448",
+  "n_bulletins": 95,
+  "parsed": 94,
+  "skipped": [
+    677550
+  ],
+  "revised_points": 10
+}

@@ -2627,9 +2627,9 @@ date,region,item_code,item_name,value,transformation
 2026-06-01,world,CEREALS,Зерновые,110.0,level
 2026-06-01,world,OILS,Растительные масла,192.0,level
 2026-06-01,world,SUGAR,Сахар,90.0,level
-2026-07-01,world,FFPI,Индекс продовольственных цен ФАО,131.7,level
+2026-07-01,world,FFPI,Индекс продовольственных цен ФАО,131.9,level
 2026-07-01,world,MEAT,Мясо,129.4,level
-2026-07-01,world,DAIRY,Молочная продукция,116.6,level
+2026-07-01,world,DAIRY,Молочная продукция,117.6,level
 2026-07-01,world,CEREALS,Зерновые,113.8,level
 2026-07-01,world,OILS,Растительные масла,195.7,level
 2026-07-01,world,SUGAR,Сахар,95.0,level
@@ -2639,15 +2639,21 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,world,CEREALS,Зерновые,116.8,level
 2026-08-01,world,OILS,Растительные масла,196.9,level
 2026-08-01,world,SUGAR,Сахар,107.4,level
-2026-09-01,world,FFPI,Индекс продовольственных цен ФАО,135.6,level
-2026-09-01,world,MEAT,Мясо,127.1,level
-2026-09-01,world,DAIRY,Молочная продукция,119.1,level
+2026-09-01,world,FFPI,Индекс продовольственных цен ФАО,135.3,level
+2026-09-01,world,MEAT,Мясо,126.3,level
+2026-09-01,world,DAIRY,Молочная продукция,119.4,level
 2026-09-01,world,CEREALS,Зерновые,122.3,level
 2026-09-01,world,OILS,Растительные масла,198.6,level
 2026-09-01,world,SUGAR,Сахар,113.7,level
-2026-10-01,world,FFPI,Индекс продовольственных цен ФАО,133.9,level
-2026-10-01,world,MEAT,Мясо,125.5,level
-2026-10-01,world,DAIRY,Молочная продукция,117.8,level
+2026-10-01,world,FFPI,Индекс продовольственных цен ФАО,133.7,level
+2026-10-01,world,MEAT,Мясо,124.9,level
+2026-10-01,world,DAIRY,Молочная продукция,118.1,level
 2026-10-01,world,CEREALS,Зерновые,116.8,level
 2026-10-01,world,OILS,Растительные масла,199.2,level
 2026-10-01,world,SUGAR,Сахар,121.3,level
+2026-11-01,world,FFPI,Индекс продовольственных цен ФАО,132.0,level
+2026-11-01,world,MEAT,Мясо,124.8,level
+2026-11-01,world,DAIRY,Молочная продукция,119.7,level
+2026-11-01,world,CEREALS,Зерновые,113.6,level
+2026-11-01,world,OILS,Растительные масла,198.3,level
+2026-11-01,world,SUGAR,Сахар,109.5,level

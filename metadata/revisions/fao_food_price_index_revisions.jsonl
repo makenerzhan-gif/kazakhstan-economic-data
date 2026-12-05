@@ -1,0 +1,8 @@
+{"indicator_id": "FAO_FOOD_PRICE_INDEX", "period": "2026-07-01 FFPI @world", "old_value": 131.7, "new_value": 131.9, "detected_date": "2026-12-05", "source": "fao", "reason": "not stated by source"}
+{"indicator_id": "FAO_FOOD_PRICE_INDEX", "period": "2026-07-01 DAIRY @world", "old_value": 116.6, "new_value": 117.6, "detected_date": "2026-12-05", "source": "fao", "reason": "not stated by source"}
+{"indicator_id": "FAO_FOOD_PRICE_INDEX", "period": "2026-09-01 FFPI @world", "old_value": 135.6, "new_value": 135.3, "detected_date": "2026-12-05", "source": "fao", "reason": "not stated by source"}
+{"indicator_id": "FAO_FOOD_PRICE_INDEX", "period": "2026-09-01 MEAT @world", "old_value": 127.1, "new_value": 126.3, "detected_date": "2026-12-05", "source": "fao", "reason": "not stated by source"}
+{"indicator_id": "FAO_FOOD_PRICE_INDEX", "period": "2026-09-01 DAIRY @world", "old_value": 119.1, "new_value": 119.4, "detected_date": "2026-12-05", "source": "fao", "reason": "not stated by source"}
+{"indicator_id": "FAO_FOOD_PRICE_INDEX", "period": "2026-10-01 FFPI @world", "old_value": 133.9, "new_value": 133.7, "detected_date": "2026-12-05", "source": "fao", "reason": "not stated by source"}
+{"indicator_id": "FAO_FOOD_PRICE_INDEX", "period": "2026-10-01 MEAT @world", "old_value": 125.5, "new_value": 124.9, "detected_date": "2026-12-05", "source": "fao", "reason": "not stated by source"}
+{"indicator_id": "FAO_FOOD_PRICE_INDEX", "period": "2026-10-01 DAIRY @world", "old_value": 117.8, "new_value": 118.1, "detected_date": "2026-12-05", "source": "fao", "reason": "not stated by source"}

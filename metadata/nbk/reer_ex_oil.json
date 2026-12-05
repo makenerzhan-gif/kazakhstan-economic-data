@@ -1,7 +1,7 @@
 {
   "source": "nbk",
-  "source_url": "https://data.nationalbank.kz/api/v1/data?formId=299",
-  "dataset_id": "formId=299,category=Real effective exchange rate,pair=None,subcategory=Excluding oil trade",
+  "source_url": "https://nationalbank.kz/file/download/139263",
+  "dataset_id": "site file, fallback for formId=299",
   "indicator_id": "REER_EX_OIL",
   "indicator_name": "Real Effective Exchange Rate, excluding oil trade",
   "description": "Реальный эффективный обменный курс тенге (без нефтяной торговли)",
@@ -9,13 +9,13 @@
   "unit": "index, December 2016 = 100",
   "currency": "",
   "geography": "Kazakhstan (national)",
-  "methodology": "Index, December 2016 = 100: the real effective exchange rate, basket excluding oil trade. A rise is a real appreciation of the tenge.",
+  "methodology": "Index, December 2016 = 100. The API did not answer (HostUnreachable): the stored series is merged with NBK's site file «Индексы эффективных обменных курсов тенге» (page https://nationalbank.kz/ru/news/indeksy-effektivnyh-obmennyh-kursov); months added: none; months the file revises take its figure.",
   "publication_date": null,
-  "last_update_date": "2026-11-30",
-  "download_date": "2026-11-30",
+  "last_update_date": "2026-12-05",
+  "download_date": "2026-12-05",
   "period_start": "1995-01-01",
   "period_end": "2026-09-01",
   "next_update_date": null,
   "transformation": "level",
-  "revision_status": "original"
+  "revision_status": "revised"
 }

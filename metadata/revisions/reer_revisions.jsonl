@@ -376,3 +376,5 @@
 {"indicator_id": "REER", "period": "2026-05-01", "old_value": 125.31691, "new_value": 125.24441, "detected_date": "2026-10-14", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "REER", "period": "2026-06-01", "old_value": 122.99549, "new_value": 122.93127, "detected_date": "2026-10-14", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "REER", "period": "2026-07-01", "old_value": 128.93005, "new_value": 128.92813, "detected_date": "2026-10-14", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "REER", "period": "2026-07-01", "old_value": 128.92813, "new_value": 128.936976331527, "detected_date": "2026-12-05", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "REER", "period": "2026-08-01", "old_value": 132.39323, "new_value": 132.41040763046175, "detected_date": "2026-12-05", "source": "nbk", "reason": "not stated by source"}

@@ -204,8 +204,8 @@
   "sha": "eac86d716d1a1ddf"
  },
  "BASE_RATE": {
-  "changed": "2026-11-30",
-  "sha": "914f395c70ba380c"
+  "changed": "2026-12-05",
+  "sha": "401280837bb2d017"
  },
  "BIRTHS_TOTAL": {
   "changed": "2026-12-04",
@@ -860,8 +860,8 @@
   "sha": "2cd3fe0b2b3b034d"
  },
  "FX_RESERVES": {
-  "changed": "2026-11-30",
-  "sha": "f469d44fdccd9cf8"
+  "changed": "2026-12-05",
+  "sha": "932f1576196ef767"
  },
  "GASOLINE_OUTPUT": {
   "changed": "2026-12-04",
@@ -928,20 +928,20 @@
   "sha": "4b50d0b0aa141b2b"
  },
  "GG_CASH_SURPLUS_DEFICIT": {
-  "changed": "2026-12-04",
-  "sha": "ca44670a7ddd4a8c"
+  "changed": "2026-12-05",
+  "sha": "a6c309cde67bbe0e"
  },
  "GG_INTEREST": {
-  "changed": "2026-12-04",
-  "sha": "dae6e3ced296e58a"
+  "changed": "2026-12-05",
+  "sha": "f9d9d09dec33f096"
  },
  "GG_SOCIAL_CONTRIBUTIONS": {
-  "changed": "2026-12-04",
-  "sha": "41109f2f8a00c37e"
+  "changed": "2026-12-05",
+  "sha": "0841b424f02fdd7b"
  },
  "GG_TAXES": {
-  "changed": "2026-12-04",
-  "sha": "db7cd5558c72d444"
+  "changed": "2026-12-05",
+  "sha": "5c3bd35c4c3044f6"
  },
  "GINI_COEFFICIENT": {
   "changed": "2026-12-04",
@@ -1068,28 +1068,28 @@
   "sha": "48e0c6d2db2678ea"
  },
  "GS_YIELD_10Y": {
-  "changed": "2026-12-04",
-  "sha": "d58a62798b920fd0"
+  "changed": "2026-12-05",
+  "sha": "02320fd021393eda"
  },
  "GS_YIELD_1Y": {
-  "changed": "2026-12-04",
-  "sha": "725635ced811a3db"
+  "changed": "2026-12-05",
+  "sha": "2789d3e5e30cfca2"
  },
  "GS_YIELD_2Y": {
-  "changed": "2026-12-04",
-  "sha": "1f679dc21c0297a1"
+  "changed": "2026-12-05",
+  "sha": "cf66fa18d9d8420c"
  },
  "GS_YIELD_3M": {
-  "changed": "2026-12-04",
-  "sha": "7b842cf24011ba45"
+  "changed": "2026-12-05",
+  "sha": "9dd3d096391aefeb"
  },
  "GS_YIELD_5Y": {
-  "changed": "2026-12-04",
-  "sha": "7801ea5374359689"
+  "changed": "2026-12-05",
+  "sha": "f968967af6b75379"
  },
  "GS_YIELD_6M": {
-  "changed": "2026-12-04",
-  "sha": "5f60f438ea61a699"
+  "changed": "2026-12-05",
+  "sha": "a844f5abacf9cf2f"
  },
  "GVA_MINING_OIL": {
   "changed": "2026-12-04",
@@ -1488,12 +1488,12 @@
   "sha": "4a5098d734844ae6"
  },
  "KZ_EUROBOND_SPREAD": {
-  "changed": "2026-12-04",
-  "sha": "3c6d966a85244c99"
+  "changed": "2026-12-05",
+  "sha": "8c5e575258b47257"
  },
  "KZ_EUROBOND_YIELD": {
-  "changed": "2026-12-04",
-  "sha": "7b6d838278ddd2fa"
+  "changed": "2026-12-05",
+  "sha": "c733f7ea9e5f6dc8"
  },
  "LABOR_FORCE": {
   "changed": "2026-12-04",
@@ -1672,8 +1672,8 @@
   "sha": "c7048963ff3ecdcd"
  },
  "NATIONAL_FUND_ASSETS": {
-  "changed": "2026-11-30",
-  "sha": "042bb9870194a9f2"
+  "changed": "2026-12-05",
+  "sha": "f0b2a4afdfcb628c"
  },
  "NATIONAL_FUND_EQUITIES": {
   "changed": "2026-12-04",
@@ -1772,8 +1772,8 @@
   "sha": "01ed25d0eb95bedb"
  },
  "NF_OIL_RECEIPTS_ANNUAL": {
-  "changed": "2026-12-04",
-  "sha": "15031bb42af443bd"
+  "changed": "2026-12-05",
+  "sha": "fafd1f79850a5e15"
  },
  "NF_OIL_RECEIPTS_YTD": {
   "changed": "2026-12-04",
@@ -2060,12 +2060,12 @@
   "sha": "521991708a5c3914"
  },
  "REER": {
-  "changed": "2026-11-30",
-  "sha": "a3a9bc9be0a89dc0"
+  "changed": "2026-12-05",
+  "sha": "5e169fbbf5010b2c"
  },
  "REER_EX_OIL": {
-  "changed": "2026-11-30",
-  "sha": "e84643d188b33291"
+  "changed": "2026-12-05",
+  "sha": "e828b83080a3b190"
  },
  "REFINED_PRODUCTS_OUTPUT": {
   "changed": "2026-12-04",
@@ -2148,8 +2148,8 @@
   "sha": "f8e0ad32da1c04e8"
  },
  "RER_RUB": {
-  "changed": "2026-11-30",
-  "sha": "d5f5a96e9dac7010"
+  "changed": "2026-12-05",
+  "sha": "8b6bd70e0f032588"
  },
  "RER_USD": {
   "changed": "2026-11-30",
@@ -2204,8 +2204,8 @@
   "sha": "f6a3033aed5f5e3a"
  },
  "RUB_USD": {
-  "changed": "2026-12-04",
-  "sha": "f46b0d7b130f4cdc"
+  "changed": "2026-12-05",
+  "sha": "ff6a9de98b950d66"
  },
  "RU_CPI_MOM": {
   "changed": "2026-12-04",
@@ -2368,8 +2368,8 @@
   "sha": "c01bc0b935e107d1"
  },
  "SWAP_1D": {
-  "changed": "2026-12-04",
-  "sha": "ba2d91eee6024542"
+  "changed": "2026-12-05",
+  "sha": "1f96a6fcdbe04e40"
  },
  "TAXES_ON_PRODUCTS": {
   "changed": "2026-12-04",
@@ -2388,8 +2388,8 @@
   "sha": "fef95622595c1982"
  },
  "TONIA": {
-  "changed": "2026-12-04",
-  "sha": "edf3797d2c2bf961"
+  "changed": "2026-12-05",
+  "sha": "6bc87579c6d77fe4"
  },
  "TOTAL_CONSUMPTION_EXPENDITURE": {
   "changed": "2026-12-04",

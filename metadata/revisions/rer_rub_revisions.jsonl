@@ -1,3 +1,5 @@
 {"indicator_id": "RER_RUB", "period": "2026-02-01", "old_value": 106.8, "new_value": 106.80211, "detected_date": "2026-10-14", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "RER_RUB", "period": "2026-03-01", "old_value": 113.95472, "new_value": 113.99315, "detected_date": "2026-10-14", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "RER_RUB", "period": "2026-04-01", "old_value": 113.41366, "new_value": 113.44762, "detected_date": "2026-10-14", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RER_RUB", "period": "2026-07-01", "old_value": 114.95505, "new_value": 114.99276508963709, "detected_date": "2026-12-05", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RER_RUB", "period": "2026-08-01", "old_value": 126.36027, "new_value": 126.44410977047768, "detected_date": "2026-12-05", "source": "nbk", "reason": "not stated by source"}
