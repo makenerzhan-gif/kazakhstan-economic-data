@@ -126,7 +126,6 @@ Periods missing between a series' first and last observation (auto-generated fro
 | STATE_VAT_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
 | INSURANCE_PREMIUMS_GENERAL | monthly | 11 | 2025-01..2025-11 |  |
 | INSURANCE_PREMIUMS_LIFE | monthly | 11 | 2025-01..2025-11 |  |
-| GOV_DEBT | quarterly | 10 | 2018Q3..2018Q4, 2019Q2, 2020Q1..2020Q4, 2022Q1, 2022Q4, 2023Q4 |  |
 | TOURISM_EMPLOYMENT | annual | 9 | 2005..2010, 2012..2013, 2015 | yes |
 | TOURISM_GDP_SHARE | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
 | TOURISM_INBOUND_CONSUMPTION | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
@@ -150,6 +149,7 @@ Periods missing between a series' first and last observation (auto-generated fro
 | STATE_DEBT_TOTAL | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
 | STATE_GUARANTEED_DEBT | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
 | GINI_COEFFICIENT | quarterly | 4 | 2017Q1..2017Q3, 2021Q2 |  |
+| GOV_DEBT | quarterly | 4 | 2018Q3..2018Q4, 2019Q2, 2020Q2 |  |
 | HOURS_WORKED | annual | 4 | 2013..2016 |  |
 | NF_EXCESS_PROFIT_TAX_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
 | NF_GUARANTEED_TRANSFER_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |

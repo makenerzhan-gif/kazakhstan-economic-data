@@ -1,0 +1,34 @@
+{
+  "downloaded_at": "2026-12-06T15:46:26.415266",
+  "n_documents_listed": 33,
+  "n_parsed": 29,
+  "skipped_document_ids": [
+    465029,
+    29643,
+    2725
+  ],
+  "skipped_documents": [
+    {
+      "id": 465029,
+      "title": "State and State Guaranteed Debt, State Guarantees Debt (Subsidiary Liabilities) (as of April 1, 2023)",
+      "created_date": "2023-05-03T19:13:00.000+00:00",
+      "file": "/uploads/2023/5/3/0b40d813b4d28c4647c7d72d162dbdbc_original.16895.xlsx",
+      "reason": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.gov.kz/uploads/2023/5/3/0b40d813b4d28c4647c7d72d162dbdbc_original.16895.xlsx"
+    },
+    {
+      "id": 29643,
+      "title": "Государственный и гарантированный государством долг, долг по поручительствам государства на 01.04.2020",
+      "created_date": "2020-04-29T00:00:00.000+00:00",
+      "file": "/uploads/2020/4/29/cbfa3a8bc13ba74536dd540f55302b76_original.44567.xlsx",
+      "reason": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.gov.kz/uploads/2020/4/29/cbfa3a8bc13ba74536dd540f55302b76_original.44567.xlsx"
+    },
+    {
+      "id": 2725,
+      "title": "State and State Guaranteed Debt, State Guarantees Debt (Subsidiary Liabilities) as of 01.04.2018",
+      "created_date": "2019-11-27T00:00:00.000+00:00",
+      "file": "/uploads/2019/11/27/9dcfa52eb0b37016c486c72b23446ac2_original.13606.xlsx",
+      "reason": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.gov.kz/uploads/2019/11/27/9dcfa52eb0b37016c486c72b23446ac2_original.13606.xlsx"
+    }
+  ],
+  "source_url": "https://www.gov.kz/api/v1/public/content-manager/documents?directions=261&activities=14610"
+}

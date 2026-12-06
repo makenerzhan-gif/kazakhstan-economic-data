@@ -1,0 +1,13 @@
+{
+  "downloaded_at": "2026-12-06T16:26:50.479277",
+  "raw_file": "kase_kase_indices_2026-12-05.json",
+  "source_url": "https://kase.kz/tv-charts/indicators/history",
+  "symbols": [
+    "INDEX_KASE",
+    "KASE_TR",
+    "KASE_BMY",
+    "KASE_BMC",
+    "MM_INDEX",
+    "CAPBILLS_KZT"
+  ]
+}
