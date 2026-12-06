@@ -1,0 +1,21 @@
+{
+  "source": "energy_institute",
+  "source_url": "https://www.energyinst.org/statistical-review",
+  "dataset_id": "data/raw/resource_history/manual_uploads/energy_institute_2026_kazakhstan_narrow.csv",
+  "indicator_id": "EI_ENERGY",
+  "indicator_name": "Kazakhstan energy, Energy Institute Statistical Review: refining, primary energy and energy intensity of GDP, CO2 emissions, electricity generation by fuel, gas (consumption, flaring), oil (production and consumption), annual from 1985",
+  "description": "Энергетика Казахстана по Energy Institute Statistical Review: нефтепереработка, первичное потребление энергии и энергоёмкость ВВП, выбросы CO₂, выработка электроэнергии по видам топлива, газ (потребление, сжигание в факелах), нефть (добыча и потребление), годовая с 1985 г.",
+  "frequency": "annual",
+  "unit": "see item_name (kb/d, Mt, EJ, GJ per capita, Mt CO2, TWh, bn m3, %, index)",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Energy Institute, Statistical Review of World Energy 2026, the Kazakhstan rows of the narrow file (data/raw/resource_history/manual_uploads/, downloaded by hand: energyinst.org refuses automated requests; replace the file each July and change `file`). A secondary, harmonised source -- BNS stays the primary one for output (OIL_PRODUCTION, GAS_PRODUCTION, the fuel and energy balance in ENERGY_BALANCE_*); EI is here for the long comparable history and for what BNS does not publish as a series: refinery capacity and utilisation, CO2 and methane, flaring. Derived by this repository: ELECTRICITY.*_SHARE_PCT (share in generation), ENERGY.*_SHARE_PCT (share in primary energy), ENERGY.INTENSITY_INDEX and CO2.INTENSITY_INDEX (EI primary energy or CO2 over IMF WEO real GDP, outturns only, 2010 = 100: an index because the WEO's constant-price base is not stated). 2025: primary energy 3.28 EJ (157 GJ per person), CO2 328 Mt CO2e, generation 124.4 TWh of which coal 58 %, gas 27 %, hydro 8 %, solar and wind 6 %; refineries 420 kb/d capacity at 90 % load; flaring 0.68 bn m3. Oil output is EI's oilprod (crude, condensate and NGL), 99.4 Mt in 2025 -- the scalar OIL_PRODUCTION_EI is the same variable in thousand tonnes.",
+  "publication_date": null,
+  "last_update_date": "2026-12-06",
+  "download_date": "2026-12-06",
+  "period_start": "1985-12-31",
+  "period_end": "2025-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

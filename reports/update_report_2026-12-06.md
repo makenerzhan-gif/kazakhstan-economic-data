@@ -1,6 +1,6 @@
 # Update report — 2026-12-06
 
-Run timestamp: 2026-12-06T15:45:10.025660
+Run timestamp: 2026-12-06T17:27:46.203306
 Unified dataset updated: True
 Tests passed: True
 Cross-source checks failed: 0
@@ -261,7 +261,11 @@ Cross-source checks failed: 0
 
 Compared with the data committed before this run (scripts/lib/history_guard.py). A source may have published back history; a fetcher may also have damaged what was stored -- look at each.
 
-- **minfin/gov_debt.csv**: 6 observations inserted inside the stored span (2020-01-01..2023-10-01)
+- **minfin/gov_debt.csv**: 1 observations inserted inside the stored span (2020-04-01..2020-04-01)
+- **minfin/gov_debt_domestic.csv**: start moved back from 2021-07-01 to 2018-04-01 (10 observations before the old start)
+- **minfin/gov_debt_domestic.csv**: 3 observations inserted inside the stored span (2022-01-01..2023-10-01)
+- **minfin/gov_debt_external.csv**: start moved back from 2021-07-01 to 2018-04-01 (10 observations before the old start)
+- **minfin/gov_debt_external.csv**: 3 observations inserted inside the stored span (2022-01-01..2023-10-01)
 
 ## Revisions of stored history
 
@@ -269,14 +273,45 @@ None this run.
 
 ## Warnings
 
-11876 in all: jump 10475, gap 1109, not listed 168, other 65, not re-downloaded 59. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
+11900 in all: jump 10489, gap 1121, not listed 168, other 62, not re-downloaded 60. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
 
-### New this run: 2 in 2 datasets
+### New this run: 33 in 4 datasets
 
-- **minfin/GOV_DEBT**
-  - Gap of 182 days between 2020-01-01 and 2020-07-01 is outside expected range for frequency=quarterly (80-100d).
-- **krem/TARIFF_DECISIONS**
-  - documents skipped by reason: {'estimate_only': 4, 'kazakh': 68, 'no_date': 144, 'no_service': 16, 'not_a_decision': 680, 'out_of_scope': 65}
+- **minfin/GOV_DEBT_DOMESTIC**
+  - Gap of 181 days between 2019-01-01 and 2019-07-01 is outside expected range for frequency=quarterly (80-100d).
+  - Gap of 275 days between 2018-04-01 and 2019-01-01 is outside expected range for frequency=quarterly (80-100d).
+- **minfin/GOV_DEBT_EXTERNAL**
+  - Gap of 181 days between 2019-01-01 and 2019-07-01 is outside expected range for frequency=quarterly (80-100d).
+  - Gap of 275 days between 2018-04-01 and 2019-01-01 is outside expected range for frequency=quarterly (80-100d).
+- **bns/OIL_GAS_RESERVES**
+  - [OIL.CATASTROPHIC_LOSSES] Gap of 2556 days between 2016-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CONDENSATE.ADDITIONS] Gap of 730 days between 2021-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CONDENSATE.REAPPRAISAL_UP] Gap of 730 days between 2021-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CONDENSATE.DISCOVERIES] Gap of 730 days between 2021-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CONDENSATE.CATASTROPHIC_LOSSES] Gap of 2556 days between 2016-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [GAS.CATASTROPHIC_LOSSES] Gap of 2191 days between 2017-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [OIL.REAPPRAISAL_DOWN] Gap of 730 days between 2020-12-31 and 2022-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CONDENSATE.REAPPRAISAL_DOWN] Gap of 731 days between 2019-12-31 and 2021-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CONDENSATE.DISCOVERIES] Gap of 1826 days between 2016-12-31 and 2021-12-31 is outside expected range for frequency=annual (350-380d).
+  - [OIL.RP_YEARS] Gap of 731 days between 2018-12-31 and 2020-12-31 is outside expected range for frequency=annual (350-380d).
+  - [OIL_CONDENSATE.EXTRACTION] Gap of 731 days between 2018-12-31 and 2020-12-31 is outside expected range for frequency=annual (350-380d).
+  - [OIL_CONDENSATE.RP_YEARS] Gap of 731 days between 2018-12-31 and 2020-12-31 is outside expected range for frequency=annual (350-380d).
+  - [OIL.EXTRACTION] Unexpected jump of 100.0% in value between 2018-12-31 (82.1) and 2019-12-31 (0.0).
+  - [CONDENSATE.REAPPRAISAL_UP] Gap of 1095 days between 2016-12-31 and 2019-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CONDENSATE.REAPPRAISAL_DOWN] Gap of 730 days between 2017-12-31 and 2019-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CONDENSATE.REDUCTIONS] Unexpected jump of 59.3% in value between 2017-12-31 (17.2) and 2018-12-31 (7.0).
+  - [GAS.REAPPRAISAL_UP] Gap of 730 days between 2016-12-31 and 2018-12-31 is outside expected range for frequency=annual (350-380d).
+  - [GAS.REDUCTIONS] Unexpected jump of 57.3% in value between 2017-12-31 (78.2) and 2018-12-31 (33.4).
+  - [OIL.REDUCTIONS] Unexpected jump of 111.0% in value between 2016-12-31 (71.6) and 2017-12-31 (151.1).
+  - [CONDENSATE.REDUCTIONS] Unexpected jump of 330.0% in value between 2016-12-31 (4.0) and 2017-12-31 (17.2).
+  - ... and 3 more
+- **energy_institute/EI_ENERGY**
+  - [ELECTRICITY.GAS_TWH] Unexpected jump of 84.3% in value between 2011-12-31 (7.9399) and 2012-12-31 (14.6325).
+  - [ELECTRICITY.GAS_SHARE_PCT] Unexpected jump of 76.1% in value between 2011-12-31 (9.17) and 2012-12-31 (16.15).
+  - [ELECTRICITY.GAS_TWH] Unexpected jump of 56.7% in value between 2008-12-31 (8.2084) and 2009-12-31 (12.8604).
+  - [ELECTRICITY.GAS_SHARE_PCT] Unexpected jump of 59.9% in value between 2008-12-31 (10.22) and 2009-12-31 (16.34).
+  - [ELECTRICITY.GAS_TWH] Unexpected jump of 62.6% in value between 2007-12-31 (5.0497) and 2008-12-31 (8.2084).
+  - [ELECTRICITY.GAS_SHARE_PCT] Unexpected jump of 55.1% in value between 2007-12-31 (6.59) and 2008-12-31 (10.22).
 
 ## Per-dataset results
 
@@ -764,7 +799,7 @@ None this run.
 - **nbk/NEER_EX_OIL** — fetch+validate+process: ok (downloaded=382, processed=382)
 - **minfin/GOV_REVENUE** — fetch+validate+process: ok (downloaded=12, processed=12)
 - **minfin/GOV_EXPENDITURE** — fetch+validate+process: ok (downloaded=12, processed=12)
-- **minfin/GOV_DEBT** — fetch+validate+process: ok (downloaded=31, processed=31, warnings=3)
+- **minfin/GOV_DEBT** — fetch+validate+process: ok (downloaded=32, processed=32, warnings=2)
 - **minfin/GOV_HEALTH_SPENDING** — fetch+validate+process: ok (downloaded=12, processed=12)
 - **minfin/GOV_EDUCATION_SPENDING** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=1)
 - **minfin/GOV_SOCIAL_SPENDING** — fetch+validate+process: ok (downloaded=12, processed=12)
@@ -779,8 +814,8 @@ None this run.
 - **minfin/BUDGET_DEFICIT** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=3)
 - **minfin/NON_OIL_BUDGET_DEFICIT** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=1)
 - **minfin/EXCISE_TAX_REVENUE** — fetch+validate+process: ok (downloaded=12, processed=12)
-- **minfin/GOV_DEBT_DOMESTIC** — fetch+validate+process: ok (downloaded=19, processed=19, warnings=3)
-- **minfin/GOV_DEBT_EXTERNAL** — fetch+validate+process: ok (downloaded=19, processed=19, warnings=3)
+- **minfin/GOV_DEBT_DOMESTIC** — fetch+validate+process: ok (downloaded=32, processed=32, warnings=2)
+- **minfin/GOV_DEBT_EXTERNAL** — fetch+validate+process: ok (downloaded=32, processed=32, warnings=2)
 - **minfin/GG_TAXES** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=1)
 - **minfin/GG_SOCIAL_CONTRIBUTIONS** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=12)
 - **minfin/GG_CASH_SURPLUS_DEFICIT** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=21)
@@ -1147,6 +1182,8 @@ None this run.
 - **eia/EIA_STEO_PRICES** — fetch+validate+process: ok (downloaded=144, processed=144)
 - **eia/EIA_STEO_KZ_CRUDE** — fetch+validate+process: ok (downloaded=58, processed=58)
 - **eia/EIA_INTL_KZ_OIL** — fetch+validate+process: ok (downloaded=1217, processed=1217, warnings=9)
+- **bns/OIL_GAS_RESERVES** — fetch+validate+process: ok (downloaded=323, processed=323, warnings=23)
+- **energy_institute/EI_ENERGY** — fetch+validate+process: ok (downloaded=1545, processed=1545, warnings=6)
 - **eia/EIA_STEO_KZ_LIQUIDS** — fetch+validate+process: ok (downloaded=72, processed=72)
 - **bns/KZ_EXPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=1169, processed=1169, warnings=31)
 - **bns/KZ_IMPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=1169, processed=1169, warnings=31)
@@ -1259,7 +1296,7 @@ None this run.
 - **bns/CPI_WEIGHTS** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=24)
 - **derived/CPI_WEIGHTS_ESTIMATED** — fetch+validate+process: ok (downloaded=85, processed=85, warnings=5)
 - **derived/GVA_VOLUME_INDEX_BY_SECTION_DISCRETE** — fetch+validate+process: ok (downloaded=1729, processed=1729, warnings=31)
-- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3866, processed=3866, warnings=3)
+- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3866, processed=3866, warnings=1)
 - **derived/TARIFF_CHANGE_MONTHS** — fetch+validate+process: ok (downloaded=305, processed=305, warnings=31)
 - **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=2)
 - **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=32)

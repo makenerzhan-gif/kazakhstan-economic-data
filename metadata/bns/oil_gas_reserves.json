@@ -1,0 +1,21 @@
+{
+  "source": "bns",
+  "source_url": "https://stat.gov.kz (BNS, SEEA asset account; scripts/fetch_natural_capital.py)",
+  "dataset_id": "data/raw/bns_seea/seea_mineral_asset_account_long.csv",
+  "indicator_id": "OIL_GAS_RESERVES",
+  "indicator_name": "Oil, gas condensate and natural gas reserves: BNS mineral and energy asset account (SEEA), opening and closing stocks, discoveries, reappraisals, extraction; reserves-to-extraction ratio",
+  "description": "Запасы нефти, газового конденсата и природного газа: счёт активов минеральных и энергетических ресурсов БНС (SEEA), запасы на начало и конец года, открытие, переоценка, добыча; кратность запасов",
+  "frequency": "annual",
+  "unit": "million tonnes (oil, condensate), bn m3 (gas), years (RP_YEARS) -- see item_name",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "BNS, SEEA asset account «Запасы минеральных и энергетических ресурсов» (data/raw/bns_seea/, written by scripts/fetch_natural_capital.py), 2014-2024: COMMERCIALLY RECOVERABLE reserves, not the «proved reserves» of the international compilations. Those have no open source: the Energy Institute dropped reserves from the Statistical Review, the EIA international bulk file keeps only coal reserves (checked 2026-12-06), OPEC's ASB refuses automated downloads, and the Oil & Gas Journal figure carried by bp/EIA/OWID is a flat 30 bn barrels since 2007. Items <RESOURCE>.<FLOW>, RESOURCE = OIL, CONDENSATE, GAS, OIL_CONDENSATE (oil + condensate: CLOSING, EXTRACTION, RP_YEARS); FLOW = OPENING, ADDITIONS (= DISCOVERIES + REAPPRAISAL_UP), REDUCTIONS (= EXTRACTION + CATASTROPHIC_LOSSES + REAPPRAISAL_DOWN), CLOSING; every year is checked to close (opening + additions - reductions = closing). RP_YEARS = closing stock / the year's extraction, computed by this repository. EXTRACTION is the account's depletion of reserves (oil 78.1 Mt in 2024), not BNS output (oil with condensate 87.7 Mt). 2024: oil 2 850.2 Mt, condensate 299.5 Mt, gas 1 303.5 bn m3; RP_YEARS oil and condensate 36.5, gas 37.9. Oil reserves fell from 3 205.9 Mt (2014) as extraction exceeded additions in every year but 2019.",
+  "publication_date": null,
+  "last_update_date": "2026-12-06",
+  "download_date": "2026-12-06",
+  "period_start": "2014-12-31",
+  "period_end": "2024-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

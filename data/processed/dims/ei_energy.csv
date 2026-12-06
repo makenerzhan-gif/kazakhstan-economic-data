@@ -1,0 +1,1546 @@
+date,region,item_code,item_name,value,transformation
+1985-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",360.0,level
+1986-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",360.0,level
+1987-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",360.0,level
+1988-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",360.0,level
+1989-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",360.0,level
+1990-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",360.0,level
+1991-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+1992-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+1993-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+1994-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+1995-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+1996-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+1997-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+1998-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+1999-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2000-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2001-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2002-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2003-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2004-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2005-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2006-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2007-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2008-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2009-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2010-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2011-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2012-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",330.0,level
+2013-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",350.0,level
+2014-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",350.0,level
+2015-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",350.0,level
+2016-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",350.0,level
+2017-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",360.0,level
+2018-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",390.0,level
+2019-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",400.0,level
+2020-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",400.0,level
+2021-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",400.0,level
+2022-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",406.0,level
+2023-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",416.0,level
+2024-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",420.0,level
+2025-12-31,national,REFINING.CAPACITY_KBD,"Мощность НПЗ на конец года, тыс. барр./сутки",420.0,level
+1990-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",393.1892,level
+1991-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",361.5236,level
+1992-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",337.7708,level
+1993-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",296.7726,level
+1994-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",236.4638,level
+1995-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",217.9781,level
+1996-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",222.842,level
+1997-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",184.5875,level
+1998-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",160.1776,level
+1999-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",110.2111,level
+2000-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",117.7747,level
+2001-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",141.3626,level
+2002-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",149.8172,level
+2003-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",173.6788,level
+2004-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",177.6944,level
+2005-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",217.7612,level
+2006-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",224.9607,level
+2007-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",228.6157,level
+2008-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",236.1321,level
+2009-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",235.299,level
+2010-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",256.9215,level
+2011-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",326.418,level
+2012-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",330.9435,level
+2013-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",341.2065,level
+2014-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",360.8288,level
+2015-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",342.4435,level
+2016-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",338.8363,level
+2017-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",354.6013,level
+2018-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",373.6232,level
+2019-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",392.3598,level
+2020-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",367.0548,level
+2021-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",390.7151,level
+2022-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",457.1691,level
+2023-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",418.9346,level
+2024-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",406.07,level
+2025-12-31,national,REFINING.THROUGHPUT_KBD,"Переработка нефти на НПЗ, тыс. барр./сутки",377.892,level
+1990-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",109.2192,level
+1991-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",109.5526,level
+1992-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",102.3548,level
+1993-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",89.9311,level
+1994-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",71.6557,level
+1995-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",66.054,level
+1996-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",67.5279,level
+1997-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",55.9356,level
+1998-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",48.5387,level
+1999-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",33.3973,level
+2000-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",35.6893,level
+2001-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",42.8371,level
+2002-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",45.3991,level
+2003-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",52.6299,level
+2004-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",53.8468,level
+2005-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",65.9883,level
+2006-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",68.1699,level
+2007-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",69.2775,level
+2008-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",71.5552,level
+2009-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",71.3027,level
+2010-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",77.855,level
+2011-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",98.9145,level
+2012-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",100.2859,level
+2013-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",97.4876,level
+2014-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",103.0939,level
+2015-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",97.841,level
+2016-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",96.8104,level
+2017-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",98.5004,level
+2018-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",95.8008,level
+2019-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",98.09,level
+2020-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",91.7637,level
+2021-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",97.6788,level
+2022-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",112.6032,level
+2023-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",100.7054,level
+2024-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",96.6833,level
+2025-12-31,national,REFINING.UTILISATION_PCT,"Загрузка мощностей НПЗ, %",89.9743,level
+1985-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.829,level
+1986-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.8976,level
+1987-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.957,level
+1988-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",3.0574,level
+1989-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",3.0069,level
+1990-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",3.042,level
+1991-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",3.0404,level
+1992-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",3.0029,level
+1993-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.6399,level
+1994-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.3347,level
+1995-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.0967,level
+1996-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.8247,level
+1997-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.6089,level
+1998-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.5156,level
+1999-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.4219,level
+2000-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.278,level
+2001-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.4419,level
+2002-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.4648,level
+2003-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.6139,level
+2004-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.7117,level
+2005-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.764,level
+2006-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",1.9046,level
+2007-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.1166,level
+2008-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.2389,level
+2009-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.004,level
+2010-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.149,level
+2011-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.4485,level
+2012-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.5796,level
+2013-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.5857,level
+2014-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.7179,level
+2015-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.2317,level
+2016-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.4884,level
+2017-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.6841,level
+2018-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.7765,level
+2019-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.81,level
+2020-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.5795,level
+2021-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.8867,level
+2022-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.8726,level
+2023-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",2.9633,level
+2024-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",3.0885,level
+2025-12-31,national,ENERGY.TES_EJ,"Первичное потребление энергии, ЭДж",3.2776,level
+1985-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",176.469,level
+1986-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",178.1754,level
+1987-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",178.9091,level
+1988-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",182.1918,level
+1989-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",176.9065,level
+1990-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",177.3363,level
+1991-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",175.9624,level
+1992-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",173.2491,level
+1993-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",152.8216,level
+1994-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",136.9833,level
+1995-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",125.3241,level
+1996-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",111.1561,level
+1997-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",100.2854,level
+1998-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",96.8576,level
+1999-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",91.9947,level
+2000-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",82.4479,level
+2001-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",92.5756,level
+2002-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",93.5569,level
+2003-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",102.4863,level
+2004-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",107.9905,level
+2005-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",110.4671,level
+2006-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",118.2708,level
+2007-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",130.1965,level
+2008-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",136.3007,level
+2009-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",120.5803,level
+2010-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",127.6385,level
+2011-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",143.475,level
+2012-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",149.055,level
+2013-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",147.2803,level
+2014-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",152.5498,level
+2015-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",123.4062,level
+2016-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",135.5084,level
+2017-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",143.9048,level
+2018-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",146.6516,level
+2019-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",146.2831,level
+2020-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",132.4059,level
+2021-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",146.2092,level
+2022-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",143.3794,level
+2023-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",145.757,level
+2024-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",149.979,level
+2025-12-31,national,ENERGY.TES_GJ_PER_CAPITA,"Первичное потребление энергии на душу населения, ГДж",157.2457,level
+1985-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.8888,level
+1986-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.8096,level
+1987-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.7825,level
+1988-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.7857,level
+1989-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.8018,level
+1990-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.9228,level
+1991-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.9309,level
+1992-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.8697,level
+1993-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.6718,level
+1994-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.5267,level
+1995-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.5148,level
+1996-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.4353,level
+1997-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.4379,level
+1998-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.364,level
+1999-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.3002,level
+2000-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.332,level
+2001-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.3318,level
+2002-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.339,level
+2003-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.3698,level
+2004-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.3809,level
+2005-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.3919,level
+2006-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.4507,level
+2007-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.4913,level
+2008-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.4895,level
+2009-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.3926,level
+2010-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.4072,level
+2011-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.5432,level
+2012-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.5807,level
+2013-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.5861,level
+2014-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.6036,level
+2015-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.556,level
+2016-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.5683,level
+2017-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.5744,level
+2018-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.6128,level
+2019-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.6174,level
+2020-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.5355,level
+2021-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.6592,level
+2022-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.6483,level
+2023-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.6682,level
+2024-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.714,level
+2025-12-31,national,ENERGY.TES_OIL_EJ,"Первичное потребление энергии: нефть, ЭДж",0.7819,level
+1985-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.3248,level
+1986-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.3933,level
+1987-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.4109,level
+1988-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.4284,level
+1989-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.4425,level
+1990-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.4716,level
+1991-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.4952,level
+1992-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.5092,level
+1993-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.4881,level
+1994-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.3547,level
+1995-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.4074,level
+1996-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.3406,level
+1997-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.2674,level
+1998-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.2651,level
+1999-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.3001,level
+2000-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.1721,level
+2001-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.1474,level
+2002-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.1479,level
+2003-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.1686,level
+2004-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.1885,level
+2005-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.2181,level
+2006-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.2395,level
+2007-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.2922,level
+2008-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.308,level
+2009-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.2914,level
+2010-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.3152,level
+2011-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.3555,level
+2012-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.3864,level
+2013-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.4026,level
+2014-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.5339,level
+2015-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.4969,level
+2016-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.5405,level
+2017-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.6021,level
+2018-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.6001,level
+2019-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.7093,level
+2020-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.6356,level
+2021-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.7782,level
+2022-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.7661,level
+2023-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.7183,level
+2024-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.8441,level
+2025-12-31,national,ENERGY.TES_GAS_EJ,"Первичное потребление энергии: газ, ЭДж",0.86,level
+1985-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.5966,level
+1986-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.6775,level
+1987-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.743,level
+1988-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.8181,level
+1989-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.7353,level
+1990-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.6211,level
+1991-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.5825,level
+1992-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.5942,level
+1993-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.4477,level
+1994-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.4161,level
+1995-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.1437,level
+1996-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.0215,level
+1997-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",0.8769,level
+1998-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",0.8635,level
+1999-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",0.7995,level
+2000-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",0.7469,level
+2001-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",0.9337,level
+2002-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",0.9459,level
+2003-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.0444,level
+2004-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.1133,level
+2005-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.1256,level
+2006-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.1864,level
+2007-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.3037,level
+2008-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.4146,level
+2009-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.2953,level
+2010-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.3977,level
+2011-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.5215,level
+2012-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.585,level
+2013-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.5692,level
+2014-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.5506,level
+2015-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.1448,level
+2016-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.3364,level
+2017-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.4656,level
+2018-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.5243,level
+2019-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.4433,level
+2020-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.3654,level
+2021-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.404,level
+2022-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.4102,level
+2023-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.5247,level
+2024-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.4669,level
+2025-12-31,national,ENERGY.TES_COAL_EJ,"Первичное потребление энергии: уголь, ЭДж",1.5723,level
+1985-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0188,level
+1986-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0172,level
+1987-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0206,level
+1988-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0252,level
+1989-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0263,level
+1990-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0265,level
+1991-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0259,level
+1992-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0247,level
+1993-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0275,level
+1994-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.033,level
+1995-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.03,level
+1996-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0264,level
+1997-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0234,level
+1998-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0221,level
+1999-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0221,level
+2000-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0271,level
+2001-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0291,level
+2002-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.032,level
+2003-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.031,level
+2004-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.029,level
+2005-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0283,level
+2006-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.028,level
+2007-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0294,level
+2008-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0269,level
+2009-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0248,level
+2010-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0289,level
+2011-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0284,level
+2012-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0275,level
+2013-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0278,level
+2014-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0297,level
+2015-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0334,level
+2016-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0418,level
+2017-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0404,level
+2018-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0374,level
+2019-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.036,level
+2020-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0348,level
+2021-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0332,level
+2022-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0331,level
+2023-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0317,level
+2024-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0406,level
+2025-12-31,national,ENERGY.TES_HYDRO_EJ,"Первичное потребление энергии: гидроэнергия, ЭДж",0.0376,level
+1985-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1986-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1987-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1988-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1989-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1990-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1991-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1992-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1993-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1994-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1995-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1996-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1997-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1998-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+1999-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2000-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2001-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2002-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2003-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2004-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2005-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2006-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2007-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2008-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2009-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2010-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2011-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2012-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2013-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0,level
+2014-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0001,level
+2015-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0006,level
+2016-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0013,level
+2017-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0016,level
+2018-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0019,level
+2019-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.004,level
+2020-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0082,level
+2021-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0122,level
+2022-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0147,level
+2023-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0204,level
+2024-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0228,level
+2025-12-31,national,ENERGY.TES_RENEWABLES_EJ,"Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж",0.0258,level
+1990-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",259.3112,level
+1991-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",257.5414,level
+1992-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",253.8807,level
+1993-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",225.7316,level
+1994-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",210.1455,level
+1995-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",187.5365,level
+1996-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",166.9247,level
+1997-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",152.8553,level
+1998-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",147.9611,level
+1999-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",140.5212,level
+2000-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",131.4579,level
+2001-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",149.2398,level
+2002-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",158.1589,level
+2003-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",171.7733,level
+2004-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",188.3036,level
+2005-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",195.6413,level
+2006-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",210.2064,level
+2007-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",225.8486,level
+2008-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",242.7686,level
+2009-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",225.8444,level
+2010-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",236.5566,level
+2011-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",263.9123,level
+2012-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",279.7213,level
+2013-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",282.5885,level
+2014-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",288.4685,level
+2015-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",240.6105,level
+2016-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",255.7081,level
+2017-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",275.0129,level
+2018-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",284.1628,level
+2019-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",277.8281,level
+2020-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",259.6461,level
+2021-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",277.9316,level
+2022-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",275.8823,level
+2023-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",297.157,level
+2024-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",301.1597,level
+2025-12-31,national,CO2.TOTAL_MT,"Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв.",328.3474,level
+1985-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",231.1778,level
+1986-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",236.3561,level
+1987-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",240.9739,level
+1988-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",248.6476,level
+1989-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",242.0919,level
+1990-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",240.6026,level
+1991-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",238.2663,level
+1992-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",236.3084,level
+1993-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",208.5464,level
+1994-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",192.7522,level
+1995-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",168.8674,level
+1996-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",146.9821,level
+1997-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",129.9358,level
+1998-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",122.95,level
+1999-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",114.1529,level
+2000-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",101.549,level
+2001-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",117.736,level
+2002-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",119.7042,level
+2003-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",131.7762,level
+2004-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",141.0452,level
+2005-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",143.7443,level
+2006-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",155.0179,level
+2007-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",169.8233,level
+2008-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",184.9128,level
+2009-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",165.9044,level
+2010-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",177.8517,level
+2011-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",201.3064,level
+2012-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",211.2441,level
+2013-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",210.8037,level
+2014-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",218.044,level
+2015-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",174.0308,level
+2016-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",195.4871,level
+2017-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",211.3387,level
+2018-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",218.6136,level
+2019-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",216.9919,level
+2020-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",199.2596,level
+2021-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",220.3454,level
+2022-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",219.6331,level
+2023-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",229.5331,level
+2024-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",233.4953,level
+2025-12-31,national,CO2.COMBUSTION_MT,"Выбросы CO₂ от сжигания топлива, млн т",249.2032,level
+1990-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",16.7395,level
+1991-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",17.306,level
+1992-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",16.7847,level
+1993-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",16.5944,level
+1994-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",16.5072,level
+1995-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",17.2907,level
+1996-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",18.6627,level
+1997-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",21.9349,level
+1998-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",23.042,level
+1999-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",24.2023,level
+2000-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",27.5263,level
+2001-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",29.3378,level
+2002-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",37.0762,level
+2003-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",39.2094,level
+2004-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",44.1078,level
+2005-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",46.9742,level
+2006-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",49.0843,level
+2007-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",49.921,level
+2008-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",52.933,level
+2009-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",55.0173,level
+2010-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",54.9635,level
+2011-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",57.6831,level
+2012-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",57.6314,level
+2013-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",59.8413,level
+2014-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",58.3334,level
+2015-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",55.4299,level
+2016-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",53.8841,level
+2017-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",58.4032,level
+2018-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",60.87,level
+2019-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",57.5642,level
+2020-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",57.5627,level
+2021-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",54.6648,level
+2022-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",54.5856,level
+2023-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",66.058,level
+2024-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",66.0103,level
+2025-12-31,national,CO2.METHANE_PROCESS_MT,"Выбросы метана в энергетике, млн т CO₂-экв.",77.7614,level
+1985-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.7174,level
+1986-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.5692,level
+1987-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.4938,level
+1988-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.3267,level
+1989-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",80.5126,level
+1990-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",79.0926,level
+1991-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",78.3672,level
+1992-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",78.6944,level
+1993-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",78.9974,level
+1994-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",82.5593,level
+1995-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",80.5381,level
+1996-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",80.5495,level
+1997-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",80.7604,level
+1998-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.1226,level
+1999-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",80.2843,level
+2000-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",79.4573,level
+2001-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.6525,level
+2002-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.7211,level
+2003-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.6512,level
+2004-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",82.4023,level
+2005-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.49,level
+2006-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.3913,level
+2007-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",80.2328,level
+2008-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",82.5892,level
+2009-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",82.7855,level
+2010-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",82.7593,level
+2011-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",82.2147,level
+2012-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.8915,level
+2013-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",81.5259,level
+2014-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",80.226,level
+2015-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",77.9813,level
+2016-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",78.5587,level
+2017-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",78.7372,level
+2018-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",78.7367,level
+2019-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",77.2204,level
+2020-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",77.2459,level
+2021-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",76.3313,level
+2022-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",76.4593,level
+2023-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",77.4598,level
+2024-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",75.6027,level
+2025-12-31,national,CO2.PER_TES_MT_PER_EJ,"Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т",76.0324,level
+1985-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",81.263,level
+1986-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",85.094,level
+1987-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",88.49,level
+1988-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",88.417,level
+1989-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",89.657,level
+1990-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",87.379,level
+1991-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",85.99,level
+1992-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",83.166,level
+1993-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",77.889,level
+1994-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",66.777,level
+1995-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",66.739,level
+1996-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",58.747,level
+1997-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",52.0,level
+1998-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",49.8,level
+1999-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",47.3,level
+2000-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",51.6351,level
+2001-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",55.384,level
+2002-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",58.3306,level
+2003-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",63.8664,level
+2004-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",66.9424,level
+2005-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",67.9197,level
+2006-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",71.6685,level
+2007-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",76.6209,level
+2008-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",80.3478,level
+2009-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",78.7291,level
+2010-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",82.6465,level
+2011-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",86.5855,level
+2012-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",90.6139,level
+2013-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",92.6157,level
+2014-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",94.6432,level
+2015-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",91.6451,level
+2016-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",94.6424,level
+2017-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",103.128,level
+2018-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",107.2688,level
+2019-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",106.4832,level
+2020-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",108.6284,level
+2021-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",115.0792,level
+2022-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",113.4532,level
+2023-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",113.5855,level
+2024-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",118.6699,level
+2025-12-31,national,ELECTRICITY.TOTAL_TWH,"Выработка электроэнергии, всего, ТВт·ч",124.371,level
+1985-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",59.068,level
+1986-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",62.3764,level
+1987-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",64.276,level
+1988-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",63.2411,level
+1989-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",63.8918,level
+1990-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",62.144,level
+1991-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",62.1114,level
+1992-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",59.8029,level
+1993-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",55.3198,level
+1994-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",47.1035,level
+1995-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",48.0187,level
+1996-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",42.3212,level
+1997-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",37.206,level
+1998-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",35.8654,level
+1999-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",34.0554,level
+2000-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",35.8982,level
+2001-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",39.0838,level
+2002-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",40.1421,level
+2003-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",45.8277,level
+2004-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",50.556,level
+2005-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",50.1678,level
+2006-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",49.3218,level
+2007-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",56.2465,level
+2008-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",61.5987,level
+2009-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",58.1054,level
+2010-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",66.6574,level
+2011-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",70.2191,level
+2012-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",67.6255,level
+2013-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",69.0038,level
+2014-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",68.1532,level
+2015-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",64.521,level
+2016-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",62.7801,level
+2017-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",70.5709,level
+2018-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",75.758,level
+2019-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",75.0018,level
+2020-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",73.6506,level
+2021-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",73.3277,level
+2022-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",72.2883,level
+2023-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",69.0215,level
+2024-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",69.3976,level
+2025-12-31,national,ELECTRICITY.COAL_TWH,"Выработка электроэнергии: уголь, ТВт·ч",72.5421,level
+1985-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",8.6857,level
+1986-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",9.1722,level
+1987-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",9.4515,level
+1988-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",9.2993,level
+1989-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",9.395,level
+1990-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",9.138,level
+1991-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",8.6412,level
+1992-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",8.7354,level
+1993-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",7.76,level
+1994-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",5.3504,level
+1995-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",5.4543,level
+1996-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",4.7641,level
+1997-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",4.2257,level
+1998-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",4.0732,level
+1999-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",4.0981,level
+2000-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",5.5189,level
+2001-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",5.8876,level
+2002-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",6.2286,level
+2003-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",6.8201,level
+2004-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",7.1487,level
+2005-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",7.2618,level
+2006-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",8.0044,level
+2007-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",5.0497,level
+2008-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",8.2084,level
+2009-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",12.8604,level
+2010-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",7.347,level
+2011-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",7.9399,level
+2012-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",14.6325,level
+2013-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",15.3408,level
+2014-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",16.881,level
+2015-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",15.8699,level
+2016-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",17.3192,level
+2017-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",19.9237,level
+2018-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",19.6486,level
+2019-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",19.5722,level
+2020-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",22.2094,level
+2021-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",25.6606,level
+2022-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",27.1962,level
+2023-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",29.5912,level
+2024-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",31.1363,level
+2025-12-31,national,ELECTRICITY.GAS_TWH,"Выработка электроэнергии: газ, ТВт·ч",33.691,level
+1985-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",8.2988,level
+1986-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",8.7636,level
+1987-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",9.0305,level
+1988-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",8.8851,level
+1989-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",8.9766,level
+1990-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",8.731,level
+1991-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",7.499,level
+1992-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",7.3003,level
+1993-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",6.735,level
+1994-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",4.7684,level
+1995-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",4.8603,level
+1996-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",4.2459,level
+1997-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",3.7668,level
+1998-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",3.6345,level
+1999-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",3.0124,level
+2000-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",2.6869,level
+2001-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",2.3314,level
+2002-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",3.0703,level
+2003-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",2.594,level
+2004-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",1.181,level
+2005-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",2.6342,level
+2006-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",6.5742,level
+2007-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",7.1534,level
+2008-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",3.0809,level
+2009-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.8842,level
+2010-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.62,level
+2011-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.543,level
+2012-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.716,level
+2013-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.535,level
+2014-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",1.3317,level
+2015-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",1.8066,level
+2016-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",2.5571,level
+2017-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.9887,level
+2018-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.9568,level
+2019-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.8122,level
+2020-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.8361,level
+2021-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",3.5041,level
+2022-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.6803,level
+2023-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.5154,level
+2024-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.5118,level
+2025-12-31,national,ELECTRICITY.OIL_TWH,"Выработка электроэнергии: нефтепродукты, ТВт·ч",0.533,level
+1985-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",5.2105,level
+1986-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",4.7818,level
+1987-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",5.732,level
+1988-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",6.9915,level
+1989-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.292,level
+1990-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.366,level
+1991-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.2,level
+1992-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",6.866,level
+1993-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.629,level
+1994-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",9.179,level
+1995-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",8.331,level
+1996-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.331,level
+1997-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",6.499,level
+1998-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",6.141,level
+1999-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",6.132,level
+2000-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.5311,level
+2001-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",8.0811,level
+2002-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",8.8895,level
+2003-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",8.6245,level
+2004-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",8.0567,level
+2005-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.856,level
+2006-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.7681,level
+2007-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",8.1714,level
+2008-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.4598,level
+2009-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",6.8791,level
+2010-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",8.022,level
+2011-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.8833,level
+2012-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.6373,level
+2013-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",7.7308,level
+2014-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",8.2628,level
+2015-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",9.2692,level
+2016-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",11.6208,level
+2017-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",11.2102,level
+2018-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",10.3763,level
+2019-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",9.9937,level
+2020-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",9.6596,level
+2021-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",9.2085,level
+2022-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",9.2012,level
+2023-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",8.8005,level
+2024-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",11.2846,level
+2025-12-31,national,ELECTRICITY.HYDRO_TWH,"Выработка электроэнергии: ГЭС, ТВт·ч",10.4394,level
+1990-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+1991-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+1992-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+1993-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+1994-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+1995-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+1996-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+1997-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+1998-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+1999-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2000-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2001-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2002-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2003-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2004-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2005-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2006-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2007-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2008-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2009-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2010-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0,level
+2011-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0001,level
+2012-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0027,level
+2013-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0053,level
+2014-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.0145,level
+2015-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.1784,level
+2016-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.3652,level
+2017-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.4346,level
+2018-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",0.529,level
+2019-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",1.1033,level
+2020-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",2.2727,level
+2021-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",3.3783,level
+2022-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",4.0872,level
+2023-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",5.6569,level
+2024-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",6.3396,level
+2025-12-31,national,ELECTRICITY.RENEWABLES_TWH,"Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч",7.1654,level
+1990-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+1991-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+1992-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+1993-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+1994-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+1995-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+1996-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+1997-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+1998-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+1999-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2000-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2001-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2002-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2003-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2004-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2005-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2006-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2007-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2008-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2009-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2010-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2011-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2012-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0,level
+2013-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0008,level
+2014-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0012,level
+2015-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0462,level
+2016-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0884,level
+2017-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.0926,level
+2018-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.1413,level
+2019-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",0.3912,level
+2020-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",1.2375,level
+2021-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",1.6291,level
+2022-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",1.7725,level
+2023-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",1.8722,level
+2024-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",1.8883,level
+2025-12-31,national,ELECTRICITY.SOLAR_TWH,"Выработка электроэнергии: солнце, ТВт·ч",2.0816,level
+1990-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+1991-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+1992-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+1993-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+1994-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+1995-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+1996-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+1997-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+1998-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+1999-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2000-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2001-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2002-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2003-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2004-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2005-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2006-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2007-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2008-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2009-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2010-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0,level
+2011-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0001,level
+2012-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0027,level
+2013-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0045,level
+2014-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.0133,level
+2015-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.1317,level
+2016-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.275,level
+2017-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.3398,level
+2018-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.3853,level
+2019-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",0.7071,level
+2020-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",1.0287,level
+2021-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",1.7467,level
+2022-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",2.3118,level
+2023-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",3.7796,level
+2024-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",4.4497,level
+2025-12-31,national,ELECTRICITY.WIND_TWH,"Выработка электроэнергии: ветер, ТВт·ч",5.0818,level
+1985-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",3.8679,level
+1986-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",4.1288,level
+1987-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",4.474,level
+1988-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",5.0574,level
+1989-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",4.7569,level
+1990-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",5.0429,level
+1991-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",5.5899,level
+1992-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",5.7512,level
+1993-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",4.7394,level
+1994-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",3.1816,level
+1995-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",4.1938,level
+1996-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",4.625,level
+1997-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",5.7523,level
+1998-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",5.6344,level
+1999-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",7.0509,level
+2000-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",8.1823,level
+2001-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",8.2304,level
+2002-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",10.0022,level
+2003-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",11.7659,level
+2004-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",16.4019,level
+2005-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",18.9833,level
+2006-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",19.8515,level
+2007-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",22.5097,level
+2008-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",25.1191,level
+2009-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",26.0137,level
+2010-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",27.2469,level
+2011-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",28.6738,level
+2012-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",29.0194,level
+2013-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",30.4456,level
+2014-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",32.7736,level
+2015-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",27.1432,level
+2016-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",30.9292,level
+2017-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",36.3782,level
+2018-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",39.1784,level
+2019-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",33.496,level
+2020-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",30.6142,level
+2021-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",26.6955,level
+2022-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",27.6007,level
+2023-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",29.5361,level
+2024-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",33.3827,level
+2025-12-31,national,GAS.PRODUCTION_BCM,"Добыча природного газа (товарный газ), млрд м³",38.3912,level
+1985-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",9.0234,level
+1986-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",10.9256,level
+1987-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",11.4133,level
+1988-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",11.9011,level
+1989-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",12.2913,level
+1990-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",13.101,level
+1991-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",13.7546,level
+1992-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",14.1448,level
+1993-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",13.5595,level
+1994-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",9.8526,level
+1995-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",11.3158,level
+1996-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",9.4624,level
+1997-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",7.4275,level
+1998-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",7.3631,level
+1999-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",8.3366,level
+2000-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",4.78,level
+2001-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",4.0932,level
+2002-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",4.1078,level
+2003-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",4.6834,level
+2004-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",5.2354,level
+2005-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",6.0589,level
+2006-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",6.6522,level
+2007-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",8.1166,level
+2008-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",8.5558,level
+2009-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",8.0934,level
+2010-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",8.7568,level
+2011-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",9.8737,level
+2012-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",10.7336,level
+2013-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",11.1826,level
+2014-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",14.8296,level
+2015-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",13.8026,level
+2016-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",15.0145,level
+2017-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",16.7256,level
+2018-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",16.6708,level
+2019-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",19.7041,level
+2020-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",17.6562,level
+2021-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",21.6167,level
+2022-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",21.2817,level
+2023-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",19.952,level
+2024-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",23.447,level
+2025-12-31,national,GAS.CONSUMPTION_BCM,"Потребление природного газа, млрд м³",23.8894,level
+1985-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.2766,level
+1986-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.473,level
+1987-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.4309,level
+1988-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.4029,level
+1989-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.3678,level
+1990-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.975,level
+1991-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.975,level
+1992-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.39,level
+1993-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.2925,level
+1994-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.4387,level
+1995-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.6825,level
+1996-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.6338,level
+1997-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.4875,level
+1998-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.975,level
+1999-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.0725,level
+2000-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.1798,level
+2001-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.0725,level
+2002-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.6825,level
+2003-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.39,level
+2004-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.56,level
+2005-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",2.4375,level
+2006-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",3.0225,level
+2007-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",3.0225,level
+2008-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",2.4375,level
+2009-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",2.4375,level
+2010-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.8525,level
+2011-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",2.4375,level
+2012-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",5.3703,level
+2013-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",5.9138,level
+2014-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",5.9869,level
+2015-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",5.5208,level
+2016-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",3.1377,level
+2017-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",2.6099,level
+2018-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",2.3169,level
+2019-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.6201,level
+2020-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.3982,level
+2021-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",1.4465,level
+2022-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.8237,level
+2023-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.7753,level
+2024-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.819,level
+2025-12-31,national,GAS.FLARED_BCM,"Сжигание газа в факелах, млрд м³",0.6847,level
+1985-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.5783,level
+1986-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.9749,level
+1987-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.8899,level
+1988-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.8333,level
+1989-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.7624,level
+1990-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.9691,level
+1991-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.9691,level
+1992-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",0.7876,level
+1993-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",0.5907,level
+1994-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",0.8861,level
+1995-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.3784,level
+1996-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.2799,level
+1997-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",0.9846,level
+1998-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.9691,level
+1999-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.166,level
+2000-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.3826,level
+2001-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.166,level
+2002-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.3784,level
+2003-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",0.7876,level
+2004-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",3.1506,level
+2005-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",4.9228,level
+2006-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",6.1042,level
+2007-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",6.1042,level
+2008-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",4.9228,level
+2009-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",4.9228,level
+2010-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",3.7413,level
+2011-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",4.9228,level
+2012-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",10.8458,level
+2013-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",11.9435,level
+2014-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",12.0912,level
+2015-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",11.1498,level
+2016-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",6.3368,level
+2017-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",5.271,level
+2018-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",4.6792,level
+2019-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",3.272,level
+2020-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.8239,level
+2021-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",2.9214,level
+2022-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.6636,level
+2023-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.5659,level
+2024-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.6541,level
+2025-12-31,national,GAS.FLARED_CO2_MT,"Выбросы CO₂ от сжигания газа в факелах, млн т",1.3829,level
+1985-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",22.66,level
+1986-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",23.29,level
+1987-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",24.06,level
+1988-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",24.96,level
+1989-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",25.4,level
+1990-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",25.8,level
+1991-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",26.6,level
+1992-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",25.8,level
+1993-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",23.0,level
+1994-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",20.312,level
+1995-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",20.633,level
+1996-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",22.961,level
+1997-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",25.779,level
+1998-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",25.945,level
+1999-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",30.131,level
+2000-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",35.317,level
+2001-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",40.091,level
+2002-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",47.271,level
+2003-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",51.4483,level
+2004-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",59.4975,level
+2005-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",61.4861,level
+2006-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",65.0032,level
+2007-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",67.1258,level
+2008-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",70.6712,level
+2009-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",76.4828,level
+2010-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",79.6847,level
+2011-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",80.0609,level
+2012-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",79.2245,level
+2013-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",81.787,level
+2014-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",80.8258,level
+2015-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",79.4564,level
+2016-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",78.0317,level
+2017-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",86.1946,level
+2018-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",90.3595,level
+2019-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",90.5555,level
+2020-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",85.6566,level
+2021-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",85.8778,level
+2022-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",84.2359,level
+2023-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",89.9767,level
+2024-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",87.746,level
+2025-12-31,national,OIL.PRODUCTION_MT,"Добыча нефти, включая конденсат и ШФЛУ, млн т",99.3756,level
+1985-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",484.7671,level
+1986-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",502.7937,level
+1987-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",523.0638,level
+1988-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",545.0893,level
+1989-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",556.3877,level
+1990-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",570.7447,level
+1991-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",588.6822,level
+1992-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",568.8825,level
+1993-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",507.3562,level
+1994-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",445.8536,level
+1995-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",450.4389,level
+1996-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",493.1233,level
+1997-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",556.8731,level
+1998-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",558.4914,level
+1999-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",655.6265,level
+2000-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",740.2079,level
+2001-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",841.4902,level
+2002-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",992.578,level
+2003-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1080.6378,level
+2004-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1247.8089,level
+2005-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1294.3287,level
+2006-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1367.8914,level
+2007-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1413.2784,level
+2008-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1483.4672,level
+2009-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1609.1055,level
+2010-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1675.5901,level
+2011-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1684.0448,level
+2012-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1662.3913,level
+2013-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1720.1339,level
+2014-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1700.5628,level
+2015-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1671.9516,level
+2016-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1637.2818,level
+2017-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1813.0914,level
+2018-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1899.81,level
+2019-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1903.0993,level
+2020-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1796.3972,level
+2021-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1805.3486,level
+2022-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1770.7549,level
+2023-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1891.3891,level
+2024-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",1839.9892,level
+2025-12-31,national,OIL.PRODUCTION_KBD,"Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки",2088.1362,level
+1985-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",20.6996,level
+1986-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",18.8694,level
+1987-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",18.2496,level
+1988-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",18.3354,level
+1989-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",18.7196,level
+1990-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",21.547,level
+1991-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",21.748,level
+1992-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",20.33,level
+1993-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",15.73,level
+1994-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",12.3214,level
+1995-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",11.9755,level
+1996-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",10.1841,level
+1997-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",10.225,level
+1998-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",8.5053,level
+1999-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",7.0134,level
+2000-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",7.688,level
+2001-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",7.712,level
+2002-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",7.916,level
+2003-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",8.641,level
+2004-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",8.8626,level
+2005-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",9.1059,level
+2006-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",10.463,level
+2007-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",11.3588,level
+2008-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",11.2773,level
+2009-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",9.0191,level
+2010-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",9.3478,level
+2011-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",12.5154,level
+2012-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",13.3635,level
+2013-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",13.4652,level
+2014-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",13.841,level
+2015-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",12.7516,level
+2016-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",13.069,level
+2017-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",13.2321,level
+2018-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",14.141,level
+2019-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",14.232,level
+2020-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",12.4071,level
+2021-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",15.152,level
+2022-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",14.9011,level
+2023-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",15.322,level
+2024-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",16.372,level
+2025-12-31,national,OIL.CONSUMPTION_MT,"Потребление нефти (нефтепродуктов), млн т",17.9019,level
+1985-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",421.0573,level
+1986-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",384.1109,level
+1987-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",371.7882,level
+1988-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",372.8338,level
+1989-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",382.0366,level
+1990-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",440.4993,level
+1991-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",444.9298,level
+1992-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",414.8811,level
+1993-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",320.0,level
+1994-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",247.1016,level
+1995-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",242.4403,level
+1996-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",204.8873,level
+1997-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",206.9807,level
+1998-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",172.1371,level
+1999-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",143.8756,level
+2000-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",159.5777,level
+2001-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",157.7064,level
+2002-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",156.7637,level
+2003-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",170.9941,level
+2004-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",180.6873,level
+2005-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",186.0419,level
+2006-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",214.1436,level
+2007-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",235.0096,level
+2008-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",235.1637,level
+2009-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",190.7524,level
+2010-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",198.2653,level
+2011-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",261.5316,level
+2012-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",280.1242,level
+2013-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",285.1295,level
+2014-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",294.2815,level
+2015-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",273.8864,level
+2016-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",279.0767,level
+2017-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",283.4481,level
+2018-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",303.7002,level
+2019-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",306.5898,level
+2020-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",263.8465,level
+2021-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",326.8351,level
+2022-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",322.7186,level
+2023-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",333.4496,level
+2024-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",354.0443,level
+2025-12-31,national,OIL.CONSUMPTION_KBD,"Потребление нефти (нефтепродуктов), тыс. барр./сутки",389.8296,level
+1985-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",72.69,level
+1986-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",73.3,level
+1987-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",72.64,level
+1988-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",71.53,level
+1989-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",71.26,level
+1990-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",71.12,level
+1991-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",72.23,level
+1992-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",71.91,level
+1993-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",71.02,level
+1994-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",70.54,level
+1995-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",71.95,level
+1996-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",72.04,level
+1997-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",71.55,level
+1998-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",72.02,level
+1999-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",72.0,level
+2000-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",69.52,level
+2001-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",70.57,level
+2002-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",68.82,level
+2003-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",71.76,level
+2004-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",75.52,level
+2005-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",73.86,level
+2006-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",68.82,level
+2007-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",73.41,level
+2008-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",76.67,level
+2009-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",73.8,level
+2010-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",80.65,level
+2011-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",81.1,level
+2012-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",74.63,level
+2013-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",74.51,level
+2014-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",72.01,level
+2015-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",70.4,level
+2016-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",66.33,level
+2017-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",68.43,level
+2018-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",70.62,level
+2019-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",70.44,level
+2020-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",67.8,level
+2021-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",63.72,level
+2022-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",63.72,level
+2023-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",60.77,level
+2024-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",58.48,level
+2025-12-31,national,ELECTRICITY.COAL_SHARE_PCT,"Доля угля в выработке электроэнергии, %",58.33,level
+1985-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.69,level
+1986-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.78,level
+1987-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.68,level
+1988-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.52,level
+1989-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.48,level
+1990-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.46,level
+1991-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.05,level
+1992-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.5,level
+1993-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",9.96,level
+1994-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",8.01,level
+1995-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",8.17,level
+1996-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",8.11,level
+1997-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",8.13,level
+1998-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",8.18,level
+1999-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",8.66,level
+2000-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.69,level
+2001-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.63,level
+2002-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.68,level
+2003-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.68,level
+2004-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.68,level
+2005-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.69,level
+2006-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",11.17,level
+2007-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",6.59,level
+2008-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",10.22,level
+2009-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",16.34,level
+2010-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",8.89,level
+2011-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",9.17,level
+2012-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",16.15,level
+2013-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",16.56,level
+2014-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",17.84,level
+2015-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",17.32,level
+2016-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",18.3,level
+2017-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",19.32,level
+2018-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",18.32,level
+2019-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",18.38,level
+2020-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",20.45,level
+2021-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",22.3,level
+2022-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",23.97,level
+2023-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",26.05,level
+2024-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",26.24,level
+2025-12-31,national,ELECTRICITY.GAS_SHARE_PCT,"Доля газа в выработке электроэнергии, %",27.09,level
+1985-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",6.41,level
+1986-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",5.62,level
+1987-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",6.48,level
+1988-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",7.91,level
+1989-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.13,level
+1990-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.43,level
+1991-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.37,level
+1992-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.26,level
+1993-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",9.79,level
+1994-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",13.75,level
+1995-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",12.48,level
+1996-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",12.48,level
+1997-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",12.5,level
+1998-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",12.33,level
+1999-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",12.96,level
+2000-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",14.59,level
+2001-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",14.59,level
+2002-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",15.24,level
+2003-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",13.5,level
+2004-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",12.04,level
+2005-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",11.57,level
+2006-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",10.84,level
+2007-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",10.66,level
+2008-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",9.28,level
+2009-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.74,level
+2010-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",9.71,level
+2011-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",9.1,level
+2012-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.43,level
+2013-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.35,level
+2014-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.73,level
+2015-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",10.11,level
+2016-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",12.28,level
+2017-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",10.87,level
+2018-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",9.67,level
+2019-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",9.39,level
+2020-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.89,level
+2021-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.0,level
+2022-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.11,level
+2023-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",7.75,level
+2024-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",9.51,level
+2025-12-31,national,ELECTRICITY.HYDRO_SHARE_PCT,"Доля ГЭС в выработке электроэнергии, %",8.39,level
+1990-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+1991-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+1992-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+1993-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+1994-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+1995-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+1996-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+1997-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+1998-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+1999-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2000-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2001-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2002-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2003-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2004-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2005-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2006-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2007-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2008-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2009-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2010-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2011-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2012-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.0,level
+2013-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.01,level
+2014-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.02,level
+2015-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.19,level
+2016-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.39,level
+2017-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.42,level
+2018-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",0.49,level
+2019-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",1.04,level
+2020-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",2.09,level
+2021-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",2.94,level
+2022-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",3.6,level
+2023-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",4.98,level
+2024-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",5.34,level
+2025-12-31,national,ELECTRICITY.RENEWABLES_SHARE_PCT,"Доля ВИЭ (без ГЭС) в выработке электроэнергии, %",5.76,level
+1985-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",56.44,level
+1986-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",57.89,level
+1987-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",58.94,level
+1988-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",59.46,level
+1989-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",57.71,level
+1990-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",53.29,level
+1991-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",52.05,level
+1992-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",53.09,level
+1993-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",54.84,level
+1994-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",60.66,level
+1995-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",54.55,level
+1996-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",55.98,level
+1997-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",54.5,level
+1998-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",56.97,level
+1999-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",56.23,level
+2000-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",58.44,level
+2001-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",64.75,level
+2002-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",64.58,level
+2003-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",64.71,level
+2004-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",65.04,level
+2005-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",63.81,level
+2006-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",62.29,level
+2007-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",61.59,level
+2008-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",63.18,level
+2009-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",64.63,level
+2010-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",65.04,level
+2011-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",62.14,level
+2012-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",61.44,level
+2013-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",60.69,level
+2014-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",57.05,level
+2015-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",51.3,level
+2016-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",53.71,level
+2017-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",54.6,level
+2018-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",54.9,level
+2019-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",51.36,level
+2020-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",52.93,level
+2021-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",48.64,level
+2022-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",49.09,level
+2023-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",51.45,level
+2024-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",47.5,level
+2025-12-31,national,ENERGY.COAL_SHARE_PCT,"Доля угля в первичном потреблении энергии, %",47.97,level
+1985-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",31.42,level
+1986-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",27.94,level
+1987-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",26.46,level
+1988-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",25.7,level
+1989-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",26.66,level
+1990-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",30.33,level
+1991-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",30.62,level
+1992-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",28.96,level
+1993-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",25.45,level
+1994-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.56,level
+1995-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",24.55,level
+1996-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",23.85,level
+1997-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",27.22,level
+1998-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",24.02,level
+1999-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",21.11,level
+2000-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",25.98,level
+2001-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",23.01,level
+2002-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",23.14,level
+2003-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.92,level
+2004-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.25,level
+2005-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.22,level
+2006-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",23.67,level
+2007-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",23.21,level
+2008-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",21.86,level
+2009-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",19.59,level
+2010-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",18.95,level
+2011-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.18,level
+2012-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.51,level
+2013-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.67,level
+2014-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.21,level
+2015-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",24.91,level
+2016-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.84,level
+2017-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",21.4,level
+2018-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.07,level
+2019-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",21.97,level
+2020-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",20.76,level
+2021-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.84,level
+2022-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.57,level
+2023-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",22.55,level
+2024-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",23.12,level
+2025-12-31,national,ENERGY.OIL_SHARE_PCT,"Доля нефти в первичном потреблении энергии, %",23.86,level
+1985-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",11.48,level
+1986-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",13.57,level
+1987-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",13.9,level
+1988-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",14.01,level
+1989-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",14.72,level
+1990-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",15.5,level
+1991-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",16.29,level
+1992-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",16.96,level
+1993-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",18.49,level
+1994-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",15.19,level
+1995-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",19.43,level
+1996-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",18.67,level
+1997-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",16.62,level
+1998-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",17.49,level
+1999-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",21.11,level
+2000-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",13.46,level
+2001-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",10.22,level
+2002-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",10.1,level
+2003-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",10.45,level
+2004-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",11.01,level
+2005-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",12.37,level
+2006-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",12.57,level
+2007-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",13.8,level
+2008-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",13.76,level
+2009-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",14.54,level
+2010-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",14.67,level
+2011-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",14.52,level
+2012-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",14.98,level
+2013-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",15.57,level
+2014-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",19.64,level
+2015-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",22.27,level
+2016-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",21.72,level
+2017-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",22.43,level
+2018-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",21.62,level
+2019-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",25.24,level
+2020-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",24.64,level
+2021-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",26.96,level
+2022-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",26.67,level
+2023-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",24.24,level
+2024-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",27.33,level
+2025-12-31,national,ENERGY.GAS_SHARE_PCT,"Доля газа в первичном потреблении энергии, %",26.24,level
+1992-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",254.95,level
+1993-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",246.84,level
+1994-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",249.72,level
+1995-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",244.3,level
+1996-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",211.55,level
+1997-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",183.41,level
+1998-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",176.12,level
+1999-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",160.88,level
+2000-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",131.7,level
+2001-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",130.92,level
+2002-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",121.12,level
+2003-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",122.1,level
+2004-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",118.15,level
+2005-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",111.0,level
+2006-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",108.26,level
+2007-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",110.48,level
+2008-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",113.13,level
+2009-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",100.06,level
+2010-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",100.0,level
+2011-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",105.99,level
+2012-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",106.34,level
+2013-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",100.66,level
+2014-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",101.44,level
+2015-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",82.47,level
+2016-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",91.14,level
+2017-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",94.61,level
+2018-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",94.02,level
+2019-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",91.05,level
+2020-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",85.82,level
+2021-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",92.25,level
+2022-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",88.95,level
+2023-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",87.31,level
+2024-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",86.67,level
+2025-12-31,national,ENERGY.INTENSITY_INDEX,"Энергоёмкость ВВП: первичное потребление энергии / реальный ВВП (МВФ), 2010 = 100",86.36,level
+1992-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",195.82,level
+1993-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",191.75,level
+1994-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",204.2,level
+1995-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",198.5,level
+1996-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",175.81,level
+1997-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",158.3,level
+1998-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",156.2,level
+1999-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",144.44,level
+2000-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",123.07,level
+2001-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",123.1,level
+2002-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",118.81,level
+2003-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",118.06,level
+2004-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",118.08,level
+2005-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",111.84,level
+2006-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",108.55,level
+2007-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",107.09,level
+2008-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",111.44,level
+2009-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",102.44,level
+2010-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",100.0,level
+2011-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",103.78,level
+2012-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",104.76,level
+2013-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",99.94,level
+2014-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",97.81,level
+2015-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",80.78,level
+2016-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",85.08,level
+2017-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",88.07,level
+2018-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",87.41,level
+2019-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",81.78,level
+2020-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",78.47,level
+2021-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",80.69,level
+2022-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",77.61,level
+2023-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",79.54,level
+2024-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",76.77,level
+2025-12-31,national,CO2.INTENSITY_INDEX,"Углеродоёмкость ВВП: выбросы CO₂ / реальный ВВП (МВФ), 2010 = 100",78.59,level

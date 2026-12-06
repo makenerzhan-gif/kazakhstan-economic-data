@@ -143,6 +143,10 @@
   "changed": "2026-12-03",
   "sha": "9621bfd57e794641"
  },
+ "EI_ENERGY": {
+  "changed": "2026-12-06",
+  "sha": "ca435c87d11dfb43"
+ },
  "EMPLOYED_AGRICULTURE_BY_REGION": {
   "changed": "2026-12-03",
   "sha": "b12bd07f03e5a41b"
@@ -894,6 +898,10 @@
  "OFC_SURVEY": {
   "changed": "2026-12-03",
   "sha": "dd62dfe0da63f1e7"
+ },
+ "OIL_GAS_RESERVES": {
+  "changed": "2026-12-06",
+  "sha": "a72c2e0adb39aacf"
  },
  "OIL_GAS_SECTOR_GDP_SHARE": {
   "changed": "2026-12-03",

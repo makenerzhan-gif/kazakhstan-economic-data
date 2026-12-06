@@ -1,0 +1,324 @@
+date,region,item_code,item_name,value,transformation
+2014-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",3178.6,level
+2014-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",101.9,level
+2014-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",12.5,level
+2014-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",89.4,level
+2014-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",74.6,level
+2014-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",73.9,level
+2014-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",0.7,level
+2014-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",3205.9,level
+2014-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",43.4,level
+2015-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",3205.9,level
+2015-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",28.7,level
+2015-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",15.8,level
+2015-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",12.9,level
+2015-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",75.8,level
+2015-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",73.6,level
+2015-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",2.2,level
+2015-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",3158.8,level
+2015-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",42.9,level
+2016-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",3158.8,level
+2016-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",19.9,level
+2016-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",9.6,level
+2016-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",10.3,level
+2016-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",71.6,level
+2016-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",71.6,level
+2016-12-31,national,OIL.CATASTROPHIC_LOSSES,"нефть, млн т: экстраординарные потери",0.0,level
+2016-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",0.0,level
+2016-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",3107.1,level
+2016-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",43.4,level
+2017-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",3107.1,level
+2017-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",0.8,level
+2017-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",0.7,level
+2017-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",0.1,level
+2017-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",151.1,level
+2017-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",77.3,level
+2017-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",73.8,level
+2017-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",2956.8,level
+2017-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",38.3,level
+2018-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",2956.8,level
+2018-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",26.8,level
+2018-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",0.2,level
+2018-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",26.6,level
+2018-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",82.6,level
+2018-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",82.1,level
+2018-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",0.5,level
+2018-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",2901.0,level
+2018-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",35.3,level
+2019-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",2901.0,level
+2019-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",209.9,level
+2019-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",13.0,level
+2019-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",196.9,level
+2019-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",94.5,level
+2019-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",0.0,level
+2019-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",94.5,level
+2019-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",3016.4,level
+2020-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",3016.4,level
+2020-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",32.6,level
+2020-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",31.7,level
+2020-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",0.9,level
+2020-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",77.6,level
+2020-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",75.9,level
+2020-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",1.7,level
+2020-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",2971.4,level
+2020-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",39.1,level
+2021-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",2971.4,level
+2021-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",70.7,level
+2021-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",4.7,level
+2021-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",66.0,level
+2021-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",77.5,level
+2021-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",77.5,level
+2021-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",2964.6,level
+2021-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",38.3,level
+2022-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",2964.6,level
+2022-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",54.0,level
+2022-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",3.1,level
+2022-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",50.9,level
+2022-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",76.0,level
+2022-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",76.0,level
+2022-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",0.0,level
+2022-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",2942.6,level
+2022-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",38.7,level
+2023-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",2942.6,level
+2023-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",26.2,level
+2023-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",8.4,level
+2023-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",17.8,level
+2023-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",81.5,level
+2023-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",81.1,level
+2023-12-31,national,OIL.CATASTROPHIC_LOSSES,"нефть, млн т: экстраординарные потери",0.0,level
+2023-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",0.4,level
+2023-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",2887.3,level
+2023-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",35.6,level
+2024-12-31,national,OIL.OPENING,"нефть, млн т: запасы на начало года",2887.3,level
+2024-12-31,national,OIL.ADDITIONS,"нефть, млн т: добавление к запасам",41.0,level
+2024-12-31,national,OIL.DISCOVERIES,"нефть, млн т: открытие новых запасов",7.6,level
+2024-12-31,national,OIL.REAPPRAISAL_UP,"нефть, млн т: переоценка в сторону увеличения",33.4,level
+2024-12-31,national,OIL.REDUCTIONS,"нефть, млн т: выбытие из запасов",78.1,level
+2024-12-31,national,OIL.EXTRACTION,"нефть, млн т: добыча",78.1,level
+2024-12-31,national,OIL.CATASTROPHIC_LOSSES,"нефть, млн т: экстраординарные потери",0.0,level
+2024-12-31,national,OIL.REAPPRAISAL_DOWN,"нефть, млн т: переоценка в сторону уменьшения",0.0,level
+2024-12-31,national,OIL.CLOSING,"нефть, млн т: запасы на конец года",2850.2,level
+2024-12-31,national,OIL.RP_YEARS,"нефть, млн т: кратность запасов (запасы на конец года / добыча года), лет",36.5,level
+2014-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",267.5,level
+2014-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",94.4,level
+2014-12-31,national,CONDENSATE.REAPPRAISAL_UP,"конденсат, млн т: переоценка в сторону увеличения",94.4,level
+2014-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",6.9,level
+2014-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",4.2,level
+2014-12-31,national,CONDENSATE.REAPPRAISAL_DOWN,"конденсат, млн т: переоценка в сторону уменьшения",2.7,level
+2014-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",355.0,level
+2014-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",84.5,level
+2015-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",355.0,level
+2015-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",9.0,level
+2015-12-31,national,CONDENSATE.DISCOVERIES,"конденсат, млн т: открытие новых запасов",2.0,level
+2015-12-31,national,CONDENSATE.REAPPRAISAL_UP,"конденсат, млн т: переоценка в сторону увеличения",7.0,level
+2015-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",4.8,level
+2015-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",4.0,level
+2015-12-31,national,CONDENSATE.REAPPRAISAL_DOWN,"конденсат, млн т: переоценка в сторону уменьшения",0.8,level
+2015-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",359.2,level
+2015-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",89.8,level
+2016-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",359.2,level
+2016-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",1.7,level
+2016-12-31,national,CONDENSATE.DISCOVERIES,"конденсат, млн т: открытие новых запасов",0.7,level
+2016-12-31,national,CONDENSATE.REAPPRAISAL_UP,"конденсат, млн т: переоценка в сторону увеличения",1.0,level
+2016-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",4.0,level
+2016-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",4.0,level
+2016-12-31,national,CONDENSATE.CATASTROPHIC_LOSSES,"конденсат, млн т: экстраординарные потери",0.0,level
+2016-12-31,national,CONDENSATE.REAPPRAISAL_DOWN,"конденсат, млн т: переоценка в сторону уменьшения",0.0,level
+2016-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",356.9,level
+2016-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",89.2,level
+2017-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",356.9,level
+2017-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",0.0,level
+2017-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",17.2,level
+2017-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",7.2,level
+2017-12-31,national,CONDENSATE.REAPPRAISAL_DOWN,"конденсат, млн т: переоценка в сторону уменьшения",10.0,level
+2017-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",339.7,level
+2017-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",47.2,level
+2018-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",339.7,level
+2018-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",0.0,level
+2018-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",7.0,level
+2018-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",7.0,level
+2018-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",332.7,level
+2018-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",47.5,level
+2019-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",332.7,level
+2019-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",8.3,level
+2019-12-31,national,CONDENSATE.REAPPRAISAL_UP,"конденсат, млн т: переоценка в сторону увеличения",8.3,level
+2019-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",6.4,level
+2019-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",6.8,level
+2019-12-31,national,CONDENSATE.REAPPRAISAL_DOWN,"конденсат, млн т: переоценка в сторону уменьшения",-0.4,level
+2019-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",334.6,level
+2019-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",49.2,level
+2020-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",334.6,level
+2020-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",0.0,level
+2020-12-31,national,CONDENSATE.REAPPRAISAL_UP,"конденсат, млн т: переоценка в сторону увеличения",0.0,level
+2020-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",6.6,level
+2020-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",6.6,level
+2020-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",328.0,level
+2020-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",49.7,level
+2021-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",328.0,level
+2021-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",-1.1,level
+2021-12-31,national,CONDENSATE.DISCOVERIES,"конденсат, млн т: открытие новых запасов",0.0,level
+2021-12-31,national,CONDENSATE.REAPPRAISAL_UP,"конденсат, млн т: переоценка в сторону увеличения",-1.1,level
+2021-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",6.6,level
+2021-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",6.6,level
+2021-12-31,national,CONDENSATE.REAPPRAISAL_DOWN,"конденсат, млн т: переоценка в сторону уменьшения",0.0,level
+2021-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",320.3,level
+2021-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",48.5,level
+2022-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",320.3,level
+2022-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",7.7,level
+2022-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",7.0,level
+2022-12-31,national,CONDENSATE.REAPPRAISAL_DOWN,"конденсат, млн т: переоценка в сторону уменьшения",0.7,level
+2022-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",312.6,level
+2022-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",44.7,level
+2023-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",312.6,level
+2023-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",1.7,level
+2023-12-31,national,CONDENSATE.DISCOVERIES,"конденсат, млн т: открытие новых запасов",1.2,level
+2023-12-31,national,CONDENSATE.REAPPRAISAL_UP,"конденсат, млн т: переоценка в сторону увеличения",0.5,level
+2023-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",7.6,level
+2023-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",7.6,level
+2023-12-31,national,CONDENSATE.CATASTROPHIC_LOSSES,"конденсат, млн т: экстраординарные потери",0.0,level
+2023-12-31,national,CONDENSATE.REAPPRAISAL_DOWN,"конденсат, млн т: переоценка в сторону уменьшения",0.0,level
+2023-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",306.7,level
+2023-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",40.4,level
+2024-12-31,national,CONDENSATE.OPENING,"конденсат, млн т: запасы на начало года",306.7,level
+2024-12-31,national,CONDENSATE.ADDITIONS,"конденсат, млн т: добавление к запасам",1.0,level
+2024-12-31,national,CONDENSATE.DISCOVERIES,"конденсат, млн т: открытие новых запасов",0.0,level
+2024-12-31,national,CONDENSATE.REAPPRAISAL_UP,"конденсат, млн т: переоценка в сторону увеличения",1.0,level
+2024-12-31,national,CONDENSATE.REDUCTIONS,"конденсат, млн т: выбытие из запасов",8.2,level
+2024-12-31,national,CONDENSATE.EXTRACTION,"конденсат, млн т: добыча",8.2,level
+2024-12-31,national,CONDENSATE.CATASTROPHIC_LOSSES,"конденсат, млн т: экстраординарные потери",0.0,level
+2024-12-31,national,CONDENSATE.REAPPRAISAL_DOWN,"конденсат, млн т: переоценка в сторону уменьшения",0.0,level
+2024-12-31,national,CONDENSATE.CLOSING,"конденсат, млн т: запасы на конец года",299.5,level
+2024-12-31,national,CONDENSATE.RP_YEARS,"конденсат, млн т: кратность запасов (запасы на конец года / добыча года), лет",36.5,level
+2014-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1221.9,level
+2014-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",156.0,level
+2014-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",10.6,level
+2014-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",145.4,level
+2014-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",11.9,level
+2014-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",11.5,level
+2014-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",0.4,level
+2014-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1366.0,level
+2014-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",118.8,level
+2015-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1366.0,level
+2015-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",33.7,level
+2015-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",9.9,level
+2015-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",23.8,level
+2015-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",16.9,level
+2015-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",12.8,level
+2015-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",4.1,level
+2015-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1382.8,level
+2015-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",108.0,level
+2016-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1382.8,level
+2016-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",20.0,level
+2016-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",2.6,level
+2016-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",17.4,level
+2016-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",23.0,level
+2016-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",13.0,level
+2016-12-31,national,GAS.CATASTROPHIC_LOSSES,"газ, млрд м³: экстраординарные потери",0.0,level
+2016-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",10.0,level
+2016-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1379.8,level
+2016-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",106.1,level
+2017-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1379.8,level
+2017-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",0.5,level
+2017-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",0.5,level
+2017-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",78.2,level
+2017-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",21.7,level
+2017-12-31,national,GAS.CATASTROPHIC_LOSSES,"газ, млрд м³: экстраординарные потери",0.1,level
+2017-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",56.4,level
+2017-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1302.1,level
+2017-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",60.0,level
+2018-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1302.1,level
+2018-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",21.0,level
+2018-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",5.1,level
+2018-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",15.9,level
+2018-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",33.4,level
+2018-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",21.7,level
+2018-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",11.7,level
+2018-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1289.7,level
+2018-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",59.4,level
+2019-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1289.7,level
+2019-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",37.8,level
+2019-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",13.9,level
+2019-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",23.9,level
+2019-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",33.5,level
+2019-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",21.8,level
+2019-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",11.7,level
+2019-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1294.0,level
+2019-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",59.4,level
+2020-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1294.0,level
+2020-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",88.2,level
+2020-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",29.0,level
+2020-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",59.2,level
+2020-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",22.3,level
+2020-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",22.3,level
+2020-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",0.0,level
+2020-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1359.9,level
+2020-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",61.0,level
+2021-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1359.9,level
+2021-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",38.6,level
+2021-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",1.1,level
+2021-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",37.5,level
+2021-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",32.7,level
+2021-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",33.2,level
+2021-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",-0.5,level
+2021-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1365.8,level
+2021-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",41.1,level
+2022-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1365.8,level
+2022-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",20.9,level
+2022-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",2.6,level
+2022-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",18.3,level
+2022-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",32.2,level
+2022-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",32.2,level
+2022-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",0.0,level
+2022-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1354.5,level
+2022-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",42.1,level
+2023-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1354.5,level
+2023-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",14.9,level
+2023-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",1.1,level
+2023-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",13.8,level
+2023-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",36.2,level
+2023-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",36.2,level
+2023-12-31,national,GAS.CATASTROPHIC_LOSSES,"газ, млрд м³: экстраординарные потери",0.0,level
+2023-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",0.0,level
+2023-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1333.2,level
+2023-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",36.8,level
+2024-12-31,national,GAS.OPENING,"газ, млрд м³: запасы на начало года",1333.2,level
+2024-12-31,national,GAS.ADDITIONS,"газ, млрд м³: добавление к запасам",4.7,level
+2024-12-31,national,GAS.DISCOVERIES,"газ, млрд м³: открытие новых запасов",1.1,level
+2024-12-31,national,GAS.REAPPRAISAL_UP,"газ, млрд м³: переоценка в сторону увеличения",3.6,level
+2024-12-31,national,GAS.REDUCTIONS,"газ, млрд м³: выбытие из запасов",34.4,level
+2024-12-31,national,GAS.EXTRACTION,"газ, млрд м³: добыча",34.4,level
+2024-12-31,national,GAS.CATASTROPHIC_LOSSES,"газ, млрд м³: экстраординарные потери",0.0,level
+2024-12-31,national,GAS.REAPPRAISAL_DOWN,"газ, млрд м³: переоценка в сторону уменьшения",0.0,level
+2024-12-31,national,GAS.CLOSING,"газ, млрд м³: запасы на конец года",1303.5,level
+2024-12-31,national,GAS.RP_YEARS,"газ, млрд м³: кратность запасов (запасы на конец года / добыча года), лет",37.9,level
+2014-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3560.9,level
+2014-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",78.1,level
+2014-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",45.6,level
+2015-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3518.0,level
+2015-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",77.6,level
+2015-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",45.3,level
+2016-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3464.0,level
+2016-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",75.6,level
+2016-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",45.8,level
+2017-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3296.5,level
+2017-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",84.5,level
+2017-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",39.0,level
+2018-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3233.7,level
+2018-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",89.1,level
+2018-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",36.3,level
+2019-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3351.0,level
+2020-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3299.4,level
+2020-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",82.5,level
+2020-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",40.0,level
+2021-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3284.9,level
+2021-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",84.1,level
+2021-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",39.1,level
+2022-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3255.2,level
+2022-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",83.0,level
+2022-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",39.2,level
+2023-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3194.0,level
+2023-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",88.7,level
+2023-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",36.0,level
+2024-12-31,national,OIL_CONDENSATE.CLOSING,"нефть и конденсат, млн т: запасы на конец года",3149.7,level
+2024-12-31,national,OIL_CONDENSATE.EXTRACTION,"нефть и конденсат, млн т: добыча",86.3,level
+2024-12-31,national,OIL_CONDENSATE.RP_YEARS,"нефть и конденсат: кратность запасов (запасы на конец года / добыча года), лет",36.5,level

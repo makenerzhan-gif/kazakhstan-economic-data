@@ -64790,6 +64790,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2018-04-01,KZ,national,quarterly,GINI_COEFFICIENT,0.29,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2018-04-01,KZ,national,quarterly,GOLD_BULLION_SALES,560.0,pieces,nbk,2026-11-30,level,2026-11-30
 2018-04-01,KZ,national,quarterly,GOV_DEBT,14809063.205648273,million KZT,minfin,2026-12-06,level,2026-12-06
+2018-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,5663032.012974888,million KZT,minfin,2026-12-06,level,2026-12-06
+2018-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,4355956.964996744,million KZT,minfin,2026-12-06,level,2026-12-06
 2018-04-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,3424733.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2018-04-01,KZ,national,quarterly,HOURS_WORKED_QUARTERLY,1627.207,million man-hours,bns,2026-12-04,level,2026-12-04
 2018-04-01,KZ,national,quarterly,IIP_NET,-59902.54013304881,million USD,nbk,2026-11-30,level,2026-11-30
@@ -67956,6 +67958,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2019-01-01,KZ,national,quarterly,GINI_COEFFICIENT,0.29,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2019-01-01,KZ,national,quarterly,GOLD_BULLION_SALES,1092.0,pieces,nbk,2026-11-30,level,2026-11-30
 2019-01-01,KZ,national,quarterly,GOV_DEBT,16045358.34352307,million KZT,minfin,2026-12-06,level,2026-12-06
+2019-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,6032811.26538416,million KZT,minfin,2026-12-06,level,2026-12-06
+2019-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,5641351.958369068,million KZT,minfin,2026-12-06,level,2026-12-06
 2019-01-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,3867393.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2019-01-01,KZ,national,quarterly,HOURS_WORKED_QUARTERLY,1570.4986,million man-hours,bns,2026-12-04,level,2026-12-04
 2019-01-01,KZ,national,quarterly,IIP_NET,-63810.41943208795,million USD,nbk,2026-11-30,level,2026-11-30
@@ -69967,6 +69971,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2019-07-01,KZ,national,quarterly,GINI_COEFFICIENT,0.288,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2019-07-01,KZ,national,quarterly,GOLD_BULLION_SALES,1853.0,pieces,nbk,2026-11-30,level,2026-11-30
 2019-07-01,KZ,national,quarterly,GOV_DEBT,16190495.480079824,million KZT,minfin,2026-12-06,level,2026-12-06
+2019-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,6666060.423887543,million KZT,minfin,2026-12-06,level,2026-12-06
+2019-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,5445713.6643598825,million KZT,minfin,2026-12-06,level,2026-12-06
 2019-07-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,4580703.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2019-07-01,KZ,national,quarterly,HOURS_WORKED_QUARTERLY,1648.6097,million man-hours,bns,2026-12-04,level,2026-12-04
 2019-07-01,KZ,national,quarterly,IIP_NET,-64109.83592261028,million USD,nbk,2026-11-30,level,2026-11-30
@@ -71007,6 +71013,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2019-10-01,KZ,national,quarterly,GINI_COEFFICIENT,0.292,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2019-10-01,KZ,national,quarterly,GOLD_BULLION_SALES,7324.0,pieces,nbk,2026-11-30,level,2026-11-30
 2019-10-01,KZ,national,quarterly,GOV_DEBT,16729849.831619615,million KZT,minfin,2026-12-06,level,2026-12-06
+2019-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,7007990.541191624,million KZT,minfin,2026-12-06,level,2026-12-06
+2019-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,5897659.837067122,million KZT,minfin,2026-12-06,level,2026-12-06
 2019-10-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,4947565.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2019-10-01,KZ,national,quarterly,HOURS_WORKED_QUARTERLY,1687.7543,million man-hours,bns,2026-12-04,level,2026-12-04
 2019-10-01,KZ,national,quarterly,IIP_NET,-66394.05885527679,million USD,nbk,2026-11-30,level,2026-11-30
@@ -72233,7 +72241,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-01-01,KZ,national,quarterly,GINI_COEFFICIENT,0.29,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2020-01-01,KZ,national,quarterly,GOLD_BULLION_SALES,4868.0,pieces,nbk,2026-11-30,level,2026-11-30
 2020-01-01,KZ,national,quarterly,GOV_DEBT,17285958.184319455,million KZT,minfin,2026-12-06,level,2026-12-06
+2020-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,7045285.887795663,million KZT,minfin,2026-12-06,level,2026-12-06
 2020-01-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,3416740.0000000005,million KZT,minfin,2026-12-04,level,2026-12-04
+2020-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,5806462.163700075,million KZT,minfin,2026-12-06,level,2026-12-06
 2020-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,15232.861544939597,USD million,minfin,2026-12-04,level,2026-12-04
 2020-01-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,4969022.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2020-01-01,KZ,national,monthly,GS_YIELD_10Y,9.0205,% per annum,kase,2026-12-05,level,2026-12-05
@@ -73310,6 +73320,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-04-01,KZ,national,quarterly,GG_TAXES,1838886.1819342105,million KZT,minfin,2026-12-05,level,2026-12-05
 2020-04-01,KZ,national,quarterly,GINI_COEFFICIENT,0.287,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2020-04-01,KZ,national,quarterly,GOLD_BULLION_SALES,2497.0,pieces,nbk,2026-11-30,level,2026-11-30
+2020-04-01,KZ,national,quarterly,GOV_DEBT,18667925.98093842,million KZT,minfin,2026-12-06,level,2026-12-06
+2020-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,7475808.265487447,million KZT,minfin,2026-12-06,level,2026-12-06
+2020-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,6660568.119676999,million KZT,minfin,2026-12-06,level,2026-12-06
 2020-04-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,5423101.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2020-04-01,KZ,national,monthly,GS_YIELD_10Y,9.9089,% per annum,kase,2026-12-05,level,2026-12-05
 2020-04-01,KZ,national,monthly,GS_YIELD_1Y,10.8134,% per annum,kase,2026-12-05,level,2026-12-05
@@ -74371,6 +74384,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-07-01,KZ,national,quarterly,GINI_COEFFICIENT,0.292,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2020-07-01,KZ,national,quarterly,GOLD_BULLION_SALES,4166.0,pieces,nbk,2026-11-30,level,2026-11-30
 2020-07-01,KZ,national,quarterly,GOV_DEBT,19091458.608,million KZT,minfin,2026-12-06,level,2026-12-06
+2020-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,8371051.157,million KZT,minfin,2026-12-06,level,2026-12-06
+2020-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,5998155.641,million KZT,minfin,2026-12-06,level,2026-12-06
 2020-07-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,5971504.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2020-07-01,KZ,national,monthly,GS_YIELD_10Y,10.154,% per annum,kase,2026-12-05,level,2026-12-05
 2020-07-01,KZ,national,monthly,GS_YIELD_1Y,10.2437,% per annum,kase,2026-12-05,level,2026-12-05
@@ -75464,6 +75479,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-10-01,KZ,national,quarterly,GINI_COEFFICIENT,0.29,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2020-10-01,KZ,national,quarterly,GOLD_BULLION_SALES,6545.0,pieces,nbk,2026-11-30,level,2026-11-30
 2020-10-01,KZ,national,quarterly,GOV_DEBT,20606276.05680397,million KZT,minfin,2026-12-06,level,2026-12-06
+2020-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,9208018.282748647,million KZT,minfin,2026-12-06,level,2026-12-06
+2020-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,6494661.14471825,million KZT,minfin,2026-12-06,level,2026-12-06
 2020-10-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,6665046.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2020-10-01,KZ,national,monthly,GS_YIELD_10Y,9.6816,% per annum,kase,2026-12-05,level,2026-12-05
 2020-10-01,KZ,national,monthly,GS_YIELD_1Y,9.513,% per annum,kase,2026-12-05,level,2026-12-05
@@ -76728,7 +76745,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-01-01,KZ,national,quarterly,GINI_COEFFICIENT,0.287,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2021-01-01,KZ,national,quarterly,GOLD_BULLION_SALES,7891.0,pieces,nbk,2026-11-30,level,2026-11-30
 2021-01-01,KZ,national,quarterly,GOV_DEBT,21548336.97585081,million KZT,minfin,2026-12-06,level,2026-12-06
+2021-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,9760912.093146408,million KZT,minfin,2026-12-06,level,2026-12-06
 2021-01-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,3870101.0,million KZT,minfin,2026-12-04,level,2026-12-04
+2021-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,6897091.11420951,million KZT,minfin,2026-12-06,level,2026-12-06
 2021-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,16393.93195837872,USD million,minfin,2026-12-04,level,2026-12-04
 2021-01-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,7193549.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2021-01-01,KZ,national,monthly,GS_YIELD_10Y,9.4465,% per annum,kase,2026-12-05,level,2026-12-05
@@ -77806,6 +77825,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-04-01,KZ,national,quarterly,GG_TAXES,2934270.6281654993,million KZT,minfin,2026-12-05,level,2026-12-05
 2021-04-01,KZ,national,quarterly,GOLD_BULLION_SALES,7621.0,pieces,nbk,2026-11-30,level,2026-11-30
 2021-04-01,KZ,national,quarterly,GOV_DEBT,23030756.062218312,million KZT,minfin,2026-12-06,level,2026-12-06
+2021-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,10457169.679794833,million KZT,minfin,2026-12-06,level,2026-12-06
+2021-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7189563.758721178,million KZT,minfin,2026-12-06,level,2026-12-06
 2021-04-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,7724210.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2021-04-01,KZ,national,monthly,GS_YIELD_10Y,9.8487,% per annum,kase,2026-12-05,level,2026-12-05
 2021-04-01,KZ,national,monthly,GS_YIELD_1Y,8.7891,% per annum,kase,2026-12-05,level,2026-12-05
@@ -78897,9 +78918,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-07-01,KZ,national,quarterly,GINI_COEFFICIENT,0.298,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2021-07-01,KZ,national,quarterly,GOLD_BULLION_SALES,7768.0,pieces,nbk,2026-11-30,level,2026-11-30
 2021-07-01,KZ,national,quarterly,GOV_DEBT,23172110.398438435,million KZT,minfin,2026-12-06,level,2026-12-06
-2021-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,10305122.873276392,million KZT,minfin,2026-12-04,level,2026-12-04
+2021-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,10305122.873276392,million KZT,minfin,2026-12-06,level,2026-12-06
 2021-07-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,3901249.0,million KZT,minfin,2026-12-04,level,2026-12-04
-2021-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7491981.064672005,million KZT,minfin,2026-12-04,level,2026-12-04
+2021-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7491981.064672005,million KZT,minfin,2026-12-06,level,2026-12-06
 2021-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,17513.22159160337,USD million,minfin,2026-12-04,level,2026-12-04
 2021-07-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,8083841.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2021-07-01,KZ,national,monthly,GS_YIELD_10Y,9.8848,% per annum,kase,2026-12-05,level,2026-12-05
@@ -80016,9 +80037,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-10-01,KZ,national,quarterly,GINI_COEFFICIENT,0.292,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2021-10-01,KZ,national,quarterly,GOLD_BULLION_SALES,7448.0,pieces,nbk,2026-11-30,level,2026-11-30
 2021-10-01,KZ,national,quarterly,GOV_DEBT,22869919.199762907,million KZT,minfin,2026-12-06,level,2026-12-06
-2021-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,10664470.080022218,million KZT,minfin,2026-12-04,level,2026-12-04
+2021-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,10664470.080022218,million KZT,minfin,2026-12-06,level,2026-12-06
 2021-10-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,3858979.0000000005,million KZT,minfin,2026-12-04,level,2026-12-04
-2021-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7378454.438925441,million KZT,minfin,2026-12-04,level,2026-12-04
+2021-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7378454.438925441,million KZT,minfin,2026-12-06,level,2026-12-06
 2021-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,17333.74313182851,USD million,minfin,2026-12-04,level,2026-12-04
 2021-10-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,8513231.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2021-10-01,KZ,national,monthly,GS_YIELD_10Y,9.5851,% per annum,kase,2026-12-05,level,2026-12-05
@@ -81324,7 +81345,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-01-01,KZ,national,quarterly,GINI_COEFFICIENT,0.29,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2022-01-01,KZ,national,quarterly,GOLD_BULLION_SALES,9489.0,pieces,nbk,2026-11-30,level,2026-11-30
 2022-01-01,KZ,national,quarterly,GOV_DEBT,23174765.045613106,million KZT,minfin,2026-12-06,level,2026-12-06
+2022-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,11330440.791251017,million KZT,minfin,2026-12-06,level,2026-12-06
 2022-01-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,3878993.0,million KZT,minfin,2026-12-04,level,2026-12-04
+2022-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7399531.866024084,million KZT,minfin,2026-12-06,level,2026-12-06
 2022-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,17141.640294725334,USD million,minfin,2026-12-04,level,2026-12-04
 2022-01-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,9056005.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2022-01-01,KZ,national,monthly,GS_YIELD_10Y,9.865,% per annum,kase,2026-12-05,level,2026-12-05
@@ -82445,9 +82468,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-04-01,KZ,national,quarterly,GINI_COEFFICIENT,0.288,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2022-04-01,KZ,national,quarterly,GOLD_BULLION_SALES,12626.0,pieces,nbk,2026-11-30,level,2026-11-30
 2022-04-01,KZ,national,quarterly,GOV_DEBT,22962676.030021675,million KZT,minfin,2026-12-06,level,2026-12-06
-2022-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,11460695.55463936,million KZT,minfin,2026-12-04,level,2026-12-04
+2022-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,11460695.55463936,million KZT,minfin,2026-12-06,level,2026-12-06
 2022-04-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4101554.0,million KZT,minfin,2026-12-04,level,2026-12-04
-2022-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7718434.337807931,million KZT,minfin,2026-12-04,level,2026-12-04
+2022-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7718434.337807931,million KZT,minfin,2026-12-06,level,2026-12-06
 2022-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,16845.120772169208,USD million,minfin,2026-12-04,level,2026-12-04
 2022-04-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,9296961.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2022-04-01,KZ,national,monthly,GS_YIELD_10Y,9.8927,% per annum,kase,2026-12-05,level,2026-12-05
@@ -83584,9 +83607,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-07-01,KZ,national,quarterly,GINI_COEFFICIENT,0.282,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2022-07-01,KZ,national,quarterly,GOLD_BULLION_SALES,9208.0,pieces,nbk,2026-11-30,level,2026-11-30
 2022-07-01,KZ,national,quarterly,GOV_DEBT,24358976.3358955,million KZT,minfin,2026-12-06,level,2026-12-06
-2022-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,12100149.990828384,million KZT,minfin,2026-12-04,level,2026-12-04
+2022-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,12100149.990828384,million KZT,minfin,2026-12-06,level,2026-12-06
 2022-07-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4098270.0,million KZT,minfin,2026-12-04,level,2026-12-04
-2022-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7951723.234862213,million KZT,minfin,2026-12-04,level,2026-12-04
+2022-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7951723.234862213,million KZT,minfin,2026-12-06,level,2026-12-06
 2022-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,17097.538562961672,USD million,minfin,2026-12-04,level,2026-12-04
 2022-07-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,9459129.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2022-07-01,KZ,national,monthly,GS_YIELD_10Y,10.019,% per annum,kase,2026-12-05,level,2026-12-05
@@ -84733,7 +84756,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-10-01,KZ,national,quarterly,GINI_COEFFICIENT,0.281,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2022-10-01,KZ,national,quarterly,GOLD_BULLION_SALES,8206.0,pieces,nbk,2026-11-30,level,2026-11-30
 2022-10-01,KZ,national,quarterly,GOV_DEBT,25262908.775650695,million KZT,minfin,2026-12-06,level,2026-12-06
+2022-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,13166244.493882071,million KZT,minfin,2026-12-06,level,2026-12-06
 2022-10-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,664800.0,million KZT,minfin,2026-12-04,level,2026-12-04
+2022-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7874875.357047764,million KZT,minfin,2026-12-06,level,2026-12-06
 2022-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,16512.98068117965,USD million,minfin,2026-12-04,level,2026-12-04
 2022-10-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,10341880.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2022-10-01,KZ,national,monthly,GS_YIELD_10Y,9.5469,% per annum,kase,2026-12-05,level,2026-12-05
@@ -86078,9 +86103,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-01-01,KZ,national,quarterly,GINI_COEFFICIENT,0.29,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2023-01-01,KZ,national,quarterly,GOLD_BULLION_SALES,7900.0,pieces,nbk,2026-11-30,level,2026-11-30
 2023-01-01,KZ,national,quarterly,GOV_DEBT,26646105.83328881,million KZT,minfin,2026-12-06,level,2026-12-06
-2023-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,14165036.51932572,million KZT,minfin,2026-12-04,level,2026-12-04
+2023-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,14165036.51932572,million KZT,minfin,2026-12-06,level,2026-12-06
 2023-01-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4091516.9999999995,million KZT,minfin,2026-12-04,level,2026-12-04
-2023-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7843729.801983136,million KZT,minfin,2026-12-04,level,2026-12-04
+2023-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7843729.801983136,million KZT,minfin,2026-12-06,level,2026-12-06
 2023-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,16953.917220324518,USD million,minfin,2026-12-04,level,2026-12-04
 2023-01-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,10447907.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2023-01-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,483985.26644412,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -87283,9 +87308,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-04-01,KZ,national,quarterly,GINI_COEFFICIENT,0.291,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2023-04-01,KZ,national,quarterly,GOLD_BULLION_SALES,9585.0,pieces,nbk,2026-11-30,level,2026-11-30
 2023-04-01,KZ,national,quarterly,GOV_DEBT,27728359.62822225,million KZT,minfin,2026-12-06,level,2026-12-06
-2023-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,15154020.22883564,million KZT,minfin,2026-12-04,level,2026-12-04
+2023-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,15154020.22883564,million KZT,minfin,2026-12-06,level,2026-12-06
 2023-04-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,3982801.0000000005,million KZT,minfin,2026-12-04,level,2026-12-04
-2023-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7563952.40900827,million KZT,minfin,2026-12-04,level,2026-12-04
+2023-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7563952.40900827,million KZT,minfin,2026-12-06,level,2026-12-06
 2023-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,16881.938196648298,USD million,minfin,2026-12-04,level,2026-12-04
 2023-04-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,10882429.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2023-04-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,642630.335090689,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -88489,8 +88514,8 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-07-01,KZ,national,quarterly,GINI_COEFFICIENT,0.291,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2023-07-01,KZ,national,quarterly,GOLD_BULLION_SALES,9966.0,pieces,nbk,2026-11-30,level,2026-11-30
 2023-07-01,KZ,national,quarterly,GOV_DEBT,29900638.53770678,million KZT,minfin,2026-12-06,level,2026-12-06
-2023-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,17045621.512360822,million KZT,minfin,2026-12-04,level,2026-12-04
-2023-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7578125.663466654,million KZT,minfin,2026-12-04,level,2026-12-04
+2023-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,17045621.512360822,million KZT,minfin,2026-12-06,level,2026-12-06
+2023-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7578125.663466654,million KZT,minfin,2026-12-06,level,2026-12-06
 2023-07-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,12190667.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2023-07-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,208770.41759544,million KZT,nbk,2026-11-30,level,2026-11-30
 2023-07-01,KZ,national,monthly,GS_YIELD_10Y,11.1172,% per annum,kase,2026-12-05,level,2026-12-05
@@ -89630,7 +89655,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-10-01,KZ,national,quarterly,GINI_COEFFICIENT,0.289,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2023-10-01,KZ,national,quarterly,GOLD_BULLION_SALES,8468.0,pieces,nbk,2026-11-30,level,2026-11-30
 2023-10-01,KZ,national,quarterly,GOV_DEBT,30560958.24553676,million KZT,minfin,2026-12-06,level,2026-12-06
+2023-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,17590242.88741646,million KZT,minfin,2026-12-06,level,2026-12-06
 2023-10-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4191777.0000000005,million KZT,minfin,2026-12-04,level,2026-12-04
+2023-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7609583.2865034,million KZT,minfin,2026-12-06,level,2026-12-06
 2023-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,16038.070450193687,USD million,minfin,2026-12-04,level,2026-12-04
 2023-10-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,12598933.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2023-10-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,204966.35872824,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -91043,9 +91070,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-01-01,KZ,national,quarterly,GINI_COEFFICIENT,0.289,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2024-01-01,KZ,national,quarterly,GOLD_BULLION_SALES,10710.0,pieces,nbk,2026-11-30,level,2026-11-30
 2024-01-01,KZ,national,quarterly,GOV_DEBT,28650182.621470917,million KZT,minfin,2026-12-06,level,2026-12-06
-2024-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,17833984.440953888,million KZT,minfin,2026-12-04,level,2026-12-04
+2024-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,17833984.440953888,million KZT,minfin,2026-12-06,level,2026-12-06
 2024-01-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,3795891.9999999995,million KZT,minfin,2026-12-04,level,2026-12-04
-2024-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7080707.696831649,million KZT,minfin,2026-12-04,level,2026-12-04
+2024-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7080707.696831649,million KZT,minfin,2026-12-06,level,2026-12-06
 2024-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,15577.058467158678,USD million,minfin,2026-12-04,level,2026-12-04
 2024-01-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,12821636.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2024-01-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,338872.23811407,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -92261,9 +92288,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-04-01,KZ,national,quarterly,GINI_COEFFICIENT,0.293,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2024-04-01,KZ,national,quarterly,GOLD_BULLION_SALES,18969.0,pieces,nbk,2026-11-30,level,2026-11-30
 2024-04-01,KZ,national,quarterly,GOV_DEBT,28726720.06699957,million KZT,minfin,2026-12-06,level,2026-12-06
-2024-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,19066363.03863054,million KZT,minfin,2026-12-04,level,2026-12-04
+2024-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,19066363.03863054,million KZT,minfin,2026-12-06,level,2026-12-06
 2024-04-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,3711101.75,million KZT,minfin,2026-12-04,level,2026-12-04
-2024-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,6795162.780916569,million KZT,minfin,2026-12-04,level,2026-12-04
+2024-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,6795162.780916569,million KZT,minfin,2026-12-06,level,2026-12-06
 2024-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,15209.192,USD million,minfin,2026-12-04,level,2026-12-04
 2024-04-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,13644933.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2024-04-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,462654.3142991,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -93481,9 +93508,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-07-01,KZ,national,quarterly,GINI_COEFFICIENT,0.301,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2024-07-01,KZ,national,quarterly,GOLD_BULLION_SALES,14752.0,pieces,nbk,2026-11-30,level,2026-11-30
 2024-07-01,KZ,national,quarterly,GOV_DEBT,30327860.86431337,million KZT,minfin,2026-12-06,level,2026-12-06
-2024-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,20186100.00286501,million KZT,minfin,2026-12-04,level,2026-12-04
+2024-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,20186100.00286501,million KZT,minfin,2026-12-06,level,2026-12-06
 2024-07-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,3910013.249998607,million KZT,minfin,2026-12-04,level,2026-12-04
-2024-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7138685.328904026,million KZT,minfin,2026-12-04,level,2026-12-04
+2024-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7138685.328904026,million KZT,minfin,2026-12-06,level,2026-12-06
 2024-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,15141.65640543,USD million,minfin,2026-12-04,level,2026-12-04
 2024-07-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,14468049.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2024-07-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,134722.31057769,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -94717,9 +94744,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-10-01,KZ,national,quarterly,GINI_COEFFICIENT,0.3,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2024-10-01,KZ,national,quarterly,GOLD_BULLION_SALES,13940.0,pieces,nbk,2026-11-30,level,2026-11-30
 2024-10-01,KZ,national,quarterly,GOV_DEBT,32180341.53234472,million KZT,minfin,2026-12-06,level,2026-12-06
-2024-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,21567649.568551306,million KZT,minfin,2026-12-04,level,2026-12-04
+2024-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,21567649.568551306,million KZT,minfin,2026-12-06,level,2026-12-06
 2024-10-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4011053.0,million KZT,minfin,2026-12-04,level,2026-12-04
-2024-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7217026.519217961,million KZT,minfin,2026-12-04,level,2026-12-04
+2024-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,7217026.519217961,million KZT,minfin,2026-12-06,level,2026-12-06
 2024-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,15059.630071610625,USD million,minfin,2026-12-04,level,2026-12-04
 2024-10-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,15519546.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2024-10-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,122257.67771827,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -96145,9 +96172,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-01-01,KZ,national,quarterly,GINI_COEFFICIENT,0.287,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2025-01-01,KZ,national,quarterly,GOLD_BULLION_SALES,23445.0,pieces,nbk,2026-11-30,level,2026-11-30
 2025-01-01,KZ,national,quarterly,GOV_DEBT,33775798.64225829,million KZT,minfin,2026-12-06,level,2026-12-06
-2025-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,21765224.511810992,million KZT,minfin,2026-12-04,level,2026-12-04
+2025-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,21765224.511810992,million KZT,minfin,2026-12-06,level,2026-12-06
 2025-01-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4318347.25000048,million KZT,minfin,2026-12-04,level,2026-12-04
-2025-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8309718.93365078,million KZT,minfin,2026-12-04,level,2026-12-04
+2025-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8309718.93365078,million KZT,minfin,2026-12-06,level,2026-12-06
 2025-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,15872.175829259999,USD million,minfin,2026-12-04,level,2026-12-04
 2025-01-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,15704537.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2025-01-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,162398.49656527,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -97383,9 +97410,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-04-01,KZ,national,quarterly,GINI_COEFFICIENT,0.293,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2025-04-01,KZ,national,quarterly,GOLD_BULLION_SALES,11084.0,pieces,nbk,2026-11-30,level,2026-11-30
 2025-04-01,KZ,national,quarterly,GOV_DEBT,33833554.999943726,million KZT,minfin,2026-12-06,level,2026-12-06
-2025-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,22569797.17147042,million KZT,minfin,2026-12-04,level,2026-12-04
+2025-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,22569797.17147042,million KZT,minfin,2026-12-06,level,2026-12-06
 2025-04-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4180214.0000019497,million KZT,minfin,2026-12-04,level,2026-12-04
-2025-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8005188.352843165,million KZT,minfin,2026-12-04,level,2026-12-04
+2025-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8005188.352843165,million KZT,minfin,2026-12-06,level,2026-12-06
 2025-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,15901.60969537,USD million,minfin,2026-12-04,level,2026-12-04
 2025-04-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,17041758.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2025-04-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,161659.21993525,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -98626,9 +98653,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-07-01,KZ,national,quarterly,GINI_COEFFICIENT,0.293,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2025-07-01,KZ,national,quarterly,GOLD_BULLION_SALES,4008.0,pieces,nbk,2026-11-30,level,2026-11-30
 2025-07-01,KZ,national,quarterly,GOV_DEBT,35662941.288808316,million KZT,minfin,2026-12-06,level,2026-12-06
-2025-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,23794008.22874087,million KZT,minfin,2026-12-04,level,2026-12-04
+2025-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,23794008.22874087,million KZT,minfin,2026-12-06,level,2026-12-06
 2025-07-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4403581.500001577,million KZT,minfin,2026-12-04,level,2026-12-04
-2025-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8397706.045038655,million KZT,minfin,2026-12-04,level,2026-12-04
+2025-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8397706.045038655,million KZT,minfin,2026-12-06,level,2026-12-06
 2025-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,16137.331703220001,USD million,minfin,2026-12-04,level,2026-12-04
 2025-07-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,18208271.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2025-07-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,48027.39553552,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -99894,9 +99921,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-10-01,KZ,national,quarterly,GINI_COEFFICIENT,0.291,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2025-10-01,KZ,national,quarterly,GOLD_BULLION_SALES,9110.0,pieces,nbk,2026-11-30,level,2026-11-30
 2025-10-01,KZ,national,quarterly,GOV_DEBT,37948743.672,million KZT,minfin,2026-12-06,level,2026-12-06
-2025-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,25222902.565,million KZT,minfin,2026-12-04,level,2026-12-04
+2025-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,25222902.565,million KZT,minfin,2026-12-06,level,2026-12-06
 2025-10-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4644193.5,million KZT,minfin,2026-12-04,level,2026-12-04
-2025-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8730378.771,million KZT,minfin,2026-12-04,level,2026-12-04
+2025-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8730378.771,million KZT,minfin,2026-12-06,level,2026-12-06
 2025-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,15908.414,USD million,minfin,2026-12-04,level,2026-12-04
 2025-10-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,19291932.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2025-10-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,5732.88289281,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -101313,9 +101340,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-01-01,KZ,national,quarterly,GINI_COEFFICIENT,0.283,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2026-01-01,KZ,national,quarterly,GOLD_BULLION_SALES,16597.0,pieces,nbk,2026-11-30,level,2026-11-30
 2026-01-01,KZ,national,quarterly,GOV_DEBT,38743138.97677609,million KZT,minfin,2026-12-06,level,2026-12-06
-2026-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,26146859.151021335,million KZT,minfin,2026-12-04,level,2026-12-04
+2026-01-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,26146859.151021335,million KZT,minfin,2026-12-06,level,2026-12-06
 2026-01-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,5011624.000000592,million KZT,minfin,2026-12-04,level,2026-12-04
-2026-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8698208.234496133,million KZT,minfin,2026-12-04,level,2026-12-04
+2026-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8698208.234496133,million KZT,minfin,2026-12-06,level,2026-12-06
 2026-01-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,17307.45614441,USD million,minfin,2026-12-04,level,2026-12-04
 2026-01-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,20222315.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2026-01-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,28955.97168899,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -102560,9 +102587,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-04-01,KZ,national,quarterly,GINI_COEFFICIENT,0.283,coefficient (0-1),bns,2026-12-04,level,2026-12-04
 2026-04-01,KZ,national,quarterly,GOLD_BULLION_SALES,6681.0,pieces,nbk,2026-11-30,level,2026-11-30
 2026-04-01,KZ,national,quarterly,GOV_DEBT,39078996.50829675,million KZT,minfin,2026-12-06,level,2026-12-06
-2026-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,27145138.06800939,million KZT,minfin,2026-12-04,level,2026-12-04
+2026-04-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,27145138.06800939,million KZT,minfin,2026-12-06,level,2026-12-06
 2026-04-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4778997.0,million KZT,minfin,2026-12-04,level,2026-12-04
-2026-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8185792.40162799,million KZT,minfin,2026-12-04,level,2026-12-04
+2026-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8185792.40162799,million KZT,minfin,2026-12-06,level,2026-12-06
 2026-04-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,16999.195085824627,USD million,minfin,2026-12-04,level,2026-12-04
 2026-04-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,21295791.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2026-04-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,169324.26568043,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -103856,9 +103883,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-07-01,KZ,national,quarterly,GG_SOCIAL_CONTRIBUTIONS,619377.2289999999,million KZT,minfin,2026-12-05,level,2026-12-05
 2026-07-01,KZ,national,quarterly,GG_TAXES,6975997.836596695,million KZT,minfin,2026-12-05,level,2026-12-05
 2026-07-01,KZ,national,quarterly,GOV_DEBT,40915537.844671994,million KZT,minfin,2026-12-06,level,2026-12-06
-2026-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,28471879.4283,million KZT,minfin,2026-12-04,level,2026-12-04
+2026-07-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,28471879.4283,million KZT,minfin,2026-12-06,level,2026-12-06
 2026-07-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4814560.249998,million KZT,minfin,2026-12-04,level,2026-12-04
-2026-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8352366.460626001,million KZT,minfin,2026-12-04,level,2026-12-04
+2026-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8352366.460626001,million KZT,minfin,2026-12-06,level,2026-12-06
 2026-07-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,17192.30674,USD million,minfin,2026-12-04,level,2026-12-04
 2026-07-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,22104699.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2026-07-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,194549.94580431,million KZT,nbk,2026-11-30,level,2026-11-30
@@ -105105,9 +105132,9 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-10-01,KZ,national,monthly,GAS_PRODUCTION_ASSOCIATED,4036.2,million cubic metres,bns,2026-12-04,level,2026-12-04
 2026-10-01,KZ,national,quarterly,GOLD_BULLION_SALES,6928.0,pieces,nbk,2026-11-30,level,2026-11-30
 2026-10-01,KZ,national,quarterly,GOV_DEBT,41293495.50462157,million KZT,minfin,2026-12-06,level,2026-12-06
-2026-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,28814142.3871,million KZT,minfin,2026-12-04,level,2026-12-04
+2026-10-01,KZ,national,quarterly,GOV_DEBT_DOMESTIC,28814142.3871,million KZT,minfin,2026-12-06,level,2026-12-06
 2026-10-01,KZ,national,quarterly,GOV_DEBT_EUROBONDS,4100815.0000020457,million KZT,minfin,2026-12-04,level,2026-12-04
-2026-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8082865.472941163,million KZT,minfin,2026-12-04,level,2026-12-04
+2026-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL,8082865.472941163,million KZT,minfin,2026-12-06,level,2026-12-06
 2026-10-01,KZ,national,quarterly,GOV_DEBT_EXTERNAL_USD,18396.4892299,USD million,minfin,2026-12-04,level,2026-12-04
 2026-10-01,KZ,national,monthly,GOV_SECURITIES_MEUKAM,23104560.0,million KZT,nbk,2026-11-30,level,2026-11-30
 2026-10-01,KZ,national,monthly,GOV_SECURITIES_SECONDARY_NBK_NOTES,495042.37125586,million KZT,nbk,2026-11-30,level,2026-11-30

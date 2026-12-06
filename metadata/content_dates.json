@@ -973,19 +973,19 @@
  },
  "GOV_DEBT": {
   "changed": "2026-12-06",
-  "sha": "d7f1da29307e335d"
+  "sha": "016e74f78419db37"
  },
  "GOV_DEBT_DOMESTIC": {
-  "changed": "2026-12-04",
-  "sha": "8e843d5622464221"
+  "changed": "2026-12-06",
+  "sha": "7b9639ff72e2af39"
  },
  "GOV_DEBT_EUROBONDS": {
   "changed": "2026-12-04",
   "sha": "55be0ef408a20030"
  },
  "GOV_DEBT_EXTERNAL": {
-  "changed": "2026-12-04",
-  "sha": "d13fc3c672da99d4"
+  "changed": "2026-12-06",
+  "sha": "c264a31cab3b8a9d"
  },
  "GOV_DEBT_EXTERNAL_USD": {
   "changed": "2026-12-04",
