@@ -276,6 +276,34 @@ def _debt_documents() -> list[dict]:
     return sorted(out, key=lambda d: d.get("created_date") or "", reverse=True)
 DEBT_TOTAL_LABEL = "Total State and State Guaranteed debt"
 AS_OF_RE = re.compile(r"as of\s+([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})", re.IGNORECASE)
+# Eight listed editions of 2020-2023 (ids 29643, 47876, 52793, 80683, 80760, 260596, 367079, 547622) are the Russian
+# or Kazakh template: the same table, the total row «Всего государственный и гарантированный государством долг, долг
+# по поручительствам государства (I + II + III)» / «Барлығы мемлекеттік және мемлекет кепілдік берген борышы, ...»
+# and the date «(по состоянию на 1 октября 2023 года)» / «(2020 жылғы 1 қазандағы жағдай бойынша)», units тыс. тенге
+# and тыс. долл. США in the last two columns as in the English one (read from the files archived by run 122,
+# 2026-12-05). The English parser skipped them, and GOV_DEBT lacked seven quarters of 2020-2023.
+DEBT_TOTAL_LABELS = (DEBT_TOTAL_LABEL, "Всего государственный и гарантированный государством долг",
+                     "Барлығы мемлекеттік және мемлекет кепілдік берген борышы")
+AS_OF_RU_RE = re.compile(r"по\s+состоянию\s+на\s+(\d{1,2})\s+([а-яё]+)\s+(\d{4})", re.IGNORECASE)
+AS_OF_KZ_RE = re.compile(r"(\d{4})\s+жылғы\s+(\d{1,2})\s+([а-яәіңғүұқөһ]+)", re.IGNORECASE)
+KZ_MONTH_STEMS = (("қаңтар", 1), ("ақпан", 2), ("наурыз", 3), ("сәуір", 4), ("мамыр", 5), ("маусым", 6),
+                  ("шілде", 7), ("тамыз", 8), ("қыркүйек", 9), ("қазан", 10), ("қараша", 11), ("желтоқсан", 12))
+
+
+def _debt_as_of(text: str) -> str | None:
+    """The edition's date from its heading, in English, Russian or Kazakh; None if the cell names none."""
+    m = AS_OF_RE.search(text)
+    if m and EN_MONTHS.get(m.group(1).lower()):
+        return f"{int(m.group(3)):04d}-{EN_MONTHS[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
+    m = AS_OF_RU_RE.search(text)
+    if m and m.group(2).lower() in DEBT_MONTHS:
+        return f"{int(m.group(3)):04d}-{DEBT_MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+    m = AS_OF_KZ_RE.search(text)
+    if m:
+        month = next((num for stem, num in KZ_MONTH_STEMS if m.group(3).lower().startswith(stem)), None)
+        if month:
+            return f"{int(m.group(1)):04d}-{month:02d}-{int(m.group(2)):02d}"
+    return None
 EN_MONTHS = {
     "january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6,
     "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12,
@@ -307,18 +335,16 @@ def _parse_debt_document(doc: dict) -> dict | None:
         for cell in row:
             if not cell:
                 continue
-            m = AS_OF_RE.search(str(cell))
-            if m:
-                month = EN_MONTHS.get(m.group(1).lower())
-                if month:
-                    as_of_date = f"{int(m.group(3)):04d}-{month:02d}-{int(m.group(2)):02d}"
-        if row and any(DEBT_TOTAL_LABEL in str(c) for c in row if c):
+            found = _debt_as_of(str(cell))
+            if found:
+                as_of_date = found
+        if row and any(label in str(c) for c in row if c for label in DEBT_TOTAL_LABELS):
             numeric_cells = [c for c in row if isinstance(c, (int, float))]
             if len(numeric_cells) >= 1:
                 target_values = numeric_cells  # [..., tenge_ths, usd_ths] typically
 
     if as_of_date is None or not target_values:
-        missing = [what for what, absent in (("an 'as of <Month d, yyyy>' line", as_of_date is None),
+        missing = [what for what, absent in (("an 'as of <Month d, yyyy>' / «по состоянию на» line", as_of_date is None),
                                              (f"a '{DEBT_TOTAL_LABEL}' row with numbers", not target_values)) if absent]
         raise DebtDocumentSkipped("no " + " and no ".join(missing), content, file_path)
 
