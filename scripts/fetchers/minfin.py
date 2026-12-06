@@ -446,13 +446,17 @@ def fetch_gov_debt() -> tuple[list[dict], dict]:
 # Documented here so nobody assumes the three should sum and concludes something's broken.
 DOMESTIC_DEBT_LABEL = "internal:"
 EXTERNAL_DEBT_LABEL = "external:"
+# The same rows in the Russian and Kazakh editions (2020-2023), and the column: the label is in column 1 from the
+# 2021-07 edition and in column 2 before (an extra leading column), which dropped every edition up to 2021-04 --
+# GOV_DEBT_DOMESTIC / _EXTERNAL started at 2021-07 (checked on the archived files 2026-12-06: each label occurs once).
+DEBT_COMPONENT_LABELS = {DOMESTIC_DEBT_LABEL: ("internal:", "внутренний:", "ішкі:"),
+                         EXTERNAL_DEBT_LABEL: ("external:", "внешний:", "сыртқы:")}
 
 
 def _parse_debt_component_document(doc: dict, label: str) -> dict | None:
-    """Same shape as _parse_debt_document, but matches a row by an EXACT (trimmed)
-    match on the row's SECOND cell (index 1) rather than a substring match on the
-    first cell -- this document's sub-rows carry their item number ('1.1.', '1.2.')
-    in column 0 and their descriptive label in column 1."""
+    """Same shape as _parse_debt_document, but matches a row by an EXACT (trimmed, case-folded)
+    label in the second or third cell (DEBT_COMPONENT_LABELS: English, Russian, Kazakh), the first such
+    row only -- the sub-rows carry their item number ('1.1.', '1.2.') before the label."""
     file_path = doc["full_text"][0]["document"]
     content = _download(file_path)
     kind, wb = _open_workbook(content, file_path)
@@ -460,16 +464,15 @@ def _parse_debt_component_document(doc: dict, label: str) -> dict | None:
     rows = list(_iter_rows(kind, wb))
     as_of_date = None
     target_values = None
+    labels = DEBT_COMPONENT_LABELS.get(label, (label,))
     for row in rows:
         for cell in row:
             if not cell:
                 continue
-            m = AS_OF_RE.search(str(cell))
-            if m:
-                month = EN_MONTHS.get(m.group(1).lower())
-                if month:
-                    as_of_date = f"{int(m.group(3)):04d}-{month:02d}-{int(m.group(2)):02d}"
-        if row and len(row) > 1 and isinstance(row[1], str) and row[1].strip() == label:
+            found = _debt_as_of(str(cell))
+            if found:
+                as_of_date = found
+        if target_values is None and any(isinstance(c, str) and c.strip().lower() in labels for c in row[1:3]):
             numeric_cells = [c for c in row if isinstance(c, (int, float))]
             if len(numeric_cells) >= 1:
                 target_values = numeric_cells

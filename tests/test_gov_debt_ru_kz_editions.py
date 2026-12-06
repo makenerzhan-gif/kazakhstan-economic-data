@@ -36,3 +36,25 @@ def test_the_heading_date_is_read_in_three_languages():
     assert minfin._debt_as_of("  (2020 жылғы 1 қазандағы жағдай бойынша)") == "2020-10-01"
     assert minfin._debt_as_of("(2020 жылғы 1 сәуірдегі жағдай бойынша)") == "2020-04-01"
     assert minfin._debt_as_of("периодичность: квартальная") is None
+
+
+COMPONENTS = {   # archived file: (as-of date, internal, external), million KZT
+    "minfin_gov_debt_2019-01-01_2026-08-30.xlsx": ("2019-01-01", 6032811.265, 5641351.958),     # English, label in column 2
+    "minfin_gov_debt_2021-07-01_2026-08-30.xlsx": ("2021-07-01", 10305122.873, 7491981.064672005),      # English, label in column 1
+    "minfin_gov_debt_skipped_52793_2026-12-05.xls": ("2020-07-01", 8371051.157, 5998155.641),   # Russian
+    "minfin_gov_debt_skipped_80760_2026-12-05.xlsx": ("2020-10-01", 9208018.283, 6494661.145),  # Kazakh
+}
+
+
+@pytest.mark.parametrize("name", sorted(COMPONENTS))
+def test_domestic_and_external_rows_in_every_template(name, monkeypatch):
+    path = RAW / name
+    if not path.exists():
+        pytest.skip("archived edition not in the checkout")
+    monkeypatch.setattr(minfin, "_download", lambda file_path: path.read_bytes())
+    doc = {"id": 0, "full_text": [{"document": name}]}
+    dom = minfin._parse_debt_component_document(doc, minfin.DOMESTIC_DEBT_LABEL)
+    ext = minfin._parse_debt_component_document(doc, minfin.EXTERNAL_DEBT_LABEL)
+    date, internal, external = COMPONENTS[name]
+    assert dom["date"] == ext["date"] == date
+    assert dom["value"] == pytest.approx(internal, abs=0.01) and ext["value"] == pytest.approx(external, abs=0.01)
