@@ -2471,6 +2471,70 @@ datasets:
     category: production
     note: "A secondary source, kept apart from BNS: it is the only open monthly series for 2010-2012, which BNS no longer publishes online (Taldau's oldest monthly oil index starts in 2013-01) and JODI lacks. Crude oil including lease condensate is BNS's «нефть, включая газовый конденсат». Against BNS (oil_production, oil_production_annual) at the 2013-2026 median of 7.51 barrels per tonne: 2014-2026 within 0.1-2 % of the annual totals, but 2008-2013 6-7.5 % below them (2010 -7.0 %, 2011 -5.7 %, 2012 -6.9 %) -- a different conversion or coverage in EIA's older estimates -- so take the month-to-month profile, not the level, before 2014. From 1992-01."
 
+  # ---------------------------------------------------------------- reserves and the Energy Institute (fetchers/energy_resources.py, added 2026-12-06)
+  - id: OIL_GAS_RESERVES
+    name_ru: "Запасы нефти, газового конденсата и природного газа: счёт активов минеральных и энергетических ресурсов БНС (SEEA), запасы на начало и конец года, открытие, переоценка, добыча; кратность запасов"
+    name_en: "Oil, gas condensate and natural gas reserves: BNS mineral and energy asset account (SEEA), opening and closing stocks, discoveries, reappraisals, extraction; reserves-to-extraction ratio"
+    agency: bns
+    fetcher: seea_reserves
+    file: data/raw/bns_seea/seea_mineral_asset_account_long.csv
+    min_items: 30
+    stale_after_days: 800     # BNS publishes the account for year t late in year t+2 (2024 is the latest in December 2026)
+    no_jump_check: [".*\\.(ADDITIONS|DISCOVERIES|REAPPRAISAL_UP|REAPPRAISAL_DOWN|CATASTROPHIC_LOSSES)"]
+    region: national
+    frequency: annual
+    unit: "million tonnes (oil, condensate), bn m3 (gas), years (RP_YEARS) -- see item_name"
+    category: production
+    note: "BNS, SEEA asset account «Запасы минеральных и энергетических ресурсов» (data/raw/bns_seea/, written by scripts/fetch_natural_capital.py), 2014-2024: COMMERCIALLY RECOVERABLE reserves, not the «proved reserves» of the international compilations. Those have no open source: the Energy Institute dropped reserves from the Statistical Review, the EIA international bulk file keeps only coal reserves (checked 2026-12-06), OPEC's ASB refuses automated downloads, and the Oil & Gas Journal figure carried by bp/EIA/OWID is a flat 30 bn barrels since 2007. Items <RESOURCE>.<FLOW>, RESOURCE = OIL, CONDENSATE, GAS, OIL_CONDENSATE (oil + condensate: CLOSING, EXTRACTION, RP_YEARS); FLOW = OPENING, ADDITIONS (= DISCOVERIES + REAPPRAISAL_UP), REDUCTIONS (= EXTRACTION + CATASTROPHIC_LOSSES + REAPPRAISAL_DOWN), CLOSING; every year is checked to close (opening + additions - reductions = closing). RP_YEARS = closing stock / the year's extraction, computed by this repository. EXTRACTION is the account's depletion of reserves (oil 78.1 Mt in 2024), not BNS output (oil with condensate 87.7 Mt). 2024: oil 2 850.2 Mt, condensate 299.5 Mt, gas 1 303.5 bn m3; RP_YEARS oil and condensate 36.5, gas 37.9. Oil reserves fell from 3 205.9 Mt (2014) as extraction exceeded additions in every year but 2019."
+
+  - id: EI_ENERGY
+    name_ru: "Энергетика Казахстана по Energy Institute Statistical Review: нефтепереработка, первичное потребление энергии и энергоёмкость ВВП, выбросы CO₂, выработка электроэнергии по видам топлива, газ (потребление, сжигание в факелах), нефть (добыча и потребление), годовая с 1985 г."
+    name_en: "Kazakhstan energy, Energy Institute Statistical Review: refining, primary energy and energy intensity of GDP, CO2 emissions, electricity generation by fuel, gas (consumption, flaring), oil (production and consumption), annual from 1985"
+    agency: energy_institute
+    fetcher: energy_institute
+    file: data/raw/resource_history/manual_uploads/energy_institute_2026_kazakhstan_narrow.csv
+    start_year: 1985
+    intensity_base_year: 2010
+    min_items: 30
+    stale_after_days: 600     # one edition a year, in late June, for the year before; downloaded by hand
+    no_jump_check: ["ELECTRICITY\\.(SOLAR|WIND|RENEWABLES|OIL).*", "ENERGY\\.TES_RENEWABLES_EJ", "GAS\\.FLARED.*", "CO2\\.METHANE.*"]
+    region: national
+    frequency: annual
+    unit: "see item_name (kb/d, Mt, EJ, GJ per capita, Mt CO2, TWh, bn m3, %, index)"
+    category: production
+    items:
+      REFINING.CAPACITY_KBD: {var: refcap_kbd, name: "Мощность НПЗ на конец года, тыс. барр./сутки"}
+      REFINING.THROUGHPUT_KBD: {var: refthru_kbd, name: "Переработка нефти на НПЗ, тыс. барр./сутки"}
+      REFINING.UTILISATION_PCT: {var: refcaputil_pct, name: "Загрузка мощностей НПЗ, %"}
+      ENERGY.TES_EJ: {var: tes_ej, name: "Первичное потребление энергии, ЭДж"}
+      ENERGY.TES_GJ_PER_CAPITA: {var: tes_gj_pc, name: "Первичное потребление энергии на душу населения, ГДж"}
+      ENERGY.TES_OIL_EJ: {var: oil_tes_ej, name: "Первичное потребление энергии: нефть, ЭДж"}
+      ENERGY.TES_GAS_EJ: {var: gas_tes_ej, name: "Первичное потребление энергии: газ, ЭДж"}
+      ENERGY.TES_COAL_EJ: {var: coal_tes_ej, name: "Первичное потребление энергии: уголь, ЭДж"}
+      ENERGY.TES_HYDRO_EJ: {var: hydro_tes_ej, name: "Первичное потребление энергии: гидроэнергия, ЭДж"}
+      ENERGY.TES_RENEWABLES_EJ: {var: renewables_tes_ej, name: "Первичное потребление энергии: ВИЭ (без ГЭС), ЭДж"}
+      CO2.TOTAL_MT: {var: co2_mtco2, name: "Выбросы CO₂ от энергетики, технологических процессов, метана и факелов, млн т CO₂-экв."}
+      CO2.COMBUSTION_MT: {var: co2_combust_mtco2, name: "Выбросы CO₂ от сжигания топлива, млн т"}
+      CO2.METHANE_PROCESS_MT: {var: methane_process_mtco2, name: "Выбросы метана в энергетике, млн т CO₂-экв."}
+      CO2.PER_TES_MT_PER_EJ: {var: co2_combust_per_tes_ej, name: "Углеродоёмкость энергопотребления: CO₂ от сжигания на ЭДж, млн т"}
+      ELECTRICITY.TOTAL_TWH: {var: elect_twh, name: "Выработка электроэнергии, всего, ТВт·ч"}
+      ELECTRICITY.COAL_TWH: {var: electbyfuel_coal, name: "Выработка электроэнергии: уголь, ТВт·ч"}
+      ELECTRICITY.GAS_TWH: {var: electbyfuel_gas, name: "Выработка электроэнергии: газ, ТВт·ч"}
+      ELECTRICITY.OIL_TWH: {var: electbyfuel_oil, name: "Выработка электроэнергии: нефтепродукты, ТВт·ч"}
+      ELECTRICITY.HYDRO_TWH: {var: hydro_twh, name: "Выработка электроэнергии: ГЭС, ТВт·ч"}
+      ELECTRICITY.RENEWABLES_TWH: {var: ren_power_twh, name: "Выработка электроэнергии: ВИЭ (без ГЭС), ТВт·ч"}
+      ELECTRICITY.SOLAR_TWH: {var: solar_twh, name: "Выработка электроэнергии: солнце, ТВт·ч"}
+      ELECTRICITY.WIND_TWH: {var: wind_twh, name: "Выработка электроэнергии: ветер, ТВт·ч"}
+      GAS.PRODUCTION_BCM: {var: gasprod_bcm, name: "Добыча природного газа (товарный газ), млрд м³"}
+      GAS.CONSUMPTION_BCM: {var: gascons_bcm, name: "Потребление природного газа, млрд м³"}
+      GAS.FLARED_BCM: {var: gasflared_bcm, name: "Сжигание газа в факелах, млрд м³"}
+      GAS.FLARED_CO2_MT: {var: gasflared_mtco2, name: "Выбросы CO₂ от сжигания газа в факелах, млн т"}
+      OIL.PRODUCTION_MT: {var: oilprod_mt, name: "Добыча нефти, включая конденсат и ШФЛУ, млн т"}
+      OIL.PRODUCTION_KBD: {var: oilprod_kbd, name: "Добыча нефти, включая конденсат и ШФЛУ, тыс. барр./сутки"}
+      OIL.CONSUMPTION_MT: {var: oilcons_mt, name: "Потребление нефти (нефтепродуктов), млн т"}
+      OIL.CONSUMPTION_KBD: {var: oilcons_kbd, name: "Потребление нефти (нефтепродуктов), тыс. барр./сутки"}
+    note: "Energy Institute, Statistical Review of World Energy 2026, the Kazakhstan rows of the narrow file (data/raw/resource_history/manual_uploads/, downloaded by hand: energyinst.org refuses automated requests; replace the file each July and change `file`). A secondary, harmonised source -- BNS stays the primary one for output (OIL_PRODUCTION, GAS_PRODUCTION, the fuel and energy balance in ENERGY_BALANCE_*); EI is here for the long comparable history and for what BNS does not publish as a series: refinery capacity and utilisation, CO2 and methane, flaring. Derived by this repository: ELECTRICITY.*_SHARE_PCT (share in generation), ENERGY.*_SHARE_PCT (share in primary energy), ENERGY.INTENSITY_INDEX and CO2.INTENSITY_INDEX (EI primary energy or CO2 over IMF WEO real GDP, outturns only, 2010 = 100: an index because the WEO's constant-price base is not stated). 2025: primary energy 3.28 EJ (157 GJ per person), CO2 328 Mt CO2e, generation 124.4 TWh of which coal 58 %, gas 27 %, hydro 8 %, solar and wind 6 %; refineries 420 kb/d capacity at 90 % load; flaring 0.68 bn m3. Oil output is EI's oilprod (crude, condensate and NGL), 99.4 Mt in 2025 -- the scalar OIL_PRODUCTION_EI is the same variable in thousand tonnes."
+
   - id: EIA_STEO_KZ_LIQUIDS
     name_ru: "Добыча нефти и других жидких углеводородов в Казахстане по EIA (Short-Term Energy Outlook), месячная: история и прогноз, млн баррелей в сутки"
     name_en: "Kazakhstan petroleum and other liquids production, EIA Short-Term Energy Outlook, monthly history and forecast, million barrels per day"
