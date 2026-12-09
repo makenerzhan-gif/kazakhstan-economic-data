@@ -1,0 +1,19 @@
+{
+  "downloaded_at": "2026-12-09T19:29:39.989432",
+  "raw_file": "bns_oil_production_702142_4_67-2968_741880-3993707_2026-12-03.json",
+  "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
+  "index_id": "702142",
+  "request_body": {
+    "p_parent_id": "",
+    "p_index_id": "702142",
+    "p_keyword": "",
+    "p_period_id": "4",
+    "p_measure_id": "1",
+    "p_term_id": "741880",
+    "p_terms": "741880,3993707",
+    "p_dicIds": "67,2968",
+    "idx": "0",
+    "filter": "[{\"property\":null,\"value\":null}]",
+    "id": ""
+  }
+}

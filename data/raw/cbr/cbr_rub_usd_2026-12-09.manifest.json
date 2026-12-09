@@ -1,0 +1,10 @@
+{
+  "downloaded_at": "2026-12-09T19:40:20.390289",
+  "raw_file": "cbr_rub_usd_2026-12-09.xml",
+  "source_url": "https://www.cbr.ru/scripts/XML_dynamic.asp",
+  "params": {
+    "date_req1": "10/10/2026",
+    "date_req2": "09/12/2026",
+    "VAL_NM_RQ": "R01235"
+  }
+}

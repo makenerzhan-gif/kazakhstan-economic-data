@@ -1,0 +1,2 @@
+{"indicator_id": "EIA_STEO_KZ_CRUDE", "period": "2026-08-01 copr_kz", "old_value": 1.7864728383, "new_value": 1.7864, "detected_date": "2026-12-09", "source": "eia", "reason": "not stated by source"}
+{"indicator_id": "EIA_STEO_KZ_CRUDE", "period": "2026-10-01 copr_kz", "old_value": 1.8372837264, "new_value": 1.8098830419, "detected_date": "2026-12-09", "source": "eia", "reason": "not stated by source"}

@@ -38,3 +38,8 @@
 {"indicator_id": "YIELD_CURVE_SPREADS", "period": "2026-12-01 SLOPE_5Y_2Y", "old_value": -0.7684, "new_value": -0.7827, "detected_date": "2026-12-05", "source": "derived", "reason": "not stated by source"}
 {"indicator_id": "YIELD_CURVE_SPREADS", "period": "2026-12-01 GS_1Y_BASE_SPREAD", "old_value": -1.5836, "new_value": -1.5676, "detected_date": "2026-12-05", "source": "derived", "reason": "not stated by source"}
 {"indicator_id": "YIELD_CURVE_SPREADS", "period": "2026-12-01 TONIA_BASE_SPREAD", "old_value": -0.3133, "new_value": -0.2975, "detected_date": "2026-12-05", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "YIELD_CURVE_SPREADS", "period": "2026-12-01 SLOPE_10Y_1Y", "old_value": -1.7036, "new_value": -1.7311, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "YIELD_CURVE_SPREADS", "period": "2026-12-01 SLOPE_10Y_3M", "old_value": -1.8678, "new_value": -1.9127, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "YIELD_CURVE_SPREADS", "period": "2026-12-01 SLOPE_5Y_2Y", "old_value": -0.7827, "new_value": -0.7951, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "YIELD_CURVE_SPREADS", "period": "2026-12-01 GS_1Y_BASE_SPREAD", "old_value": -1.5676, "new_value": -1.5534, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "YIELD_CURVE_SPREADS", "period": "2026-12-01 TONIA_BASE_SPREAD", "old_value": -0.2975, "new_value": -0.27, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}

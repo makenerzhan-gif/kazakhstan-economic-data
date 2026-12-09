@@ -8,8 +8,8 @@
   "sha": "42be9d8579977ed1"
  },
  "AVG_WAGE_1T_QUARTERLY": {
-  "changed": "2026-12-04",
-  "sha": "3ea82fe6a6f03667"
+  "changed": "2026-12-09",
+  "sha": "f4309a5f57b8567e"
  },
  "AVG_WAGE_AGRICULTURE": {
   "changed": "2026-12-04",
@@ -496,8 +496,8 @@
   "sha": "3ac1fcc6b4cef504"
  },
  "EA_GDP_REAL": {
-  "changed": "2026-12-04",
-  "sha": "11d07768a1b4489c"
+  "changed": "2026-12-09",
+  "sha": "c66a813072c69bd3"
  },
  "EA_HICP_YOY": {
   "changed": "2026-12-04",
@@ -548,32 +548,32 @@
   "sha": "1a1e7a2bac5a9a51"
  },
  "EXCHANGE_RATE": {
-  "changed": "2026-12-04",
-  "sha": "e15cfd5bf039cb0a"
+  "changed": "2026-12-09",
+  "sha": "476012f833ea21ff"
  },
  "EXCHANGE_RATE_AVG": {
   "changed": "2026-12-04",
   "sha": "9fda20e06bd1f2d3"
  },
  "EXCHANGE_RATE_CNY": {
-  "changed": "2026-12-04",
-  "sha": "459cb1fbba1fb746"
+  "changed": "2026-12-09",
+  "sha": "c321e3a1b67d8ee8"
  },
  "EXCHANGE_RATE_CNY_KASE": {
   "changed": "2026-11-30",
   "sha": "19978e072caa6dfb"
  },
  "EXCHANGE_RATE_EUR": {
-  "changed": "2026-12-04",
-  "sha": "e18b28930ad5cc17"
+  "changed": "2026-12-09",
+  "sha": "c3c1d10154b7b46d"
  },
  "EXCHANGE_RATE_EUR_OTC": {
   "changed": "2026-11-30",
   "sha": "4cfada2d4d7fc4c1"
  },
  "EXCHANGE_RATE_RUB": {
-  "changed": "2026-12-04",
-  "sha": "eebf300e1328698d"
+  "changed": "2026-12-09",
+  "sha": "7167bbab26005f7b"
  },
  "EXCHANGE_RATE_RUB_OTC": {
   "changed": "2026-11-30",
@@ -776,8 +776,8 @@
   "sha": "621e9d73addc35fb"
  },
  "FOREIGN_DEMAND_YOY": {
-  "changed": "2026-12-04",
-  "sha": "c76440d725763dc8"
+  "changed": "2026-12-09",
+  "sha": "a08bcee8f6313f43"
  },
  "FREIGHT_CARRIED": {
   "changed": "2026-12-04",
@@ -860,8 +860,8 @@
   "sha": "2cd3fe0b2b3b034d"
  },
  "FX_RESERVES": {
-  "changed": "2026-12-05",
-  "sha": "932f1576196ef767"
+  "changed": "2026-12-09",
+  "sha": "faaf8411137a58f5"
  },
  "GASOLINE_OUTPUT": {
   "changed": "2026-12-04",
@@ -1068,28 +1068,28 @@
   "sha": "48e0c6d2db2678ea"
  },
  "GS_YIELD_10Y": {
-  "changed": "2026-12-05",
-  "sha": "02320fd021393eda"
+  "changed": "2026-12-09",
+  "sha": "87adf1ece77ec027"
  },
  "GS_YIELD_1Y": {
-  "changed": "2026-12-05",
-  "sha": "2789d3e5e30cfca2"
+  "changed": "2026-12-09",
+  "sha": "47136e9d388cc56f"
  },
  "GS_YIELD_2Y": {
-  "changed": "2026-12-05",
-  "sha": "cf66fa18d9d8420c"
+  "changed": "2026-12-09",
+  "sha": "8eed26a50ff2ca77"
  },
  "GS_YIELD_3M": {
-  "changed": "2026-12-05",
-  "sha": "9dd3d096391aefeb"
+  "changed": "2026-12-09",
+  "sha": "7507e8c6803fe2d5"
  },
  "GS_YIELD_5Y": {
-  "changed": "2026-12-05",
-  "sha": "f968967af6b75379"
+  "changed": "2026-12-09",
+  "sha": "d8b2adb920be6978"
  },
  "GS_YIELD_6M": {
-  "changed": "2026-12-05",
-  "sha": "a844f5abacf9cf2f"
+  "changed": "2026-12-09",
+  "sha": "768f5fee4c03e21e"
  },
  "GVA_MINING_OIL": {
   "changed": "2026-12-04",
@@ -1488,12 +1488,12 @@
   "sha": "4a5098d734844ae6"
  },
  "KZ_EUROBOND_SPREAD": {
-  "changed": "2026-12-05",
-  "sha": "8c5e575258b47257"
+  "changed": "2026-12-09",
+  "sha": "c506fc79c66d70bb"
  },
  "KZ_EUROBOND_YIELD": {
-  "changed": "2026-12-05",
-  "sha": "c733f7ea9e5f6dc8"
+  "changed": "2026-12-09",
+  "sha": "729431306ee7a398"
  },
  "LABOR_FORCE": {
   "changed": "2026-12-04",
@@ -1672,8 +1672,8 @@
   "sha": "c7048963ff3ecdcd"
  },
  "NATIONAL_FUND_ASSETS": {
-  "changed": "2026-12-05",
-  "sha": "f0b2a4afdfcb628c"
+  "changed": "2026-12-09",
+  "sha": "30894f67c5ee9bc5"
  },
  "NATIONAL_FUND_EQUITIES": {
   "changed": "2026-12-04",
@@ -1972,8 +1972,8 @@
   "sha": "19cbfc50b5d45621"
  },
  "PPI_MONTHLY": {
-  "changed": "2026-12-04",
-  "sha": "173329d9025d4d39"
+  "changed": "2026-12-09",
+  "sha": "53f85e53d6bcbc0a"
  },
  "PPI_OIL_EXTRACTION_AVG_ANNUAL": {
   "changed": "2026-12-04",
@@ -1984,16 +1984,16 @@
   "sha": "a555a6eafc198a90"
  },
  "PPI_OIL_EXTRACTION_MOM": {
-  "changed": "2026-12-04",
-  "sha": "215f004387d00ce2"
+  "changed": "2026-12-09",
+  "sha": "529f18d5df50941f"
  },
  "PPI_OIL_EXTRACTION_YOY": {
-  "changed": "2026-12-04",
-  "sha": "7967167b1c088743"
+  "changed": "2026-12-09",
+  "sha": "a37102a8238d65a6"
  },
  "PPI_YOY_MONTHLY": {
-  "changed": "2026-12-04",
-  "sha": "2d928d9ccc3eff85"
+  "changed": "2026-12-09",
+  "sha": "1c2f9dfc45a44933"
  },
  "PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT": {
   "changed": "2026-11-30",
@@ -2204,8 +2204,8 @@
   "sha": "f6a3033aed5f5e3a"
  },
  "RUB_USD": {
-  "changed": "2026-12-05",
-  "sha": "ff6a9de98b950d66"
+  "changed": "2026-12-09",
+  "sha": "d14d38d5010a3f45"
  },
  "RU_CPI_MOM": {
   "changed": "2026-12-04",
@@ -2368,8 +2368,8 @@
   "sha": "c01bc0b935e107d1"
  },
  "SWAP_1D": {
-  "changed": "2026-12-05",
-  "sha": "1f96a6fcdbe04e40"
+  "changed": "2026-12-09",
+  "sha": "9752725d7789404f"
  },
  "TAXES_ON_PRODUCTS": {
   "changed": "2026-12-04",
@@ -2388,8 +2388,8 @@
   "sha": "fef95622595c1982"
  },
  "TONIA": {
-  "changed": "2026-12-05",
-  "sha": "6bc87579c6d77fe4"
+  "changed": "2026-12-09",
+  "sha": "ad9b077bd22716a6"
  },
  "TOTAL_CONSUMPTION_EXPENDITURE": {
   "changed": "2026-12-04",
@@ -2456,12 +2456,12 @@
   "sha": "9dc1eb79db128602"
  },
  "USD_BROAD_INDEX": {
-  "changed": "2026-12-04",
-  "sha": "18ddd3e7663b71e7"
+  "changed": "2026-12-09",
+  "sha": "703aa97cab461d5e"
  },
  "USD_EME_INDEX": {
-  "changed": "2026-12-04",
-  "sha": "64860f2aa7a580a6"
+  "changed": "2026-12-09",
+  "sha": "67c20e598ae23b89"
  },
  "US_BAA_SPREAD": {
   "changed": "2026-12-04",
@@ -2480,8 +2480,8 @@
   "sha": "abb19642fe426ae9"
  },
  "US_NFCI": {
-  "changed": "2026-12-04",
-  "sha": "d9197a2d65c5d16a"
+  "changed": "2026-12-09",
+  "sha": "48e8e7d8aa38d8cd"
  },
  "US_TREASURY_10Y": {
   "changed": "2026-12-04",
@@ -2500,8 +2500,8 @@
   "sha": "df0f10d97433233f"
  },
  "VIX": {
-  "changed": "2026-12-04",
-  "sha": "7c3d6f922124bb28"
+  "changed": "2026-12-09",
+  "sha": "bf2cb50a48fc9bd6"
  },
  "WHOLESALE_TRADE": {
   "changed": "2026-12-04",

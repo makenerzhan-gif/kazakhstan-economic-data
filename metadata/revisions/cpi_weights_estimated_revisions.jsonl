@@ -22,3 +22,13 @@
 {"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP11", "old_value": 1.803, "new_value": 1.8, "detected_date": "2026-11-09", "source": "derived", "reason": "not stated by source"}
 {"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP12_2018", "old_value": 0.677, "new_value": 0.676, "detected_date": "2026-11-09", "source": "derived", "reason": "not stated by source"}
 {"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP13_2018", "old_value": 7.014, "new_value": 7.004, "detected_date": "2026-11-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP03", "old_value": 9.181, "new_value": 9.176, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP04", "old_value": 9.625, "new_value": 9.632, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP05", "old_value": 5.566, "new_value": 5.568, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP06", "old_value": 5.742, "new_value": 5.738, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP07", "old_value": 8.681, "new_value": 8.679, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP08", "old_value": 4.718, "new_value": 4.715, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP10", "old_value": 2.581, "new_value": 2.583, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP11", "old_value": 1.8, "new_value": 1.801, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP12_2018", "old_value": 0.676, "new_value": 0.677, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "CPI_WEIGHTS_ESTIMATED", "period": "2026-12-31 CP13_2018", "old_value": 7.004, "new_value": 7.007, "detected_date": "2026-12-09", "source": "derived", "reason": "not stated by source"}

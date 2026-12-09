@@ -64,40 +64,40 @@
   "sha": "94b3d94ee6efe398"
  },
  "CORE_INFLATION_MEASURES": {
-  "changed": "2026-12-03",
-  "sha": "5801b7339ab38d64"
+  "changed": "2026-12-09",
+  "sha": "2402eca7295ea7e6"
  },
  "CPI_CONTRIBUTION_MOM": {
-  "changed": "2026-12-03",
-  "sha": "de2486721f50df21"
+  "changed": "2026-12-09",
+  "sha": "66775efa3824103f"
  },
  "CPI_CONTRIBUTION_YTD": {
-  "changed": "2026-12-03",
-  "sha": "2a251e32e75df39b"
+  "changed": "2026-12-09",
+  "sha": "fbe00c6248e924e3"
  },
  "CPI_DETAIL_AVG_YOY": {
-  "changed": "2026-12-03",
-  "sha": "f927990850a6934f"
+  "changed": "2026-12-09",
+  "sha": "5b2d1e7ea43f3fd3"
  },
  "CPI_DETAIL_MOM": {
-  "changed": "2026-12-03",
-  "sha": "bb892fc6e1b49c52"
+  "changed": "2026-12-09",
+  "sha": "fe18a293928b0d09"
  },
  "CPI_DETAIL_YOY": {
-  "changed": "2026-12-03",
-  "sha": "e38689ef1a7976c6"
+  "changed": "2026-12-09",
+  "sha": "6f5a33f17914e322"
  },
  "CPI_DETAIL_YTD": {
-  "changed": "2026-12-03",
-  "sha": "46d2ca86d9b3ab6e"
+  "changed": "2026-12-09",
+  "sha": "b0c139e4456be867"
  },
  "CPI_WEIGHTS": {
   "changed": "2026-12-03",
   "sha": "5de39e4fd5d10ee2"
  },
  "CPI_WEIGHTS_ESTIMATED": {
-  "changed": "2026-12-03",
-  "sha": "5c6c59bf1e7a1784"
+  "changed": "2026-12-09",
+  "sha": "4514dcffe85da13e"
  },
  "CREDIT_GAP": {
   "changed": "2026-12-03",
@@ -132,16 +132,16 @@
   "sha": "e706c590239d8f51"
  },
  "EIA_STEO_KZ_CRUDE": {
-  "changed": "2026-12-04",
-  "sha": "d849733e7032b27c"
+  "changed": "2026-12-09",
+  "sha": "0b4c86045f77613e"
  },
  "EIA_STEO_KZ_LIQUIDS": {
-  "changed": "2026-12-04",
-  "sha": "8cd43775cccd65f6"
+  "changed": "2026-12-09",
+  "sha": "1dddf1f0f4f6b928"
  },
  "EIA_STEO_PRICES": {
-  "changed": "2026-12-03",
-  "sha": "9621bfd57e794641"
+  "changed": "2026-12-09",
+  "sha": "f2f2fb7dcfeed0e5"
  },
  "EI_ENERGY": {
   "changed": "2026-12-06",
@@ -204,20 +204,20 @@
   "sha": "6a6305e5c16a7845"
  },
  "EUROBOND_PRICE_BY_ISSUE": {
-  "changed": "2026-12-05",
-  "sha": "555e5d4f371b53e6"
+  "changed": "2026-12-09",
+  "sha": "0376f7efaf645f7f"
  },
  "EUROBOND_SPREAD_BY_ISSUE": {
-  "changed": "2026-12-05",
-  "sha": "06df99ff8f2ad3b4"
+  "changed": "2026-12-09",
+  "sha": "b169aa753bbadc23"
  },
  "EUROBOND_YTM_BY_ISSUE": {
-  "changed": "2026-12-05",
-  "sha": "9f4a627b26fe528b"
+  "changed": "2026-12-09",
+  "sha": "40114369d16d74bf"
  },
  "EXCHANGE_RATES_OFFICIAL_MONTHLY": {
-  "changed": "2026-12-04",
-  "sha": "9d34dee42a9ed85b"
+  "changed": "2026-12-09",
+  "sha": "52a51c2a028187ab"
  },
  "EXPORTS_VALUE_BY_COMMODITY_GROUP": {
   "changed": "2026-12-03",
@@ -700,8 +700,8 @@
   "sha": "06a7e063d6f8e25f"
  },
  "KASE_INDICES": {
-  "changed": "2026-12-05",
-  "sha": "dcd6c7f83da8fb2e"
+  "changed": "2026-12-09",
+  "sha": "1766dd1bed2a4b0d"
  },
  "KEI_MONTHLY": {
   "changed": "2026-12-03",
@@ -744,8 +744,8 @@
   "sha": "4298808dc20efbb8"
  },
  "LABOUR_COST_INDICATORS": {
-  "changed": "2026-12-03",
-  "sha": "2f12fda06f3c2f0c"
+  "changed": "2026-12-09",
+  "sha": "411b075052aec9dc"
  },
  "LABOUR_FORCE_BY_REGION": {
   "changed": "2026-12-03",
@@ -820,8 +820,8 @@
   "sha": "80de96e8f5bf816e"
  },
  "MONETARY_CONDITIONS": {
-  "changed": "2026-12-05",
-  "sha": "72a5e7f7f45ebfe3"
+  "changed": "2026-12-09",
+  "sha": "029990cee8cc7442"
  },
  "MONEY_MULTIPLIER": {
   "changed": "2026-12-03",
@@ -836,8 +836,8 @@
   "sha": "0e0adbbe63b2d658"
  },
  "NBK_DEPOSIT_AUCTIONS": {
-  "changed": "2026-12-05",
-  "sha": "10fb6dad781b2dbb"
+  "changed": "2026-12-09",
+  "sha": "3ccd7aac00864dfc"
  },
  "NBK_FORECAST_ROUNDS": {
   "changed": "2026-12-03",
@@ -852,16 +852,16 @@
   "sha": "22a78bc2b3a06381"
  },
  "NBK_OPEN_POSITION": {
-  "changed": "2026-12-05",
-  "sha": "af485971938c9458"
+  "changed": "2026-12-09",
+  "sha": "54d40331615a941d"
  },
  "NBK_SURVEY_HISTORY": {
-  "changed": "2026-12-03",
-  "sha": "9f935623571e640e"
+  "changed": "2026-12-09",
+  "sha": "994f69a940b1f8c6"
  },
  "NEER_IMPORT_WEIGHTED": {
-  "changed": "2026-12-04",
-  "sha": "940cadd6a191a0f6"
+  "changed": "2026-12-09",
+  "sha": "82c4cc59f8c76f2b"
  },
  "NEER_IMPORT_WEIGHTS": {
   "changed": "2026-12-03",
@@ -924,8 +924,8 @@
   "sha": "42b8c4ee381e8fd5"
  },
  "OUTPUT_GAP": {
-  "changed": "2026-12-05",
-  "sha": "4324c689d78aae61"
+  "changed": "2026-12-09",
+  "sha": "eb2b8cd106fffe31"
  },
  "PENSION_FUND_FLOWS_YTD": {
   "changed": "2026-12-03",
@@ -1068,8 +1068,8 @@
   "sha": "61b683c95fd8a4ef"
  },
  "REAL_SOCIAL_STANDARDS": {
-  "changed": "2026-12-03",
-  "sha": "9259fa52d19015bc"
+  "changed": "2026-12-09",
+  "sha": "85a5a9dc7a82406e"
  },
  "REGIONAL_BUDGETS_YTD": {
   "changed": "2026-12-03",
@@ -1104,20 +1104,20 @@
   "sha": "eee2fde7c1125701"
  },
  "RETAIL_PRICES_AVG_YOY": {
-  "changed": "2026-12-03",
-  "sha": "94d8f40aea5f0e5e"
+  "changed": "2026-12-09",
+  "sha": "11c805356498fa96"
  },
  "RETAIL_PRICES_MOM": {
-  "changed": "2026-12-03",
-  "sha": "ae0e38f9aa70ca1d"
+  "changed": "2026-12-09",
+  "sha": "c2ddb8b004c4effb"
  },
  "RETAIL_PRICES_YOY": {
-  "changed": "2026-12-03",
-  "sha": "8d776de1b28c9acb"
+  "changed": "2026-12-09",
+  "sha": "6d30710565ccf50c"
  },
  "RETAIL_PRICES_YTD": {
-  "changed": "2026-12-03",
-  "sha": "a10fe1c562995045"
+  "changed": "2026-12-09",
+  "sha": "be48a8da083adb4a"
  },
  "SECTOR_ACCOUNTS": {
   "changed": "2026-12-03",
@@ -1156,12 +1156,12 @@
   "sha": "cf9346dfff9a11a1"
  },
  "TARIFF_CHANGE_MONTHS": {
-  "changed": "2026-12-03",
-  "sha": "93c93acf4d6365d2"
+  "changed": "2026-12-09",
+  "sha": "d3ec59ab585a01a3"
  },
  "TARIFF_DECISIONS": {
-  "changed": "2026-12-05",
-  "sha": "5ad3c1c396b911ef"
+  "changed": "2026-12-09",
+  "sha": "b00fc2c05ff9d3f9"
  },
  "TAX_RATES": {
   "changed": "2026-12-03",
@@ -1300,7 +1300,7 @@
   "sha": "30b8abe33b055fc4"
  },
  "YIELD_CURVE_SPREADS": {
-  "changed": "2026-12-05",
-  "sha": "d4e93f11b62751dc"
+  "changed": "2026-12-09",
+  "sha": "1fdd19bf5842a6de"
  }
 }

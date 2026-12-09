@@ -81,6 +81,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP01,Продукты питания и безалкогольные напитки,-0.019908,level
 2026-09-01,national,CP01,Продукты питания и безалкогольные напитки,0.048,level
 2026-10-01,national,CP01,Продукты питания и безалкогольные напитки,0.157177,level
+2026-11-01,national,CP01,Продукты питания и безалкогольные напитки,0.211266,level
 2020-01-01,national,CP02,Алкогольные напитки и табачные изделия,0.014,level
 2020-02-01,national,CP02,Алкогольные напитки и табачные изделия,0.014,level
 2020-03-01,national,CP02,Алкогольные напитки и табачные изделия,0.011,level
@@ -163,6 +164,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP02,Алкогольные напитки и табачные изделия,0.028481,level
 2026-09-01,national,CP02,Алкогольные напитки и табачные изделия,0.013,level
 2026-10-01,national,CP02,Алкогольные напитки и табачные изделия,0.007048,level
+2026-11-01,national,CP02,Алкогольные напитки и табачные изделия,0.011953,level
 2020-01-01,national,CP03,Одежда и обувь,0.026,level
 2020-02-01,national,CP03,Одежда и обувь,0.024,level
 2020-03-01,national,CP03,Одежда и обувь,0.027,level
@@ -245,6 +247,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP03,Одежда и обувь,0.054697,level
 2026-09-01,national,CP03,Одежда и обувь,0.11,level
 2026-10-01,national,CP03,Одежда и обувь,0.075431,level
+2026-11-01,national,CP03,Одежда и обувь,0.079966,level
 2020-01-01,national,CP04,"Жилищные услуги, вода, электроэнергия, газ и другие виды топлива",0.042,level
 2020-02-01,national,CP04,"Жилищные услуги, вода, электроэнергия, газ и другие виды топлива",0.09,level
 2020-03-01,national,CP04,"Жилищные услуги, вода, электроэнергия, газ и другие виды топлива",0.025,level
@@ -327,6 +330,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP04,"Жилищные услуги, вода, электроэнергия, газ и другие виды топлива",0.318932,level
 2026-09-01,national,CP04,"Жилищные услуги, вода, электроэнергия, газ и другие виды топлива",0.091,level
 2026-10-01,national,CP04,"Жилищные услуги, вода, электроэнергия, газ и другие виды топлива",0.076313,level
+2026-11-01,national,CP04,"Жилищные услуги, вода, электроэнергия, газ и другие виды топлива",0.225515,level
 2026-01-01,national,CP05,"Предметы домашнего обихода, бытовая техника и текущее обслуживание жилья",0.089,level
 2026-02-01,national,CP05,"Предметы домашнего обихода, бытовая техника и текущее обслуживание жилья",0.045,level
 2026-03-01,national,CP05,"Предметы домашнего обихода, бытовая техника и текущее обслуживание жилья",0.017927,level
@@ -337,6 +341,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP05,"Предметы домашнего обихода, бытовая техника и текущее обслуживание жилья",0.049178,level
 2026-09-01,national,CP05,"Предметы домашнего обихода, бытовая техника и текущее обслуживание жилья",0.033,level
 2026-10-01,national,CP05,"Предметы домашнего обихода, бытовая техника и текущее обслуживание жилья",0.010543,level
+2026-11-01,national,CP05,"Предметы домашнего обихода, бытовая техника и текущее обслуживание жилья",0.0561,level
 2020-01-01,national,CP06,Здравоохранение,0.013,level
 2020-02-01,national,CP06,Здравоохранение,0.016,level
 2020-03-01,national,CP06,Здравоохранение,0.013,level
@@ -419,6 +424,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP06,Здравоохранение,0.068869,level
 2026-09-01,national,CP06,Здравоохранение,0.062,level
 2026-10-01,national,CP06,Здравоохранение,0.029172,level
+2026-11-01,national,CP06,Здравоохранение,0.056006,level
 2020-01-01,national,CP07,Транспорт,0.151,level
 2020-02-01,national,CP07,Транспорт,0.082,level
 2020-03-01,national,CP07,Транспорт,0.1,level
@@ -501,6 +507,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP07,Транспорт,-0.0462,level
 2026-09-01,national,CP07,Транспорт,0.047,level
 2026-10-01,national,CP07,Транспорт,0.029059,level
+2026-11-01,national,CP07,Транспорт,0.072278,level
 2020-01-01,national,CP08,Связь,0.012,level
 2020-02-01,national,CP08,Связь,0.004,level
 2020-03-01,national,CP08,Связь,0.032,level
@@ -583,6 +590,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP08,Связь,0.040396,level
 2026-09-01,national,CP08,Связь,0.006,level
 2026-10-01,national,CP08,Связь,0.014869,level
+2026-11-01,national,CP08,Связь,0.007891,level
 2020-01-01,national,CP09,Отдых и культура,0.008,level
 2020-02-01,national,CP09,Отдых и культура,0.004,level
 2020-03-01,national,CP09,Отдых и культура,0.004,level
@@ -665,6 +673,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP09,Отдых и культура,0.001753,level
 2026-09-01,national,CP09,Отдых и культура,0.03,level
 2026-10-01,national,CP09,Отдых и культура,0.024869,level
+2026-11-01,national,CP09,Отдых и культура,0.008833,level
 2020-01-01,national,CP10,Образование,0.001,level
 2020-02-01,national,CP10,Образование,0.016,level
 2020-03-01,national,CP10,Образование,0.003,level
@@ -747,6 +756,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP10,Образование,0.024431,level
 2026-09-01,national,CP10,Образование,0.106,level
 2026-10-01,national,CP10,Образование,0.004888,level
+2026-11-01,national,CP10,Образование,0.00413,level
 2020-01-01,national,CP11,Рестораны и гостиницы,0.003,level
 2020-02-01,national,CP11,Рестораны и гостиницы,0.005,level
 2020-03-01,national,CP11,Рестораны и гостиницы,0.001,level
@@ -829,6 +839,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP11,Рестораны и гостиницы,0.003366,level
 2026-09-01,national,CP11,Рестораны и гостиницы,0.018,level
 2026-10-01,national,CP11,Рестораны и гостиницы,0.003113,level
+2026-11-01,national,CP11,Рестораны и гостиницы,0.013987,level
 2020-01-01,national,CP12,Разные товары и услуги,0.023,level
 2020-02-01,national,CP12,Разные товары и услуги,0.023,level
 2020-03-01,national,CP12,Разные товары и услуги,0.036,level
@@ -911,6 +922,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP12_2018,Страхование и финансовые услуги,0.0,level
 2026-09-01,national,CP12_2018,Страхование и финансовые услуги,0.002,level
 2026-10-01,national,CP12_2018,Страхование и финансовые услуги,-0.000178,level
+2026-11-01,national,CP12_2018,Страхование и финансовые услуги,-0.003668,level
 2026-01-01,national,CP13_2018,"Личный уход, социальная защита и прочие товары и услуги",0.147,level
 2026-02-01,national,CP13_2018,"Личный уход, социальная защита и прочие товары и услуги",0.095,level
 2026-03-01,national,CP13_2018,"Личный уход, социальная защита и прочие товары и услуги",0.069582,level
@@ -921,6 +933,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP13_2018,"Личный уход, социальная защита и прочие товары и услуги",0.047507,level
 2026-09-01,national,CP13_2018,"Личный уход, социальная защита и прочие товары и услуги",0.022,level
 2026-10-01,national,CP13_2018,"Личный уход, социальная защита и прочие товары и услуги",0.032496,level
+2026-11-01,national,CP13_2018,"Личный уход, социальная защита и прочие товары и услуги",0.036558,level
 2020-01-01,national,FOOD,Продовольственные товары,0.38,level
 2020-02-01,national,FOOD,Продовольственные товары,0.359,level
 2020-03-01,national,FOOD,Продовольственные товары,0.665,level
@@ -1003,6 +1016,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,FOOD,Продовольственные товары,0.008573,level
 2026-09-01,national,FOOD,Продовольственные товары,0.062,level
 2026-10-01,national,FOOD,Продовольственные товары,0.164225,level
+2026-11-01,national,FOOD,Продовольственные товары,0.223219,level
 2020-01-01,national,NONFOOD,Непродовольственные товары,0.157,level
 2020-02-01,national,NONFOOD,Непродовольственные товары,0.138,level
 2020-03-01,national,NONFOOD,Непродовольственные товары,0.11,level
@@ -1085,6 +1099,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,NONFOOD,Непродовольственные товары,0.215071,level
 2026-09-01,national,NONFOOD,Непродовольственные товары,0.264,level
 2026-10-01,national,NONFOOD,Непродовольственные товары,0.171101,level
+2026-11-01,national,NONFOOD,Непродовольственные товары,0.198365,level
 2020-01-01,national,SERVICES,Платные услуги,0.14,level
 2020-02-01,national,SERVICES,Платные услуги,0.151,level
 2020-03-01,national,SERVICES,Платные услуги,0.152,level
@@ -1167,6 +1182,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,SERVICES,Платные услуги,0.347858,level
 2026-09-01,national,SERVICES,Платные услуги,0.261,level
 2026-10-01,national,SERVICES,Платные услуги,0.129474,level
+2026-11-01,national,SERVICES,Платные услуги,0.359231,level
 2020-01-01,national,TOTAL,Товары и услуги,0.677,level
 2020-02-01,national,TOTAL,Товары и услуги,0.648,level
 2020-03-01,national,TOTAL,Товары и услуги,0.927,level
@@ -1249,6 +1265,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,TOTAL,Товары и услуги,0.571502,level
 2026-09-01,national,TOTAL,Товары и услуги,0.587,level
 2026-10-01,national,TOTAL,Товары и услуги,0.4648,level
+2026-11-01,national,TOTAL,Товары и услуги,0.780815,level
 2020-01-01,national,arenda_zhilya,аренда жилья,0.01,level
 2020-02-01,national,arenda_zhilya,аренда жилья,0.007,level
 2020-03-01,national,arenda_zhilya,аренда жилья,0.021,level
@@ -1331,6 +1348,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,arendnaya_plata_za_blagoustroennoe_zhile,Арендная плата за благоустроенное жилье,0.071356,level
 2026-09-01,national,arendnaya_plata_za_blagoustroennoe_zhile,Арендная плата за благоустроенное жилье,0.055,level
 2026-10-01,national,arendnaya_plata_za_blagoustroennoe_zhile,Арендная плата за благоустроенное жилье,-0.009794,level
+2026-11-01,national,arendnaya_plata_za_blagoustroennoe_zhile,Арендная плата за благоустроенное жилье,-0.0166,level
 2020-01-01,national,benzin,Бензин,0.083,level
 2020-02-01,national,benzin,Бензин,0.067,level
 2020-03-01,national,benzin,Бензин,0.014,level
@@ -1486,6 +1504,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,bezalkogolnye_napitki,Безалкогольные напитки,0.003482,level
 2026-09-01,national,bezalkogolnye_napitki,Безалкогольные напитки,0.0,level
 2026-10-01,national,bezalkogolnye_napitki,Безалкогольные напитки,0.010188,level
+2026-11-01,national,bezalkogolnye_napitki,Безалкогольные напитки,0.003001,level
 2026-02-01,national,dizelnoe_toplivo,Дизельное топливо,0.0,level
 2026-03-01,national,dizelnoe_toplivo,Дизельное топливо,-2e-06,level
 2026-04-01,national,dizelnoe_toplivo,Дизельное топливо,0.000189,level
@@ -1495,6 +1514,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,dizelnoe_toplivo,Дизельное топливо,0.000201,level
 2026-09-01,national,dizelnoe_toplivo,Дизельное топливо,0.002,level
 2026-10-01,national,dizelnoe_toplivo,Дизельное топливо,0.001314,level
+2026-11-01,national,dizelnoe_toplivo,Дизельное топливо,0.001964,level
 2020-01-01,national,domofon,домофон,0.006,level
 2020-02-01,national,domofon,домофон,0.003,level
 2020-03-01,national,domofon,домофон,0.001,level
@@ -1577,6 +1597,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,domofon,Домофон,0.000336,level
 2026-09-01,national,domofon,Домофон,0.0,level
 2026-10-01,national,domofon,Домофон,0.005594,level
+2026-11-01,national,domofon,Домофон,0.000347,level
 2020-01-01,national,elektroenergiya,электроэнергия,0.021,level
 2020-02-01,national,elektroenergiya,электроэнергия,0.044,level
 2020-03-01,national,elektroenergiya,электроэнергия,0.004,level
@@ -1659,6 +1680,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,elektroenergiya_obshchiy,Электроэнергия (общий),0.011655,level
 2026-09-01,national,elektroenergiya_obshchiy,Электроэнергия (общий),0.009,level
 2026-10-01,national,elektroenergiya_obshchiy,Электроэнергия (общий),0.041127,level
+2026-11-01,national,elektroenergiya_obshchiy,Электроэнергия (общий),0.033556,level
 2020-01-01,national,frukty_i_ovoshchi,Фрукты и овощи,0.215,level
 2020-02-01,national,frukty_i_ovoshchi,Фрукты и овощи,0.203,level
 2020-03-01,national,frukty_i_ovoshchi,Фрукты и овощи,0.303,level
@@ -1814,6 +1836,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,gaz,Газ,0.207545,level
 2026-09-01,national,gaz,Газ,0.0,level
 2026-10-01,national,gaz,Газ,0.003435,level
+2026-11-01,national,gaz,Газ,0.005284,level
 2026-01-01,national,gaz_szhizhennyy,газ сжиженный,0.002,level
 2026-02-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),0.003,level
 2026-03-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),0.001237,level
@@ -1824,6 +1847,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),0.000607,level
 2026-09-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),0.0,level
 2026-10-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),0.001114,level
+2026-11-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),0.000992,level
 2020-01-01,national,gaz_transportiruemyy_po_raspredelitelnym_setyam,"газ, транспортируемый по распределительным сетям",0.0,level
 2020-02-01,national,gaz_transportiruemyy_po_raspredelitelnym_setyam,"газ, транспортируемый по распределительным сетям",-0.002,level
 2020-03-01,national,gaz_transportiruemyy_po_raspredelitelnym_setyam,"газ, транспортируемый по распределительным сетям",0.0,level
@@ -1906,6 +1930,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,gaz_transportiruemyy_po_raspredelitelnym_setyam,"Газ, транспортируемый по распределительным сетям",0.206938,level
 2026-09-01,national,gaz_transportiruemyy_po_raspredelitelnym_setyam,"Газ, транспортируемый по распределительным сетям",0.0,level
 2026-10-01,national,gaz_transportiruemyy_po_raspredelitelnym_setyam,"Газ, транспортируемый по распределительным сетям",0.002321,level
+2026-11-01,national,gaz_transportiruemyy_po_raspredelitelnym_setyam,"Газ, транспортируемый по распределительным сетям",0.004292,level
 2020-01-01,national,goryachaya_voda,горячая вода,0.0,level
 2020-02-01,national,goryachaya_voda,горячая вода,0.009,level
 2020-03-01,national,goryachaya_voda,горячая вода,0.0,level
@@ -1988,6 +2013,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,goryachaya_voda_za_1_kub_metr,"Горячая вода, за 1 куб. метр",0.00242,level
 2026-09-01,national,goryachaya_voda_za_1_kub_metr,"Горячая вода, за 1 куб. метр",0.0,level
 2026-10-01,national,goryachaya_voda_za_1_kub_metr,"Горячая вода, за 1 куб. метр",-0.001411,level
+2026-11-01,national,goryachaya_voda_za_1_kub_metr,"Горячая вода, за 1 куб. метр",0.025528,level
 2020-01-01,national,kanalizatsiya,канализация,-0.001,level
 2020-02-01,national,kanalizatsiya,канализация,-0.002,level
 2020-03-01,national,kanalizatsiya,канализация,0.0,level
@@ -2155,6 +2181,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,kholodnaya_voda_za_1_kub_metr,"Холодная вода, за 1 куб. метр",0.002433,level
 2026-09-01,national,kholodnaya_voda_za_1_kub_metr,"Холодная вода, за 1 куб. метр",0.0,level
 2026-10-01,national,kholodnaya_voda_za_1_kub_metr,"Холодная вода, за 1 куб. метр",0.0,level
+2026-11-01,national,kholodnaya_voda_za_1_kub_metr,"Холодная вода, за 1 куб. метр",0.071591,level
 2026-01-01,national,kislomolochnye_produkty,кисломолочные продукты,0.014,level
 2026-01-01,national,kolbasy_izdeliya_iz_myasa,"колбасы, изделия из мяса",0.03,level
 2026-01-01,national,krupy,крупы,0.004,level
@@ -2167,6 +2194,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,krupy_i_zernovye_produkty,Крупы и зерновые продукты,0.027772,level
 2026-09-01,national,krupy_i_zernovye_produkty,Крупы и зерновые продукты,0.035,level
 2026-10-01,national,krupy_i_zernovye_produkty,Крупы и зерновые продукты,0.021335,level
+2026-11-01,national,krupy_i_zernovye_produkty,Крупы и зерновые продукты,0.057735,level
 2020-01-01,national,masla_i_zhiry,Масла и жиры,0.008,level
 2020-02-01,national,masla_i_zhiry,Масла и жиры,0.018,level
 2020-03-01,national,masla_i_zhiry,Масла и жиры,0.014,level
@@ -2249,6 +2277,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,masla_i_zhiry,Масла и жиры,0.007171,level
 2026-09-01,national,masla_i_zhiry,Масла и жиры,0.003,level
 2026-10-01,national,masla_i_zhiry,Масла и жиры,0.001763,level
+2026-11-01,national,masla_i_zhiry,Масла и жиры,-0.018059,level
 2026-02-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",0.079,level
 2026-03-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",0.090332,level
 2026-04-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",0.065664,level
@@ -2258,6 +2287,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",0.014944,level
 2026-09-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",0.045,level
 2026-10-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",0.032582,level
+2026-11-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",0.018733,level
 2020-01-01,national,molochnye_produkty,Молочные продукты,0.037,level
 2020-02-01,national,molochnye_produkty,Молочные продукты,0.027,level
 2020-03-01,national,molochnye_produkty,Молочные продукты,0.036,level
@@ -2352,6 +2382,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,moyushchie_i_chistyashchie_sredstva,Моющие и чистящие средства,0.011837,level
 2026-09-01,national,moyushchie_i_chistyashchie_sredstva,Моющие и чистящие средства,0.011,level
 2026-10-01,national,moyushchie_i_chistyashchie_sredstva,Моющие и чистящие средства,0.00081,level
+2026-11-01,national,moyushchie_i_chistyashchie_sredstva,Моющие и чистящие средства,0.003319,level
 2021-01-01,national,moyushchie_sredstva,Моющие средства,0.002,level
 2021-02-01,national,moyushchie_sredstva,Моющие средства,0.01,level
 2021-03-01,national,moyushchie_sredstva,Моющие средства,0.008,level
@@ -2422,6 +2453,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,myaso,Мясо,0.073668,level
 2026-09-01,national,myaso,Мясо,0.08,level
 2026-10-01,national,myaso,Мясо,0.025848,level
+2026-11-01,national,myaso,Мясо,0.008976,level
 2021-01-01,national,myaso_i_myasoprodukty,Мясо и мясопродукты,0.015,level
 2021-02-01,national,myaso_i_myasoprodukty,Мясо и мясопродукты,0.085,level
 2021-03-01,national,myaso_i_myasoprodukty,Мясо и мясопродукты,0.077,level
@@ -2565,6 +2597,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,obsluzhivanie_remont_i_obespechenie_bezopasnosti_zhilykh_pomeshcheniy,"Обслуживание, ремонт и обеспечение безопасности жилых помещений",0.019751,level
 2026-09-01,national,obsluzhivanie_remont_i_obespechenie_bezopasnosti_zhilykh_pomeshcheniy,"Обслуживание, ремонт и обеспечение безопасности жилых помещений",0.015,level
 2026-10-01,national,obsluzhivanie_remont_i_obespechenie_bezopasnosti_zhilykh_pomeshcheniy,"Обслуживание, ремонт и обеспечение безопасности жилых помещений",0.012893,level
+2026-11-01,national,obsluzhivanie_remont_i_obespechenie_bezopasnosti_zhilykh_pomeshcheniy,"Обслуживание, ремонт и обеспечение безопасности жилых помещений",0.023493,level
 2020-01-01,national,obuv,Обувь,0.004,level
 2020-02-01,national,obuv,Обувь,0.008,level
 2020-03-01,national,obuv,Обувь,0.009,level
@@ -2647,6 +2680,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,obuv,Обувь,0.01822,level
 2026-09-01,national,obuv,Обувь,0.037,level
 2026-10-01,national,obuv,Обувь,0.023844,level
+2026-11-01,national,obuv,Обувь,0.03409,level
 2020-01-01,national,odezhda,Одежда,0.022,level
 2020-02-01,national,odezhda,Одежда,0.014,level
 2020-03-01,national,odezhda,Одежда,0.017,level
@@ -2729,6 +2763,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,odezhda,Одежда,0.036477,level
 2026-09-01,national,odezhda,Одежда,0.072,level
 2026-10-01,national,odezhda,Одежда,0.051587,level
+2026-11-01,national,odezhda,Одежда,0.045876,level
 2026-01-01,national,oplata_za_lift,оплата за лифт,0.001,level
 2026-02-01,national,oplata_za_lift,Оплата за лифт,0.0,level
 2026-03-01,national,oplata_za_lift,Оплата за лифт,1e-05,level
@@ -2739,6 +2774,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,oplata_za_lift,Оплата за лифт,0.0,level
 2026-09-01,national,oplata_za_lift,Оплата за лифт,0.0,level
 2026-10-01,national,oplata_za_lift,Оплата за лифт,0.000404,level
+2026-11-01,national,oplata_za_lift,Оплата за лифт,2.1e-05,level
 2021-01-01,national,oplata_za_soderzhanie_zhilishcha,оплата за содержание жилища,0.002,level
 2021-02-01,national,oplata_za_soderzhanie_zhilishcha,оплата за содержание жилища,0.004,level
 2021-03-01,national,oplata_za_soderzhanie_zhilishcha,оплата за содержание жилища,0.001,level
@@ -2881,6 +2917,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,otoplenie_tsentralnoe_za_1_gkal,"Отопление центральное, за 1 Гкал",0.0,level
 2026-09-01,national,otoplenie_tsentralnoe_za_1_gkal,"Отопление центральное, за 1 Гкал",0.0,level
 2026-10-01,national,otoplenie_tsentralnoe_za_1_gkal,"Отопление центральное, за 1 Гкал",0.002057,level
+2026-11-01,national,otoplenie_tsentralnoe_za_1_gkal,"Отопление центральное, за 1 Гкал",0.036994,level
 2026-01-01,national,ovoshchi,овощи,0.042,level
 2020-01-01,national,predmety_domashnego_obikhoda,Предметы домашнего обихода,0.018,level
 2020-02-01,national,predmety_domashnego_obikhoda,Предметы домашнего обихода,0.025,level
@@ -2963,6 +3000,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,prochie_predmety_pribory_i_tovary_lichnogo_polzovaniya,"Прочие предметы, приборы и товары личного пользования",0.019133,level
 2026-09-01,national,prochie_predmety_pribory_i_tovary_lichnogo_polzovaniya,"Прочие предметы, приборы и товары личного пользования",-0.006,level
 2026-10-01,national,prochie_predmety_pribory_i_tovary_lichnogo_polzovaniya,"Прочие предметы, приборы и товары личного пользования",0.01219,level
+2026-11-01,national,prochie_predmety_pribory_i_tovary_lichnogo_polzovaniya,"Прочие предметы, приборы и товары личного пользования",0.001007,level
 2020-01-01,national,remont_zhilya_i_tovary_dlya_nego,ремонт жилья и товары для него,0.002,level
 2020-02-01,national,remont_zhilya_i_tovary_dlya_nego,ремонт жилья и товары для него,0.0,level
 2020-03-01,national,remont_zhilya_i_tovary_dlya_nego,ремонт жилья и товары для него,0.004,level
@@ -3057,6 +3095,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,sakhar,Сахар,0.003167,level
 2026-09-01,national,sakhar,Сахар,-0.007,level
 2026-10-01,national,sakhar,Сахар,-0.047892,level
+2026-11-01,national,sakhar,Сахар,-0.029866,level
 2020-01-01,national,sbor_musora,сбор мусора,0.0,level
 2020-02-01,national,sbor_musora,сбор мусора,0.017,level
 2020-03-01,national,sbor_musora,сбор мусора,0.0,level
@@ -3079,6 +3118,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,soderzhanie_i_obsluzhivanie_zhilya,Содержание и обслуживание жилья,0.002728,level
 2026-09-01,national,soderzhanie_i_obsluzhivanie_zhilya,Содержание и обслуживание жилья,0.0,level
 2026-10-01,national,soderzhanie_i_obsluzhivanie_zhilya,Содержание и обслуживание жилья,0.009353,level
+2026-11-01,national,soderzhanie_i_obsluzhivanie_zhilya,Содержание и обслуживание жилья,0.000474,level
 2020-01-01,national,soderzhanie_zhilya,содержание жилья,0.002,level
 2020-02-01,national,soderzhanie_zhilya,содержание жилья,0.0,level
 2020-03-01,national,soderzhanie_zhilya,содержание жилья,0.0,level
@@ -3319,6 +3359,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,tverdoe_toplivo,Твердое топливо,0.000861,level
 2026-09-01,national,tverdoe_toplivo,Твердое топливо,0.006,level
 2026-10-01,national,tverdoe_toplivo,Твердое топливо,0.012613,level
+2026-11-01,national,tverdoe_toplivo,Твердое топливо,0.006237,level
 2021-01-01,national,vodootvedenie,водоотведение,0.0,level
 2021-02-01,national,vodootvedenie,водоотведение,-0.001,level
 2021-03-01,national,vodootvedenie,водоотведение,0.0,level
@@ -3389,6 +3430,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,vodootvedenie_za_1_kub_metr,"Водоотведение, за 1 куб. метр",-0.000153,level
 2026-09-01,national,vodootvedenie_za_1_kub_metr,"Водоотведение, за 1 куб. метр",0.0,level
 2026-10-01,national,vodootvedenie_za_1_kub_metr,"Водоотведение, за 1 куб. метр",4.2e-05,level
+2026-11-01,national,vodootvedenie_za_1_kub_metr,"Водоотведение, за 1 куб. метр",0.030064,level
 2021-01-01,national,vyvoz_musora,вывоз мусора,-0.003,level
 2021-02-01,national,vyvoz_musora,вывоз мусора,0.0,level
 2021-03-01,national,vyvoz_musora,вывоз мусора,0.0,level

@@ -267,6 +267,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,TRIMMED_MEAN_15.MOM,"Усечённое среднее (15 % с каждого хвоста), м/м, %",0.6065,level
 2026-09-01,national,TRIMMED_MEAN_15.MOM,"Усечённое среднее (15 % с каждого хвоста), м/м, %",0.5045,level
 2026-10-01,national,TRIMMED_MEAN_15.MOM,"Усечённое среднее (15 % с каждого хвоста), м/м, %",0.5339,level
+2026-11-01,national,TRIMMED_MEAN_15.MOM,"Усечённое среднее (15 % с каждого хвоста), м/м, %",0.8486,level
 2005-06-01,national,TRIMMED_MEAN_15.YOY,"Усечённое среднее (15 %), за 12 месяцев, %",6.2336,level
 2005-07-01,national,TRIMMED_MEAN_15.YOY,"Усечённое среднее (15 %), за 12 месяцев, %",6.4331,level
 2005-08-01,national,TRIMMED_MEAN_15.YOY,"Усечённое среднее (15 %), за 12 месяцев, %",6.5017,level
@@ -524,6 +525,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,TRIMMED_MEAN_15.YOY,"Усечённое среднее (15 %), за 12 месяцев, %",10.0177,level
 2026-09-01,national,TRIMMED_MEAN_15.YOY,"Усечённое среднее (15 %), за 12 месяцев, %",9.3333,level
 2026-10-01,national,TRIMMED_MEAN_15.YOY,"Усечённое среднее (15 %), за 12 месяцев, %",9.0429,level
+2026-11-01,national,TRIMMED_MEAN_15.YOY,"Усечённое среднее (15 %), за 12 месяцев, %",9.1876,level
 2004-07-01,national,TRIMMED_MEAN_30.MOM,"Усечённое среднее (30 % с каждого хвоста), м/м, %",0.2706,level
 2004-08-01,national,TRIMMED_MEAN_30.MOM,"Усечённое среднее (30 % с каждого хвоста), м/м, %",0.3522,level
 2004-09-01,national,TRIMMED_MEAN_30.MOM,"Усечённое среднее (30 % с каждого хвоста), м/м, %",0.4258,level
@@ -792,6 +794,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,TRIMMED_MEAN_30.MOM,"Усечённое среднее (30 % с каждого хвоста), м/м, %",0.6123,level
 2026-09-01,national,TRIMMED_MEAN_30.MOM,"Усечённое среднее (30 % с каждого хвоста), м/м, %",0.4925,level
 2026-10-01,national,TRIMMED_MEAN_30.MOM,"Усечённое среднее (30 % с каждого хвоста), м/м, %",0.5165,level
+2026-11-01,national,TRIMMED_MEAN_30.MOM,"Усечённое среднее (30 % с каждого хвоста), м/м, %",0.8709,level
 2005-06-01,national,TRIMMED_MEAN_30.YOY,"Усечённое среднее (30 %), за 12 месяцев, %",5.6277,level
 2005-07-01,national,TRIMMED_MEAN_30.YOY,"Усечённое среднее (30 %), за 12 месяцев, %",5.7992,level
 2005-08-01,national,TRIMMED_MEAN_30.YOY,"Усечённое среднее (30 %), за 12 месяцев, %",5.7975,level
@@ -1049,6 +1052,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,TRIMMED_MEAN_30.YOY,"Усечённое среднее (30 %), за 12 месяцев, %",9.826,level
 2026-09-01,national,TRIMMED_MEAN_30.YOY,"Усечённое среднее (30 %), за 12 месяцев, %",9.1931,level
 2026-10-01,national,TRIMMED_MEAN_30.YOY,"Усечённое среднее (30 %), за 12 месяцев, %",8.8224,level
+2026-11-01,national,TRIMMED_MEAN_30.YOY,"Усечённое среднее (30 %), за 12 месяцев, %",8.9904,level
 2004-07-01,national,WEIGHTED_MEDIAN.MOM,"Взвешенная медиана, м/м, %",0.3,level
 2004-08-01,national,WEIGHTED_MEDIAN.MOM,"Взвешенная медиана, м/м, %",0.4,level
 2004-09-01,national,WEIGHTED_MEDIAN.MOM,"Взвешенная медиана, м/м, %",0.4,level
@@ -1317,6 +1321,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,WEIGHTED_MEDIAN.MOM,"Взвешенная медиана, м/м, %",0.6,level
 2026-09-01,national,WEIGHTED_MEDIAN.MOM,"Взвешенная медиана, м/м, %",0.6,level
 2026-10-01,national,WEIGHTED_MEDIAN.MOM,"Взвешенная медиана, м/м, %",0.4,level
+2026-11-01,national,WEIGHTED_MEDIAN.MOM,"Взвешенная медиана, м/м, %",0.9,level
 2005-06-01,national,WEIGHTED_MEDIAN.YOY,"Взвешенная медиана, за 12 месяцев, %",5.43,level
 2005-07-01,national,WEIGHTED_MEDIAN.YOY,"Взвешенная медиана, за 12 месяцев, %",5.5351,level
 2005-08-01,national,WEIGHTED_MEDIAN.YOY,"Взвешенная медиана, за 12 месяцев, %",5.43,level
@@ -1574,6 +1579,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,WEIGHTED_MEDIAN.YOY,"Взвешенная медиана, за 12 месяцев, %",9.4874,level
 2026-09-01,national,WEIGHTED_MEDIAN.YOY,"Взвешенная медиана, за 12 месяцев, %",8.9459,level
 2026-10-01,national,WEIGHTED_MEDIAN.YOY,"Взвешенная медиана, за 12 месяцев, %",8.5136,level
+2026-11-01,national,WEIGHTED_MEDIAN.YOY,"Взвешенная медиана, за 12 месяцев, %",8.7291,level
 2004-07-01,national,COMPONENTS_MEAN.MOM,"Средневзвешенное по 21 компоненте (проверка против ИПЦ), м/м, %",0.1753,level
 2004-08-01,national,COMPONENTS_MEAN.MOM,"Средневзвешенное по 21 компоненте (проверка против ИПЦ), м/м, %",0.3619,level
 2004-09-01,national,COMPONENTS_MEAN.MOM,"Средневзвешенное по 21 компоненте (проверка против ИПЦ), м/м, %",0.7489,level
@@ -1842,6 +1848,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,COMPONENTS_MEAN.MOM,"Средневзвешенное по 21 компоненте (проверка против ИПЦ), м/м, %",0.6742,level
 2026-09-01,national,COMPONENTS_MEAN.MOM,"Средневзвешенное по 21 компоненте (проверка против ИПЦ), м/м, %",0.6098,level
 2026-10-01,national,COMPONENTS_MEAN.MOM,"Средневзвешенное по 21 компоненте (проверка против ИПЦ), м/м, %",0.4874,level
+2026-11-01,national,COMPONENTS_MEAN.MOM,"Средневзвешенное по 21 компоненте (проверка против ИПЦ), м/м, %",0.9125,level
 2005-06-01,national,COMPONENTS_MEAN.YOY,"Средневзвешенное по 21 компоненте, за 12 месяцев, %",8.8903,level
 2005-07-01,national,COMPONENTS_MEAN.YOY,"Средневзвешенное по 21 компоненте, за 12 месяцев, %",9.1196,level
 2005-08-01,national,COMPONENTS_MEAN.YOY,"Средневзвешенное по 21 компоненте, за 12 месяцев, %",8.8547,level
@@ -2099,6 +2106,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,COMPONENTS_MEAN.YOY,"Средневзвешенное по 21 компоненте, за 12 месяцев, %",9.6031,level
 2026-09-01,national,COMPONENTS_MEAN.YOY,"Средневзвешенное по 21 компоненте, за 12 месяцев, %",9.1675,level
 2026-10-01,national,COMPONENTS_MEAN.YOY,"Средневзвешенное по 21 компоненте, за 12 месяцев, %",9.3377,level
+2026-11-01,national,COMPONENTS_MEAN.YOY,"Средневзвешенное по 21 компоненте, за 12 месяцев, %",9.47,level
 2004-07-01,national,DIFFUSION_RISING,"Индекс диффузии: доля веса компонент с ростом цен, %",85.5608,level
 2004-08-01,national,DIFFUSION_RISING,"Индекс диффузии: доля веса компонент с ростом цен, %",87.4658,level
 2004-09-01,national,DIFFUSION_RISING,"Индекс диффузии: доля веса компонент с ростом цен, %",88.6615,level
@@ -2367,6 +2375,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,DIFFUSION_RISING,"Индекс диффузии: доля веса компонент с ростом цен, %",77.3533,level
 2026-09-01,national,DIFFUSION_RISING,"Индекс диффузии: доля веса компонент с ростом цен, %",62.0833,level
 2026-10-01,national,DIFFUSION_RISING,"Индекс диффузии: доля веса компонент с ростом цен, %",97.2135,level
+2026-11-01,national,DIFFUSION_RISING,"Индекс диффузии: доля веса компонент с ростом цен, %",93.6974,level
 2004-07-01,national,DIFFUSION_ABOVE_TARGET,"Индекс диффузии: доля веса компонент с ростом быстрее 5 % годовых, %",10.5279,level
 2004-08-01,national,DIFFUSION_ABOVE_TARGET,"Индекс диффузии: доля веса компонент с ростом быстрее 5 % годовых, %",24.5415,level
 2004-09-01,national,DIFFUSION_ABOVE_TARGET,"Индекс диффузии: доля веса компонент с ростом быстрее 5 % годовых, %",42.4866,level
@@ -2635,6 +2644,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,DIFFUSION_ABOVE_TARGET,"Индекс диффузии: доля веса компонент с ростом быстрее 5 % годовых, %",68.0312,level
 2026-09-01,national,DIFFUSION_ABOVE_TARGET,"Индекс диффузии: доля веса компонент с ростом быстрее 5 % годовых, %",50.7752,level
 2026-10-01,national,DIFFUSION_ABOVE_TARGET,"Индекс диффузии: доля веса компонент с ростом быстрее 5 % годовых, %",49.924,level
+2026-11-01,national,DIFFUSION_ABOVE_TARGET,"Индекс диффузии: доля веса компонент с ростом быстрее 5 % годовых, %",71.3243,level
 2004-07-01,national,N_COMPONENTS,Число компонент в расчёте,21.0,level
 2004-08-01,national,N_COMPONENTS,Число компонент в расчёте,21.0,level
 2004-09-01,national,N_COMPONENTS,Число компонент в расчёте,21.0,level
@@ -2903,6 +2913,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,N_COMPONENTS,Число компонент в расчёте,21.0,level
 2026-09-01,national,N_COMPONENTS,Число компонент в расчёте,21.0,level
 2026-10-01,national,N_COMPONENTS,Число компонент в расчёте,21.0,level
+2026-11-01,national,N_COMPONENTS,Число компонент в расчёте,21.0,level
 2004-07-01,national,N_FILLED_BY_DIVISION,"Число компонент, заменённых изменением цен своего раздела (01 или 02)",1.0,level
 2004-08-01,national,N_FILLED_BY_DIVISION,"Число компонент, заменённых изменением цен своего раздела (01 или 02)",1.0,level
 2004-09-01,national,N_FILLED_BY_DIVISION,"Число компонент, заменённых изменением цен своего раздела (01 или 02)",1.0,level
@@ -3171,3 +3182,4 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,N_FILLED_BY_DIVISION,"Число компонент, заменённых изменением цен своего раздела (01 или 02)",2.0,level
 2026-09-01,national,N_FILLED_BY_DIVISION,"Число компонент, заменённых изменением цен своего раздела (01 или 02)",11.0,level
 2026-10-01,national,N_FILLED_BY_DIVISION,"Число компонент, заменённых изменением цен своего раздела (01 или 02)",2.0,level
+2026-11-01,national,N_FILLED_BY_DIVISION,"Число компонент, заменённых изменением цен своего раздела (01 или 02)",2.0,level

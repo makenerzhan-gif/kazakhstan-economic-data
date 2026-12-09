@@ -22,3 +22,5 @@
 {"indicator_id": "NBK_DEPOSIT_AUCTIONS", "period": "2026-11-01 N", "old_value": 20.0, "new_value": 21.0, "detected_date": "2026-11-30", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "NBK_DEPOSIT_AUCTIONS", "period": "2026-12-01 VOLUME", "old_value": 3166.51, "new_value": 4464.19, "detected_date": "2026-12-05", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "NBK_DEPOSIT_AUCTIONS", "period": "2026-12-01 N", "old_value": 3.0, "new_value": 4.0, "detected_date": "2026-12-05", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_DEPOSIT_AUCTIONS", "period": "2026-12-01 VOLUME", "old_value": 4464.19, "new_value": 7650.015, "detected_date": "2026-12-09", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_DEPOSIT_AUCTIONS", "period": "2026-12-01 N", "old_value": 4.0, "new_value": 7.0, "detected_date": "2026-12-09", "source": "nbk", "reason": "not stated by source"}

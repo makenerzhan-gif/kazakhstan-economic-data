@@ -48,6 +48,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP01,Продукты питания и безалкогольные напитки,111.7,level
 2026-09-01,national,CP01,Продукты питания и безалкогольные напитки,111.3,level
 2026-10-01,national,CP01,Продукты питания и безалкогольные напитки,111.0,level
+2026-11-01,national,CP01,Продукты питания и безалкогольные напитки,110.6,level
 2022-10-01,national,CP02,Алкогольные напитки и табачные изделия,114.4,level
 2022-11-01,national,CP02,Алкогольные напитки и табачные изделия,114.8,level
 2022-12-01,national,CP02,Алкогольные напитки и табачные изделия,115.2,level
@@ -97,6 +98,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CP02,Алкогольные напитки и табачные изделия,113.3,level
 2026-09-01,national,CP02,Алкогольные напитки и табачные изделия,113.4,level
 2026-10-01,national,CP02,Алкогольные напитки и табачные изделия,113.4,level
+2026-11-01,national,CP02,Алкогольные напитки и табачные изделия,113.5,level
 2022-10-01,ABY,FOOD,Продовольственные товары,117.6,level
 2022-11-01,ABY,FOOD,Продовольственные товары,118.2,level
 2022-12-01,ABY,FOOD,Продовольственные товары,118.7,level
@@ -146,6 +148,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ABY,FOOD,Продовольственные товары,109.7,level
 2026-09-01,ABY,FOOD,Продовольственные товары,109.4,level
 2026-10-01,ABY,FOOD,Продовольственные товары,109.1,level
+2026-11-01,ABY,FOOD,Продовольственные товары,108.8,level
 2022-10-01,AKM,FOOD,Продовольственные товары,119.4,level
 2022-11-01,AKM,FOOD,Продовольственные товары,120.0,level
 2022-12-01,AKM,FOOD,Продовольственные товары,120.6,level
@@ -195,6 +198,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,AKM,FOOD,Продовольственные товары,114.0,level
 2026-09-01,AKM,FOOD,Продовольственные товары,113.6,level
 2026-10-01,AKM,FOOD,Продовольственные товары,113.2,level
+2026-11-01,AKM,FOOD,Продовольственные товары,112.8,level
 2022-10-01,AKT,FOOD,Продовольственные товары,119.5,level
 2022-11-01,AKT,FOOD,Продовольственные товары,120.1,level
 2022-12-01,AKT,FOOD,Продовольственные товары,120.7,level
@@ -244,6 +248,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,AKT,FOOD,Продовольственные товары,111.8,level
 2026-09-01,AKT,FOOD,Продовольственные товары,111.5,level
 2026-10-01,AKT,FOOD,Продовольственные товары,111.2,level
+2026-11-01,AKT,FOOD,Продовольственные товары,110.8,level
 2022-10-01,ALA,FOOD,Продовольственные товары,118.2,level
 2022-11-01,ALA,FOOD,Продовольственные товары,118.8,level
 2022-12-01,ALA,FOOD,Продовольственные товары,119.4,level
@@ -293,6 +298,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ALA,FOOD,Продовольственные товары,113.0,level
 2026-09-01,ALA,FOOD,Продовольственные товары,112.7,level
 2026-10-01,ALA,FOOD,Продовольственные товары,112.4,level
+2026-11-01,ALA,FOOD,Продовольственные товары,112.1,level
 2022-10-01,ALM,FOOD,Продовольственные товары,117.2,level
 2022-11-01,ALM,FOOD,Продовольственные товары,117.8,level
 2022-12-01,ALM,FOOD,Продовольственные товары,118.4,level
@@ -342,6 +348,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ALM,FOOD,Продовольственные товары,110.3,level
 2026-09-01,ALM,FOOD,Продовольственные товары,110.0,level
 2026-10-01,ALM,FOOD,Продовольственные товары,109.7,level
+2026-11-01,ALM,FOOD,Продовольственные товары,109.5,level
 2022-10-01,AST,FOOD,Продовольственные товары,117.1,level
 2022-11-01,AST,FOOD,Продовольственные товары,117.8,level
 2022-12-01,AST,FOOD,Продовольственные товары,118.5,level
@@ -391,6 +398,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,AST,FOOD,Продовольственные товары,112.2,level
 2026-09-01,AST,FOOD,Продовольственные товары,111.9,level
 2026-10-01,AST,FOOD,Продовольственные товары,111.5,level
+2026-11-01,AST,FOOD,Продовольственные товары,111.2,level
 2022-10-01,ATY,FOOD,Продовольственные товары,117.5,level
 2022-11-01,ATY,FOOD,Продовольственные товары,118.1,level
 2022-12-01,ATY,FOOD,Продовольственные товары,118.7,level
@@ -440,6 +448,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ATY,FOOD,Продовольственные товары,110.6,level
 2026-09-01,ATY,FOOD,Продовольственные товары,110.4,level
 2026-10-01,ATY,FOOD,Продовольственные товары,110.2,level
+2026-11-01,ATY,FOOD,Продовольственные товары,109.9,level
 2022-10-01,KRG,FOOD,Продовольственные товары,117.8,level
 2022-11-01,KRG,FOOD,Продовольственные товары,118.5,level
 2022-12-01,KRG,FOOD,Продовольственные товары,119.2,level
@@ -489,6 +498,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,KRG,FOOD,Продовольственные товары,110.3,level
 2026-09-01,KRG,FOOD,Продовольственные товары,110.0,level
 2026-10-01,KRG,FOOD,Продовольственные товары,109.8,level
+2026-11-01,KRG,FOOD,Продовольственные товары,109.6,level
 2022-10-01,KST,FOOD,Продовольственные товары,118.2,level
 2022-11-01,KST,FOOD,Продовольственные товары,118.7,level
 2022-12-01,KST,FOOD,Продовольственные товары,119.4,level
@@ -538,6 +548,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,KST,FOOD,Продовольственные товары,112.2,level
 2026-09-01,KST,FOOD,Продовольственные товары,112.0,level
 2026-10-01,KST,FOOD,Продовольственные товары,111.7,level
+2026-11-01,KST,FOOD,Продовольственные товары,111.4,level
 2022-10-01,KZL,FOOD,Продовольственные товары,117.5,level
 2022-11-01,KZL,FOOD,Продовольственные товары,118.3,level
 2022-12-01,KZL,FOOD,Продовольственные товары,119.0,level
@@ -587,6 +598,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,KZL,FOOD,Продовольственные товары,112.5,level
 2026-09-01,KZL,FOOD,Продовольственные товары,112.4,level
 2026-10-01,KZL,FOOD,Продовольственные товары,112.2,level
+2026-11-01,KZL,FOOD,Продовольственные товары,111.9,level
 2022-10-01,MNG,FOOD,Продовольственные товары,120.9,level
 2022-11-01,MNG,FOOD,Продовольственные товары,121.9,level
 2022-12-01,MNG,FOOD,Продовольственные товары,122.7,level
@@ -636,6 +648,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,MNG,FOOD,Продовольственные товары,113.1,level
 2026-09-01,MNG,FOOD,Продовольственные товары,112.6,level
 2026-10-01,MNG,FOOD,Продовольственные товары,112.2,level
+2026-11-01,MNG,FOOD,Продовольственные товары,111.8,level
 2022-10-01,PVL,FOOD,Продовольственные товары,117.6,level
 2022-11-01,PVL,FOOD,Продовольственные товары,118.2,level
 2022-12-01,PVL,FOOD,Продовольственные товары,118.9,level
@@ -685,6 +698,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,PVL,FOOD,Продовольственные товары,114.9,level
 2026-09-01,PVL,FOOD,Продовольственные товары,114.2,level
 2026-10-01,PVL,FOOD,Продовольственные товары,113.6,level
+2026-11-01,PVL,FOOD,Продовольственные товары,112.9,level
 2022-10-01,SHM,FOOD,Продовольственные товары,118.0,level
 2022-11-01,SHM,FOOD,Продовольственные товары,118.8,level
 2022-12-01,SHM,FOOD,Продовольственные товары,119.5,level
@@ -734,6 +748,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,SHM,FOOD,Продовольственные товары,109.6,level
 2026-09-01,SHM,FOOD,Продовольственные товары,109.5,level
 2026-10-01,SHM,FOOD,Продовольственные товары,109.4,level
+2026-11-01,SHM,FOOD,Продовольственные товары,109.3,level
 2022-10-01,SKO,FOOD,Продовольственные товары,118.1,level
 2022-11-01,SKO,FOOD,Продовольственные товары,118.7,level
 2022-12-01,SKO,FOOD,Продовольственные товары,119.3,level
@@ -783,6 +798,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,SKO,FOOD,Продовольственные товары,113.5,level
 2026-09-01,SKO,FOOD,Продовольственные товары,113.0,level
 2026-10-01,SKO,FOOD,Продовольственные товары,112.5,level
+2026-11-01,SKO,FOOD,Продовольственные товары,112.1,level
 2022-10-01,TRK,FOOD,Продовольственные товары,118.7,level
 2022-11-01,TRK,FOOD,Продовольственные товары,119.4,level
 2022-12-01,TRK,FOOD,Продовольственные товары,120.2,level
@@ -832,6 +848,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,TRK,FOOD,Продовольственные товары,112.0,level
 2026-09-01,TRK,FOOD,Продовольственные товары,111.8,level
 2026-10-01,TRK,FOOD,Продовольственные товары,111.5,level
+2026-11-01,TRK,FOOD,Продовольственные товары,111.3,level
 2022-10-01,ULT,FOOD,Продовольственные товары,117.6,level
 2022-11-01,ULT,FOOD,Продовольственные товары,118.4,level
 2022-12-01,ULT,FOOD,Продовольственные товары,119.0,level
@@ -881,6 +898,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ULT,FOOD,Продовольственные товары,114.5,level
 2026-09-01,ULT,FOOD,Продовольственные товары,114.1,level
 2026-10-01,ULT,FOOD,Продовольственные товары,113.6,level
+2026-11-01,ULT,FOOD,Продовольственные товары,113.2,level
 2022-10-01,VKO,FOOD,Продовольственные товары,117.7,level
 2022-11-01,VKO,FOOD,Продовольственные товары,118.2,level
 2022-12-01,VKO,FOOD,Продовольственные товары,118.8,level
@@ -930,6 +948,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,VKO,FOOD,Продовольственные товары,111.6,level
 2026-09-01,VKO,FOOD,Продовольственные товары,111.3,level
 2026-10-01,VKO,FOOD,Продовольственные товары,111.1,level
+2026-11-01,VKO,FOOD,Продовольственные товары,110.8,level
 2022-10-01,ZHM,FOOD,Продовольственные товары,118.2,level
 2022-11-01,ZHM,FOOD,Продовольственные товары,118.8,level
 2022-12-01,ZHM,FOOD,Продовольственные товары,119.5,level
@@ -979,6 +998,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ZHM,FOOD,Продовольственные товары,110.3,level
 2026-09-01,ZHM,FOOD,Продовольственные товары,110.2,level
 2026-10-01,ZHM,FOOD,Продовольственные товары,110.1,level
+2026-11-01,ZHM,FOOD,Продовольственные товары,109.9,level
 2022-10-01,ZHT,FOOD,Продовольственные товары,118.4,level
 2022-11-01,ZHT,FOOD,Продовольственные товары,119.1,level
 2022-12-01,ZHT,FOOD,Продовольственные товары,119.7,level
@@ -1028,6 +1048,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ZHT,FOOD,Продовольственные товары,112.3,level
 2026-09-01,ZHT,FOOD,Продовольственные товары,111.9,level
 2026-10-01,ZHT,FOOD,Продовольственные товары,111.7,level
+2026-11-01,ZHT,FOOD,Продовольственные товары,111.4,level
 2022-10-01,ZKO,FOOD,Продовольственные товары,116.4,level
 2022-11-01,ZKO,FOOD,Продовольственные товары,117.1,level
 2022-12-01,ZKO,FOOD,Продовольственные товары,117.9,level
@@ -1077,6 +1098,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ZKO,FOOD,Продовольственные товары,111.8,level
 2026-09-01,ZKO,FOOD,Продовольственные товары,111.6,level
 2026-10-01,ZKO,FOOD,Продовольственные товары,111.3,level
+2026-11-01,ZKO,FOOD,Продовольственные товары,111.1,level
 2022-10-01,national,FOOD,Продовольственные товары,118.0,level
 2022-11-01,national,FOOD,Продовольственные товары,118.7,level
 2022-12-01,national,FOOD,Продовольственные товары,119.3,level
@@ -1126,6 +1148,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,FOOD,Продовольственные товары,111.9,level
 2026-09-01,national,FOOD,Продовольственные товары,111.6,level
 2026-10-01,national,FOOD,Продовольственные товары,111.3,level
+2026-11-01,national,FOOD,Продовольственные товары,111.0,level
 2022-10-01,ABY,GOODS,Товары,114.6,level
 2022-11-01,ABY,GOODS,Товары,115.0,level
 2022-12-01,ABY,GOODS,Товары,115.4,level
@@ -1175,6 +1198,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ABY,GOODS,Товары,110.4,level
 2026-09-01,ABY,GOODS,Товары,110.2,level
 2026-10-01,ABY,GOODS,Товары,110.0,level
+2026-11-01,ABY,GOODS,Товары,109.8,level
 2022-10-01,AKM,GOODS,Товары,116.0,level
 2022-11-01,AKM,GOODS,Товары,116.5,level
 2022-12-01,AKM,GOODS,Товары,116.9,level
@@ -1224,6 +1248,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,AKM,GOODS,Товары,111.9,level
 2026-09-01,AKM,GOODS,Товары,111.7,level
 2026-10-01,AKM,GOODS,Товары,111.5,level
+2026-11-01,AKM,GOODS,Товары,111.2,level
 2022-10-01,AKT,GOODS,Товары,116.0,level
 2022-11-01,AKT,GOODS,Товары,116.3,level
 2022-12-01,AKT,GOODS,Товары,116.6,level
@@ -1273,6 +1298,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,AKT,GOODS,Товары,111.3,level
 2026-09-01,AKT,GOODS,Товары,111.1,level
 2026-10-01,AKT,GOODS,Товары,110.8,level
+2026-11-01,AKT,GOODS,Товары,110.5,level
 2022-10-01,ALA,GOODS,Товары,113.8,level
 2022-11-01,ALA,GOODS,Товары,114.2,level
 2022-12-01,ALA,GOODS,Товары,114.8,level
@@ -1322,6 +1348,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ALA,GOODS,Товары,109.6,level
 2026-09-01,ALA,GOODS,Товары,109.6,level
 2026-10-01,ALA,GOODS,Товары,109.5,level
+2026-11-01,ALA,GOODS,Товары,109.4,level
 2022-10-01,ALM,GOODS,Товары,114.6,level
 2022-11-01,ALM,GOODS,Товары,114.9,level
 2022-12-01,ALM,GOODS,Товары,115.2,level
@@ -1371,6 +1398,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ALM,GOODS,Товары,109.2,level
 2026-09-01,ALM,GOODS,Товары,109.1,level
 2026-10-01,ALM,GOODS,Товары,109.0,level
+2026-11-01,ALM,GOODS,Товары,108.9,level
 2022-10-01,AST,GOODS,Товары,116.8,level
 2022-11-01,AST,GOODS,Товары,117.7,level
 2022-12-01,AST,GOODS,Товары,118.5,level
@@ -1420,6 +1448,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,AST,GOODS,Товары,111.0,level
 2026-09-01,AST,GOODS,Товары,110.9,level
 2026-10-01,AST,GOODS,Товары,110.7,level
+2026-11-01,AST,GOODS,Товары,110.5,level
 2022-10-01,ATY,GOODS,Товары,115.5,level
 2022-11-01,ATY,GOODS,Товары,116.0,level
 2022-12-01,ATY,GOODS,Товары,116.5,level
@@ -1469,6 +1498,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ATY,GOODS,Товары,109.9,level
 2026-09-01,ATY,GOODS,Товары,109.8,level
 2026-10-01,ATY,GOODS,Товары,109.7,level
+2026-11-01,ATY,GOODS,Товары,109.6,level
 2022-10-01,KRG,GOODS,Товары,114.2,level
 2022-11-01,KRG,GOODS,Товары,114.6,level
 2022-12-01,KRG,GOODS,Товары,115.0,level
@@ -1518,6 +1548,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,KRG,GOODS,Товары,109.8,level
 2026-09-01,KRG,GOODS,Товары,109.7,level
 2026-10-01,KRG,GOODS,Товары,109.6,level
+2026-11-01,KRG,GOODS,Товары,109.5,level
 2022-10-01,KST,GOODS,Товары,114.0,level
 2022-11-01,KST,GOODS,Товары,114.4,level
 2022-12-01,KST,GOODS,Товары,114.8,level
@@ -1567,6 +1598,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,KST,GOODS,Товары,109.8,level
 2026-09-01,KST,GOODS,Товары,109.7,level
 2026-10-01,KST,GOODS,Товары,109.6,level
+2026-11-01,KST,GOODS,Товары,109.5,level
 2022-10-01,KZL,GOODS,Товары,114.1,level
 2022-11-01,KZL,GOODS,Товары,114.7,level
 2022-12-01,KZL,GOODS,Товары,115.1,level
@@ -1616,6 +1648,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,KZL,GOODS,Товары,110.3,level
 2026-09-01,KZL,GOODS,Товары,110.2,level
 2026-10-01,KZL,GOODS,Товары,110.1,level
+2026-11-01,KZL,GOODS,Товары,110.0,level
 2022-10-01,MNG,GOODS,Товары,115.5,level
 2022-11-01,MNG,GOODS,Товары,116.1,level
 2022-12-01,MNG,GOODS,Товары,116.7,level
@@ -1665,6 +1698,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,MNG,GOODS,Товары,110.7,level
 2026-09-01,MNG,GOODS,Товары,110.5,level
 2026-10-01,MNG,GOODS,Товары,110.2,level
+2026-11-01,MNG,GOODS,Товары,110.0,level
 2022-10-01,PVL,GOODS,Товары,113.7,level
 2022-11-01,PVL,GOODS,Товары,114.0,level
 2022-12-01,PVL,GOODS,Товары,114.4,level
@@ -1714,6 +1748,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,PVL,GOODS,Товары,111.2,level
 2026-09-01,PVL,GOODS,Товары,110.9,level
 2026-10-01,PVL,GOODS,Товары,110.7,level
+2026-11-01,PVL,GOODS,Товары,110.4,level
 2022-10-01,SHM,GOODS,Товары,113.4,level
 2022-11-01,SHM,GOODS,Товары,113.9,level
 2022-12-01,SHM,GOODS,Товары,114.3,level
@@ -1763,6 +1798,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,SHM,GOODS,Товары,109.6,level
 2026-09-01,SHM,GOODS,Товары,109.5,level
 2026-10-01,SHM,GOODS,Товары,109.3,level
+2026-11-01,SHM,GOODS,Товары,109.2,level
 2022-10-01,SKO,GOODS,Товары,114.7,level
 2022-11-01,SKO,GOODS,Товары,115.1,level
 2022-12-01,SKO,GOODS,Товары,115.5,level
@@ -1812,6 +1848,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,SKO,GOODS,Товары,112.3,level
 2026-09-01,SKO,GOODS,Товары,112.2,level
 2026-10-01,SKO,GOODS,Товары,112.0,level
+2026-11-01,SKO,GOODS,Товары,111.8,level
 2022-10-01,TRK,GOODS,Товары,114.8,level
 2022-11-01,TRK,GOODS,Товары,115.2,level
 2022-12-01,TRK,GOODS,Товары,115.8,level
@@ -1861,6 +1898,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,TRK,GOODS,Товары,110.9,level
 2026-09-01,TRK,GOODS,Товары,110.7,level
 2026-10-01,TRK,GOODS,Товары,110.5,level
+2026-11-01,TRK,GOODS,Товары,110.2,level
 2022-10-01,ULT,GOODS,Товары,114.1,level
 2022-11-01,ULT,GOODS,Товары,114.4,level
 2022-12-01,ULT,GOODS,Товары,114.7,level
@@ -1910,6 +1948,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ULT,GOODS,Товары,110.7,level
 2026-09-01,ULT,GOODS,Товары,110.5,level
 2026-10-01,ULT,GOODS,Товары,110.2,level
+2026-11-01,ULT,GOODS,Товары,109.9,level
 2022-10-01,VKO,GOODS,Товары,114.9,level
 2022-11-01,VKO,GOODS,Товары,115.4,level
 2022-12-01,VKO,GOODS,Товары,115.8,level
@@ -1959,6 +1998,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,VKO,GOODS,Товары,111.4,level
 2026-09-01,VKO,GOODS,Товары,111.3,level
 2026-10-01,VKO,GOODS,Товары,111.2,level
+2026-11-01,VKO,GOODS,Товары,111.0,level
 2022-10-01,ZHM,GOODS,Товары,114.0,level
 2022-11-01,ZHM,GOODS,Товары,114.4,level
 2022-12-01,ZHM,GOODS,Товары,114.9,level
@@ -2008,6 +2048,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ZHM,GOODS,Товары,110.3,level
 2026-09-01,ZHM,GOODS,Товары,110.2,level
 2026-10-01,ZHM,GOODS,Товары,110.1,level
+2026-11-01,ZHM,GOODS,Товары,109.9,level
 2022-10-01,ZHT,GOODS,Товары,115.6,level
 2022-11-01,ZHT,GOODS,Товары,116.1,level
 2022-12-01,ZHT,GOODS,Товары,116.5,level
@@ -2057,6 +2098,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ZHT,GOODS,Товары,110.9,level
 2026-09-01,ZHT,GOODS,Товары,110.8,level
 2026-10-01,ZHT,GOODS,Товары,110.6,level
+2026-11-01,ZHT,GOODS,Товары,110.5,level
 2022-10-01,ZKO,GOODS,Товары,113.1,level
 2022-11-01,ZKO,GOODS,Товары,113.6,level
 2022-12-01,ZKO,GOODS,Товары,114.0,level
@@ -2106,6 +2148,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ZKO,GOODS,Товары,109.2,level
 2026-09-01,ZKO,GOODS,Товары,109.3,level
 2026-10-01,ZKO,GOODS,Товары,109.2,level
+2026-11-01,ZKO,GOODS,Товары,109.2,level
 2022-10-01,national,GOODS,Товары,114.6,level
 2022-11-01,national,GOODS,Товары,115.1,level
 2022-12-01,national,GOODS,Товары,115.5,level
@@ -2155,6 +2198,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,GOODS,Товары,110.1,level
 2026-09-01,national,GOODS,Товары,110.0,level
 2026-10-01,national,GOODS,Товары,109.8,level
+2026-11-01,national,GOODS,Товары,109.7,level
 2022-10-01,ABY,NONFOOD,Непродовольственные товары,113.1,level
 2022-11-01,ABY,NONFOOD,Непродовольственные товары,113.3,level
 2022-12-01,ABY,NONFOOD,Непродовольственные товары,113.6,level
@@ -2204,6 +2248,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ABY,NONFOOD,Непродовольственные товары,110.7,level
 2026-09-01,ABY,NONFOOD,Непродовольственные товары,110.5,level
 2026-10-01,ABY,NONFOOD,Непродовольственные товары,110.4,level
+2026-11-01,ABY,NONFOOD,Непродовольственные товары,110.2,level
 2022-10-01,AKM,NONFOOD,Непродовольственные товары,114.2,level
 2022-11-01,AKM,NONFOOD,Непродовольственные товары,114.6,level
 2022-12-01,AKM,NONFOOD,Непродовольственные товары,114.9,level
@@ -2253,6 +2298,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,AKM,NONFOOD,Непродовольственные товары,110.9,level
 2026-09-01,AKM,NONFOOD,Непродовольственные товары,110.8,level
 2026-10-01,AKM,NONFOOD,Непродовольственные товары,110.7,level
+2026-11-01,AKM,NONFOOD,Непродовольственные товары,110.5,level
 2022-10-01,AKT,NONFOOD,Непродовольственные товары,114.0,level
 2022-11-01,AKT,NONFOOD,Непродовольственные товары,114.2,level
 2022-12-01,AKT,NONFOOD,Непродовольственные товары,114.4,level
@@ -2302,6 +2348,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,AKT,NONFOOD,Непродовольственные товары,111.1,level
 2026-09-01,AKT,NONFOOD,Непродовольственные товары,110.8,level
 2026-10-01,AKT,NONFOOD,Непродовольственные товары,110.6,level
+2026-11-01,AKT,NONFOOD,Непродовольственные товары,110.3,level
 2022-10-01,ALA,NONFOOD,Непродовольственные товары,111.4,level
 2022-11-01,ALA,NONFOOD,Непродовольственные товары,111.8,level
 2022-12-01,ALA,NONFOOD,Непродовольственные товары,112.3,level
@@ -2351,6 +2398,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ALA,NONFOOD,Непродовольственные товары,108.2,level
 2026-09-01,ALA,NONFOOD,Непродовольственные товары,108.2,level
 2026-10-01,ALA,NONFOOD,Непродовольственные товары,108.2,level
+2026-11-01,ALA,NONFOOD,Непродовольственные товары,108.2,level
 2022-10-01,ALM,NONFOOD,Непродовольственные товары,113.1,level
 2022-11-01,ALM,NONFOOD,Непродовольственные товары,113.3,level
 2022-12-01,ALM,NONFOOD,Непродовольственные товары,113.5,level
@@ -2400,6 +2448,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ALM,NONFOOD,Непродовольственные товары,108.8,level
 2026-09-01,ALM,NONFOOD,Непродовольственные товары,108.7,level
 2026-10-01,ALM,NONFOOD,Непродовольственные товары,108.7,level
+2026-11-01,ALM,NONFOOD,Непродовольственные товары,108.6,level
 2022-10-01,AST,NONFOOD,Непродовольственные товары,116.7,level
 2022-11-01,AST,NONFOOD,Непродовольственные товары,117.6,level
 2022-12-01,AST,NONFOOD,Непродовольственные товары,118.4,level
@@ -2449,6 +2498,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,AST,NONFOOD,Непродовольственные товары,110.5,level
 2026-09-01,AST,NONFOOD,Непродовольственные товары,110.4,level
 2026-10-01,AST,NONFOOD,Непродовольственные товары,110.4,level
+2026-11-01,AST,NONFOOD,Непродовольственные товары,110.3,level
 2022-10-01,ATY,NONFOOD,Непродовольственные товары,114.4,level
 2022-11-01,ATY,NONFOOD,Непродовольственные товары,114.9,level
 2022-12-01,ATY,NONFOOD,Непродовольственные товары,115.3,level
@@ -2498,6 +2548,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ATY,NONFOOD,Непродовольственные товары,109.6,level
 2026-09-01,ATY,NONFOOD,Непродовольственные товары,109.6,level
 2026-10-01,ATY,NONFOOD,Непродовольственные товары,109.6,level
+2026-11-01,ATY,NONFOOD,Непродовольственные товары,109.5,level
 2022-10-01,KRG,NONFOOD,Непродовольственные товары,112.3,level
 2022-11-01,KRG,NONFOOD,Непродовольственные товары,112.5,level
 2022-12-01,KRG,NONFOOD,Непродовольственные товары,112.7,level
@@ -2547,6 +2598,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,KRG,NONFOOD,Непродовольственные товары,109.6,level
 2026-09-01,KRG,NONFOOD,Непродовольственные товары,109.6,level
 2026-10-01,KRG,NONFOOD,Непродовольственные товары,109.5,level
+2026-11-01,KRG,NONFOOD,Непродовольственные товары,109.5,level
 2022-10-01,KST,NONFOOD,Непродовольственные товары,111.8,level
 2022-11-01,KST,NONFOOD,Непродовольственные товары,112.0,level
 2022-12-01,KST,NONFOOD,Непродовольственные товары,112.4,level
@@ -2596,6 +2648,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,KST,NONFOOD,Непродовольственные товары,108.8,level
 2026-09-01,KST,NONFOOD,Непродовольственные товары,108.8,level
 2026-10-01,KST,NONFOOD,Непродовольственные товары,108.7,level
+2026-11-01,KST,NONFOOD,Непродовольственные товары,108.6,level
 2022-10-01,KZL,NONFOOD,Непродовольственные товары,112.3,level
 2022-11-01,KZL,NONFOOD,Непродовольственные товары,112.7,level
 2022-12-01,KZL,NONFOOD,Непродовольственные товары,113.1,level
@@ -2645,6 +2698,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,KZL,NONFOOD,Непродовольственные товары,109.3,level
 2026-09-01,KZL,NONFOOD,Непродовольственные товары,109.3,level
 2026-10-01,KZL,NONFOOD,Непродовольственные товары,109.2,level
+2026-11-01,KZL,NONFOOD,Непродовольственные товары,109.1,level
 2022-10-01,MNG,NONFOOD,Непродовольственные товары,112.7,level
 2022-11-01,MNG,NONFOOD,Непродовольственные товары,113.1,level
 2022-12-01,MNG,NONFOOD,Непродовольственные товары,113.6,level
@@ -2694,6 +2748,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,MNG,NONFOOD,Непродовольственные товары,109.6,level
 2026-09-01,MNG,NONFOOD,Непродовольственные товары,109.5,level
 2026-10-01,MNG,NONFOOD,Непродовольственные товары,109.4,level
+2026-11-01,MNG,NONFOOD,Непродовольственные товары,109.3,level
 2022-10-01,PVL,NONFOOD,Непродовольственные товары,111.6,level
 2022-11-01,PVL,NONFOOD,Непродовольственные товары,111.9,level
 2022-12-01,PVL,NONFOOD,Непродовольственные товары,112.1,level
@@ -2743,6 +2798,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,PVL,NONFOOD,Непродовольственные товары,109.5,level
 2026-09-01,PVL,NONFOOD,Непродовольственные товары,109.5,level
 2026-10-01,PVL,NONFOOD,Непродовольственные товары,109.4,level
+2026-11-01,PVL,NONFOOD,Непродовольственные товары,109.3,level
 2022-10-01,SHM,NONFOOD,Непродовольственные товары,111.0,level
 2022-11-01,SHM,NONFOOD,Непродовольственные товары,111.3,level
 2022-12-01,SHM,NONFOOD,Непродовольственные товары,111.5,level
@@ -2792,6 +2848,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,SHM,NONFOOD,Непродовольственные товары,109.6,level
 2026-09-01,SHM,NONFOOD,Непродовольственные товары,109.5,level
 2026-10-01,SHM,NONFOOD,Непродовольственные товары,109.3,level
+2026-11-01,SHM,NONFOOD,Непродовольственные товары,109.2,level
 2022-10-01,SKO,NONFOOD,Непродовольственные товары,112.8,level
 2022-11-01,SKO,NONFOOD,Непродовольственные товары,113.1,level
 2022-12-01,SKO,NONFOOD,Непродовольственные товары,113.5,level
@@ -2841,6 +2898,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,SKO,NONFOOD,Непродовольственные товары,111.8,level
 2026-09-01,SKO,NONFOOD,Непродовольственные товары,111.8,level
 2026-10-01,SKO,NONFOOD,Непродовольственные товары,111.7,level
+2026-11-01,SKO,NONFOOD,Непродовольственные товары,111.6,level
 2022-10-01,TRK,NONFOOD,Непродовольственные товары,112.6,level
 2022-11-01,TRK,NONFOOD,Непродовольственные товары,113.0,level
 2022-12-01,TRK,NONFOOD,Непродовольственные товары,113.3,level
@@ -2890,6 +2948,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,TRK,NONFOOD,Непродовольственные товары,110.5,level
 2026-09-01,TRK,NONFOOD,Непродовольственные товары,110.2,level
 2026-10-01,TRK,NONFOOD,Непродовольственные товары,110.0,level
+2026-11-01,TRK,NONFOOD,Непродовольственные товары,109.8,level
 2022-10-01,ULT,NONFOOD,Непродовольственные товары,112.2,level
 2022-11-01,ULT,NONFOOD,Непродовольственные товары,112.3,level
 2022-12-01,ULT,NONFOOD,Непродовольственные товары,112.3,level
@@ -2939,6 +2998,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ULT,NONFOOD,Непродовольственные товары,109.1,level
 2026-09-01,ULT,NONFOOD,Непродовольственные товары,108.9,level
 2026-10-01,ULT,NONFOOD,Непродовольственные товары,108.7,level
+2026-11-01,ULT,NONFOOD,Непродовольственные товары,108.5,level
 2022-10-01,VKO,NONFOOD,Непродовольственные товары,113.4,level
 2022-11-01,VKO,NONFOOD,Непродовольственные товары,113.9,level
 2022-12-01,VKO,NONFOOD,Непродовольственные товары,114.2,level
@@ -2988,6 +3048,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,VKO,NONFOOD,Непродовольственные товары,111.3,level
 2026-09-01,VKO,NONFOOD,Непродовольственные товары,111.3,level
 2026-10-01,VKO,NONFOOD,Непродовольственные товары,111.2,level
+2026-11-01,VKO,NONFOOD,Непродовольственные товары,111.1,level
 2022-10-01,ZHM,NONFOOD,Непродовольственные товары,111.8,level
 2022-11-01,ZHM,NONFOOD,Непродовольственные товары,112.1,level
 2022-12-01,ZHM,NONFOOD,Непродовольственные товары,112.5,level
@@ -3037,6 +3098,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ZHM,NONFOOD,Непродовольственные товары,110.3,level
 2026-09-01,ZHM,NONFOOD,Непродовольственные товары,110.2,level
 2026-10-01,ZHM,NONFOOD,Непродовольственные товары,110.1,level
+2026-11-01,ZHM,NONFOOD,Непродовольственные товары,109.9,level
 2022-10-01,ZHT,NONFOOD,Непродовольственные товары,114.1,level
 2022-11-01,ZHT,NONFOOD,Непродовольственные товары,114.5,level
 2022-12-01,ZHT,NONFOOD,Непродовольственные товары,114.8,level
@@ -3086,6 +3148,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ZHT,NONFOOD,Непродовольственные товары,110.3,level
 2026-09-01,ZHT,NONFOOD,Непродовольственные товары,110.3,level
 2026-10-01,ZHT,NONFOOD,Непродовольственные товары,110.2,level
+2026-11-01,ZHT,NONFOOD,Непродовольственные товары,110.1,level
 2022-10-01,ZKO,NONFOOD,Непродовольственные товары,111.3,level
 2022-11-01,ZKO,NONFOOD,Непродовольственные товары,111.6,level
 2022-12-01,ZKO,NONFOOD,Непродовольственные товары,112.0,level
@@ -3135,6 +3198,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,ZKO,NONFOOD,Непродовольственные товары,108.1,level
 2026-09-01,ZKO,NONFOOD,Непродовольственные товары,108.3,level
 2026-10-01,ZKO,NONFOOD,Непродовольственные товары,108.3,level
+2026-11-01,ZKO,NONFOOD,Непродовольственные товары,108.4,level
 2022-10-01,national,NONFOOD,Непродовольственные товары,112.7,level
 2022-11-01,national,NONFOOD,Непродовольственные товары,113.1,level
 2022-12-01,national,NONFOOD,Непродовольственные товары,113.5,level
@@ -3184,6 +3248,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,NONFOOD,Непродовольственные товары,109.3,level
 2026-09-01,national,NONFOOD,Непродовольственные товары,109.3,level
 2026-10-01,national,NONFOOD,Непродовольственные товары,109.2,level
+2026-11-01,national,NONFOOD,Непродовольственные товары,109.1,level
 2022-10-01,national,alkogolnye_napitki,Алкогольные напитки,113.6,level
 2022-11-01,national,alkogolnye_napitki,Алкогольные напитки,114.2,level
 2022-12-01,national,alkogolnye_napitki,Алкогольные напитки,114.8,level
@@ -3350,6 +3415,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,bezalkogolnye_napitki,Безалкогольные напитки,115.5,level
 2026-09-01,national,bezalkogolnye_napitki,Безалкогольные напитки,115.0,level
 2026-10-01,national,bezalkogolnye_napitki,Безалкогольные напитки,114.4,level
+2026-11-01,national,bezalkogolnye_napitki,Безалкогольные напитки,114.0,level
 2022-10-01,national,botinki_tufli_i_prochaya_obuv,"Ботинки, туфли и прочая обувь",110.3,level
 2022-11-01,national,botinki_tufli_i_prochaya_obuv,"Ботинки, туфли и прочая обувь",111.1,level
 2022-12-01,national,botinki_tufli_i_prochaya_obuv,"Ботинки, туфли и прочая обувь",111.7,level
@@ -3399,6 +3465,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,botinki_tufli_i_prochaya_obuv,"Ботинки, туфли и прочая обувь",111.4,level
 2026-09-01,national,botinki_tufli_i_prochaya_obuv,"Ботинки, туфли и прочая обувь",111.3,level
 2026-10-01,national,botinki_tufli_i_prochaya_obuv,"Ботинки, туфли и прочая обувь",111.3,level
+2026-11-01,national,botinki_tufli_i_prochaya_obuv,"Ботинки, туфли и прочая обувь",111.4,level
 2022-10-01,national,bulochnye_i_muchnye_konditerskie_izdeliya,Булочные и мучные кондитерские изделия,122.2,level
 2022-11-01,national,bulochnye_i_muchnye_konditerskie_izdeliya,Булочные и мучные кондитерские изделия,123.4,level
 2022-12-01,national,bulochnye_i_muchnye_konditerskie_izdeliya,Булочные и мучные кондитерские изделия,124.4,level
@@ -3448,6 +3515,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,bytovye_tovary_kratkovremennogo_polzovaniya,Бытовые товары кратковременного пользования,110.3,level
 2026-09-01,national,bytovye_tovary_kratkovremennogo_polzovaniya,Бытовые товары кратковременного пользования,110.3,level
 2026-10-01,national,bytovye_tovary_kratkovremennogo_polzovaniya,Бытовые товары кратковременного пользования,110.3,level
+2026-11-01,national,bytovye_tovary_kratkovremennogo_polzovaniya,Бытовые товары кратковременного пользования,110.2,level
 2022-10-01,national,domashnie_zhivotnye_i_svyazannye_s_nimi_tovary,Домашние животные и связанные с ними товары,113.3,level
 2022-11-01,national,domashnie_zhivotnye_i_svyazannye_s_nimi_tovary,Домашние животные и связанные с ними товары,114.3,level
 2022-12-01,national,domashnie_zhivotnye_i_svyazannye_s_nimi_tovary,Домашние животные и связанные с ними товары,115.2,level
@@ -3497,6 +3565,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,drugie_predmety_odezhdy_i_aksessuary_odezhdy,Другие предметы одежды и аксессуары одежды,109.6,level
 2026-09-01,national,drugie_predmety_odezhdy_i_aksessuary_odezhdy,Другие предметы одежды и аксессуары одежды,109.6,level
 2026-10-01,national,drugie_predmety_odezhdy_i_aksessuary_odezhdy,Другие предметы одежды и аксессуары одежды,109.6,level
+2026-11-01,national,drugie_predmety_odezhdy_i_aksessuary_odezhdy,Другие предметы одежды и аксессуары одежды,109.7,level
 2022-10-01,national,dzhem_med,"Джем, мед",115.1,level
 2022-11-01,national,dzhem_med,"Джем, мед",116.1,level
 2022-12-01,national,dzhem_med,"Джем, мед",117.0,level
@@ -3585,6 +3654,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,elektricheskie_pribory_lichnogo_polzovaniya,Электрические приборы личного пользования,131.4,level
 2026-09-01,national,elektricheskie_pribory_lichnogo_polzovaniya,Электрические приборы личного пользования,132.0,level
 2026-10-01,national,elektricheskie_pribory_lichnogo_polzovaniya,Электрические приборы личного пользования,132.8,level
+2026-11-01,national,elektricheskie_pribory_lichnogo_polzovaniya,Электрические приборы личного пользования,133.7,level
 2022-10-01,national,farmatsevticheskaya_produktsiya,Фармацевтическая продукция,108.5,level
 2022-11-01,national,farmatsevticheskaya_produktsiya,Фармацевтическая продукция,108.9,level
 2022-12-01,national,farmatsevticheskaya_produktsiya,Фармацевтическая продукция,109.3,level
@@ -3712,6 +3782,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,frukty_i_ovoshchi,Фрукты и овощи,98.3,level
 2026-09-01,national,frukty_i_ovoshchi,Фрукты и овощи,98.2,level
 2026-10-01,national,frukty_i_ovoshchi,Фрукты и овощи,98.2,level
+2026-11-01,national,frukty_i_ovoshchi,Фрукты и овощи,98.1,level
 2022-10-01,national,frukty_i_ovoshchi_pererabotannye,Фрукты и овощи переработанные,119.2,level
 2022-11-01,national,frukty_i_ovoshchi_pererabotannye,Фрукты и овощи переработанные,120.1,level
 2022-12-01,national,frukty_i_ovoshchi_pererabotannye,Фрукты и овощи переработанные,120.9,level
@@ -3878,6 +3949,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),115.5,level
 2026-09-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),114.7,level
 2026-10-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),114.2,level
+2026-11-01,national,gaz_szhizhennyy_v_ballonakh,Газ сжиженный (в баллонах),113.8,level
 2022-10-01,national,golovnye_ubory,Головные уборы,106.4,level
 2022-11-01,national,golovnye_ubory,Головные уборы,107.0,level
 2022-12-01,national,golovnye_ubory,Головные уборы,107.6,level
@@ -3966,6 +4038,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,goryuchesmazochnye_materialy_dlya_lichnykh_transportnykh_sredstv,Горюче-смазочные материалы для личных транспортных средств,115.3,level
 2026-09-01,national,goryuchesmazochnye_materialy_dlya_lichnykh_transportnykh_sredstv,Горюче-смазочные материалы для личных транспортных средств,114.7,level
 2026-10-01,national,goryuchesmazochnye_materialy_dlya_lichnykh_transportnykh_sredstv,Горюче-смазочные материалы для личных транспортных средств,114.0,level
+2026-11-01,national,goryuchesmazochnye_materialy_dlya_lichnykh_transportnykh_sredstv,Горюче-смазочные материалы для личных транспортных средств,113.5,level
 2026-01-01,national,gotovaya_eda_i_drugie_produkty_ne_otnesennye_k_drugim_kategoriyam,"Готовая еда и другие продукты, не отнесенные к другим категориям",113.2,level
 2026-02-01,national,gotovaya_eda_i_drugie_produkty_ne_otnesennye_k_drugim_kategoriyam,"Готовая еда и другие продукты, не отнесенные к другим категориям",92.3,level
 2026-03-01,national,gotovaya_eda_i_drugie_produkty_ne_otnesennye_k_drugim_kategoriyam,"Готовая еда и другие продукты, не отнесенные к другим категориям",84.7,level
@@ -3976,6 +4049,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,gotovaya_eda_i_drugie_produkty_ne_otnesennye_k_drugim_kategoriyam,"Готовая еда и другие продукты, не отнесенные к другим категориям",114.5,level
 2026-09-01,national,gotovaya_eda_i_drugie_produkty_ne_otnesennye_k_drugim_kategoriyam,"Готовая еда и другие продукты, не отнесенные к другим категориям",114.1,level
 2026-10-01,national,gotovaya_eda_i_drugie_produkty_ne_otnesennye_k_drugim_kategoriyam,"Готовая еда и другие продукты, не отнесенные к другим категориям",113.7,level
+2026-11-01,national,gotovaya_eda_i_drugie_produkty_ne_otnesennye_k_drugim_kategoriyam,"Готовая еда и другие продукты, не отнесенные к другим категориям",113.3,level
 2022-10-01,national,igry_igrushki,"Игры, игрушки",108.1,level
 2022-11-01,national,igry_igrushki,"Игры, игрушки",108.6,level
 2022-12-01,national,igry_igrushki,"Игры, игрушки",109.1,level
@@ -4025,6 +4099,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,informatsionnokommunikatsionnoe_oborudovanie,Информационно-коммуникационное оборудование,112.0,level
 2026-09-01,national,informatsionnokommunikatsionnoe_oborudovanie,Информационно-коммуникационное оборудование,113.0,level
 2026-10-01,national,informatsionnokommunikatsionnoe_oborudovanie,Информационно-коммуникационное оборудование,113.8,level
+2026-11-01,national,informatsionnokommunikatsionnoe_oborudovanie,Информационно-коммуникационное оборудование,114.1,level
 2026-01-01,national,instrumenty_i_prisposobleniya_ispolzuemye_v_bytu_i_sadovodstve,"Инструменты и приспособления, используемые в быту и садоводстве",107.1,level
 2026-02-01,national,instrumenty_i_prisposobleniya_ispolzuemye_v_bytu_i_sadovodstve,"Инструменты и приспособления, используемые в быту и садоводстве",93.7,level
 2026-03-01,national,instrumenty_i_prisposobleniya_ispolzuemye_v_bytu_i_sadovodstve,"Инструменты и приспособления, используемые в быту и садоводстве",88.1,level
@@ -4035,6 +4110,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,instrumenty_i_prisposobleniya_ispolzuemye_v_bytu_i_sadovodstve,"Инструменты и приспособления, используемые в быту и садоводстве",107.5,level
 2026-09-01,national,instrumenty_i_prisposobleniya_ispolzuemye_v_bytu_i_sadovodstve,"Инструменты и приспособления, используемые в быту и садоводстве",107.0,level
 2026-10-01,national,instrumenty_i_prisposobleniya_ispolzuemye_v_bytu_i_sadovodstve,"Инструменты и приспособления, используемые в быту и садоводстве",106.7,level
+2026-11-01,national,instrumenty_i_prisposobleniya_ispolzuemye_v_bytu_i_sadovodstve,"Инструменты и приспособления, используемые в быту и садоводстве",106.4,level
 2022-10-01,national,kantselyarskie_tovary,Канцелярские товары,125.2,level
 2022-11-01,national,kantselyarskie_tovary,Канцелярские товары,129.2,level
 2022-12-01,national,kantselyarskie_tovary,Канцелярские товары,132.7,level
@@ -4240,6 +4316,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,knigi_i_kantselyarskie_tovary,Книги и канцелярские товары,112.8,level
 2026-09-01,national,knigi_i_kantselyarskie_tovary,Книги и канцелярские товары,113.7,level
 2026-10-01,national,knigi_i_kantselyarskie_tovary,Книги и канцелярские товары,114.7,level
+2026-11-01,national,knigi_i_kantselyarskie_tovary,Книги и канцелярские товары,115.4,level
 2022-10-01,national,kofe_chay_i_kakao,"Кофе, чай и какао",114.7,level
 2022-11-01,national,kofe_chay_i_kakao,"Кофе, чай и какао",115.4,level
 2022-12-01,national,kofe_chay_i_kakao,"Кофе, чай и какао",116.2,level
@@ -4484,6 +4561,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,krupnye_bytovye_pribory_elektricheskie_i_neelektricheskie,"Крупные бытовые приборы, электрические и неэлектрические",108.6,level
 2026-09-01,national,krupnye_bytovye_pribory_elektricheskie_i_neelektricheskie,"Крупные бытовые приборы, электрические и неэлектрические",108.6,level
 2026-10-01,national,krupnye_bytovye_pribory_elektricheskie_i_neelektricheskie,"Крупные бытовые приборы, электрические и неэлектрические",108.5,level
+2026-11-01,national,krupnye_bytovye_pribory_elektricheskie_i_neelektricheskie,"Крупные бытовые приборы, электрические и неэлектрические",108.3,level
 2022-10-01,national,krupnye_instrumenty_i_prisposobleniya,Крупные инструменты и приспособления,110.1,level
 2022-11-01,national,krupnye_instrumenty_i_prisposobleniya,Крупные инструменты и приспособления,110.5,level
 2022-12-01,national,krupnye_instrumenty_i_prisposobleniya,Крупные инструменты и приспособления,111.0,level
@@ -4572,6 +4650,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,krupy_i_zernovye_produkty,Крупы и зерновые продукты,107.8,level
 2026-09-01,national,krupy_i_zernovye_produkty,Крупы и зерновые продукты,107.9,level
 2026-10-01,national,krupy_i_zernovye_produkty,Крупы и зерновые продукты,107.9,level
+2026-11-01,national,krupy_i_zernovye_produkty,Крупы и зерновые продукты,108.0,level
 2022-10-01,national,lechebnoe_oborudovanie_i_apparaty,Лечебное оборудование и аппараты,108.8,level
 2022-11-01,national,lechebnoe_oborudovanie_i_apparaty,Лечебное оборудование и аппараты,109.4,level
 2022-12-01,national,lechebnoe_oborudovanie_i_apparaty,Лечебное оборудование и аппараты,110.2,level
@@ -4738,6 +4817,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,masla_i_zhiry,Масла и жиры,111.5,level
 2026-09-01,national,masla_i_zhiry,Масла и жиры,111.2,level
 2026-10-01,national,masla_i_zhiry,Масла и жиры,110.8,level
+2026-11-01,national,masla_i_zhiry,Масла и жиры,110.4,level
 2022-10-01,national,maslo_rastitelnoe,Масло растительное,118.1,level
 2022-11-01,national,maslo_rastitelnoe,Масло растительное,118.0,level
 2022-12-01,national,maslo_rastitelnoe,Масло растительное,118.0,level
@@ -4904,6 +4984,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,mebel_predmety_domashnego_obikhoda_kovry_i_drugie_pokrytiya_dlya_pola_ikh_remont,"Мебель, предметы домашнего обихода, ковры и другие покрытия для пола, их ремонт",105.5,level
 2026-09-01,national,mebel_predmety_domashnego_obikhoda_kovry_i_drugie_pokrytiya_dlya_pola_ikh_remont,"Мебель, предметы домашнего обихода, ковры и другие покрытия для пола, их ремонт",106.0,level
 2026-10-01,national,mebel_predmety_domashnego_obikhoda_kovry_i_drugie_pokrytiya_dlya_pola_ikh_remont,"Мебель, предметы домашнего обихода, ковры и другие покрытия для пола, их ремонт",106.3,level
+2026-11-01,national,mebel_predmety_domashnego_obikhoda_kovry_i_drugie_pokrytiya_dlya_pola_ikh_remont,"Мебель, предметы домашнего обихода, ковры и другие покрытия для пола, их ремонт",106.8,level
 2026-01-01,national,medikamenty_lechebnoe_oborudovanie_i_apparatura,"Медикаменты, лечебное оборудование и аппаратура",115.4,level
 2026-02-01,national,medikamenty_lechebnoe_oborudovanie_i_apparatura,"Медикаменты, лечебное оборудование и аппаратура",98.6,level
 2026-03-01,national,medikamenty_lechebnoe_oborudovanie_i_apparatura,"Медикаменты, лечебное оборудование и аппаратура",93.1,level
@@ -4914,6 +4995,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,medikamenty_lechebnoe_oborudovanie_i_apparatura,"Медикаменты, лечебное оборудование и аппаратура",118.0,level
 2026-09-01,national,medikamenty_lechebnoe_oborudovanie_i_apparatura,"Медикаменты, лечебное оборудование и аппаратура",118.3,level
 2026-10-01,national,medikamenty_lechebnoe_oborudovanie_i_apparatura,"Медикаменты, лечебное оборудование и аппаратура",118.3,level
+2026-11-01,national,medikamenty_lechebnoe_oborudovanie_i_apparatura,"Медикаменты, лечебное оборудование и аппаратура",118.3,level
 2022-10-01,national,mekhovye_golovnye_ubory,Меховые головные уборы,107.6,level
 2022-11-01,national,mekhovye_golovnye_ubory,Меховые головные уборы,108.5,level
 2022-12-01,national,mekhovye_golovnye_ubory,Меховые головные уборы,109.2,level
@@ -5002,6 +5084,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,melkie_elektrobytovye_pribory,Мелкие электробытовые приборы,113.6,level
 2026-09-01,national,melkie_elektrobytovye_pribory,Мелкие электробытовые приборы,113.4,level
 2026-10-01,national,melkie_elektrobytovye_pribory,Мелкие электробытовые приборы,113.1,level
+2026-11-01,national,melkie_elektrobytovye_pribory,Мелкие электробытовые приборы,112.9,level
 2022-10-01,national,melkie_predmety_domashnego_obikhoda,Мелкие предметы домашнего обихода,112.9,level
 2022-11-01,national,melkie_predmety_domashnego_obikhoda,Мелкие предметы домашнего обихода,113.9,level
 2022-12-01,national,melkie_predmety_domashnego_obikhoda,Мелкие предметы домашнего обихода,114.8,level
@@ -5129,6 +5212,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",111.5,level
 2026-09-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",111.2,level
 2026-10-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",111.0,level
+2026-11-01,national,molochnye_izdeliya_syr_i_yaytsa,"Молочные изделия, сыр и яйца",110.7,level
 2022-10-01,national,molochnye_produkty,Молочные продукты,118.5,level
 2022-11-01,national,molochnye_produkty,Молочные продукты,119.5,level
 2022-12-01,national,molochnye_produkty,Молочные продукты,120.5,level
@@ -5373,6 +5457,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,myaso,Мясо,117.5,level
 2026-09-01,national,myaso,Мясо,116.7,level
 2026-10-01,national,myaso,Мясо,115.9,level
+2026-11-01,national,myaso,Мясо,115.2,level
 2022-10-01,national,myaso_i_ptitsa,Мясо и птица,113.8,level
 2022-11-01,national,myaso_i_ptitsa,Мясо и птица,113.9,level
 2022-12-01,national,myaso_i_ptitsa,Мясо и птица,114.0,level
@@ -5461,6 +5546,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,oborudovanie_dlya_obespecheniya_bezopasnosti_i_materialy_dlya_obsluzhivaniya_i_r,Оборудование для обеспечения безопасности и материалы для обслуживания и ремонта жилых помещений,107.4,level
 2026-09-01,national,oborudovanie_dlya_obespecheniya_bezopasnosti_i_materialy_dlya_obsluzhivaniya_i_r,Оборудование для обеспечения безопасности и материалы для обслуживания и ремонта жилых помещений,107.6,level
 2026-10-01,national,oborudovanie_dlya_obespecheniya_bezopasnosti_i_materialy_dlya_obsluzhivaniya_i_r,Оборудование для обеспечения безопасности и материалы для обслуживания и ремонта жилых помещений,107.8,level
+2026-11-01,national,oborudovanie_dlya_obespecheniya_bezopasnosti_i_materialy_dlya_obsluzhivaniya_i_r,Оборудование для обеспечения безопасности и материалы для обслуживания и ремонта жилых помещений,108.0,level
 2022-10-01,national,oborudovanie_dlya_obrabotki_informatsii,Оборудование для обработки информации,104.2,level
 2022-11-01,national,oborudovanie_dlya_obrabotki_informatsii,Оборудование для обработки информации,104.4,level
 2022-12-01,national,oborudovanie_dlya_obrabotki_informatsii,Оборудование для обработки информации,104.9,level
@@ -5627,6 +5713,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,odezhda_bele,"Одежда, белье",110.3,level
 2026-09-01,national,odezhda_bele,"Одежда, белье",110.3,level
 2026-10-01,national,odezhda_bele,"Одежда, белье",110.4,level
+2026-11-01,national,odezhda_bele,"Одежда, белье",110.4,level
 2022-10-01,national,pivo,Пиво,117.3,level
 2022-11-01,national,pivo,Пиво,118.1,level
 2022-12-01,national,pivo,Пиво,118.9,level
@@ -5715,6 +5802,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,pokupka_avtotransportnykh_sredstv,Покупка автотранспортных средств,93.2,level
 2026-09-01,national,pokupka_avtotransportnykh_sredstv,Покупка автотранспортных средств,92.8,level
 2026-10-01,national,pokupka_avtotransportnykh_sredstv,Покупка автотранспортных средств,92.5,level
+2026-11-01,national,pokupka_avtotransportnykh_sredstv,Покупка автотранспортных средств,92.2,level
 2022-10-01,national,prochaya_produkiya_meditsinskogo_naznacheniya,Прочая продукия медицинского назначения,108.5,level
 2022-11-01,national,prochaya_produkiya_meditsinskogo_naznacheniya,Прочая продукия медицинского назначения,109.4,level
 2022-12-01,national,prochaya_produkiya_meditsinskogo_naznacheniya,Прочая продукия медицинского назначения,110.2,level
@@ -5842,6 +5930,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,prochie_predmety_pribory_i_tovary_lichnogo_polzovaniya,"Прочие предметы, приборы и товары личного пользования",112.9,level
 2026-09-01,national,prochie_predmety_pribory_i_tovary_lichnogo_polzovaniya,"Прочие предметы, приборы и товары личного пользования",112.7,level
 2026-10-01,national,prochie_predmety_pribory_i_tovary_lichnogo_polzovaniya,"Прочие предметы, приборы и товары личного пользования",112.6,level
+2026-11-01,national,prochie_predmety_pribory_i_tovary_lichnogo_polzovaniya,"Прочие предметы, приборы и товары личного пользования",112.4,level
 2026-01-01,national,prochie_tovary_dlya_otdykha,Прочие товары для отдыха,105.8,level
 2026-02-01,national,prochie_tovary_dlya_otdykha,Прочие товары для отдыха,89.0,level
 2026-03-01,national,prochie_tovary_dlya_otdykha,Прочие товары для отдыха,83.0,level
@@ -5852,6 +5941,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,prochie_tovary_dlya_otdykha,Прочие товары для отдыха,112.8,level
 2026-09-01,national,prochie_tovary_dlya_otdykha,Прочие товары для отдыха,113.4,level
 2026-10-01,national,prochie_tovary_dlya_otdykha,Прочие товары для отдыха,113.9,level
+2026-11-01,national,prochie_tovary_dlya_otdykha,Прочие товары для отдыха,114.3,level
 2026-01-01,national,prochie_tovary_lichnogo_polzovaniya,Прочие товары личного пользования,110.4,level
 2026-02-01,national,prochie_tovary_lichnogo_polzovaniya,Прочие товары личного пользования,91.0,level
 2026-03-01,national,prochie_tovary_lichnogo_polzovaniya,Прочие товары личного пользования,84.5,level
@@ -5862,6 +5952,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,prochie_tovary_lichnogo_polzovaniya,Прочие товары личного пользования,112.7,level
 2026-09-01,national,prochie_tovary_lichnogo_polzovaniya,Прочие товары личного пользования,112.7,level
 2026-10-01,national,prochie_tovary_lichnogo_polzovaniya,Прочие товары личного пользования,112.8,level
+2026-11-01,national,prochie_tovary_lichnogo_polzovaniya,Прочие товары личного пользования,112.7,level
 2022-10-01,national,produkty_pitaniya_ne_otnesennye_k_drugim_kategoriyam,"Продукты питания, не отнесенные к другим категориям",118.7,level
 2022-11-01,national,produkty_pitaniya_ne_otnesennye_k_drugim_kategoriyam,"Продукты питания, не отнесенные к другим категориям",120.0,level
 2022-12-01,national,produkty_pitaniya_ne_otnesennye_k_drugim_kategoriyam,"Продукты питания, не отнесенные к другим категориям",121.1,level
@@ -6067,6 +6158,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,ryba_i_moreprodukty,Рыба и морепродукты,114.3,level
 2026-09-01,national,ryba_i_moreprodukty,Рыба и морепродукты,114.0,level
 2026-10-01,national,ryba_i_moreprodukty,Рыба и морепродукты,113.6,level
+2026-11-01,national,ryba_i_moreprodukty,Рыба и морепродукты,113.3,level
 2022-10-01,national,sakhar,Сахар,161.5,level
 2022-11-01,national,sakhar,Сахар,162.4,level
 2022-12-01,national,sakhar,Сахар,162.6,level
@@ -6116,6 +6208,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,sakhar_dzhem_med_shokolad_i_konditerskie_izdeliya,"Сахар, джем, мед, шоколад и кондитерские изделия",113.6,level
 2026-09-01,national,sakhar_dzhem_med_shokolad_i_konditerskie_izdeliya,"Сахар, джем, мед, шоколад и кондитерские изделия",113.2,level
 2026-10-01,national,sakhar_dzhem_med_shokolad_i_konditerskie_izdeliya,"Сахар, джем, мед, шоколад и кондитерские изделия",112.6,level
+2026-11-01,national,sakhar_dzhem_med_shokolad_i_konditerskie_izdeliya,"Сахар, джем, мед, шоколад и кондитерские изделия",112.0,level
 2022-10-01,national,sakhar_dzhem_med_shokolad_konditerskie_izdeliya,"Сахар, джем, мед, шоколад, кондитерские изделия",133.0,level
 2022-11-01,national,sakhar_dzhem_med_shokolad_konditerskie_izdeliya,"Сахар, джем, мед, шоколад, кондитерские изделия",134.0,level
 2022-12-01,national,sakhar_dzhem_med_shokolad_konditerskie_izdeliya,"Сахар, джем, мед, шоколад, кондитерские изделия",134.7,level
@@ -6243,6 +6336,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,steklyannye_izdeliya_stolovye_pribory_i_domashnyaya_utvar,"Стеклянные изделия, столовые приборы и домашняя утварь",112.7,level
 2026-09-01,national,steklyannye_izdeliya_stolovye_pribory_i_domashnyaya_utvar,"Стеклянные изделия, столовые приборы и домашняя утварь",113.1,level
 2026-10-01,national,steklyannye_izdeliya_stolovye_pribory_i_domashnyaya_utvar,"Стеклянные изделия, столовые приборы и домашняя утварь",113.3,level
+2026-11-01,national,steklyannye_izdeliya_stolovye_pribory_i_domashnyaya_utvar,"Стеклянные изделия, столовые приборы и домашняя утварь",113.6,level
 2022-10-01,national,stolovye_pribory,Столовые приборы,109.5,level
 2022-11-01,national,stolovye_pribory,Столовые приборы,109.9,level
 2022-12-01,national,stolovye_pribory,Столовые приборы,110.3,level
@@ -6370,6 +6464,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,tekstilnye_izdeliya_ispolzuemye_v_domashnem_khozyaystve,"Текстильные изделия, используемые в домашнем хозяйстве",106.9,level
 2026-09-01,national,tekstilnye_izdeliya_ispolzuemye_v_domashnem_khozyaystve,"Текстильные изделия, используемые в домашнем хозяйстве",106.9,level
 2026-10-01,national,tekstilnye_izdeliya_ispolzuemye_v_domashnem_khozyaystve,"Текстильные изделия, используемые в домашнем хозяйстве",106.9,level
+2026-11-01,national,tekstilnye_izdeliya_ispolzuemye_v_domashnem_khozyaystve,"Текстильные изделия, используемые в домашнем хозяйстве",106.9,level
 2022-10-01,national,telefonnoe_i_faksimilnoe_oborudovanie,Телефонное и факсимильное оборудование,107.0,level
 2022-11-01,national,telefonnoe_i_faksimilnoe_oborudovanie,Телефонное и факсимильное оборудование,107.2,level
 2022-12-01,national,telefonnoe_i_faksimilnoe_oborudovanie,Телефонное и факсимильное оборудование,107.3,level
@@ -6419,6 +6514,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,tovary_dlitelnogo_polzovaniya_dlya_otdykha,Товары длительного пользования для отдыха,117.4,level
 2026-09-01,national,tovary_dlitelnogo_polzovaniya_dlya_otdykha,Товары длительного пользования для отдыха,118.5,level
 2026-10-01,national,tovary_dlitelnogo_polzovaniya_dlya_otdykha,Товары длительного пользования для отдыха,119.4,level
+2026-11-01,national,tovary_dlitelnogo_polzovaniya_dlya_otdykha,Товары длительного пользования для отдыха,120.2,level
 2026-01-01,national,tovary_dlya_dekorativnogo_sadovodstva_domashnikh_zhivotnykh,"Товары для декоративного садоводства, домашних животных",104.6,level
 2026-02-01,national,tovary_dlya_dekorativnogo_sadovodstva_domashnikh_zhivotnykh,"Товары для декоративного садоводства, домашних животных",89.2,level
 2026-03-01,national,tovary_dlya_dekorativnogo_sadovodstva_domashnikh_zhivotnykh,"Товары для декоративного садоводства, домашних животных",83.9,level
@@ -6429,6 +6525,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,tovary_dlya_dekorativnogo_sadovodstva_domashnikh_zhivotnykh,"Товары для декоративного садоводства, домашних животных",105.8,level
 2026-09-01,national,tovary_dlya_dekorativnogo_sadovodstva_domashnikh_zhivotnykh,"Товары для декоративного садоводства, домашних животных",105.9,level
 2026-10-01,national,tovary_dlya_dekorativnogo_sadovodstva_domashnikh_zhivotnykh,"Товары для декоративного садоводства, домашних животных",106.0,level
+2026-11-01,national,tovary_dlya_dekorativnogo_sadovodstva_domashnikh_zhivotnykh,"Товары для декоративного садоводства, домашних животных",105.9,level
 2022-10-01,national,trikotazhnye_i_chulochnonosochnye_izdeliya,Трикотажные и чулочно-носочные изделия,109.5,level
 2022-11-01,national,trikotazhnye_i_chulochnonosochnye_izdeliya,Трикотажные и чулочно-носочные изделия,110.1,level
 2022-12-01,national,trikotazhnye_i_chulochnonosochnye_izdeliya,Трикотажные и чулочно-носочные изделия,110.7,level
@@ -6517,6 +6614,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,tverdoe_toplivo,Твердое топливо,107.3,level
 2026-09-01,national,tverdoe_toplivo,Твердое топливо,107.0,level
 2026-10-01,national,tverdoe_toplivo,Твердое топливо,106.9,level
+2026-11-01,national,tverdoe_toplivo,Твердое топливо,106.8,level
 2022-10-01,national,velosipedy,Велосипеды,132.9,level
 2022-11-01,national,velosipedy,Велосипеды,133.1,level
 2022-12-01,national,velosipedy,Велосипеды,133.1,level
@@ -6722,6 +6820,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,zapasnye_chasti_i_prinadlezhnosti_dlya_lichnykh_transportnykh_sredstv,Запасные части и принадлежности для личных транспортных средств,105.8,level
 2026-09-01,national,zapasnye_chasti_i_prinadlezhnosti_dlya_lichnykh_transportnykh_sredstv,Запасные части и принадлежности для личных транспортных средств,105.7,level
 2026-10-01,national,zapasnye_chasti_i_prinadlezhnosti_dlya_lichnykh_transportnykh_sredstv,Запасные части и принадлежности для личных транспортных средств,105.5,level
+2026-11-01,national,zapasnye_chasti_i_prinadlezhnosti_dlya_lichnykh_transportnykh_sredstv,Запасные части и принадлежности для личных транспортных средств,105.4,level
 2022-10-01,national,zapisyvayushchie_ustroystva_i_materialy,Записывающие устройства и материалы,107.5,level
 2022-11-01,national,zapisyvayushchie_ustroystva_i_materialy,Записывающие устройства и материалы,107.9,level
 2022-12-01,national,zapisyvayushchie_ustroystva_i_materialy,Записывающие устройства и материалы,108.3,level
