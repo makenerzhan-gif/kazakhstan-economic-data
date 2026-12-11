@@ -221,11 +221,18 @@ def validate(records: list[dict], dataset_id: str, frequency: str,
 
 
 def detect_revisions(dataset_id: str, source: str, old_records: list[dict], new_records: list[dict],
-                     detected_date: date) -> list[revisions.Revision]:
-    """Same contract as lib/revisions.detect_revisions, keyed on (date, region, item)."""
+                     detected_date: date, skip_latest_period: bool = False) -> list[revisions.Revision]:
+    """Same contract as lib/revisions.detect_revisions, keyed on (date, region, item).
+
+    `skip_latest_period` (dims.yaml `revisions_skip_latest_period: true`): the latest date of the new records is a period
+    still being filled -- a year-to-date total that every edition raises, as Damu's approvals of the current year -- and
+    its changes are additions, not revisions; they are not logged. Every earlier date is compared as usual."""
     old = {_key(r): r.get("value") for r in old_records}
+    latest = max((r["date"] for r in new_records), default=None) if skip_latest_period else None
     out = []
     for r in new_records:
+        if latest is not None and r["date"] == latest:
+            continue
         old_val, new_val = old.get(_key(r)), r.get("value")
         if old_val not in (None, "") and new_val is not None and revisions.changed(old_val, new_val):
             region = r.get("region") or NATIONAL
