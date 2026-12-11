@@ -3703,6 +3703,7 @@ datasets:
     agency: damu
     fetcher: damu
     frequency: annual
+    revisions_skip_latest_period: true   # the latest period is still being filled: its growth is not a revision
     refresh_days: 7
     unit: "billion KZT (COUNT.TOTAL: projects)"
     category: fiscal
@@ -3713,6 +3714,7 @@ datasets:
     agency: damu
     fetcher: damu
     frequency: monthly
+    revisions_skip_latest_period: true   # the latest period is still being filled: its growth is not a revision
     refresh_days: 7
     unit: "billion KZT (COUNT.TOTAL: projects)"
     category: fiscal

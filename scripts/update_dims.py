@@ -124,7 +124,8 @@ def run(run_logger: pipeline_logging.RunLogger, only: set[str] | None = None) ->
                 action="validate", status="error", errors=result.errors, warnings=warnings))
             continue
 
-        revs = dims.detect_revisions(ds_id, agency, dims.load_processed(ds_id), records, today)
+        revs = dims.detect_revisions(ds_id, agency, dims.load_processed(ds_id), records, today,
+                                     skip_latest_period=bool(ds.get("revisions_skip_latest_period")))
         if revs:
             revisions.append_revisions(revs)
         dims.write_processed(ds_id, records, ds.get("transformation", "level"))
