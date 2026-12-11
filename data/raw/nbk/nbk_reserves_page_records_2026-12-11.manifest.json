@@ -1,0 +1,11 @@
+{
+  "downloaded_at": "2026-12-11T05:24:24.934384",
+  "source_url": "https://nationalbank.kz/ru/international-reserve-and-asset/mezhdunarodnye-rezervy-i-aktivy-nacionalnogo-fonda-rk/records",
+  "params": {
+    "beginMount": 1,
+    "beginYear": 2025,
+    "endMount": 12,
+    "endYear": 2026
+  },
+  "read_by": "FX_RESERVES, NATIONAL_FUND_ASSETS (fallback while data.nationalbank.kz does not answer)"
+}

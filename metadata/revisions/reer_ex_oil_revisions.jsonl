@@ -378,3 +378,4 @@
 {"indicator_id": "REER_EX_OIL", "period": "2026-07-01", "old_value": 133.11377, "new_value": 133.11149, "detected_date": "2026-10-14", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "REER_EX_OIL", "period": "2026-07-01", "old_value": 133.11149, "new_value": 133.12444062252985, "detected_date": "2026-12-05", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "REER_EX_OIL", "period": "2026-08-01", "old_value": 137.9806, "new_value": 138.00597750590077, "detected_date": "2026-12-05", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "REER_EX_OIL", "period": "2026-09-01", "old_value": 143.58575, "new_value": 143.5846745600137, "detected_date": "2026-12-11", "source": "nbk", "reason": "not stated by source"}

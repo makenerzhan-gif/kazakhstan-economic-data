@@ -104,12 +104,12 @@
   "sha": "5d41b31abd22942e"
  },
  "DAMU_SUBSIDISED_LOANS_ANNUAL": {
-  "changed": "2026-12-03",
-  "sha": "fb8e2062164355b7"
+  "changed": "2026-12-11",
+  "sha": "5de0cea1746d7ba6"
  },
  "DAMU_SUBSIDISED_LOANS_MONTHLY": {
-  "changed": "2026-12-03",
-  "sha": "9f5b13ae11fe23bd"
+  "changed": "2026-12-11",
+  "sha": "1fe74655d95b055c"
  },
  "DEMAND_EXPECTATIONS_BY_SECTOR": {
   "changed": "2026-12-03",
@@ -124,8 +124,8 @@
   "sha": "3f44b45260f81ef7"
  },
  "DOLLARIZATION": {
-  "changed": "2026-12-03",
-  "sha": "367a575fe1113801"
+  "changed": "2026-12-11",
+  "sha": "07cc9b4ee1796e2e"
  },
  "EIA_INTL_KZ_OIL": {
   "changed": "2026-12-04",
@@ -204,20 +204,20 @@
   "sha": "6a6305e5c16a7845"
  },
  "EUROBOND_PRICE_BY_ISSUE": {
-  "changed": "2026-12-09",
-  "sha": "0376f7efaf645f7f"
+  "changed": "2026-12-11",
+  "sha": "b9f0c7ab71d2bff2"
  },
  "EUROBOND_SPREAD_BY_ISSUE": {
-  "changed": "2026-12-09",
-  "sha": "b169aa753bbadc23"
+  "changed": "2026-12-11",
+  "sha": "f7f12d2aea41f97b"
  },
  "EUROBOND_YTM_BY_ISSUE": {
-  "changed": "2026-12-09",
-  "sha": "40114369d16d74bf"
+  "changed": "2026-12-11",
+  "sha": "9255a6e3d56ee1dc"
  },
  "EXCHANGE_RATES_OFFICIAL_MONTHLY": {
-  "changed": "2026-12-09",
-  "sha": "52a51c2a028187ab"
+  "changed": "2026-12-11",
+  "sha": "13a3903ba8bb54be"
  },
  "EXPORTS_VALUE_BY_COMMODITY_GROUP": {
   "changed": "2026-12-03",
@@ -664,8 +664,8 @@
   "sha": "c29c85771892dab0"
  },
  "INFLATION_EXPECTATIONS_SURVEY": {
-  "changed": "2026-12-03",
-  "sha": "8e2dd27e22e95029"
+  "changed": "2026-12-11",
+  "sha": "edb85f41c5fb5134"
  },
  "INFORMAL_EMPLOYMENT_SHARE": {
   "changed": "2026-12-03",
@@ -696,12 +696,12 @@
   "sha": "ad042f3d878cb278"
  },
  "KASE_CORPORATE_BOND_VOLUMES": {
-  "changed": "2026-12-03",
-  "sha": "06a7e063d6f8e25f"
+  "changed": "2026-12-11",
+  "sha": "eb1ce88a2e40a07f"
  },
  "KASE_INDICES": {
-  "changed": "2026-12-09",
-  "sha": "1766dd1bed2a4b0d"
+  "changed": "2026-12-11",
+  "sha": "904ee4177c58a18b"
  },
  "KEI_MONTHLY": {
   "changed": "2026-12-03",
@@ -820,8 +820,8 @@
   "sha": "80de96e8f5bf816e"
  },
  "MONETARY_CONDITIONS": {
-  "changed": "2026-12-09",
-  "sha": "029990cee8cc7442"
+  "changed": "2026-12-11",
+  "sha": "4e617922fee090ed"
  },
  "MONEY_MULTIPLIER": {
   "changed": "2026-12-03",
@@ -836,32 +836,32 @@
   "sha": "0e0adbbe63b2d658"
  },
  "NBK_DEPOSIT_AUCTIONS": {
-  "changed": "2026-12-09",
-  "sha": "3ccd7aac00864dfc"
+  "changed": "2026-12-11",
+  "sha": "1a9a1fa58d00af8a"
  },
  "NBK_FORECAST_ROUNDS": {
   "changed": "2026-12-03",
   "sha": "ff2a9d3f25c65993"
  },
  "NBK_FX_INTERVENTIONS": {
-  "changed": "2026-12-03",
-  "sha": "fcd8546da65f92e1"
+  "changed": "2026-12-11",
+  "sha": "f50b59c05ec820f9"
  },
  "NBK_MONETARY_SURVEY": {
   "changed": "2026-12-03",
   "sha": "22a78bc2b3a06381"
  },
  "NBK_OPEN_POSITION": {
-  "changed": "2026-12-09",
-  "sha": "54d40331615a941d"
+  "changed": "2026-12-11",
+  "sha": "8c34d203805c47c6"
  },
  "NBK_SURVEY_HISTORY": {
   "changed": "2026-12-09",
   "sha": "994f69a940b1f8c6"
  },
  "NEER_IMPORT_WEIGHTED": {
-  "changed": "2026-12-09",
-  "sha": "82c4cc59f8c76f2b"
+  "changed": "2026-12-11",
+  "sha": "d7f72c962dc629c6"
  },
  "NEER_IMPORT_WEIGHTS": {
   "changed": "2026-12-03",
@@ -924,8 +924,8 @@
   "sha": "42b8c4ee381e8fd5"
  },
  "OUTPUT_GAP": {
-  "changed": "2026-12-09",
-  "sha": "eb2b8cd106fffe31"
+  "changed": "2026-12-11",
+  "sha": "4324c689d78aae61"
  },
  "PENSION_FUND_FLOWS_YTD": {
   "changed": "2026-12-03",
@@ -1132,8 +1132,8 @@
   "sha": "ad6a55fc87fca70c"
  },
  "SOCIAL_CONTRIBUTIONS_BY_REGION": {
-  "changed": "2026-12-03",
-  "sha": "b42c383b9c89d1fb"
+  "changed": "2026-12-11",
+  "sha": "f15273cf3f0fa043"
  },
  "SOCIAL_FOOD_PRICES_WEEKLY": {
   "changed": "2026-12-03",
@@ -1160,8 +1160,8 @@
   "sha": "d3ec59ab585a01a3"
  },
  "TARIFF_DECISIONS": {
-  "changed": "2026-12-09",
-  "sha": "b00fc2c05ff9d3f9"
+  "changed": "2026-12-11",
+  "sha": "a8924af354d75e9a"
  },
  "TAX_RATES": {
   "changed": "2026-12-03",
@@ -1300,7 +1300,7 @@
   "sha": "30b8abe33b055fc4"
  },
  "YIELD_CURVE_SPREADS": {
-  "changed": "2026-12-09",
-  "sha": "1fdd19bf5842a6de"
+  "changed": "2026-12-11",
+  "sha": "0782a6ddf16b1991"
  }
 }

@@ -33,3 +33,4 @@
 {"indicator_id": "GS_YIELD_3M", "period": "2026-11-01", "old_value": 14.0588, "new_value": 14.0759, "detected_date": "2026-11-30", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "GS_YIELD_3M", "period": "2026-12-01", "old_value": 14.3444, "new_value": 14.3466, "detected_date": "2026-12-05", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "GS_YIELD_3M", "period": "2026-12-01", "old_value": 14.3466, "new_value": 14.3782, "detected_date": "2026-12-09", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "GS_YIELD_3M", "period": "2026-12-01", "old_value": 14.3782, "new_value": 14.3323, "detected_date": "2026-12-11", "source": "kase", "reason": "not stated by source"}
