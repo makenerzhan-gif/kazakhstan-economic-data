@@ -134,3 +134,34 @@ def test_gs_primary_instrument_totals_are_sums_of_terms():
     assert out[("2026-11-01", "MEUKAM")] == 15.0 and out[("2026-11-01", "MEUKAM.T72M")] == 10.0
     assert out[("2026-11-01", "NBK_NOTES")] == 100.0 and out[("2026-11-01", "OTHER")] == 1.0
     assert out[("2026-11-01", "TOTAL")] == 116.0
+
+
+FDI_IND = [["Валовый приток прямых инвестиций по видам экономической деятельности"], [None],
+           ["Наименование", "Код", 2025, "1 кв 2025", "2 кв 2025", "3 кв 2025", "4 кв 2025", 2026, "1 кв 2026", "2 кв 2026",
+            "3 кв 2026", "4 кв 2026", "1 кв 2024"],
+           ["Всего", None, 1, 100.0, 110.0, 120.0, 130.0, 1, 140.0, 150.0, None, None, 90.0],
+           ["Торговля", "G", 1, 10.0, 11.0, 12.0, 13.0, 1, 14.0, 15.0, None, None, 9.0],
+           ["Торговля автомобилями", "GB1", 1, 1.0, 1.0, 2.0, 3.0, 1, 4.0, 0.0, None, None, 1.0],
+           ["Добыча угля", "BA", 1, 0.0, 0.5, 0.0, 0.0, 1, 0.0, 0.0, None, None, 0.0]]
+
+
+def test_fdi_industry_maps_sub_codes_derives_g_other_and_skips_annual_columns():
+    out = fb.parse_fdi_industry(FDI_IND)
+    assert out[("2026-04-01", "TOTAL")] == 150.0 and out[("2026-01-01", "G")] == 14.0
+    assert out[("2026-01-01", "G.OTHER")] == 10.0 and out[("2025-04-01", "B.COAL")] == 0.5
+    assert all(d.endswith("-01") and d[5:7] in ("01", "04", "07", "10") for d, _ in out)
+
+
+def test_fdi_country_uses_stored_names_then_aliases():
+    grid = [["Валовый приток … по странам"], [None], FDI_IND[2],
+            ["РОССИЙСКАЯ ФЕДЕРАЦИЯ", None, 1, 5.0, 6.0, 7.0, 8.0, 1, 9.0, 10.0, None, None, 4.0],
+            ["НИДЕРЛАНДЫ*", None, 1, 50.0, 60.0, 70.0, 80.0, 1, 90.0, 99.0, None, None, 40.0],
+            ["НЕИЗВЕСТНАЯ СТРАНА", None, 1, 1.0, 1.0, 1.0, 1.0, 1, 1.0, 1.0, None, None, 1.0]]
+    out = fb.parse_fdi_country(grid, {"нидерланды": "NLD"})
+    assert out[("2026-04-01", "RUS")] == 10.0 and out[("2026-04-01", "NLD")] == 99.0
+    assert not any(code not in ("RUS", "NLD") for _, code in out)
+
+
+def test_monetary_survey_lines_carry_the_form_signs():
+    assert fb.FORM50_FROM_CB["n_i_r_scv_minus"] == ("1.1.2", -1) and fb.FORM50_FROM_CB["n_d_a_fund_national_fund"] == ("2.2", -1)
+    assert len({line for line, _ in fb.FORM50_FROM_CB.values()}) == 26

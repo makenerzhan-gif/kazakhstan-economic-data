@@ -89,6 +89,7 @@ From config/source_issues.yaml (audit 2026-09-25). The values are what the offic
 | TOURISM_EMPLOYMENT (+ ORGANIZATIONS_USING_COMPUTERS, WORKERS_USING_COMPUTERS, WORKERS_USING_INTERNET, ICT_SPECIALISTS) | - | caveat | caveat | The dates (31 December) are a convention, not a measurement date: do not treat these series as year-end stocks or as annual averages. Fill the type only from a document that states it (BNS methodology of the survey or the Taldau passport). |
 | GG_TAXES (+ GG_SOCIAL_CONTRIBUTIONS, GG_INTEREST, GG_CASH_SURPLUS_DEFICIT) | - | error | resolved -- relabelled in the pipeline since 2026-12-04 (scripts/fetchers/minfin.py, GG_HEADER_YEAR_SHIFT): the two columns are read as 2020-Q1 and 2020-Q2. | 2020-Q1 of the four GG_* series is the revised figure of document 70842; 2020-Q3 and 2020-Q4 are missing, not zero. |
 | GG_SOCIAL_CONTRIBUTIONS | 2021-04-01, 2022-10-01, 2023-10-01 | inconsistent | still in the data | Do not read these quarters as a change in contributions: use annual sums, a dummy, or GG_TAXES + GG_SOCIAL_CONTRIBUTIONS together if the reclassification is with taxes. |
+| OIL_GAS_RESERVES | 2019-12-31 | error | still in the data | Do not read 2019 as zero extraction: OIL.RP_YEARS and OIL_CONDENSATE.EXTRACTION / .RP_YEARS are absent for 2019 for this reason. Use the year's oil output (bns production series) or treat OIL.EXTRACTION 2019 as missing. |
 
 ## Gaps inside series
 

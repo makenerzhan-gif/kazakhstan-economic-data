@@ -397,6 +397,23 @@ def _bulletin(ind: str):
     return read
 
 
+# Other financial organisations' survey (form 26) -- the quarterly records behind NBK's page «Обзор других финансовых
+# организаций», already read by fetchers/nbk_records.py (dataset OFC_SURVEY_HISTORY): stocks as at the first day after the
+# quarter, million KZT. Equal on all 16 shared quarters 2023-01..2026-10 within 1 mln.
+OFC_KEYS = {"OFC_NET_FOREIGN_ASSETS": "n_e_a", "OFC_CLAIMS_ON_NONRESIDENTS": "n_e_a_r_nr",
+            "OFC_LIABILITIES_TO_NONRESIDENTS": "o_tr", "OFC_CLAIMS_ON_BANKING_SYSTEM": "r_b_s"}
+
+
+def survey_series(code: str, key: str) -> tuple[dict[str, float], str]:
+    from fetchers import nbk_records
+    frame = nbk_records.survey_frame(code, nbk_records.download_records(code))
+    return {d: row[key] for d, row in frame.items() if key in row}, nbk_records.SURVEYS[code].records_url
+
+
+def _ofc(key: str):
+    return lambda: survey_series("OFC", key)
+
+
 ED_ANALYTIC_CODES = {"EXTERNAL_DEBT_DUE_WITHIN_YEAR": 6, "EXTERNAL_DEBT_GENERAL_GOVERNMENT": 8, "EXTERNAL_DEBT_CENTRAL_BANK": 9,
                      "EXTERNAL_DEBT_BANKS": 10, "EXTERNAL_DEBT_OTHER_SECTORS": 11, "EXTERNAL_DEBT_EX_INTERCOMPANY": 13,
                      "EXTERNAL_DEBT_STATE_CONTROLLED": 16, "EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED": 17,
@@ -462,6 +479,7 @@ SOURCES: dict[str, tuple] = {
     "PENSION_FUND_ASSETS": (_pension_assets, 0.001, f"NBK's file «{PENSION_SAVINGS_TITLE}_<год>», column 20"),
     "PENSION_PAYMENTS": (_pension_payments, 0.001, f"NBK's file «{PENSION_PAYMENTS_TITLE}_<год>», row 100"),
     **{ind: (_bulletin(ind), 0.06, "sheet «4.1» of the tables of NBK's Statistical Bulletin") for ind in BULLETIN_ROWS},
+    **{ind: (_ofc(key), 1.0, "the records of NBK's page «Обзор других финансовых организаций»") for ind, key in OFC_KEYS.items()},
 }
 
 

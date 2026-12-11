@@ -826,3 +826,17 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   (revised months), FDI gross inflow and the debt-service schedule (sources found, not wired), LOANS_*_BY_PURPOSE,
   LOANS_BY_CREDITOR_TYPE, LOANS_MICROFINANCE_*, LOAN_PORTFOLIO_QUALITY. Superseded (stopped in 2024): CAPITAL_ADEQUACY_RATIO, NPL_RATIO,
   BANK_ROA, BANK_ROE, LOANS_TO_ECONOMY. OFC_* and NBK_MONETARY_SURVEY are already read from the records (nbk_records.py).
+
+## 2026-12-11 -- more NBK site fallbacks, monthly loans 2022-2023, SEEA 2019 note (user: «Делай всё»)
+
+- Site fallbacks added: OFC_NET_FOREIGN_ASSETS, OFC_CLAIMS_ON_NONRESIDENTS, OFC_LIABILITIES_TO_NONRESIDENTS,
+  OFC_CLAIMS_ON_BANKING_SYSTEM (records of «Обзор других финансовых организаций», 16 quarters equal); NBK_MONETARY_SURVEY (all
+  26 form-50 lines from the records of «Монетарный обзор НБК», signs of the «Минус» lines as in the form; 1 142 points equal;
+  adds 2026-11-01 and 2026-12-01); FDI_GROSS_INFLOW_BY_INDUSTRY and _BY_COUNTRY (NBK's gross-inflow file, sub-codes and
+  country aliases mapped; 4 364 and 6 929 points equal; zeros the store leaves out are not added).
+- LOANS_BUSINESS_KZT/_FX, LOANS_INDIVIDUALS_KZT/_FX: the API gives only quarter ends for 2022-01..2023-07; the 12 months
+  between (2022-02..2023-06) now come from NBK's monthly file «Кредиты банковского сектора экономике» when it agrees with the
+  API on every shared date (nbk._fill_loan_months, on every run). The run report will list them once as «inserted».
+- config/source_issues.yaml: seea_oil_extraction_2019 (BNS books 2019 oil extraction as a 94.5 Mt downward reappraisal;
+  extraction 0.0).
+- 1145 tests pass.

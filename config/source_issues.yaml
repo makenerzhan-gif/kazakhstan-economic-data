@@ -797,3 +797,19 @@ issues:
       Do not read these quarters as a change in contributions: use annual sums, a dummy, or GG_TAXES + GG_SOCIAL_CONTRIBUTIONS
       together if the reclassification is with taxes.
 
+
+  - id: seea_oil_extraction_2019
+    kind: error
+    variable: OIL_GAS_RESERVES
+    observations:
+      - {date: "2019-12-31", item: OIL.EXTRACTION, value: 0.0}
+      - {date: "2019-12-31", item: OIL.REAPPRAISAL_DOWN, value: 94.5}
+    evidence: >
+      BNS mineral and energy asset account (SEEA, data/raw/bns_seea/seea_mineral_asset_account_long.csv), oil, 2019:
+      «Добыча» 0.0 and «Переоценка в сторону уменьшения» 94.5 Mt, while reductions in all are 94.5 Mt and the account
+      closes (2 901.0 + 209.9 - 94.5 = 3 016.4). Extraction is 82.1 Mt in 2018 and 75.9 Mt in 2020, and BNS's own crude
+      output for 2019 is about 90 Mt: the year's extraction appears to be booked as a downward reappraisal. Checked
+      2026-12-11 on the run of 2026-12-06.
+    advice: >
+      Do not read 2019 as zero extraction: OIL.RP_YEARS and OIL_CONDENSATE.EXTRACTION / .RP_YEARS are absent for 2019 for
+      this reason. Use the year's oil output (bns production series) or treat OIL.EXTRACTION 2019 as missing.
