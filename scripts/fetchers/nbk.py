@@ -125,6 +125,61 @@ def _base_rate_from_site(exc: Exception) -> tuple[list[dict], dict]:
     }
 
 
+# Site fallbacks for the series below (added 2026-12-11, fetchers/nbk_site_fallback.py «loans, deposits, expectations»):
+# when the API does not answer, the stored series is kept and the site's later dates are added, after checking that
+# the site and the store agree on every shared date. Series with date_basis next_period_start are stored under the
+# covered month; they go back to the API's dating (a month later) before the merge, as fresh API records would be.
+SITE_FALLBACK_SOURCES = {
+    "LENDING_RATE": "sheet «Ставки» of NBK's file «Кредиты банковского сектора экономике, январь-…» (row «По всем кредитам», tenge)",
+    "LOAN_RATE_ISSUED": "NBK's file «Ставки вознаграждения по кредитам, выданным БВУ» (tenge columns)",
+    "LOANS": "NBK's file «Кредиты банковского сектора экономике» (tenge / foreign-currency rows of business and households)",
+    "HOUSEHOLD_DEPOSITS": "the records of NBK's page «Вклады населения в банках Казахстана»",
+    "INFLATION_EXPECTATIONS": "MEDIAN.EXPECTED_12M of NBK's survey file «Результаты опроса по инфляционным ожиданиям», "
+                              "rounded to one decimal as the API publishes it",
+}
+
+
+def _api_or_site(indicator_id: str, api_call, site_call):
+    """The API's series; when the API does not answer, `site_call(exc)`."""
+    try:
+        return api_call()
+    except requests.RequestException as exc:
+        if not _api_down(exc):
+            raise
+        return site_call(exc)
+
+
+def _series_from_site(indicator_id: str, exc: Exception, site: dict[str, float], url: str, source_key: str,
+                      tolerance: float, next_period_dating: bool = False, ndigits: int | None = None) -> tuple[list[dict], dict]:
+    """The stored series extended with the site's later dates (nbk_site_fallback.extend_series). `site` is keyed by
+    the API's report_date, or by the covered month when `next_period_dating` (then both go a month forward)."""
+    from lib import periods
+    stored = _load_processed_series(indicator_id)
+    if next_period_dating:
+        stored = {periods.shift_forward_one_period(d, "monthly"): v for d, v in stored.items()}
+        site = {periods.shift_forward_one_period(d, "monthly"): v for d, v in site.items()}
+    if ndigits is not None:
+        site = {d: round(v, ndigits) for d, v in site.items()}
+    records, added = nbk_site_fallback.extend_series(indicator_id, stored, site, tolerance)
+    shown = [periods.shift_back_one_period(d, "monthly") for d in added] if next_period_dating else added
+    return records, {
+        "frequency": "monthly", "source_url": url, "dataset_id": f"site fallback ({source_key})",
+        "note": f"The API did not answer ({type(exc).__name__}): the stored API series is kept and "
+                f"{', '.join(shown) or 'no date'} added from {SITE_FALLBACK_SOURCES[source_key]} "
+                "(equal to the API on every shared date, checked in this run); the API's figure replaces it when the API answers again.",
+    }
+
+
+def _household_deposits_from_site(indicator_id: str, exc: Exception) -> tuple[list[dict], dict]:
+    values, url = nbk_site_fallback.household_deposits()
+    return _series_from_site(indicator_id, exc, values[indicator_id], url, "HOUSEHOLD_DEPOSITS", 1.0)
+
+
+def _loans_from_site(indicator_id: str, exc: Exception) -> tuple[list[dict], dict]:
+    values, url = nbk_site_fallback.loans_stock()
+    return _series_from_site(indicator_id, exc, values[indicator_id], url, "LOANS", 1.0)
+
+
 def _assert_no_isolated_spike(ordered: list[dict]) -> None:
     """Raise if a point spikes away from both neighbours and back again.
 
@@ -1200,6 +1255,15 @@ LENDING_RATE_FORM_ID = "27"
 
 
 def fetch_lending_rate() -> tuple[list[dict], dict]:
+    """Weighted average lending rate, second-tier banks, national currency, %, monthly; from NBK's site file while the
+    API does not answer."""
+    def site(exc):
+        values, url = nbk_site_fallback.lending_rate()
+        return _series_from_site("LENDING_RATE", exc, values, url, "LENDING_RATE", 1e-6, next_period_dating=True)
+    return _api_or_site("LENDING_RATE", _fetch_lending_rate_api, site)
+
+
+def _fetch_lending_rate_api() -> tuple[list[dict], dict]:
     """Weighted average lending rate, second-tier banks, national currency, %, monthly.
     Verified live 2026-08-30. See LENDING_RATE_FORM_ID comment for how the aggregate
     was found via the form's own agg_level field rather than summing raw microdata."""
@@ -1307,6 +1371,14 @@ LOAN_RATE_ISSUED_SERIES = {
 
 
 def _fetch_loan_rate_issued(indicator_id: str) -> tuple[list[dict], dict]:
+    def site(exc):
+        values, url = nbk_site_fallback.loan_rates_issued()
+        return _series_from_site(indicator_id, exc, values[indicator_id], url, "LOAN_RATE_ISSUED", 1e-5,
+                                 next_period_dating=True, ndigits=6)       # the API publishes six decimals
+    return _api_or_site(indicator_id, lambda: _fetch_loan_rate_issued_api(indicator_id), site)
+
+
+def _fetch_loan_rate_issued_api(indicator_id: str) -> tuple[list[dict], dict]:
     currency, subject = LOAN_RATE_ISSUED_SERIES[indicator_id]
     rows = _fetch_nbk_form_paginated(LOAN_RATE_ISSUED_FORM_ID, indicator_id)
     by_date: dict[str, set] = {}
@@ -1561,6 +1633,14 @@ INFLATION_EXPECTATIONS_FORM_ID = "305"
 
 
 def fetch_inflation_expectations() -> tuple[list[dict], dict]:
+    """Consumer inflation expectations, %, monthly; from NBK's survey file while the API does not answer."""
+    def site(exc):
+        values, url = nbk_site_fallback.inflation_expectations()
+        return _series_from_site("INFLATION_EXPECTATIONS", exc, values, url, "INFLATION_EXPECTATIONS", 1e-9, ndigits=1)
+    return _api_or_site("INFLATION_EXPECTATIONS", _fetch_inflation_expectations_api, site)
+
+
+def _fetch_inflation_expectations_api() -> tuple[list[dict], dict]:
     """Consumer inflation expectations (survey-based), %, monthly. Verified
     live 2026-08-30: 126 rows, 2016-01 to 2026-07, all unique dates, recent
     values ~12-15% -- plausible given current actual annual inflation
@@ -2831,102 +2911,102 @@ def fetch_payment_cards_value() -> tuple[list[dict], dict]:
 
 def fetch_household_deposits_fixed_term_kzt() -> tuple[list[dict], dict]:
     """Household Fixed-Term Deposits, Tenge (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT", lambda: _fetch_nbk_exact_row(
         "261", {'type': 'Balance (mln. tenge)', 'currency': 'National currency', 'deposit_type': 'Fixed term'},
         "HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT",
         "Million KZT, end of month. Fixed-term deposits of INDIVIDUALS in second-tier banks, denominated in TENGE. Together with the _FX series this is the standard household deposit dollarization pair.",
         "monthly",
-    )
+    ), lambda exc: _household_deposits_from_site("HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT", exc))
 
 
 def fetch_household_deposits_fixed_term_fx() -> tuple[list[dict], dict]:
     """Household Fixed-Term Deposits, Foreign Currency (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("HOUSEHOLD_DEPOSITS_FIXED_TERM_FX", lambda: _fetch_nbk_exact_row(
         "261", {'type': 'Balance (mln. tenge)', 'currency': 'Foreign currency', 'deposit_type': 'Fixed term'},
         "HOUSEHOLD_DEPOSITS_FIXED_TERM_FX",
         "Million KZT equivalent, end of month. Fixed-term deposits of INDIVIDUALS in second-tier banks, denominated in FOREIGN CURRENCY.",
         "monthly",
-    )
+    ), lambda exc: _household_deposits_from_site("HOUSEHOLD_DEPOSITS_FIXED_TERM_FX", exc))
 
 
 def fetch_household_deposits_demand_kzt() -> tuple[list[dict], dict]:
     """Household Current/Demand Deposits, Tenge (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("HOUSEHOLD_DEPOSITS_DEMAND_KZT", lambda: _fetch_nbk_exact_row(
         "261", {'type': 'Balance (mln. tenge)', 'currency': 'National currency', 'deposit_type': 'Current account and demand'},
         "HOUSEHOLD_DEPOSITS_DEMAND_KZT",
         "Million KZT, end of month. Current-account and demand deposits of INDIVIDUALS in second-tier banks, in TENGE.",
         "monthly",
-    )
+    ), lambda exc: _household_deposits_from_site("HOUSEHOLD_DEPOSITS_DEMAND_KZT", exc))
 
 
 def fetch_household_deposits_demand_fx() -> tuple[list[dict], dict]:
     """Household Current/Demand Deposits, Foreign Currency (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("HOUSEHOLD_DEPOSITS_DEMAND_FX", lambda: _fetch_nbk_exact_row(
         "261", {'type': 'Balance (mln. tenge)', 'currency': 'Foreign currency', 'deposit_type': 'Current account and demand'},
         "HOUSEHOLD_DEPOSITS_DEMAND_FX",
         "Million KZT equivalent, end of month. Current-account and demand deposits of INDIVIDUALS in second-tier banks, in FOREIGN CURRENCY.",
         "monthly",
-    )
+    ), lambda exc: _household_deposits_from_site("HOUSEHOLD_DEPOSITS_DEMAND_FX", exc))
 
 
 def fetch_household_deposits_saving_kzt() -> tuple[list[dict], dict]:
     """Household Savings Deposits, Tenge (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("HOUSEHOLD_DEPOSITS_SAVING_KZT", lambda: _fetch_nbk_exact_row(
         "261", {'type': 'Balance (mln. tenge)', 'currency': 'National currency', 'deposit_type': 'Saving'},
         "HOUSEHOLD_DEPOSITS_SAVING_KZT",
         "Million KZT, end of month. Savings deposits of INDIVIDUALS in second-tier banks, in TENGE.",
         "monthly",
-    )
+    ), lambda exc: _household_deposits_from_site("HOUSEHOLD_DEPOSITS_SAVING_KZT", exc))
 
 
 def fetch_household_deposits_saving_fx() -> tuple[list[dict], dict]:
     """Household Savings Deposits, Foreign Currency (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("HOUSEHOLD_DEPOSITS_SAVING_FX", lambda: _fetch_nbk_exact_row(
         "261", {'type': 'Balance (mln. tenge)', 'currency': 'Foreign currency', 'deposit_type': 'Saving'},
         "HOUSEHOLD_DEPOSITS_SAVING_FX",
         "Million KZT equivalent, end of month. Savings deposits of INDIVIDUALS in second-tier banks, in FOREIGN CURRENCY.",
         "monthly",
-    )
+    ), lambda exc: _household_deposits_from_site("HOUSEHOLD_DEPOSITS_SAVING_FX", exc))
 
 
 def fetch_loans_business_kzt() -> tuple[list[dict], dict]:
     """Bank Loans to Business, Tenge (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("LOANS_BUSINESS_KZT", lambda: _fetch_nbk_exact_row(
         "445", {'period': 'Month', 'type': 'mln. of KZT, end of period', 'creditors': 'Banking sector', 'currency': 'National currency', 'subject_type': 'Business'},
         "LOANS_BUSINESS_KZT",
         "Million KZT, end of month. Outstanding banking-sector loans to BUSINESS borrowers, in TENGE.",
         "monthly",
-    )
+    ), lambda exc: _loans_from_site("LOANS_BUSINESS_KZT", exc))
 
 
 def fetch_loans_business_fx() -> tuple[list[dict], dict]:
     """Bank Loans to Business, Foreign Currency (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("LOANS_BUSINESS_FX", lambda: _fetch_nbk_exact_row(
         "445", {'period': 'Month', 'type': 'mln. of KZT, end of period', 'creditors': 'Banking sector', 'currency': 'Foreign currency', 'subject_type': 'Business'},
         "LOANS_BUSINESS_FX",
         "Million KZT equivalent, end of month. Outstanding banking-sector loans to BUSINESS borrowers, in FOREIGN CURRENCY -- the corporate side of credit dollarization.",
         "monthly",
-    )
+    ), lambda exc: _loans_from_site("LOANS_BUSINESS_FX", exc))
 
 
 def fetch_loans_individuals_kzt() -> tuple[list[dict], dict]:
     """Bank Loans to Individuals, Tenge (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("LOANS_INDIVIDUALS_KZT", lambda: _fetch_nbk_exact_row(
         "445", {'period': 'Month', 'type': 'mln. of KZT, end of period', 'creditors': 'Banking sector', 'currency': 'National currency', 'subject_type': 'Individuals'},
         "LOANS_INDIVIDUALS_KZT",
         "Million KZT, end of month. Outstanding banking-sector loans to INDIVIDUALS, in TENGE -- Kazakhstan household credit stock.",
         "monthly",
-    )
+    ), lambda exc: _loans_from_site("LOANS_INDIVIDUALS_KZT", exc))
 
 
 def fetch_loans_individuals_fx() -> tuple[list[dict], dict]:
     """Bank Loans to Individuals, Foreign Currency (million KZT, monthly)."""
-    return _fetch_nbk_exact_row(
+    return _api_or_site("LOANS_INDIVIDUALS_FX", lambda: _fetch_nbk_exact_row(
         "445", {'period': 'Month', 'type': 'mln. of KZT, end of period', 'creditors': 'Banking sector', 'currency': 'Foreign currency', 'subject_type': 'Individuals'},
         "LOANS_INDIVIDUALS_FX",
         "Million KZT equivalent, end of month. Outstanding banking-sector loans to INDIVIDUALS, in FOREIGN CURRENCY (a very small residual stock since FX retail lending was restricted).",
         "monthly",
-    )
+    ), lambda exc: _loans_from_site("LOANS_INDIVIDUALS_FX", exc))
 
 
 def fetch_loans_microfinance_individuals() -> tuple[list[dict], dict]:
