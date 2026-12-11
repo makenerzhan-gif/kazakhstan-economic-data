@@ -567,6 +567,7 @@ def test_group_fetcher_splices_the_group_history(monkeypatch):
 
     monkeypatch.setattr(bns, "_fetch_taldau_annual_index", fake_taldau)
     monkeypatch.setattr(bns, "load_cpi_history", fake_history)
+    monkeypatch.setattr(bns, "cpi_publication_series", lambda measure, item: {})     # no network: nothing to extend
     records, manifest = bns.fetch_cpi_food()
     assert [r["date"] for r in records] == ["2010-12-01", "2011-01-01", "2011-02-01"]
     assert "Before 2011: 1991-01 onward" in manifest["note"] and "History: 2010-12..2010-12 (1 months)" in manifest["note"]
