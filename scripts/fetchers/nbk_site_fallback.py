@@ -18,6 +18,9 @@ stock on the first day of the next month and the two agree after rounding on all
 2018-01..2026-10 (checked 2026-11-26). The fallback keeps every stored (API) month and adds only the
 site's later months, after checking that the shared months still agree. When the API answers again
 its unrounded figure replaces the site's (a revision of under 0.5 USD million, logged as such).
+
+REER, NEER and the real rates (2026-12-04), and loans, household deposits, loan rates and inflation expectations
+(2026-12-11): see the sections below.
 """
 from __future__ import annotations
 
@@ -261,3 +264,242 @@ def merge_with_revisions(indicator_id: str, stored: dict[str, float], site: dict
     merged = dict(stored)
     merged.update({d: v for d, v in site.items() if d not in stored or d in differing})
     return [{"date": d, "value": v} for d, v in sorted(merged.items())]
+
+
+# ------------------------------------------------------------------------------------- loans, deposits, expectations
+# Added 2026-12-11, the API down since 2026-11-30. Each source below was compared with the stored API series on 2026-12-11:
+#   LOANS_BUSINESS_KZT/_FX, LOANS_INDIVIDUALS_KZT/_FX (form 445) -- file «Кредиты банковского сектора экономике» on LOANS_PAGE,
+#     one sheet, months 2022-01.. in columns dated as at (the API's report_date): equal on all 45 shared dates (to 1 mln);
+#   LOAN_RATE_ISSUED_LEGAL_KZT/_INDIVIDUAL_KZT (form 486) -- file «Ставки вознаграждения по кредитам, выданным БВУ» on the
+#     same page, sheet titled «Ставки вознаграждения* по кредитам, выданным БВУ», rows «юридическим лицам» / «физическим
+#     лицам**», KZT columns, month m = API report_date m+1: equal on all 335 shared months;
+#   LENDING_RATE (form 27) -- sheet «Ставки» of the current year's file «Кредиты банковского сектора экономике, январь-…» on
+#     LOANS_ANALYTICS_PAGE, row «По всем кредитам:», tenge: October 2026 = 20.4190303856 = the API's 2026-11-01;
+#   HOUSEHOLD_DEPOSITS_* (form 261) -- the records JSON of «Вклады населения в банках Казахстана», month of reporting_date
+#     = API report_date of the next month: equal on all 46 shared months, whole million;
+#   INFLATION_EXPECTATIONS (form 305) -- MEDIAN.EXPECTED_12M of the survey file (fetchers/nbk_expectations.py) rounded to one
+#     decimal, as the API publishes it: equal on all 129 shared months 2016-01..2026-10.
+# Every fallback keeps the stored API series, checks the shared dates and adds only the dates after the last stored one.
+LOANS_PAGE = "https://nationalbank.kz/ru/news/kredity-bankovskogo-sektora-ekonomike"
+LOANS_FILE_TITLE = "Кредиты банковского сектора экономике"
+LOAN_RATES_FILE_TITLE = "Ставки вознаграждения по кредитам, выданным БВУ"
+LOAN_RATES_SHEET_TITLE = "Ставки вознаграждения* по кредитам, выданным БВУ"
+LOANS_ANALYTICS_PAGE = "https://nationalbank.kz/ru/news/banking-sector-loans-to-economy-analytics"
+LOANS_ANALYTICS_TITLE = "Кредиты банковского сектора экономике, январь"
+INFLATION_EXPECTATIONS_PAGE = "https://nationalbank.kz/ru/page/inflyacionnye-ozhidaniya"
+INFLATION_EXPECTATIONS_TITLE = "Результаты опроса по инфляционным ожиданиям"
+HOUSEHOLD_DEPOSITS_RECORDS = "https://nationalbank.kz/ru/depositspopulation/vklady-naseleniya-v-bankah-kazahstana/records"
+HOUSEHOLD_DEPOSITS_FIELDS = {
+    "HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT": "t_d_nc", "HOUSEHOLD_DEPOSITS_FIXED_TERM_FX": "t_d_fc",
+    "HOUSEHOLD_DEPOSITS_DEMAND_KZT": "d_d_c_a_nc", "HOUSEHOLD_DEPOSITS_DEMAND_FX": "d_d_c_a_fc",
+    "HOUSEHOLD_DEPOSITS_SAVING_KZT": "s_d_n_c", "HOUSEHOLD_DEPOSITS_SAVING_FX": "s_d_f_c"}
+LOANS_ROWS = {"кредиты бизнесу": ("LOANS_BUSINESS_KZT", "LOANS_BUSINESS_FX"),
+              "кредиты населению": ("LOANS_INDIVIDUALS_KZT", "LOANS_INDIVIDUALS_FX")}
+LOAN_RATE_ROWS = {"LOAN_RATE_ISSUED_LEGAL_KZT": "юридическим лицам", "LOAN_RATE_ISSUED_INDIVIDUAL_KZT": "физическим лицам"}
+TENGE_LABELS = ("kzt", "в нац.валюте", "в национальной валюте")       # «KZT» to 10.21, «в нац.валюте» from 11.21
+RU_MONTHS = {"январь": 1, "февраль": 2, "март": 3, "апрель": 4, "май": 5, "июнь": 6, "июль": 7, "август": 8,
+             "сентябрь": 9, "октябрь": 10, "ноябрь": 11, "декабрь": 12}
+
+
+def _clean(cell) -> str:
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", str(cell or ""))).split())
+
+
+def _structural(what: str, where: str) -> None:
+    raise validation.StructuralChangeError("\n".join([
+        f"STRUCTURAL CHANGE DETECTED in nbk site fallback ({where})", f"WHAT CHANGED: {what}",
+        "ACTION REQUIRED: inspect the page or file and update scripts/fetchers/nbk_site_fallback.py"]))
+
+
+def file_link(page_html: str, title: str, exact: bool = True) -> str:
+    """The /file/download link whose anchor text is `title` (exact) or starts with it."""
+    for href, text in re.findall(r'<a[^>]+href="(/file/download/\d+)"[^>]*>(.*?)</a>', page_html, flags=re.S):
+        text = _clean(text)
+        if (text == title) if exact else text.startswith(title):
+            return "https://nationalbank.kz" + href
+    _structural(f"no download titled «{title}»", "file link")
+
+
+def _site_file(page: str, title: str, key: str, exact: bool = True) -> tuple[bytes, str]:
+    """The file's bytes (archived) and URL, downloaded once per process."""
+    if key not in _PAGES:
+        url = file_link(_get(page).text, title, exact)
+        content = _get(url).content
+        today = date.today()
+        raw_store.save_raw_bytes(SOURCE, key, today, "xlsx", content)
+        raw_store.write_download_manifest(SOURCE, key, today, {
+            "downloaded_at": datetime.now().isoformat(), "source_url": url, "page": page,
+            "read_by": "site fallback while data.nationalbank.kz does not answer"})
+        _PAGES[key] = (content, url)
+    return _PAGES[key]
+
+
+def _grids(content: bytes) -> dict[str, list[list]]:
+    from fetchers import bns_dims
+    return bns_dims._sheets(content)
+
+
+def _month(cell) -> tuple[int, int] | None:
+    """(year, month) of a header cell: a date, « MM.YY» or «за <месяц> <год>»."""
+    if isinstance(cell, (datetime, date)):
+        return cell.year, cell.month
+    text = _clean(cell).lower()
+    m = re.fullmatch(r"(\d{2})\.(\d{2})", text)
+    if m:
+        yy = int(m.group(2))
+        return (1900 + yy if yy >= 90 else 2000 + yy), int(m.group(1))
+    m = re.fullmatch(r"(?:за\s+)?([а-я]+)\s+(\d{4})(?:\s*г\.?)?", text)
+    if m and m.group(1) in RU_MONTHS:
+        return int(m.group(2)), RU_MONTHS[m.group(1)]
+    return None
+
+
+def _iso(ym: tuple[int, int]) -> str:
+    return f"{ym[0]:04d}-{ym[1]:02d}-01"
+
+
+def parse_loans_stock(grid: list[list]) -> dict[str, dict[str, float]]:
+    """{indicator id: {as-at date: million KZT}}: the tenge and foreign-currency rows under «кредиты бизнесу» and
+    «кредиты населению»; the header row's dates are the as-at dates (the API's report_date)."""
+    header = next((r for r in grid[:10] if sum(isinstance(c, (datetime, date)) for c in r) >= 12), None)
+    if header is None:
+        _structural("no header row of dates in the first ten rows", LOANS_FILE_TITLE)
+    out: dict[str, dict[str, float]] = {}
+    block = None
+    for row in grid:
+        label = _clean(row[1] if len(row) > 1 else "").lower()
+        if label in LOANS_ROWS:
+            block = LOANS_ROWS[label]
+            continue
+        if block and label in ("в национальной валюте", "в иностранной валюте"):
+            ind = block[0] if label == "в национальной валюте" else block[1]
+            if ind in out:
+                _structural(f"two rows «{label}» under the block of {ind}", LOANS_FILE_TITLE)
+            out[ind] = {_iso(_month(h)): float(v) for h, v in zip(header, row)
+                        if isinstance(h, (datetime, date)) and isinstance(v, (int, float))}
+    missing = sorted({i for pair in LOANS_ROWS.values() for i in pair} - set(out))
+    if missing:
+        _structural(f"rows not found: {missing}", LOANS_FILE_TITLE)
+    return out
+
+
+def parse_loan_rates_issued(grid: list[list]) -> dict[str, dict[str, float]]:
+    """{indicator id: {month: %}} from the sheet «Ставки вознаграждения* по кредитам, выданным БВУ», tenge columns; the
+    key is the month the loans were issued (the API dates it a month later)."""
+    header = next((i for i, r in enumerate(grid[:10]) if sum(_month(c) is not None for c in r[1:]) >= 12), None)
+    if header is None:
+        _structural("no header row of months", LOAN_RATES_FILE_TITLE)
+    currency = next((r for r in grid[header + 1:header + 4] if any(_clean(c).lower() in TENGE_LABELS for c in r)), None)
+    if currency is None:
+        _structural("no row of currencies (KZT / СКВ) under the months", LOAN_RATES_FILE_TITLE)
+    cols, current = {}, None
+    for j, cell in enumerate(grid[header]):
+        current = _month(cell) or current
+        if current and j < len(currency) and _clean(currency[j]).lower() in TENGE_LABELS:
+            cols[j] = _iso(current)
+    out: dict[str, dict[str, float]] = {}
+    for ind, label in LOAN_RATE_ROWS.items():
+        hits = [r for r in grid if _clean(r[0] if r else "").lower().rstrip("*") == label]
+        if len(hits) != 1:
+            _structural(f"{len(hits)} rows «{label}»", LOAN_RATES_FILE_TITLE)
+        out[ind] = {d: float(hits[0][j]) for j, d in cols.items() if j < len(hits[0]) and isinstance(hits[0][j], (int, float))}
+    return out
+
+
+def parse_lending_rate(grid: list[list]) -> dict[str, float]:
+    """{month: %} of «По всем кредитам:», tenge, from the sheet «Ставки» of the current year's analytics file."""
+    header = next((i for i, r in enumerate(grid[:10]) if sum(_month(c) is not None for c in r) >= 1
+                   and any(_clean(c).lower().startswith("за ") for c in r)), None)
+    if header is None:
+        _structural("no row of months «за <месяц> <год>»", "sheet «Ставки»")
+    cols, current = {}, None
+    for j, cell in enumerate(grid[header]):
+        current = _month(cell) or current
+        below = grid[header + 1][j] if j < len(grid[header + 1]) else None
+        if current and _clean(below).lower() == "в национальной валюте":
+            cols[j] = _iso(current)
+    rows = [r for r in grid if _clean(r[0] if r else "").lower().startswith("по всем кредитам")]
+    if not cols or len(rows) != 1:
+        _structural(f"{len(cols)} tenge columns, {len(rows)} rows «По всем кредитам»", "sheet «Ставки»")
+    return {d: float(rows[0][j]) for j, d in cols.items() if j < len(rows[0]) and isinstance(rows[0][j], (int, float))}
+
+
+def loans_stock() -> tuple[dict[str, dict[str, float]], str]:
+    content, url = _site_file(LOANS_PAGE, LOANS_FILE_TITLE, "LOANS_STOCK_SITE_FILE")
+    grids = _grids(content)
+    return parse_loans_stock(next(iter(grids.values()))), url
+
+
+def loan_rates_issued() -> tuple[dict[str, dict[str, float]], str]:
+    content, url = _site_file(LOANS_PAGE, LOAN_RATES_FILE_TITLE, "LOAN_RATES_ISSUED_SITE_FILE")
+    sheet = next((g for g in _grids(content).values() if g and _clean(g[0][0]) == LOAN_RATES_SHEET_TITLE), None)
+    if sheet is None:
+        _structural(f"no sheet titled «{LOAN_RATES_SHEET_TITLE}»", url)
+    return parse_loan_rates_issued(sheet), url
+
+
+def lending_rate() -> tuple[dict[str, float], str]:
+    content, url = _site_file(LOANS_ANALYTICS_PAGE, LOANS_ANALYTICS_TITLE, "LOANS_ANALYTICS_SITE_FILE", exact=False)
+    grids = _grids(content)
+    if "Ставки" not in grids:
+        _structural(f"no sheet «Ставки»; sheets {list(grids)}", url)
+    return parse_lending_rate(grids["Ставки"]), url
+
+
+def household_deposits(today: date | None = None) -> tuple[dict[str, dict[str, float]], str]:
+    """{indicator id: {as-at date: million KZT}} from the page's records: the month of reporting_date is the month whose end
+    the stock refers to, dated the first day of the next month as the API does."""
+    today = today or date.today()
+    key = "HOUSEHOLD_DEPOSITS_RECORDS"
+    if key not in _PAGES:
+        params = {"beginMount": 1, "beginYear": today.year - 2, "endMount": 12, "endYear": today.year}
+        resp = _get(HOUSEHOLD_DEPOSITS_RECORDS, params)
+        raw_store.save_raw_bytes(SOURCE, key, today, "json", resp.content)
+        raw_store.write_download_manifest(SOURCE, key, today, {
+            "downloaded_at": datetime.now().isoformat(), "source_url": HOUSEHOLD_DEPOSITS_RECORDS, "params": params,
+            "read_by": "HOUSEHOLD_DEPOSITS_* (fallback while data.nationalbank.kz does not answer)"})
+        _PAGES[key] = resp.text
+    records = json.loads(_PAGES[key])
+    if not isinstance(records, list) or not records or "reporting_date" not in records[0] \
+            or not set(HOUSEHOLD_DEPOSITS_FIELDS.values()) <= set(records[0]):
+        _structural("the records no longer carry reporting_date and " + ", ".join(HOUSEHOLD_DEPOSITS_FIELDS.values()),
+                    HOUSEHOLD_DEPOSITS_RECORDS)
+    out: dict[str, dict[str, float]] = {k: {} for k in HOUSEHOLD_DEPOSITS_FIELDS}
+    for r in records:
+        d = next_month_start(str(r["reporting_date"]))
+        for ind, field in HOUSEHOLD_DEPOSITS_FIELDS.items():
+            if r.get(field) not in (None, ""):
+                if d in out[ind]:
+                    _structural(f"two records fall on {d}", HOUSEHOLD_DEPOSITS_RECORDS)
+                out[ind][d] = float(r[field])
+    return out, HOUSEHOLD_DEPOSITS_RECORDS
+
+
+def inflation_expectations() -> tuple[dict[str, float], str]:
+    """{survey month: median expected inflation over the next 12 months, %} from the survey file, unrounded."""
+    from fetchers import nbk_expectations
+    content, url = _site_file(INFLATION_EXPECTATIONS_PAGE, INFLATION_EXPECTATIONS_TITLE, "INFLATION_EXPECTATIONS_SITE_FILE",
+                              exact=False)
+    out = {r["date"]: r["value"] for r in nbk_expectations.household_records(content) if r["item_code"] == "MEDIAN.EXPECTED_12M"}
+    if not out:
+        _structural("no MEDIAN.EXPECTED_12M in the survey file", url)
+    return out, url
+
+
+def extend_series(indicator_id: str, stored: dict[str, float], site: dict[str, float], tolerance: float) -> tuple[list[dict], list[str]]:
+    """The stored series plus the site's dates after its last one. Every shared date must agree within `tolerance`:
+    a disagreement means a wrong row or column, or a revision the fallback must not paper over."""
+    if not stored:
+        raise validation.StructuralChangeError(f"nbk/{indicator_id}: no stored series to extend")
+    shared = sorted(set(stored) & set(site))
+    differ = [(d, stored[d], site[d]) for d in shared if abs(stored[d] - site[d]) > tolerance]
+    if not shared or differ:
+        raise validation.StructuralChangeError("\n".join([
+            f"STRUCTURAL CHANGE DETECTED in nbk/{indicator_id} (site fallback)",
+            f"WHAT CHANGED: {len(differ)} of {len(shared)} shared dates differ" + (f", first {differ[0]}" if differ else ""),
+            "EXPECTED: the site equal to the stored API series on every shared date",
+            "ACTION REQUIRED: compare the site with the API before extending the series"]))
+    last = max(stored)
+    added = sorted(d for d in site if d > last)
+    merged = {**stored, **{d: site[d] for d in added}}
+    return [{"date": d, "value": v} for d, v in sorted(merged.items())], added

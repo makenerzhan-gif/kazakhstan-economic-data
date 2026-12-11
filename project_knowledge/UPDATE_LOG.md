@@ -762,3 +762,29 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
 - The run took 2 hours because kase.kz answered 504 Gateway Time-out and connect timeouts for TONIA, SWAP_1D, the GS yield curve,
   KZ_EUROBOND_YIELD and KASE_INDICES (retried before giving up); NBK's API was still down (155 datasets not requested).
 
+
+## 2026-12-11 -- NBK site fallback for loans, deposits, loan rates and inflation expectations (user: «делай резервные пути сейчас»)
+
+- The API (data.nationalbank.kz) has not answered since 2026-11-30. Thirteen more series now fall back to NBK's main site when
+  it does not answer (no connection, timeout, 5xx; a 4xx is raised), in `scripts/fetchers/nbk_site_fallback.py`
+  («loans, deposits, expectations») with the wrappers `_api_or_site` / `_series_from_site` in `fetchers/nbk.py`:
+  - LOANS_BUSINESS_KZT/_FX, LOANS_INDIVIDUALS_KZT/_FX (form 445): file «Кредиты банковского сектора экономике»
+    (https://nationalbank.kz/ru/news/kredity-bankovskogo-sektora-ekonomike), 2022-01 on, header dates = report_date;
+    equal to the stored API series on all 45 shared dates.
+  - LOAN_RATE_ISSUED_LEGAL_KZT/_INDIVIDUAL_KZT (form 486): file «Ставки вознаграждения по кредитам, выданным БВУ» on the same
+    page, 1997-01 on (currency labels «KZT» to 10.21, «в нац.валюте» from 11.21); equal on all 335 shared months to the API's
+    six decimals, so the site's figure is rounded to six.
+  - LENDING_RATE (form 27): sheet «Ставки», row «По всем кредитам», of the current year's file «Кредиты банковского сектора
+    экономике, январь-…» (https://nationalbank.kz/ru/news/banking-sector-loans-to-economy-analytics); October 2026
+    20.4190303856 = the API.
+  - HOUSEHOLD_DEPOSITS_{FIXED_TERM,DEMAND,SAVING}_{KZT,FX} (form 261): records of «Вклады населения в банках Казахстана»,
+    month of reporting_date = report_date of the next month; equal on all 46 shared months.
+  - INFLATION_EXPECTATIONS (form 305): MEDIAN.EXPECTED_12M of the survey file (as INFLATION_EXPECTATIONS_SURVEY) rounded to
+    one decimal; equal on all 129 shared months.
+- Every fallback keeps the stored API series, checks every shared date (a disagreement stops the series) and adds only the dates
+  after the last stored one; the three rate series (date_basis next_period_start) go a month forward before the merge, as fresh
+  API records would. Dry run with the API marked down (2026-12-11): November 2026 added to the four loan and six deposit series
+  and to INFLATION_EXPECTATIONS (11.4 %); the rates had no month beyond the API's yet. `tests/test_nbk_site_fallback_credit.py`.
+  1116 tests pass.
+- Not covered: the item-level datasets of the same forms (LOANS_*_BY_*, LOAN_RATES_BY_*), the business survey, the balance of
+  payments, external debt and the other API-only series.
