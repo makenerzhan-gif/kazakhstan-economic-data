@@ -4172,6 +4172,8 @@ def cpi_publication_series(measure: str, item: str) -> dict[str, float]:
 
 def extend_from_publication(indicator_id: str, records: list[dict], publication: dict[str, float]) -> tuple[list[dict], str]:
     """(records with the publication's months after Taldau's last added, note)."""
+    if not publication:
+        return records, ""
     own = {r["date"]: float(r["value"]) for r in records}
     last = max(own)
     shared = sorted(set(own) & set(publication))[-CPI_PUBLICATION_CHECK_MONTHS:]

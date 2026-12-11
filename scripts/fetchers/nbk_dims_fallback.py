@@ -1,0 +1,406 @@
+"""Site fallbacks for NBK item-level datasets (config/dims.yaml) while the open-data API does not answer (added 2026-12-11).
+
+update_dims calls `fallback(ds, exc)` when an nbk dataset's fetcher fails because data.nationalbank.kz did not answer
+(nbk._api_down). A dataset with an entry in SOURCES is then read from NBK's main site: the stored series is kept, the
+site's figures are checked against it on every shared (date, region, item) and only the dates after the last stored one
+are added, with the item names already stored. A dataset without an entry fails as before.
+
+Sources (checked against the stored API datasets on 2026-12-11):
+  LOAN_RATES_BY_MATURITY (form 486) -- file «Ставки вознаграждения по кредитам, выданным БВУ», sheet «Ставки
+      вознаграждения* по кредитам, выданным БВУ»: legal entities / individuals, all maturities and each bucket, tenge and
+      foreign currency, 1997 on. Dated by the month of issue, as stored.
+  LOAN_RATES_BY_PURPOSE (form 27) -- sheet «Ставки» of the current year's file «Кредиты банковского сектора экономике,
+      январь-…» (page «Кредиты банковского сектора экономике (аналитическое представление)»): all loans, business by size and
+      short/long term, households by purpose and term, tenge and foreign currency. Equal on all 337 shared points
+      2026-01..2026-10; the sheet has no term split of households' «прочие цели» (HH.OTHER.ST/.LT), which are absent from
+      the months it adds.
+  LOANS_ISSUED_BY_INDUSTRY (form 493), LOANS_STOCK_BY_INDUSTRY (form 488) -- file «Кредиты банковского сектора субъектам
+      предпринимательства по видам экономической деятельности (по расширенной классификации), январь-…» on the same page
+      (sheets «Выдано», «Остатки», «Просрочка»; industry, its three sub-groups, agriculture, construction, transport,
+      communication, trade, other, and their overdue debt), households and totals from the analytics file and from
+      «Кредиты банковского сектора экономике». Equal on all 120 and 254 shared points 2026-01..2026-11 (to 1 mln KZT).
+      The stock's split by bank / non-bank (STB, NON_BANK) is not on the site and is absent from the months added.
+  GOV_SECURITIES_OUTSTANDING_BY_TYPE, GOV_SECURITIES_PRIMARY_AUCTIONS, NATIONAL_FUND_DOMESTIC_OPERATIONS, PENSION_FUND_FLOWS_YTD --
+      from the records, tables and workbooks described in fetchers/nbk_scalar_fallback.py (3 030, 643, 90 and 154 shared
+      points equal).
+Not covered, no site source with the same breakdown: LOANS_ISSUED_BY_PURPOSE and LOANS_STOCK_BY_PURPOSE (the site's
+purposes are grouped differently: «приобретение автотранспорта» apart, housing with new construction), LOANS_BY_CREDITOR_TYPE
+and LOANS_MICROFINANCE_* (the site's «Кредиты экономике в расширенном определении» has no borrower split by creditor),
+LOAN_PORTFOLIO_QUALITY (form 47).
+"""
+from __future__ import annotations
+
+import re
+from datetime import date
+
+from fetchers import nbk_site_fallback as site
+from lib import dims, validation
+
+# ------------------------------------------------------------------------------------------------------------- parsers
+MATURITY_ROWS = {"до 1 месяца": "M0_1", "от 1 до 3 месяцев": "M1_3", "от 3 месяцев до 1 года": "M3_12",
+                 "от 1 года до 3 лет": "Y1_3_OLD", "от 1 года до 5 лет": "Y1_5", "свыше 3 лет": "Y3_OLD", "свыше 5 лет": "Y5"}
+SUBJECT_ROWS = {"юридическим лицам": "LEGAL", "физическим лицам": "HH"}
+FX_LABELS = ("скв", "в ин.валюте", "в иностранной валюте")
+
+
+def parse_rates_by_maturity(grid: list[list]) -> dict[tuple[str, str], float]:
+    """{(month of issue, item code): %} from the sheet «Ставки вознаграждения* по кредитам, выданным БВУ»; item codes
+    <KZT|FX>.<LEGAL|HH>.<ALL|maturity> as in LOAN_RATES_BY_MATURITY."""
+    header = next((i for i, r in enumerate(grid[:10]) if sum(site._month(c) is not None for c in r[1:]) >= 12), None)
+    if header is None:
+        site._structural("no header row of months", "LOAN_RATES_BY_MATURITY")
+    currency = next((r for r in grid[header + 1:header + 4] if any(site._clean(c).lower() in site.TENGE_LABELS for c in r)), None)
+    if currency is None:
+        site._structural("no row of currencies under the months", "LOAN_RATES_BY_MATURITY")
+    cols, current = {}, None
+    for j, cell in enumerate(grid[header]):
+        current = site._month(cell) or current
+        lab = site._clean(currency[j]).lower() if j < len(currency) else ""
+        if current and (lab in site.TENGE_LABELS or lab in FX_LABELS):
+            cols[j] = (site._iso(current), "KZT" if lab in site.TENGE_LABELS else "FX")
+    out: dict[tuple[str, str], float] = {}
+    subject = None
+    for row in grid[header + 2:]:
+        label = site._clean(row[0] if row else "").lower().rstrip("*").strip()
+        if label in SUBJECT_ROWS:
+            subject, bucket = SUBJECT_ROWS[label], "ALL"
+        elif subject and label in MATURITY_ROWS:
+            bucket = MATURITY_ROWS[label]
+        else:
+            continue
+        for j, (month, cur) in cols.items():
+            v = row[j] if j < len(row) else None
+            if isinstance(v, (int, float)):
+                out[(month, f"{cur}.{subject}.{bucket}")] = float(v)
+    if not {k[1] for k in out} >= {"KZT.LEGAL.ALL", "KZT.HH.ALL", "FX.LEGAL.ALL", "FX.HH.ALL"}:
+        site._structural("the all-maturity rows of legal entities and individuals were not found", "LOAN_RATES_BY_MATURITY")
+    return out
+
+
+PURPOSE_PARENTS = (("по всем кредитам", "ALL"), ("по кредитам, выданным субъектам предпринимательства", "BUS"),
+                   ("субъектам малого предпринимательства", "BUS.SMALL"), ("субъектам среднего предпринимательства", "BUS.MEDIUM"),
+                   ("субъектам крупного предпринимательства", "BUS.LARGE"), ("по кредитам, выданным населению", "HH"),
+                   ("по ипотечным займам", "HH.MORTGAGE"), ("по займам на потребительские цели", "HH.CONSUMER"),
+                   ("по займам на прочие цели", "HH.OTHER"))
+TERM_ROWS = {"краткосрочные": "ST", "долгосрочные": "LT"}
+
+
+def parse_rates_by_purpose(grid: list[list]) -> dict[tuple[str, str], float]:
+    """{(month, item code): %} from the sheet «Ставки» of the analytics file; item codes <KZT|FX>.<code>[.ST|.LT] as in
+    LOAN_RATES_BY_PURPOSE. The maturity-bucket rows (до 1 месяца ...) are not in that dataset and are skipped."""
+    header = next((i for i, r in enumerate(grid[:10]) if any(site._clean(c).lower().startswith("за ") for c in r)), None)
+    if header is None:
+        site._structural("no row of months «за <месяц> <год>»", "LOAN_RATES_BY_PURPOSE")
+    cols, current = {}, None
+    for j, cell in enumerate(grid[header]):
+        current = site._month(cell) or current
+        lab = site._clean(grid[header + 1][j]).lower() if j < len(grid[header + 1]) else ""
+        if current and lab in ("в национальной валюте", "в иностранной валюте"):
+            cols[j] = (site._iso(current), "KZT" if "национальной" in lab else "FX")
+    out: dict[tuple[str, str], float] = {}
+    parent = None
+    for row in grid[header + 2:]:
+        label = site._clean(row[0] if row else "").lower().rstrip(":").strip()
+        code = next((c for p, c in PURPOSE_PARENTS if label.startswith(p)), None)
+        if code:
+            parent = code
+        elif label in TERM_ROWS and parent not in (None, "ALL", "BUS", "HH"):
+            code = f"{parent}.{TERM_ROWS[label]}"
+        else:
+            continue
+        for j, (month, cur) in cols.items():
+            v = row[j] if j < len(row) else None
+            if isinstance(v, (int, float)):
+                out[(month, f"{cur}.{code}")] = float(v)
+    if not {k[1] for k in out} >= {"KZT.ALL", "KZT.BUS", "KZT.HH", "KZT.HH.MORTGAGE"}:
+        site._structural("rows «По всем кредитам», business, households or mortgages not found", "LOAN_RATES_BY_PURPOSE")
+    return out
+
+
+# Loans by industry (forms 493 and 488). The file «Кредиты банковского сектора субъектам предпринимательства по видам
+# экономической деятельности (по расширенной классификации), январь-…» has sheets «Выдано» (issued in the month, columns
+# «MM.YY» with «Сумма» / «%» under each), «Остатки» and «Просрочка» (stock and overdue, columns «DD.MM.YY», as at); each
+# sheet repeats the industry rows in blocks (all, then short- and long-term), and only the first block is read. Households
+# and the totals come from the analytics file (sheets «Выдано», «Просрочка») and from «Кредиты банковского сектора экономике».
+INDUSTRY_ROWS = ((r"^промышленность$", "INDUSTRY"), (r"^1\. горнодобывающая", "INDUSTRY.MINING"),
+                 (r"^2\. обрабатывающая", "INDUSTRY.MANUFACTURING"), (r"^3\. прочие отрасли промышленности", "INDUSTRY.OTHER_INDUSTRY"),
+                 (r"^сельское, лесное и рыбное", "AGRICULTURE"), (r"^строительство$", "CONSTRUCTION"),
+                 (r"^транспорт и складирование", "TRANSPORT"), (r"^информация и связь", "COMMUNICATION"),
+                 (r"^оптовая и розничная торговля; ремонт", "TRADE"), (r"^другие", "OTHER"))
+RU_GENITIVE = {"января": 1, "февраля": 2, "марта": 3, "апреля": 4, "мая": 5, "июня": 6, "июля": 7, "августа": 8,
+               "сентября": 9, "октября": 10, "ноября": 11, "декабря": 12}
+
+
+def _short_date(cell) -> str | None:
+    """«01.11.26» / «01.01.26*» (as at) or «10.26» (month) -> ISO first of month; «на 1 ноября 2026 года» too."""
+    text = site._clean(cell).lower()
+    m = re.fullmatch(r"(\d{2})\.(\d{2})\.(\d{2})\*?", text)
+    if m:
+        return f"20{m.group(3)}-{m.group(2)}-01"
+    m = re.fullmatch(r"(\d{2})\.(\d{2})", text)
+    if m:
+        return f"20{m.group(2)}-{m.group(1)}-01"
+    m = re.fullmatch(r"на 1 ([а-я]+) (\d{4}) года\*?", text)
+    if m and m.group(1) in RU_GENITIVE:
+        return f"{m.group(2)}-{RU_GENITIVE[m.group(1)]:02d}-01"
+    return None
+
+
+def parse_industry_sheet(grid: list[list], suffix: str = "") -> dict[tuple[str, str], float]:
+    """{(date, item code + suffix): million KZT} from the first block of one sheet of the industry file."""
+    header = next((i for i, r in enumerate(grid[:10]) if sum(_short_date(c) is not None for c in r) >= 3), None)
+    if header is None:
+        site._structural("no header row of dates", "loans by industry")
+    below = grid[header + 1] if header + 1 < len(grid) else []
+    cols = {}
+    for j, cell in enumerate(grid[header]):
+        d = _short_date(cell)
+        under = below[j] if j < len(below) else None
+        if d and (isinstance(under, (int, float)) or site._clean(under).lower() in ("сумма", "")):
+            cols[j] = d
+    out: dict[tuple[str, str], float] = {}
+    started, seen = False, set()
+    for row in grid[header + 1:]:
+        label = site._clean(row[0] if row else "").lower()
+        if label.startswith("всего"):
+            if started:
+                break
+            started = True
+            continue
+        if label.startswith(("краткосрочные", "долгосрочные")):
+            break
+        code = next((c for p, c in INDUSTRY_ROWS if re.search(p, label)), None)
+        if not started or code is None:
+            continue
+        if code in seen:
+            break
+        seen.add(code)
+        for j, d in cols.items():
+            v = row[j] if j < len(row) else None
+            if isinstance(v, (int, float)):
+                out[(d, code + suffix)] = float(v)
+    missing = {c for _, c in INDUSTRY_ROWS} - seen
+    if missing:
+        site._structural(f"industry rows not found: {sorted(missing)}", "loans by industry")
+    return out
+
+
+def _analytics_rows(grid: list[list], rows: dict[str, str], total_column: str) -> dict[tuple[str, str], float]:
+    """{(date, item): value} of the rows whose label starts with a key of `rows`, in the columns headed by a period and
+    `total_column` under it (the all-currency column), from a sheet of the analytics file."""
+    header = next((i for i, r in enumerate(grid[:10]) if any(_short_date(c) or site._month(c) for c in r[1:])), None)
+    if header is None:
+        site._structural("no header row of periods", "analytics file")
+    cols, current = {}, None
+    for j, cell in enumerate(grid[header]):
+        found = _short_date(cell) or (site._iso(site._month(cell)) if site._month(cell) else None)
+        current = found or current
+        under = site._clean(grid[header + 1][j]).lower() if j < len(grid[header + 1]) else ""
+        if found and under.startswith(total_column):
+            cols[j] = found
+    out: dict[tuple[str, str], float] = {}
+    for row in grid[header + 2:]:
+        label = site._clean(row[0] if row else "").lower()
+        code = next((c for p, c in rows.items() if label.startswith(p)), None)
+        if code:
+            for j, d in cols.items():
+                v = row[j] if j < len(row) else None
+                if isinstance(v, (int, float)):
+                    out.setdefault((d, code), float(v))
+    if {c for _, c in out} != set(rows.values()):
+        site._structural(f"rows not found: {sorted(set(rows.values()) - {c for _, c in out})}", "analytics file")
+    return out
+
+
+# ------------------------------------------------------------------------------------------------------------ sources
+def _rates_by_maturity() -> tuple[dict, str]:
+    content, url = site._site_file(site.LOANS_PAGE, site.LOAN_RATES_FILE_TITLE, "LOAN_RATES_ISSUED_SITE_FILE")
+    sheet = next((g for g in site._grids(content).values() if g and site._clean(g[0][0]) == site.LOAN_RATES_SHEET_TITLE), None)
+    if sheet is None:
+        site._structural(f"no sheet titled «{site.LOAN_RATES_SHEET_TITLE}»", url)
+    return parse_rates_by_maturity(sheet), url
+
+
+def _rates_by_purpose() -> tuple[dict, str]:
+    content, url = site._site_file(site.LOANS_ANALYTICS_PAGE, site.LOANS_ANALYTICS_TITLE, "LOANS_ANALYTICS_SITE_FILE", exact=False)
+    grids = site._grids(content)
+    if "Ставки" not in grids:
+        site._structural(f"no sheet «Ставки»; sheets {list(grids)}", url)
+    return parse_rates_by_purpose(grids["Ставки"]), url
+
+
+LOANS_INDUSTRY_TITLE = "Кредиты банковского сектора субъектам предпринимательства по видам экономической деятельности"
+
+
+def _industry_file() -> tuple[dict[str, list[list]], str]:
+    content, url = site._site_file(site.LOANS_ANALYTICS_PAGE, LOANS_INDUSTRY_TITLE, "LOANS_INDUSTRY_SITE_FILE", exact=False)
+    grids = site._grids(content)
+    if not {"Выдано", "Остатки", "Просрочка"} <= set(grids):
+        site._structural(f"sheets «Выдано», «Остатки», «Просрочка» expected; found {list(grids)}", url)
+    return grids, url
+
+
+def _analytics_file() -> tuple[dict[str, list[list]], str]:
+    content, url = site._site_file(site.LOANS_ANALYTICS_PAGE, site.LOANS_ANALYTICS_TITLE, "LOANS_ANALYTICS_SITE_FILE", exact=False)
+    return site._grids(content), url
+
+
+def _loans_issued_by_industry() -> tuple[dict, str]:
+    grids, url = _industry_file()
+    analytics, _ = _analytics_file()
+    values = parse_industry_sheet(grids["Выдано"])
+    values.update(_analytics_rows(analytics["Выдано"], {"всего кредиты выданные": "TOTAL", "кредиты, выданные населению": "HOUSEHOLDS"},
+                                  "всего за месяц"))
+    return values, url
+
+
+def _loans_stock_by_industry() -> tuple[dict, str]:
+    grids, url = _industry_file()
+    analytics, _ = _analytics_file()
+    values = parse_industry_sheet(grids["Остатки"])
+    overdue = parse_industry_sheet(grids["Просрочка"], ".OVERDUE")
+    values.update({k: v for k, v in overdue.items() if not k[1].startswith("INDUSTRY.") or k[1] == "INDUSTRY.OVERDUE"})
+    values.update(_analytics_rows(analytics["Просрочка"], {"просроченная задолженность по кредитам": "OVERDUE",
+                                                           "по кредитам населению": "HOUSEHOLDS.OVERDUE"}, "всего"))
+    stock, _ = site.loans_stock()
+    for d, v in stock["LOANS_INDIVIDUALS_KZT"].items():
+        if d in stock["LOANS_INDIVIDUALS_FX"]:
+            values[(d, "HOUSEHOLDS")] = v + stock["LOANS_INDIVIDUALS_FX"][d]
+    return values, url
+
+
+# Government securities (forms 430 and 17), from the records of NBK's statistics pages (fetchers/nbk_scalar_fallback.py):
+#   GOV_SECURITIES_OUTSTANDING_BY_TYPE -- «Структура валюты ГЦБ в обращении», million KZT at the end of the month (stored as
+#       at the next month's first day); TOTAL is the sum of the instruments, as stored (the page's own total_gs is rounded
+#       separately and once off by 29 999). Equal on all 202 shared dates 2010-02..2026-11; a null on the page is a stored 0.
+#   GOV_SECURITIES_PRIMARY_AUCTIONS -- «Первичный рынок ценных бумаг», fields <instrument>_<months>; an instrument's total and
+#       TOTAL are sums of the terms, NBK notes (nsc_sheet_music) and other (icb_120). 459 leaf cells equal to rounding.
+GS_STOCK_FIELDS = {"st_notes_nbk_volume": "NBK_NOTES", "mekkam_volume": "MEKKAM", "meokam_volume": "MEOKAM",
+                   "meykam_volume": "MEUKAM", "meyjkam_volume": "MEUZKAM", "meakam_volume": "MEAKAM", "meikam_volume": "MEIKAM",
+                   "metikam": "METIKAM", "metickam": "METICKAM", "myikam_volume": "MUIKAM", "maokam_volume": "MAOKAM",
+                   "maoko_volume": "MAOKO", "nso_volume": "SAVINGS_BONDS", "m_c_b_t_m_t": "MUNICIPAL"}
+
+
+def gs_stock_values(records: list[dict]) -> dict[tuple[str, str], float]:
+    missing = [f for f in GS_STOCK_FIELDS if records and f not in records[0]]
+    if missing:
+        site._structural(f"fields not in the records: {missing}", "GOV_SECURITIES_OUTSTANDING_BY_TYPE")
+    out: dict[tuple[str, str], float] = {}
+    for r in records:
+        d = site.next_month_start(str(r["reporting_date"])[:7] + "-01")
+        values = {item: float(r[f]) if r.get(f) not in (None, "") else 0.0 for f, item in GS_STOCK_FIELDS.items()}
+        if not any(values.values()):
+            continue
+        out.update({(d, item): v for item, v in values.items()})
+        out[(d, "TOTAL")] = sum(values.values())
+    return out
+
+
+def gs_primary_values(records: list[dict]) -> dict[tuple[str, str], float]:
+    out: dict[tuple[str, str], float] = {}
+    for r in records:
+        d = str(r["reporting_date"])[:7] + "-01"
+        total = 0.0
+        for field, v in r.items():
+            if v in (None, "") or not isinstance(v, (int, float)):
+                continue
+            if field == "nsc_sheet_music":
+                out[(d, "NBK_NOTES")] = float(v)
+            elif field == "icb_120":
+                out[(d, "OTHER")] = float(v)
+            else:
+                m = re.fullmatch(r"([a-z]+)_(\d+)", field)
+                if not m:
+                    continue
+                instrument = m.group(1).upper()
+                out[(d, f"{instrument}.T{m.group(2)}M")] = float(v)
+                out[(d, instrument)] = out.get((d, instrument), 0.0) + float(v)
+            total += float(v)
+        if total:
+            out[(d, "TOTAL")] = total
+    return out
+
+
+def _nf_operations() -> tuple[dict, str]:
+    from fetchers import nbk_scalar_fallback as scalar
+    return scalar.nf_values()
+
+
+def _pension_flows() -> tuple[dict, str]:
+    from fetchers import nbk_scalar_fallback as scalar
+    values, url = scalar.pension_savings()
+    return {k: v for k, v in values.items() if k[1] != "ASSETS"}, url
+
+
+def _gs_stock() -> tuple[dict, str]:
+    from fetchers import nbk_scalar_fallback as scalar
+    return gs_stock_values(scalar.page_records("GS_STOCK")), scalar.RECORDS_PAGES["GS_STOCK"]
+
+
+def _gs_primary() -> tuple[dict, str]:
+    from fetchers import nbk_scalar_fallback as scalar
+    return gs_primary_values(scalar.page_records("GS_PRIMARY")), scalar.RECORDS_PAGES["GS_PRIMARY"]
+
+
+# dataset id -> (reader returning ({(date, item): value}, url), tolerance, decimals the API publishes or None, description)
+SOURCES = {
+    "LOAN_RATES_BY_MATURITY": (_rates_by_maturity, 1e-5, 6, "NBK's file «Ставки вознаграждения по кредитам, выданным БВУ»"),
+    "LOAN_RATES_BY_PURPOSE": (_rates_by_purpose, 1e-6, None,
+                              "sheet «Ставки» of NBK's file «Кредиты банковского сектора экономике, январь-…»"),
+    "LOANS_ISSUED_BY_INDUSTRY": (_loans_issued_by_industry, 1.0, None,
+                                 f"NBK's file «{LOANS_INDUSTRY_TITLE} …» (sheet «Выдано») and the analytics file (households, total)"),
+    "LOANS_STOCK_BY_INDUSTRY": (_loans_stock_by_industry, 1.0, None,
+                                f"NBK's file «{LOANS_INDUSTRY_TITLE} …» (sheets «Остатки», «Просрочка»), the analytics file "
+                                "(overdue of households and in all) and «Кредиты банковского сектора экономике» (households)"),
+    "NATIONAL_FUND_DOMESTIC_OPERATIONS": (_nf_operations, 0.5, None,
+                                          "the tables of NBK's page «Операции Национального фонда …» (current year)"),
+    "PENSION_FUND_FLOWS_YTD": (_pension_flows, 0.001, None, "NBK's file «Сведения по пенсионным накоплениям …_<год>»"),
+    "GOV_SECURITIES_OUTSTANDING_BY_TYPE": (_gs_stock, 0.5, None, "the records of NBK's page «Структура валюты ГЦБ в обращении»"),
+    "GOV_SECURITIES_PRIMARY_AUCTIONS": (_gs_primary, 3.0, None, "the records of NBK's page «Первичный рынок ценных бумаг» "
+                                        "(whole millions; instrument totals and TOTAL summed from the terms)"),
+}
+
+
+# ------------------------------------------------------------------------------------------------------------- merge
+def extend_dims(ds_id: str, stored: list[dict], site_values: dict[tuple[str, str], float], tolerance: float,
+                ndigits: int | None = None) -> tuple[list[dict], list[str]]:
+    """Stored national records plus the site's dates after the last stored date. Every shared (date, item) must agree
+    within `tolerance`; an item the store has never had is not added (no name, and possibly a different concept)."""
+    if not stored:
+        raise validation.StructuralChangeError(f"nbk/{ds_id}: no stored dataset to extend")
+    if ndigits is not None:
+        site_values = {k: round(v, ndigits) for k, v in site_values.items()}
+    own = {(r["date"], r["item_code"]): float(r["value"]) for r in stored if (r.get("region") or dims.NATIONAL) == dims.NATIONAL}
+    shared = sorted(set(own) & set(site_values))
+    differ = [(k, own[k], site_values[k]) for k in shared if abs(own[k] - site_values[k]) > tolerance]
+    if not shared or differ:
+        raise validation.StructuralChangeError("\n".join([
+            f"STRUCTURAL CHANGE DETECTED in nbk/{ds_id} (site fallback)",
+            f"WHAT CHANGED: {len(differ)} of {len(shared)} shared points differ" + (f", first {differ[0]}" if differ else ""),
+            "EXPECTED: the site equal to the stored API dataset on every shared point",
+            "ACTION REQUIRED: compare the site with the API before extending the dataset"]))
+    names = {}
+    for r in sorted(stored, key=lambda r: r["date"]):
+        names[r["item_code"]] = r["item_name"]
+    last = max(r["date"] for r in stored)
+    added = sorted((d, item) for d, item in site_values if d > last and item in names)
+    records = [{k: (float(v) if k == "value" else v) for k, v in r.items() if k != "transformation"} for r in stored]
+    records += [{"date": d, "region": dims.NATIONAL, "item_code": item, "item_name": names[item], "value": site_values[(d, item)]}
+                for d, item in added]
+    return records, sorted({d for d, _ in added})
+
+
+def has_fallback(ds_id: str) -> bool:
+    return ds_id in SOURCES
+
+
+def fallback(ds: dict, exc: Exception) -> tuple[list[dict], dict]:
+    reader, tolerance, ndigits, what = SOURCES[ds["id"]]
+    values, url = reader()
+    records, added = extend_dims(ds["id"], dims.load_processed(ds["id"]), values, tolerance, ndigits)
+    return records, {
+        "frequency": ds["frequency"], "source_url": url, "dataset_id": f"site fallback for formId={ds.get('form_id', '')}",
+        "note": f"{ds.get('note', '')} The API did not answer ({type(exc).__name__}) on {date.today().isoformat()}: the stored "
+                f"dataset is kept and {', '.join(added) or 'no date'} added from {what} (equal to the API on every shared point, "
+                "checked in this run); the API's figures replace them when it answers again.".strip(),
+    }
