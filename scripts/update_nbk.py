@@ -13,6 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib import periods, metadata, pipeline_logging, processed_store, revisions, validation  # noqa: E402
 from fetchers import nbk as nbk_fetchers  # noqa: E402
+from fetchers import nbk_scalar_fallback  # noqa: E402
 
 AGENCY = "nbk"
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -321,6 +322,17 @@ def _load_old_processed(indicator_id: str) -> list[dict]:
         return list(csv.DictReader(f))
 
 
+def _fetch(indicator_id: str, fetch) -> tuple[list[dict], dict]:
+    """The indicator's fetcher; for one with a site source (fetchers/nbk_scalar_fallback.py), NBK's statistical files
+    when the open-data API does not answer."""
+    try:
+        return fetch()
+    except Exception as exc:  # noqa: BLE001
+        if nbk_scalar_fallback.has_fallback(indicator_id) and nbk_fetchers._api_down(exc):
+            return nbk_scalar_fallback.fallback(indicator_id, exc, _indicator_meta(indicator_id))
+        raise
+
+
 def run(run_logger: pipeline_logging.RunLogger) -> None:
     today = date.today()
     for indicator_id in INDICATOR_IDS:
@@ -335,7 +347,7 @@ def run(run_logger: pipeline_logging.RunLogger) -> None:
             continue
 
         try:
-            records, manifest_info = fetch()
+            records, manifest_info = _fetch(indicator_id, fetch)
         except validation.StructuralChangeError as exc:
             run_logger.log(pipeline_logging.LogEntry(
                 timestamp=datetime.now().isoformat(),

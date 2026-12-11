@@ -1,0 +1,296 @@
+"""Site fallbacks for NBK scalar series read from NBK's statistical xlsx files while the open-data API does not answer
+(added 2026-12-11; the API has not answered since 2026-11-30).
+
+update_nbk calls `fallback(indicator_id, exc, meta)` when an indicator's fetcher fails because data.nationalbank.kz did
+not answer (nbk._api_down) and the indicator has an entry in SOURCES. The site's series is read in the STORED dating (the
+covered period for flows, as at for stocks), merged with the stored series (`merge_release`), and returned in the API's
+dating (one period later for a `date_basis: next_period_start` indicator), because update_nbk applies the date basis to
+every fetched record.
+
+Sources (scripts/fetchers/nbk.py NBK_XLSX_FILES; each equal to the stored API series on every shared date, checked
+2026-12-11, to 0.01 USD million or 1e-4 for ratios; the API keeps float32, hence differences up to 0.008):
+  ED          «Внешний долг Республики Казахстан на …», sheet «1. стандартное представление», by line code: EXTERNAL_DEBT (1),
+              _SHORT_TERM (2), _LONG_TERM (3), _GOV_LOANS_LT (15), _BANKS_SECURITIES_LT (41), _BANKS_LOANS_LT (42),
+              _OTHER_SECURITIES_LT (55); 86-103 shared quarters.
+  ED_ANALYTIC same file, sheet «2. аналитическое представление» (forms 348-351), codes 6-27; 50 shared quarters each.
+  PSDS        «Внешний долг государственного сектора в расширенном определении на …», sheet «динамика с 3кв2014»:
+              PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT (28), _INTERCOMPANY (29); 48 shared quarters.
+  IIP         «Международная инвестиционная позиция … (стандартное представление …)»: IIP_NET (1), IIP_ASSETS (2),
+              IIP_LIABILITIES (141).
+  BOP         «Платежный баланс Республики Казахстан за период с 2000 …», sheet «2. Аналитический ПБ», IMF codes: current
+              account, goods, services, primary and secondary income, financial account; 86-106 shared quarters.
+  BOP_PARAMS  same file, sheet «4. Параметры ПБ» (forms 485, 469): reserves and the National Fund, import cover, shares of
+              GDP. Stocks and import cover are dated as at the first day of the NEXT quarter, shares of GDP (stocks over
+              the GDP of four quarters, as the API stores them) on the quarter itself.
+  FDI_FLOWS   «Прямые инвестиции по направлению вложения (позиция на конец периода, потоки за период …)», sheet «2.ПИ потоки
+              за период», line 20 «Прямые инвестиции в Казахстан (чистый приток)»: FDI_NET_INFLOW; 86 shared quarters.
+NBK's preliminary estimates (BoP for 9 months, external debt at the next quarter) are not read: the API never carried them.
+"""
+from __future__ import annotations
+
+import json
+import re
+from datetime import date, datetime
+
+from fetchers import nbk, nbk_site_fallback as site
+from lib import periods, raw_store, validation
+
+REVISABLE = 12          # a release may revise this many latest stored dates; earlier ones must be equal
+
+
+def _next_quarter(d: str) -> str:
+    return periods.shift_forward_one_period(d, "quarterly")
+
+
+def _line(key: str, line: int):
+    def read():
+        rows, url = nbk._nbk_xlsx_rows(key)
+        return nbk.nbk_stock_by_line(rows, line), url
+    return read
+
+
+def _bop(key: str, code: str, as_at_next_quarter: bool = False):
+    def read():
+        rows, url = nbk._nbk_xlsx_rows(key)
+        values = nbk.nbk_bop_by_code(rows, code)
+        return ({_next_quarter(d): v for d, v in values.items()} if as_at_next_quarter else values), url
+    return read
+
+
+ROMAN = {"I": 1, "II": 4, "III": 7, "IV": 10}
+
+
+def fdi_flows_by_line(rows: list[list], line: int) -> dict[str, float]:
+    """{quarter's first day: USD million} of the row whose code (column B) starts with `line`, from a sheet whose header
+    holds «I-05» … «II-26» (yearly columns, plain integers, are skipped)."""
+    hdr = next((r for r in rows if sum(bool(re.fullmatch(r"\s*(I|II|III|IV)-\d\d\s*", str(c))) for c in r if c is not None) >= 4), None)
+    row = next((r for r in rows if len(r) > 1 and r[1] is not None and str(r[1]).split("=")[0].strip() == str(line)), None)
+    if hdr is None or row is None:
+        return {}
+    out = {}
+    for h, v in zip(hdr, row):
+        m = re.fullmatch(r"\s*(I|II|III|IV)-(\d\d)\s*", str(h)) if h is not None else None
+        if m and isinstance(v, (int, float)):
+            out[f"20{m.group(2)}-{ROMAN[m.group(1)]:02d}-01"] = float(v)
+    return out
+
+
+def _fdi(line: int):
+    def read():
+        rows, url = nbk._nbk_xlsx_rows("FDI_FLOWS")
+        return fdi_flows_by_line(rows, line), url
+    return read
+
+
+# Statistics pages whose table comes from a «records» JSON (one dict per month, short field keys; only the year and month
+# of reporting_date mean anything). Checked 2026-12-11 against the stored API series:
+#   KASE_{USD,EUR,RUB,CNY}_VOLUME (form 35) -- «Итоги торгов на Казахстанской фондовой бирже (KASE)», v_e_t_p_<cur>, USD and
+#       RUB in whole millions, EUR and CNY in whole thousands of the currency; 23 shared months equal to rounding.
+#   GOV_SECURITIES_MEUKAM (form 309) -- «Структура валюты ГЦБ в обращении», meykam_volume, million KZT, stock at the end of
+#       the month (stored as at the next month's first day); 202 shared months equal.
+#   GOV_SECURITIES_SECONDARY_NBK_NOTES (form 16) -- «Вторичный рынок ценных бумаг», nsc_sheet_music, million KZT; 47 equal.
+RECORDS_PAGES = {
+    "KASE": "https://nationalbank.kz/ru/tradingresultskase/itogi-torgov-na-kazahstanskoy-fondovoy-birzhe-KASE-",
+    "GS_STOCK": "https://nationalbank.kz/ru/structuresecurities/struktura-valyuty-gcb-v-obrashchenii",
+    "GS_SECONDARY": "https://nationalbank.kz/ru/secondarygovernment/vtorichnyy-rynok-cennyh-bumag",
+}
+_RECORDS: dict[str, list[dict]] = {}
+
+
+def page_records(key: str) -> list[dict]:
+    """The records of a statistics page, all years, downloaded and archived once per process."""
+    if key not in _RECORDS:
+        today = date.today()
+        params = {"beginMount": 1, "beginYear": 1990, "endMount": 12, "endYear": today.year}
+        resp = site._get(RECORDS_PAGES[key] + "/records", params)
+        raw_store.save_raw_bytes("nbk", f"SITE_RECORDS_{key}", today, "json", resp.content)
+        raw_store.write_download_manifest("nbk", f"SITE_RECORDS_{key}", today, {
+            "downloaded_at": datetime.now().isoformat(), "source_url": RECORDS_PAGES[key] + "/records", "params": params,
+            "read_by": "site fallback while data.nationalbank.kz does not answer"})
+        data = json.loads(resp.text)
+        if not isinstance(data, list) or not data or "reporting_date" not in data[0]:
+            site._structural("the records are not a list of dicts with reporting_date", RECORDS_PAGES[key])
+        _RECORDS[key] = data
+    return _RECORDS[key]
+
+
+def records_series(records: list[dict], field: str, scale: float = 1.0, as_at_next_month: bool = False) -> dict[str, float]:
+    """{stored date: value} of one field: the month of reporting_date, or the next month's first day for a stock."""
+    if records and field not in records[0]:
+        site._structural(f"no field {field!r} in the records", field)
+    out: dict[str, float] = {}
+    for r in records:
+        if r.get(field) in (None, ""):
+            continue
+        d = str(r["reporting_date"])[:7] + "-01"
+        d = site.next_month_start(d) if as_at_next_month else d
+        if d in out:
+            site._structural(f"two records fall on {d}", field)
+        out[d] = float(r[field]) * scale
+    return out
+
+
+def _rec(key: str, field: str, scale: float = 1.0, as_at_next_month: bool = False):
+    def read():
+        return records_series(page_records(key), field, scale, as_at_next_month), RECORDS_PAGES[key]
+    return read
+
+
+# OTC FX market (form 41) -- the current year's file «Внебиржевые операции, январь - <месяц> <год>» (xls) on NBK's page
+# «Внебиржевые операции»: one sheet per month titled «Ежемесячные сведения по внебиржевым операциям за <месяц> <год>»,
+# a block per currency («1. USD/KZT», in 2022 «1. USD») whose row «N.1. Межбанковские операции,всего» gives the volume
+# bought (column B, million units of the currency) and the weighted rate of purchases (column D). Equal to the stored API
+# series on 46 of 47 months 2022-12..2026-10 to 1e-6; February 2023 is rounded on the site (0.05 / 0.005).
+OTC_PAGE = "https://nationalbank.kz/ru/news/vnebirzhevye-operacii-"
+OTC_TITLE = "Внебиржевые операции, январь"
+RU_MONTH_STEMS = (("январ", 1), ("феврал", 2), ("март", 3), ("апрел", 4), ("ма", 5), ("июн", 6), ("июл", 7), ("август", 8),
+                  ("сентябр", 9), ("октябр", 10), ("ноябр", 11), ("декабр", 12))
+
+
+def parse_otc_sheet(grid: list[list]) -> dict[tuple[str, str], float]:
+    """{(VOL|RATE, currency): value} of one monthly sheet, keyed with the month: {(month, 'VOL.USD'): ...}."""
+    title = site._clean(grid[0][0] if grid and grid[0] else "").lower()
+    m = re.search(r"за\s+([а-я]+)\s+(\d{4})", title)
+    if not m:
+        return {}
+    month = next((n for stem, n in sorted(RU_MONTH_STEMS, key=lambda x: -len(x[0])) if m.group(1).startswith(stem)), None)
+    if month is None:
+        return {}
+    d = f"{m.group(2)}-{month:02d}-01"
+    out, cur = {}, None
+    for row in grid[1:]:
+        label = site._clean(row[0] if row else "")
+        head = re.fullmatch(r"\d\.\s*([A-Z]{3})(?:/KZT)?", label)
+        if head:
+            cur = head.group(1)
+            continue
+        if cur and re.match(r"\d\.1\.\s*Межбанковские операции,\s*всего", label):
+            vol, rate = (row[1] if len(row) > 1 else None), (row[3] if len(row) > 3 else None)
+            if isinstance(vol, (int, float)) and isinstance(rate, (int, float)):
+                out[(d, f"VOL.{cur}")], out[(d, f"RATE.{cur}")] = float(vol), float(rate)
+            cur = None
+    return out
+
+
+def otc_values() -> tuple[dict[tuple[str, str], float], str]:
+    content, url = site._site_file(OTC_PAGE, OTC_TITLE, "OTC_SITE_FILE", exact=False)
+    out: dict[tuple[str, str], float] = {}
+    for grid in site._grids(content).values():
+        out.update(parse_otc_sheet(grid))
+    if not out:
+        site._structural("no monthly sheet with the interbank rows", url)
+    return out, url
+
+
+def _otc(item: str):
+    def read():
+        values, url = otc_values()
+        return {d: v for (d, k), v in values.items() if k == item}, url
+    return read
+
+
+ED_ANALYTIC_CODES = {"EXTERNAL_DEBT_DUE_WITHIN_YEAR": 6, "EXTERNAL_DEBT_GENERAL_GOVERNMENT": 8, "EXTERNAL_DEBT_CENTRAL_BANK": 9,
+                     "EXTERNAL_DEBT_BANKS": 10, "EXTERNAL_DEBT_OTHER_SECTORS": 11, "EXTERNAL_DEBT_EX_INTERCOMPANY": 13,
+                     "EXTERNAL_DEBT_STATE_CONTROLLED": 16, "EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED": 17,
+                     "EXTERNAL_DEBT_PRIVATE_SECTOR": 18, "EXTERNAL_DEBT_GOV_GUARANTEED": 19, "EXTERNAL_DEBT_PUBLIC_SECTOR": 20,
+                     "EXTERNAL_DEBT_SDR": 22, "EXTERNAL_DEBT_CURRENCY_DEPOSITS": 23, "EXTERNAL_DEBT_DEBT_SECURITIES": 24,
+                     "EXTERNAL_DEBT_LOANS": 25, "EXTERNAL_DEBT_TRADE_CREDITS": 26, "EXTERNAL_DEBT_OTHER_LIABILITIES": 27}
+USD = 0.01
+RATIO = 1e-4
+
+# indicator id -> (reader returning ({stored date: value}, url), tolerance, what)
+SOURCES: dict[str, tuple] = {
+    "EXTERNAL_DEBT": (_line("ED", 1), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 1"),
+    "EXTERNAL_DEBT_SHORT_TERM": (_line("ED", 2), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 2"),
+    "EXTERNAL_DEBT_LONG_TERM": (_line("ED", 3), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 3"),
+    "EXTERNAL_DEBT_GOV_LOANS_LT": (_line("ED", 15), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 15"),
+    "EXTERNAL_DEBT_BANKS_SECURITIES_LT": (_line("ED", 41), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 41"),
+    "EXTERNAL_DEBT_BANKS_LOANS_LT": (_line("ED", 42), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 42"),
+    "EXTERNAL_DEBT_OTHER_SECURITIES_LT": (_line("ED", 55), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 55"),
+    **{ind: (_line("ED_ANALYTIC", code), USD,
+             f"NBK's file «Внешний долг Республики Казахстан на …», sheet «2. аналитическое представление», code {code}")
+       for ind, code in ED_ANALYTIC_CODES.items()},
+    "PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT": (_line("PSDS", 28), USD,
+                                             "NBK's file «Внешний долг государственного сектора в расширенном определении», code 28"),
+    "PRIVATE_EXTERNAL_DEBT_INTERCOMPANY": (_line("PSDS", 29), USD,
+                                           "NBK's file «Внешний долг государственного сектора в расширенном определении», code 29"),
+    "IIP_NET": (_line("IIP", 1), USD, "NBK's file «Международная инвестиционная позиция …», line 1"),
+    "IIP_ASSETS": (_line("IIP", 2), USD, "NBK's file «Международная инвестиционная позиция …», line 2"),
+    "IIP_LIABILITIES": (_line("IIP", 141), USD, "NBK's file «Международная инвестиционная позиция …», line 141"),
+    "CURRENT_ACCOUNT_BALANCE": (_bop("BOP", "BCA_BP6_USD"), USD, "NBK's balance-of-payments file, code BCA_BP6_USD"),
+    "BOP_GOODS_BALANCE": (_bop("BOP", "BG_BP6_USD"), USD, "NBK's balance-of-payments file, code BG_BP6_USD"),
+    "BOP_SERVICES_BALANCE": (_bop("BOP", "BS_BP6_USD"), USD, "NBK's balance-of-payments file, code BS_BP6_USD"),
+    "BOP_PRIMARY_INCOME": (_bop("BOP", "BIP_BP6_USD"), USD, "NBK's balance-of-payments file, code BIP_BP6_USD"),
+    "BOP_SECONDARY_INCOME": (_bop("BOP", "BIS_BP6_USD"), USD, "NBK's balance-of-payments file, code BIS_BP6_USD"),
+    "FINANCIAL_ACCOUNT_BALANCE": (_bop("BOP", "BFA2_BP6_USD"), USD, "NBK's balance-of-payments file, code BFA2_BP6_USD"),
+    "RESERVES_AND_NATIONAL_FUND": (_bop("BOP_PARAMS", "BFRAE_BFNFE_BP6_USD", True), USD,
+                                   "NBK's balance-of-payments file, sheet «4. Параметры ПБ», code BFRAE_BFNFE_BP6_USD"),
+    "RESERVES_AND_NF_IMPORT_COVER": (_bop("BOP_PARAMS", "BFRAE_BFNFE_BMG_BMS_M_BP6_USD", True), RATIO,
+                                     "NBK's balance-of-payments file, sheet «4. Параметры ПБ», code BFRAE_BFNFE_BMG_BMS_M_BP6_USD"),
+    "RESERVES_IMPORT_COVER": (_bop("BOP_PARAMS", "BFRAE_BMG_BMS_M_BP6_USD", True), RATIO,
+                              "NBK's balance-of-payments file, sheet «4. Параметры ПБ», code BFRAE_BMG_BMS_M_BP6_USD"),
+    "RESERVES_AND_NF_GDP_SHARE": (_bop("BOP_PARAMS", "BFRAE_BFNFE_BP6_GDP_USD"), RATIO,
+                                  "NBK's balance-of-payments file, sheet «4. Параметры ПБ», code BFRAE_BFNFE_BP6_GDP_USD"),
+    "NATIONAL_FUND_GDP_SHARE": (_bop("BOP_PARAMS", "BFNFE_BP6_GDP_USD"), RATIO,
+                                "NBK's balance-of-payments file, sheet «4. Параметры ПБ», code BFNFE_BP6_GDP_USD"),
+    "RESERVE_ASSETS_GDP_SHARE": (_bop("BOP_PARAMS", "BFRAE_BP6_GDP_USD"), RATIO,
+                                 "NBK's balance-of-payments file, sheet «4. Параметры ПБ», code BFRAE_BP6_GDP_USD"),
+    "BOP_OVERALL_BALANCE_GDP_SHARE": (_bop("BOP_PARAMS", "BFRAOB_BP6_GDP_USD"), RATIO,
+                                      "NBK's balance-of-payments file, sheet «4. Параметры ПБ», code BFRAOB_BP6_GDP_USD"),
+    "FDI_NET_INFLOW": (_fdi(20), USD, "NBK's file «Прямые инвестиции по направлению вложения …», sheet «2.ПИ потоки за период», line 20"),
+    "KASE_USD_VOLUME": (_rec("KASE", "v_e_t_p_usd", 1e6), 0.5e6, "the records of NBK's page «Итоги торгов на KASE» (whole millions)"),
+    "KASE_RUB_VOLUME": (_rec("KASE", "v_e_t_p_rub", 1e6), 0.5e6, "the records of NBK's page «Итоги торгов на KASE» (whole millions)"),
+    "KASE_EUR_VOLUME": (_rec("KASE", "v_e_t_p_eur", 1e3), 500.0, "the records of NBK's page «Итоги торгов на KASE» (whole thousands)"),
+    "KASE_CNY_VOLUME": (_rec("KASE", "v_e_t_p_cny", 1e3), 500.0, "the records of NBK's page «Итоги торгов на KASE» (whole thousands)"),
+    "GOV_SECURITIES_MEUKAM": (_rec("GS_STOCK", "meykam_volume", 1.0, True), 0.5,
+                              "the records of NBK's page «Структура валюты ГЦБ в обращении» (whole millions)"),
+    "GOV_SECURITIES_SECONDARY_NBK_NOTES": (_rec("GS_SECONDARY", "nsc_sheet_music"), 0.5,
+                                           "the records of NBK's page «Вторичный рынок ценных бумаг» (whole millions)"),
+    **{f"FX_OTC_VOLUME_{c}": (_otc(f"VOL.{c}"), 0.05, "NBK's file «Внебиржевые операции, январь - …», interbank purchases")
+       for c in ("USD", "EUR", "RUB")},
+    **{f"EXCHANGE_RATE_{c}_OTC": (_otc(f"RATE.{c}"), 0.005, "NBK's file «Внебиржевые операции, январь - …», interbank purchases")
+       for c in ("USD", "EUR", "RUB")},
+}
+
+
+def merge_release(indicator_id: str, stored: dict[str, float], site: dict[str, float], tolerance: float) -> tuple[dict[str, float], list[str], list[str]]:
+    """(merged series, dates added, dates revised). A new release may revise the latest REVISABLE stored dates (NBK's
+    regular revisions of the last quarters); every earlier shared date must be equal within `tolerance`, or the series
+    stops: a disagreement deep in the history means a wrong row, not a revision."""
+    if not stored or not site:
+        raise validation.StructuralChangeError(f"nbk/{indicator_id} (site fallback): {'no stored series' if not stored else 'nothing read from the site'}")
+    recent = set(sorted(stored)[-REVISABLE:])
+    shared = sorted(set(stored) & set(site))
+    old_differ = [(d, stored[d], site[d]) for d in shared if d not in recent and abs(stored[d] - site[d]) > tolerance]
+    if len(shared) < 4 or old_differ:
+        raise validation.StructuralChangeError("\n".join([
+            f"STRUCTURAL CHANGE DETECTED in nbk/{indicator_id} (site fallback)",
+            f"WHAT CHANGED: {len(shared)} shared dates; {len(old_differ)} of those before the latest {REVISABLE} differ"
+            + (f", first {old_differ[0]}" if old_differ else ""),
+            "EXPECTED: the site equal to the stored API series on every date but the latest revisable ones",
+            "ACTION REQUIRED: check the row read from the NBK file before trusting it"]))
+    revised = [d for d in shared if d in recent and abs(stored[d] - site[d]) > tolerance]
+    added = sorted(d for d in site if d > max(stored))
+    merged = {**stored, **{d: site[d] for d in revised + added}}
+    return merged, added, revised
+
+
+def has_fallback(indicator_id: str) -> bool:
+    return indicator_id in SOURCES
+
+
+def fallback(indicator_id: str, exc: Exception, meta: dict) -> tuple[list[dict], dict]:
+    reader, tolerance, what = SOURCES[indicator_id]
+    site, url = reader()
+    stored = nbk._load_processed_series(indicator_id)
+    merged, added, revised = merge_release(indicator_id, stored, site, tolerance)
+    frequency = meta.get("frequency", "quarterly")
+    if meta.get("date_basis") == periods.NEXT_PERIOD_START:        # back to the API's dating; update_nbk shifts it again
+        merged = {periods.shift_forward_one_period(d, frequency): v for d, v in merged.items()}
+    note = (f"The API did not answer ({type(exc).__name__}): the stored API series is kept; "
+            f"added {', '.join(added) or 'no date'}"
+            + (f", revised {', '.join(revised)}" if revised else "")
+            + f" from {what} (equal to the API on every earlier shared date, checked in this run); "
+              "the API's figures replace them when it answers again.")
+    return [{"date": d, "value": v} for d, v in sorted(merged.items())], {
+        "frequency": frequency, "source_url": url, "dataset_id": "site fallback (nbk xlsx)", "note": note}

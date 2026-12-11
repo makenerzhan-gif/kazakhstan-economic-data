@@ -4393,8 +4393,18 @@ NBK_XLSX_FILES = {  # key: (section page, regex on the link text, sheet)
             r"стандартное представление", "1.МИП стандартное представление"),
     "ED": ("https://nationalbank.kz/ru/news/vneshniy-dolg",
            r"^Внешний долг Республики Казахстан на", "1. стандартное представление"),
+    # read by the site fallbacks (fetchers/nbk_scalar_fallback.py, added 2026-12-11)
+    "ED_ANALYTIC": ("https://nationalbank.kz/ru/news/vneshniy-dolg",
+                    r"^Внешний долг Республики Казахстан на", "2. аналитическое представление"),
+    "BOP_PARAMS": ("https://nationalbank.kz/ru/news/platezhnyy-balans-vn-sektora",
+                   r"^Платежный баланс Республики Казахстан за период с 2000", "4. Параметры ПБ"),
+    "PSDS": ("https://nationalbank.kz/ru/news/vneshniy-dolg-gosudarstvennogo-sektora-v-rasshirennom-opredelenii",
+             r"^Внешний долг государственного сектора в расширенном определении на", "динамика с 3кв2014"),
+    "FDI_FLOWS": ("https://nationalbank.kz/ru/news/pryamye-investicii-po-napravleniyu-vlozheniya",
+                  r"^Прямые инвестиции по направлению вложения \(позиция на конец периода", "2.ПИ потоки за период"),
 }
 _NBK_XLSX_CACHE: dict[str, tuple[list[list], str]] = {}
+_NBK_XLSX_FILE_CACHE: dict[tuple[str, str], tuple[bytes, str]] = {}   # one download per file, whatever the sheets read
 XLSX_SPLICE_TOLERANCE = 0.01   # USD million
 
 
@@ -4406,6 +4416,9 @@ def _nbk_xlsx_rows(key: str) -> tuple[list[list], str]:
     import io
     import openpyxl
     page, pattern, sheet = NBK_XLSX_FILES[key]
+    if (page, pattern) in _NBK_XLSX_FILE_CACHE:
+        content, url = _NBK_XLSX_FILE_CACHE[(page, pattern)]
+        return _nbk_xlsx_sheet(key, content, url, sheet)
     resp = requests.get(page, headers=HEADERS, timeout=120)
     resp.raise_for_status()
     url = None
@@ -4426,7 +4439,14 @@ def _nbk_xlsx_rows(key: str) -> tuple[list[list], str]:
     path = raw_store.save_raw_bytes(SOURCE, f"NBK_XLSX_{key}", today, "xlsx", r.content)
     raw_store.write_download_manifest(SOURCE, f"NBK_XLSX_{key}", today, {
         "downloaded_at": datetime.now().isoformat(), "source_url": url, "page_url": page, "raw_file": path.name})
-    wb = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True, data_only=True)
+    _NBK_XLSX_FILE_CACHE[(page, pattern)] = (r.content, url)
+    return _nbk_xlsx_sheet(key, r.content, url, sheet)
+
+
+def _nbk_xlsx_sheet(key: str, content: bytes, url: str, sheet: str) -> tuple[list[list], str]:
+    import io
+    import openpyxl
+    wb = openpyxl.load_workbook(io.BytesIO(content), read_only=True, data_only=True)
     if sheet not in wb.sheetnames:
         raise validation.StructuralChangeError("\n".join([
             f"STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_{key}",
@@ -4459,7 +4479,7 @@ def nbk_bop_by_code(rows: list[list], code: str) -> dict[str, float]:
     half-year columns (no Roman numeral) are skipped."""
     years_i = next(i for i, r in enumerate(rows) if sum(bool(re.fullmatch(r"\s*(19|20)\d\d(\.0)?\s*", str(c))) for c in r if c is not None) >= 4)
     years, quarters = rows[years_i], rows[years_i + 1]
-    row = next((r for r in rows if len(r) > 1 and isinstance(r[1], str) and r[1].strip() == code), None)
+    row = next((r for r in rows if len(r) > 1 and isinstance(r[1], str) and re.sub(r"\s+", "", r[1]) == code), None)
     if row is None:
         return {}
     out, year = {}, None
