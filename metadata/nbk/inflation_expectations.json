@@ -9,7 +9,7 @@
   "unit": "%",
   "currency": "",
   "geography": "Kazakhstan (national)",
-  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept and 2026-11-01 added from MEDIAN.EXPECTED_12M of NBK's survey file «Результаты опроса по инфляционным ожиданиям», rounded to one decimal as the API publishes it (equal to the API on every shared date, checked in this run); the API's figure replaces it when the API answers again.",
+  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept and no date added from MEDIAN.EXPECTED_12M of NBK's survey file «Результаты опроса по инфляционным ожиданиям», rounded to one decimal as the API publishes it (equal to the API on every shared date, checked in this run); the API's figure replaces it when the API answers again.",
   "publication_date": null,
   "last_update_date": "2026-12-11",
   "download_date": "2026-12-11",

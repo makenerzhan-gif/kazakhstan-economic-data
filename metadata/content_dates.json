@@ -380,24 +380,24 @@
   "sha": "bf46f488bb896832"
  },
  "CPI": {
-  "changed": "2026-12-04",
-  "sha": "0d4d2dcd5dcf31f2"
+  "changed": "2026-12-11",
+  "sha": "9f8bb11b4fe2f30e"
  },
  "CPI_FOOD": {
-  "changed": "2026-12-04",
-  "sha": "7b6eee291f74e805"
+  "changed": "2026-12-11",
+  "sha": "99c2c9efbf97b642"
  },
  "CPI_FOOD_YOY": {
-  "changed": "2026-12-04",
-  "sha": "3ac7281d48c5e54f"
+  "changed": "2026-12-11",
+  "sha": "e91c394739a949e8"
  },
  "CPI_NONFOOD": {
-  "changed": "2026-12-04",
-  "sha": "540abf3c93d4290a"
+  "changed": "2026-12-11",
+  "sha": "46caa847acf2f6d2"
  },
  "CPI_NONFOOD_YOY": {
-  "changed": "2026-12-04",
-  "sha": "d42286d7c085176b"
+  "changed": "2026-12-11",
+  "sha": "5dc845031d032b13"
  },
  "CPI_REGULATED_UTILITIES": {
   "changed": "2026-12-04",
@@ -408,12 +408,12 @@
   "sha": "c56c828bbb23e2e5"
  },
  "CPI_SERVICES": {
-  "changed": "2026-12-04",
-  "sha": "ff63de0d09a9e510"
+  "changed": "2026-12-11",
+  "sha": "e0047f61dfa4af05"
  },
  "CPI_SERVICES_YOY": {
-  "changed": "2026-12-04",
-  "sha": "c6ae9c94342ef316"
+  "changed": "2026-12-11",
+  "sha": "44e735dc65ae79d4"
  },
  "CPI_UTILITIES": {
   "changed": "2026-12-04",
@@ -424,12 +424,12 @@
   "sha": "aca752557979b66f"
  },
  "CPI_YOY": {
-  "changed": "2026-12-04",
-  "sha": "6adb5ae6a710607c"
+  "changed": "2026-12-11",
+  "sha": "0b06e3f70620a40c"
  },
  "CPI_YTD": {
-  "changed": "2026-12-04",
-  "sha": "60ddfcc05be01819"
+  "changed": "2026-12-11",
+  "sha": "18b28fef4ae9f0d0"
  },
  "CRUDE_BIRTH_RATE": {
   "changed": "2026-12-04",
@@ -568,20 +568,20 @@
   "sha": "2265ed1faf31b9fc"
  },
  "EXCHANGE_RATE_EUR_OTC": {
-  "changed": "2026-11-30",
-  "sha": "4cfada2d4d7fc4c1"
+  "changed": "2026-12-11",
+  "sha": "4fe0eef33847007f"
  },
  "EXCHANGE_RATE_RUB": {
   "changed": "2026-12-11",
   "sha": "7d6fafdf121392cf"
  },
  "EXCHANGE_RATE_RUB_OTC": {
-  "changed": "2026-11-30",
-  "sha": "a8d965d31b25a725"
+  "changed": "2026-12-11",
+  "sha": "844e9dd2a4168ae2"
  },
  "EXCHANGE_RATE_USD_OTC": {
-  "changed": "2026-11-30",
-  "sha": "46c086e7212747bf"
+  "changed": "2026-12-11",
+  "sha": "24322efce07a6862"
  },
  "EXCISE_TAX_REVENUE": {
   "changed": "2026-12-04",
@@ -848,16 +848,16 @@
   "sha": "1b86275fb936dea5"
  },
  "FX_OTC_VOLUME_EUR": {
-  "changed": "2026-11-30",
-  "sha": "fde626066b91b75a"
+  "changed": "2026-12-11",
+  "sha": "de0cf8bf4839b35e"
  },
  "FX_OTC_VOLUME_RUB": {
-  "changed": "2026-11-30",
-  "sha": "e0e3beaebc930d0c"
+  "changed": "2026-12-11",
+  "sha": "740030a617230e80"
  },
  "FX_OTC_VOLUME_USD": {
-  "changed": "2026-11-30",
-  "sha": "2cd3fe0b2b3b034d"
+  "changed": "2026-12-11",
+  "sha": "230874cd1d790792"
  },
  "FX_RESERVES": {
   "changed": "2026-12-09",
@@ -1032,12 +1032,12 @@
   "sha": "6657ee48e9f25abc"
  },
  "GOV_SECURITIES_MEUKAM": {
-  "changed": "2026-11-30",
-  "sha": "29eccb6f6308ef23"
+  "changed": "2026-12-11",
+  "sha": "22382978154a567c"
  },
  "GOV_SECURITIES_SECONDARY_NBK_NOTES": {
-  "changed": "2026-11-30",
-  "sha": "468e1d6ba0f288bb"
+  "changed": "2026-12-11",
+  "sha": "7f8edb1cbcf2a2f2"
  },
  "GOV_SOCIAL_SPENDING": {
   "changed": "2026-12-04",
@@ -1452,20 +1452,20 @@
   "sha": "0d51b29dc6d6ddb7"
  },
  "KASE_CNY_VOLUME": {
-  "changed": "2026-11-30",
-  "sha": "e4a0f24bb4b6f463"
+  "changed": "2026-12-11",
+  "sha": "eccfd587d2343d4e"
  },
  "KASE_EUR_VOLUME": {
-  "changed": "2026-11-30",
-  "sha": "c9959e57af14fc12"
+  "changed": "2026-12-11",
+  "sha": "f53a88971ef7414b"
  },
  "KASE_RUB_VOLUME": {
-  "changed": "2026-11-30",
-  "sha": "77a5606c7fdf8fa7"
+  "changed": "2026-12-11",
+  "sha": "768819868728dbb6"
  },
  "KASE_USD_VOLUME": {
-  "changed": "2026-11-30",
-  "sha": "5c397a4fb62a291a"
+  "changed": "2026-12-11",
+  "sha": "2daa69e04fbc0dc5"
  },
  "KG_CPI_YOY": {
   "changed": "2026-12-04",
@@ -1700,8 +1700,8 @@
   "sha": "61350ee0893a51cf"
  },
  "NATIONAL_FUND_TRANSFERS": {
-  "changed": "2026-11-30",
-  "sha": "9357f3bb331d5ae5"
+  "changed": "2026-12-11",
+  "sha": "ebd1e064c291e7f6"
  },
  "NBK_DEBT": {
   "changed": "2026-12-04",
@@ -1912,20 +1912,20 @@
   "sha": "a98505e95acb3abf"
  },
  "PAYMENTS_TOTAL_COUNT": {
-  "changed": "2026-11-30",
-  "sha": "35e03df99f71db9d"
+  "changed": "2026-12-11",
+  "sha": "46a0cdc1cfc7e861"
  },
  "PAYMENTS_TOTAL_VALUE": {
-  "changed": "2026-11-30",
-  "sha": "f849640f0699acc7"
+  "changed": "2026-12-11",
+  "sha": "4693301b0f1faefd"
  },
  "PAYMENT_CARDS_COUNT": {
-  "changed": "2026-11-30",
-  "sha": "8cdcc4155e623ab5"
+  "changed": "2026-12-11",
+  "sha": "2e9a0dc2a662a91a"
  },
  "PAYMENT_CARDS_VALUE": {
-  "changed": "2026-11-30",
-  "sha": "61befa6e965b2a05"
+  "changed": "2026-12-11",
+  "sha": "55d1fad69b173204"
  },
  "PENSION_CONTRIBUTIONS_ARREARS": {
   "changed": "2026-12-04",
@@ -2084,8 +2084,8 @@
   "sha": "490e1810d9449644"
  },
  "REMITTANCES_RECEIVED_COUNT": {
-  "changed": "2026-11-30",
-  "sha": "b7883c5ad4243a97"
+  "changed": "2026-12-11",
+  "sha": "22202a484f1b797f"
  },
  "REMITTANCES_RECEIVED_KZT": {
   "changed": "2026-11-30",
@@ -2100,12 +2100,12 @@
   "sha": "de4fdf875892e968"
  },
  "REMITTANCES_SENT": {
-  "changed": "2026-11-30",
-  "sha": "ed476641a873d859"
+  "changed": "2026-12-11",
+  "sha": "1735a15323679f9f"
  },
  "REMITTANCES_SENT_COUNT": {
-  "changed": "2026-11-30",
-  "sha": "148b298f0fd294b1"
+  "changed": "2026-12-11",
+  "sha": "b97e0ab1c25cfc86"
  },
  "REMITTANCES_SENT_KZT": {
   "changed": "2026-11-30",
@@ -2369,7 +2369,7 @@
  },
  "SWAP_1D": {
   "changed": "2026-12-11",
-  "sha": "13c93eb376b4bc1e"
+  "sha": "9510989c1b42e714"
  },
  "TAXES_ON_PRODUCTS": {
   "changed": "2026-12-04",

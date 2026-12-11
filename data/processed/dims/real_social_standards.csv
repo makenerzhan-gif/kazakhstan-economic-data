@@ -333,6 +333,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,REAL_MZP,"Минимальная заработная плата в ценах 2015 года, тенге",30021.221,level
 2026-09-01,national,REAL_MZP,"Минимальная заработная плата в ценах 2015 года, тенге",29842.168,level
 2026-10-01,national,REAL_MZP,"Минимальная заработная плата в ценах 2015 года, тенге",29693.6995,level
+2026-11-01,national,REAL_MZP,"Минимальная заработная плата в ценах 2015 года, тенге",29458.0352,level
 2011-01-01,national,REAL_MIN_PENSION,"Минимальная пенсия в ценах 2015 года, тенге",21073.6664,level
 2011-02-01,national,REAL_MIN_PENSION,"Минимальная пенсия в ценах 2015 года, тенге",20762.2329,level
 2011-03-01,national,REAL_MIN_PENSION,"Минимальная пенсия в ценах 2015 года, тенге",20658.9383,level
@@ -523,6 +524,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,REAL_MIN_PENSION,"Минимальная пенсия в ценах 2015 года, тенге",24387.474,level
 2026-09-01,national,REAL_MIN_PENSION,"Минимальная пенсия в ценах 2015 года, тенге",24242.0219,level
 2026-10-01,national,REAL_MIN_PENSION,"Минимальная пенсия в ценах 2015 года, тенге",24121.4148,level
+2026-11-01,national,REAL_MIN_PENSION,"Минимальная пенсия в ценах 2015 года, тенге",23929.975,level
 1999-01-01,national,REAL_MRP,"МРП в ценах 2015 года, тенге",2580.3617,level
 1999-02-01,national,REAL_MRP,"МРП в ценах 2015 года, тенге",2585.5327,level
 1999-03-01,national,REAL_MRP,"МРП в ценах 2015 года, тенге",2590.7142,level
@@ -857,6 +859,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,REAL_MRP,"МРП в ценах 2015 года, тенге",1527.5504,level
 2026-09-01,national,REAL_MRP,"МРП в ценах 2015 года, тенге",1518.4397,level
 2026-10-01,national,REAL_MRP,"МРП в ценах 2015 года, тенге",1510.8853,level
+2026-11-01,national,REAL_MRP,"МРП в ценах 2015 года, тенге",1498.8941,level
 2015-01-01,national,KAITZ_INDEX,"Индекс Кейтца: МЗП к средней заработной плате квартала, %",18.0077,level
 2015-02-01,national,KAITZ_INDEX,"Индекс Кейтца: МЗП к средней заработной плате квартала, %",18.0077,level
 2015-03-01,national,KAITZ_INDEX,"Индекс Кейтца: МЗП к средней заработной плате квартала, %",18.0077,level

@@ -3029,3 +3029,18 @@ date,region,item_code,item_name,value,transformation
 2026-09-01,national,TOTAL,"Государственные ценные бумаги в обращении, всего (включая ноты НБК)",30079640.0,level
 2026-10-01,national,TOTAL,"Государственные ценные бумаги в обращении, всего (включая ноты НБК)",30481938.0,level
 2026-11-01,national,TOTAL,"Государственные ценные бумаги в обращении, всего (включая ноты НБК)",31256849.0,level
+2026-12-01,national,MAOKAM,MAOKAM,0.0,level
+2026-12-01,national,MAOKO,MAOKO,0.0,level
+2026-12-01,national,MEAKAM,МЕАКАМ,0.0,level
+2026-12-01,national,MEIKAM,МЕIКАМ,0.0,level
+2026-12-01,national,MEKKAM,МЕККАМ,384178.0,level
+2026-12-01,national,MEOKAM,МЕОКАМ,1821881.0,level
+2026-12-01,national,METICKAM,METIСKAM,915694.0,level
+2026-12-01,national,METIKAM,METIKAM,759608.0,level
+2026-12-01,national,MEUKAM,МЕUКАМ,23594075.0,level
+2026-12-01,national,MEUZKAM,МЕUZКАМ,365883.0,level
+2026-12-01,national,MUIKAM,МUIКАМ,223021.0,level
+2026-12-01,national,MUNICIPAL,Государственные ценные бумаги местных исполнительных органов,2157938.0,level
+2026-12-01,national,NBK_NOTES,Краткосрочные ноты Национального Банка,2078476.0,level
+2026-12-01,national,SAVINGS_BONDS,Национальные сберегательные облигации,0.0,level
+2026-12-01,national,TOTAL,"Государственные ценные бумаги в обращении, всего (включая ноты НБК)",32300754.0,level

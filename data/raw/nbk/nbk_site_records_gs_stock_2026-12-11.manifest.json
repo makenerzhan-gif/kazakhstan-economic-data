@@ -1,0 +1,11 @@
+{
+  "downloaded_at": "2026-12-11T09:31:13.920015",
+  "source_url": "https://nationalbank.kz/ru/structuresecurities/struktura-valyuty-gcb-v-obrashchenii/records",
+  "params": {
+    "beginMount": 1,
+    "beginYear": 1990,
+    "endMount": 12,
+    "endYear": 2026
+  },
+  "read_by": "site fallback while data.nationalbank.kz does not answer"
+}

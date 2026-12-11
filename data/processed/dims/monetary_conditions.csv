@@ -405,6 +405,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,CPI_YOY,"Инфляция за 12 месяцев, %",9.8,level
 2026-09-01,national,CPI_YOY,"Инфляция за 12 месяцев, %",9.3,level
 2026-10-01,national,CPI_YOY,"Инфляция за 12 месяцев, %",9.2,level
+2026-11-01,national,CPI_YOY,"Инфляция за 12 месяцев, %",9.2,level
 2016-01-01,national,EXPECTED_INFLATION,"Ожидаемая населением инфляция на 12 месяцев (медиана), %",13.8,level
 2016-02-01,national,EXPECTED_INFLATION,"Ожидаемая населением инфляция на 12 месяцев (медиана), %",12.9,level
 2016-03-01,national,EXPECTED_INFLATION,"Ожидаемая населением инфляция на 12 месяцев (медиана), %",10.0,level
@@ -799,6 +800,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,REAL_BASE_EX_POST,"Реальная базовая ставка ex post (по фактической инфляции за 12 месяцев), %",6.3297,level
 2026-09-01,national,REAL_BASE_EX_POST,"Реальная базовая ставка ex post (по фактической инфляции за 12 месяцев), %",6.4501,level
 2026-10-01,national,REAL_BASE_EX_POST,"Реальная базовая ставка ex post (по фактической инфляции за 12 месяцев), %",6.3822,level
+2026-11-01,national,REAL_BASE_EX_POST,"Реальная базовая ставка ex post (по фактической инфляции за 12 месяцев), %",5.9982,level
 2016-01-01,national,REAL_TONIA_EX_ANTE,"Реальная TONIA ex ante, %",27.872,level
 2016-02-01,national,REAL_TONIA_EX_ANTE,"Реальная TONIA ex ante, %",2.8698,level
 2016-03-01,national,REAL_TONIA_EX_ANTE,"Реальная TONIA ex ante, %",4.5445,level

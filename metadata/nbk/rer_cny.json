@@ -9,7 +9,7 @@
   "unit": "index, December 2016 = 100",
   "currency": "",
   "geography": "Kazakhstan (national)",
-  "methodology": "Index, December 2016 = 100. The API did not answer (HostUnreachable): the stored series is merged with NBK's site file «Индексы эффективных обменных курсов тенге» (page https://nationalbank.kz/ru/news/indeksy-effektivnyh-obmennyh-kursov); months added: 2026-10-01; months the file revises take its figure.",
+  "methodology": "Index, December 2016 = 100. The API did not answer (HostUnreachable): the stored series is merged with NBK's site file «Индексы эффективных обменных курсов тенге» (page https://nationalbank.kz/ru/news/indeksy-effektivnyh-obmennyh-kursov); months added: none; months the file revises take its figure.",
   "publication_date": null,
   "last_update_date": "2026-12-11",
   "download_date": "2026-12-11",

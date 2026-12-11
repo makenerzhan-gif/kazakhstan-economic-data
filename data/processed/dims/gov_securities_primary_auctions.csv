@@ -642,3 +642,18 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,TOTAL,"Первичные размещения, всего",1837102.1280354504,level
 2026-09-01,national,TOTAL,"Первичные размещения, всего",1943923.7369637804,level
 2026-10-01,national,TOTAL,"Первичные размещения, всего",1456650.3348026301,level
+2026-11-01,national,MEOKAM,MEOKAM,38807.0,level
+2026-11-01,national,MEOKAM.T60M,MEOKAM | 60,38807.0,level
+2026-11-01,national,METICKAM,metickam,113257.0,level
+2026-11-01,national,METICKAM.T48M,metickam | 48,33822.0,level
+2026-11-01,national,METICKAM.T84M,metickam | 84,79435.0,level
+2026-11-01,national,MEUKAM,MEUKAM,354729.0,level
+2026-11-01,national,MEUKAM.T120M,MEUKAM | 120,60628.0,level
+2026-11-01,national,MEUKAM.T156M,MEUKAM | 156,35339.0,level
+2026-11-01,national,MEUKAM.T180M,MEUKAM | 180,126327.0,level
+2026-11-01,national,MEUKAM.T300M,MEUKAM | 300,81582.0,level
+2026-11-01,national,MEUKAM.T72M,MEUKAM | 72,23487.0,level
+2026-11-01,national,MEUKAM.T96M,MEUKAM | 96,27366.0,level
+2026-11-01,national,NBK_NOTES,Ноты НБРК,1126896.0,level
+2026-11-01,national,OTHER,Прочие,28385.0,level
+2026-11-01,national,TOTAL,"Первичные размещения, всего",1662074.0,level
