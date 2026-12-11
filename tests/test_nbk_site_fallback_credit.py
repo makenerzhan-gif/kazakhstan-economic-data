@@ -160,3 +160,14 @@ def test_loans_and_deposits_fall_back_only_when_the_api_does_not_answer(monkeypa
     monkeypatch.setattr(nbk, "_fetch_nbk_exact_row", client_error)
     with pytest.raises(requests.HTTPError):                 # an answer, not an outage: no fallback
         nbk.fetch_household_deposits_fixed_term_kzt()
+
+
+def test_loan_months_missing_inside_the_api_series_are_filled_from_the_site(monkeypatch):
+    api = [{"date": "2022-01-01", "value": 13.4e6}, {"date": "2022-04-01", "value": 13.6e6}]
+    site = {"2022-01-01": 13.4e6, "2022-02-01": 13.45e6, "2022-03-01": 13.5e6, "2022-04-01": 13.6e6, "2022-05-01": 13.7e6}
+    monkeypatch.setattr(fb, "loans_stock", lambda: ({"LOANS_BUSINESS_KZT": site}, "url"))
+    records, manifest = nbk._fill_loan_months("LOANS_BUSINESS_KZT", (api, {"note": "API."}))
+    assert [r["date"] for r in records] == ["2022-01-01", "2022-02-01", "2022-03-01", "2022-04-01"]   # not after the last
+    assert "2022-02..2022-03, 2" in manifest["note"]
+    monkeypatch.setattr(fb, "loans_stock", lambda: ({"LOANS_BUSINESS_KZT": {**site, "2022-04-01": 1.0}}, "url"))
+    assert nbk._fill_loan_months("LOANS_BUSINESS_KZT", (api, {"note": "API."}))[0] == api               # disagreement: no fill

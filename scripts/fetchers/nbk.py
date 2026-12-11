@@ -170,6 +170,35 @@ def _series_from_site(indicator_id: str, exc: Exception, site: dict[str, float],
     }
 
 
+def _fill_loan_months(indicator_id: str, result: tuple[list[dict], dict]) -> tuple[list[dict], dict]:
+    """Months missing inside the form-445 series, from NBK's monthly file «Кредиты банковского сектора экономике»
+    (added 2026-12-11): the API gives only quarter ends for 2022-01..2023-07 (2022-01, -04, -07, -10, 2023-01, -04, -07)
+    and the file every month from 2022-01, equal to the API on all 45 shared dates to 1 mln KZT. Only months strictly
+    between the series' first and last date are added, and only when every shared date agrees; otherwise, or when the
+    site cannot be read, the series is returned as it is (with a warning)."""
+    records, manifest = result
+    try:
+        values, url = nbk_site_fallback.loans_stock()
+    except Exception as exc:  # noqa: BLE001 -- the fill is a supplement; the series stands without it
+        print(f"::warning title=Monthly loans not filled::{indicator_id}: {type(exc).__name__}: {exc}", file=sys.stderr)
+        return result
+    site = values.get(indicator_id, {})
+    own = {r["date"]: float(r["value"]) for r in records}
+    shared = set(own) & set(site)
+    differ = sorted(d for d in shared if abs(own[d] - site[d]) > 1.0)
+    if not shared or differ:
+        print(f"::warning title=Monthly loans not filled::{indicator_id}: {len(differ)} of {len(shared)} shared months differ"
+              f" from {url}", file=sys.stderr)
+        return result
+    gaps = sorted(d for d in site if min(own) < d < max(own) and d not in own)
+    if not gaps:
+        return result
+    filled = sorted(records + [{"date": d, "value": site[d]} for d in gaps], key=lambda r: r["date"])
+    note = (f"{manifest.get('note', '')} Months the API lacks ({gaps[0][:7]}..{gaps[-1][:7]}, {len(gaps)}) from NBK's monthly "
+            f"file «Кредиты банковского сектора экономике» ({url}), equal to the API on all {len(shared)} shared dates.").strip()
+    return filled, {**manifest, "note": note}
+
+
 def _household_deposits_from_site(indicator_id: str, exc: Exception) -> tuple[list[dict], dict]:
     values, url = nbk_site_fallback.household_deposits()
     return _series_from_site(indicator_id, exc, values[indicator_id], url, "HOUSEHOLD_DEPOSITS", 1.0)
@@ -2971,42 +3000,42 @@ def fetch_household_deposits_saving_fx() -> tuple[list[dict], dict]:
 
 def fetch_loans_business_kzt() -> tuple[list[dict], dict]:
     """Bank Loans to Business, Tenge (million KZT, monthly)."""
-    return _api_or_site("LOANS_BUSINESS_KZT", lambda: _fetch_nbk_exact_row(
+    return _fill_loan_months("LOANS_BUSINESS_KZT", _api_or_site("LOANS_BUSINESS_KZT", lambda: _fetch_nbk_exact_row(
         "445", {'period': 'Month', 'type': 'mln. of KZT, end of period', 'creditors': 'Banking sector', 'currency': 'National currency', 'subject_type': 'Business'},
         "LOANS_BUSINESS_KZT",
         "Million KZT, end of month. Outstanding banking-sector loans to BUSINESS borrowers, in TENGE.",
         "monthly",
-    ), lambda exc: _loans_from_site("LOANS_BUSINESS_KZT", exc))
+    ), lambda exc: _loans_from_site("LOANS_BUSINESS_KZT", exc)))
 
 
 def fetch_loans_business_fx() -> tuple[list[dict], dict]:
     """Bank Loans to Business, Foreign Currency (million KZT, monthly)."""
-    return _api_or_site("LOANS_BUSINESS_FX", lambda: _fetch_nbk_exact_row(
+    return _fill_loan_months("LOANS_BUSINESS_FX", _api_or_site("LOANS_BUSINESS_FX", lambda: _fetch_nbk_exact_row(
         "445", {'period': 'Month', 'type': 'mln. of KZT, end of period', 'creditors': 'Banking sector', 'currency': 'Foreign currency', 'subject_type': 'Business'},
         "LOANS_BUSINESS_FX",
         "Million KZT equivalent, end of month. Outstanding banking-sector loans to BUSINESS borrowers, in FOREIGN CURRENCY -- the corporate side of credit dollarization.",
         "monthly",
-    ), lambda exc: _loans_from_site("LOANS_BUSINESS_FX", exc))
+    ), lambda exc: _loans_from_site("LOANS_BUSINESS_FX", exc)))
 
 
 def fetch_loans_individuals_kzt() -> tuple[list[dict], dict]:
     """Bank Loans to Individuals, Tenge (million KZT, monthly)."""
-    return _api_or_site("LOANS_INDIVIDUALS_KZT", lambda: _fetch_nbk_exact_row(
+    return _fill_loan_months("LOANS_INDIVIDUALS_KZT", _api_or_site("LOANS_INDIVIDUALS_KZT", lambda: _fetch_nbk_exact_row(
         "445", {'period': 'Month', 'type': 'mln. of KZT, end of period', 'creditors': 'Banking sector', 'currency': 'National currency', 'subject_type': 'Individuals'},
         "LOANS_INDIVIDUALS_KZT",
         "Million KZT, end of month. Outstanding banking-sector loans to INDIVIDUALS, in TENGE -- Kazakhstan household credit stock.",
         "monthly",
-    ), lambda exc: _loans_from_site("LOANS_INDIVIDUALS_KZT", exc))
+    ), lambda exc: _loans_from_site("LOANS_INDIVIDUALS_KZT", exc)))
 
 
 def fetch_loans_individuals_fx() -> tuple[list[dict], dict]:
     """Bank Loans to Individuals, Foreign Currency (million KZT, monthly)."""
-    return _api_or_site("LOANS_INDIVIDUALS_FX", lambda: _fetch_nbk_exact_row(
+    return _fill_loan_months("LOANS_INDIVIDUALS_FX", _api_or_site("LOANS_INDIVIDUALS_FX", lambda: _fetch_nbk_exact_row(
         "445", {'period': 'Month', 'type': 'mln. of KZT, end of period', 'creditors': 'Banking sector', 'currency': 'Foreign currency', 'subject_type': 'Individuals'},
         "LOANS_INDIVIDUALS_FX",
         "Million KZT equivalent, end of month. Outstanding banking-sector loans to INDIVIDUALS, in FOREIGN CURRENCY (a very small residual stock since FX retail lending was restricted).",
         "monthly",
-    ), lambda exc: _loans_from_site("LOANS_INDIVIDUALS_FX", exc))
+    ), lambda exc: _loans_from_site("LOANS_INDIVIDUALS_FX", exc)))
 
 
 def fetch_loans_microfinance_individuals() -> tuple[list[dict], dict]:

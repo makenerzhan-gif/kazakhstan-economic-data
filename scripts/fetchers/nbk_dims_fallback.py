@@ -342,6 +342,117 @@ def _gs_primary() -> tuple[dict, str]:
     return gs_primary_values(scalar.page_records("GS_PRIMARY")), scalar.RECORDS_PAGES["GS_PRIMARY"]
 
 
+# NBK monetary survey (form 50) -- the monthly records behind «Монетарный обзор Национального Банка» (fetchers/nbk_records.py,
+# survey CB), stocks as at the next month's first day, whole million KZT. Lines 1.1.2, 2.1.2 and 2.2 are subtracted in the
+# survey and published there as positive «Минус» items; the form stores them negative. All 26 lines equal on all 46 shared
+# dates 2023-01..2026-10 within 1.5 mln (line 2 rounds the sum of its parts).
+FORM50_FROM_CB = {"n_e_a": ("1", 1), "n_i_r": ("1.1", 1), "n_i_r_scv": ("1.1.1", 1), "n_i_r_scv_minus": ("1.1.2", -1),
+                  "n_i_r_national_fund": ("1.2", 1), "n_i_r_other_asset": ("1.3", 1), "n_d_a": ("2", 1),
+                  "n_d_a_central_goverment": ("2.1", 1), "n_d_a_requirement": ("2.1.1", 1),
+                  "n_d_a_minus_obligation": ("2.1.2", -1), "n_d_a_fund_national_fund": ("2.2", -1),
+                  "n_d_a_b_r_not_nbk": ("2.3", 1), "n_d_a_r_non_banking": ("2.4", 1), "n_d_a_r_rest_economy": ("2.5", 1),
+                  "n_d_a_r_other_domestic": ("2.6", 1), "l": ("3", 1), "l_monetary_base_narrow": ("3.0.a", 1),
+                  "r_m": ("3.1", 1), "r_m_cash_outside_nbk": ("3.1.1", 1), "r_m_bank_deposit": ("3.1.2", 1),
+                  "r_m_t_d_n_b_f_i": ("3.1.3", 1), "r_m_c_a_s_n_s_o": ("3.1.4", 1), "o_d": ("3.2", 1), "s_e_s": ("3.3", 1),
+                  "c": ("3.4", 1), "f_d": ("3.5", 1)}
+
+
+def _monetary_survey() -> tuple[dict, str]:
+    from fetchers import nbk_records
+    frame = nbk_records.survey_frame("CB", nbk_records.download_records("CB"))
+    out = {(d, line): sign * row[key] for d, row in frame.items() for key, (line, sign) in FORM50_FROM_CB.items() if key in row}
+    return out, nbk_records.SURVEYS["CB"].records_url
+
+
+# FDI gross inflow (forms 286, 287) -- NBK's file «Валовый приток прямых инвестиций в Казахстан от иностранных прямых
+# инвесторов (по видам экономической деятельности резидентов, по странам, в разрезе регионов Казахстана)» on the page «Прямые
+# инвестиции по направлению вложения», quarter columns «N кв YYYY» (annual columns skipped), USD million.
+#   «Лист 1. отрасли»: ОКЭД code in column B (sections as stored; sub-codes per FDI_SUBCODES; «Всего» = TOTAL; G.OTHER = G - GB1).
+#   «Лист 2. страны »: Russian country names in upper case, matched to the stored item names, FDI_COUNTRY_ALIASES otherwise.
+# Equal on all 4 717 and 6 910 stored cells (2005..2026-Q2). The site prints zeros the store leaves out; zeros are not added.
+FDI_PAGE = "https://nationalbank.kz/ru/news/pryamye-investicii-po-napravleniyu-vlozheniya"
+FDI_GROSS_TITLE = "Валовый приток прямых инвестиций в Казахстан от иностранных прямых инвесторов"
+FDI_SUBCODES = {"BA": "B.COAL", "BB": "B.OIL_GAS", "BC": "B.METAL_ORES", "BD": "B.OTHER_MINING", "BE": "B.MINING_SUPPORT",
+                "CA": "C.FOOD", "CB": "C.TEXTILES", "CC": "C.WOOD_PAPER", "CD": "C.REFINING", "CE": "C.CHEMICALS", "CF": "C.PHARMA",
+                "CG": "C.RUBBER_MINERALS", "CH": "C.METALS", "CI": "C.ELECTRONICS", "CJ": "C.ELECTRICAL", "CK": "C.MACHINERY",
+                "CL": "C.TRANSPORT_EQUIPMENT", "CM": "C.OTHER_MANUFACTURING", "HA": "H.LAND_PIPELINE", "HB": "H.WATER_TRANSPORT",
+                "HC": "H.AIR", "HD": "H.WAREHOUSING", "HE": "H.POSTAL", "JA": "J.PUBLISHING", "JB": "J.TELECOM", "JC": "J.IT",
+                "KA": "K.FINANCIAL_SERVICES", "KB": "K.INSURANCE", "KC": "K.AUXILIARY", "MA": "M.LEGAL", "MB": "M.HEAD_OFFICES",
+                "MC": "M.ENGINEERING", "MD": "M.RESEARCH", "ME": "M.OTHER_PROFESSIONAL", "P": "PQR", "Z": "NEC"}
+FDI_COUNTRY_ALIASES = {"АНТИЛЬСКИЕ ОСТРОВА (НИДЕРЛАНДЫ)*": "ANT", "АРУБА ОСТРОВ (НИДЕРЛАНДЫ)": "ABW", "БАГАМСКИЕ ОСТРОВА": "BHS", "БЕРМУДСКИЕ ОСТРОВА (БРИТАНСКИЕ)": "BMU", "БРУНЕЙ": "BRN", "ВЕЛИКОБРИТАНИЯ": "GBR", "ВИРГИНСКИЕ ОСТРОВА (БРИТАНСКИЕ)": "VGB", "ВИРГИНСКИЕ ОСТРОВА (США)": "VIR", "ВОСТОЧНОЕ САМОА (США)": "ASM", "ГОНКОНГ (СЯНГАН)": "HKG", "ГЕРНСИ ОСТРОВ": "GGY", "ДЖЕРСИ ОСТРОВ": "JEY", "ЗАПАДНОЕ САМОА": "WSM", "ИРАК": "IRQ", "ИРАН": "IRN", "КАЙМАНОВЫ ОСТРОВА (БРИТАНСКИЕ)": "CYM", "ЛАТВИЯ": "LVA", "МАРШАЛЛОВЫ ОСТРОВА (США)": "MHL", "МЕН ОСТРОВ": "IMN", "НОВАЯ КАЛЕДОНИЯ (ФРАНЦИЯ)": "NCL", "РЕСПУБЛИКА КОНГО": "COG", "РЕСПУБЛИКА КОРЕЯ (ЮЖНАЯ)": "KOR", "РЕСПУБЛИКА МОЛДОВА": "MDA", "РОССИЙСКАЯ ФЕДЕРАЦИЯ": "RUS", "СЕЙШЕЛЬСКИЕ ОСТРОВА": "SYC", "СИРИЯ": "SYR", "США": "USA", "ТЕРКС И КАЙКОС, ОСТРОВА (БРИТАНСКИЕ)": "TCA", "ЧЕХИЯ": "CZE", "ЮАР": "ZAF", "Не распределено по странам": "UNALLOCATED", "Всего": "TOTAL"}
+
+
+def _quarter_columns(header: list) -> dict[int, str]:
+    out = {}
+    for j, cell in enumerate(header):
+        m = re.fullmatch(r"([1-4])\s*кв\.?\s*(\d{4})", site._clean(cell))
+        if m:
+            out[j] = f"{m.group(2)}-{3 * int(m.group(1)) - 2:02d}-01"
+    return out
+
+
+def _fdi_header(grid: list[list]) -> int:
+    i = next((i for i, r in enumerate(grid[:10]) if len(_quarter_columns(r)) >= 8), None)
+    if i is None:
+        site._structural("no header row of «N кв YYYY» quarters", FDI_GROSS_TITLE)
+    return i
+
+
+def parse_fdi_industry(grid: list[list]) -> dict[tuple[str, str], float]:
+    h = _fdi_header(grid)
+    cols = _quarter_columns(grid[h])
+    out: dict[tuple[str, str], float] = {}
+    rows: dict[str, dict[str, float]] = {}
+    for r in grid[h + 1:]:
+        label, code = site._clean(r[0] if r else ""), site._clean(r[1] if len(r) > 1 else "")
+        key = "TOTAL" if label == "Всего" else (FDI_SUBCODES.get(code, code) if code else None)
+        if key:
+            rows[key] = {d: float(r[j]) for j, d in cols.items() if j < len(r) and isinstance(r[j], (int, float))}
+    if "G" in rows:
+        rows["G.OTHER"] = {d: v - rows.get("GB1", {}).get(d, 0.0) for d, v in rows["G"].items()}
+    for key, values in rows.items():
+        out.update({(d, key): v for d, v in values.items()})
+    return out
+
+
+def parse_fdi_country(grid: list[list], names: dict[str, str]) -> dict[tuple[str, str], float]:
+    """`names`: {stored item name, lower case: item code}."""
+    h = _fdi_header(grid)
+    cols = _quarter_columns(grid[h])
+    out: dict[tuple[str, str], float] = {}
+    for r in grid[h + 1:]:
+        label = site._clean(r[0] if r else "")
+        code = FDI_COUNTRY_ALIASES.get(label) or names.get(label.rstrip("*").strip().lower())
+        if code:
+            out.update({(d, code): float(r[j]) for j, d in cols.items() if j < len(r) and isinstance(r[j], (int, float))})
+    return out
+
+
+def _fdi_file() -> dict[str, list[list]]:
+    content, _ = site._site_file(FDI_PAGE, FDI_GROSS_TITLE, "FDI_GROSS_INFLOW_SITE_FILE", exact=False)
+    return site._grids(content)
+
+
+def _sheet(grids: dict[str, list[list]], prefix: str) -> list[list]:
+    name = next((n for n in grids if n.strip().startswith(prefix)), None)
+    if name is None:
+        site._structural(f"no sheet «{prefix}…»; sheets {list(grids)}", FDI_GROSS_TITLE)
+    return grids[name]
+
+
+def _nonzero(values: dict) -> dict:
+    return {k: v for k, v in values.items() if v != 0}
+
+
+def _fdi_industry() -> tuple[dict, str]:
+    return _nonzero(parse_fdi_industry(_sheet(_fdi_file(), "Лист 1"))), FDI_PAGE
+
+
+def _fdi_country() -> tuple[dict, str]:
+    names = {r["item_name"].strip().lower(): r["item_code"] for r in dims.load_processed("FDI_GROSS_INFLOW_BY_COUNTRY")}
+    return _nonzero(parse_fdi_country(_sheet(_fdi_file(), "Лист 2"), names)), FDI_PAGE
+
+
 # dataset id -> (reader returning ({(date, item): value}, url), tolerance, decimals the API publishes or None, description)
 SOURCES = {
     "LOAN_RATES_BY_MATURITY": (_rates_by_maturity, 1e-5, 6, "NBK's file «Ставки вознаграждения по кредитам, выданным БВУ»"),
@@ -355,6 +466,9 @@ SOURCES = {
     "NATIONAL_FUND_DOMESTIC_OPERATIONS": (_nf_operations, 0.5, None,
                                           "the tables of NBK's page «Операции Национального фонда …» (current year)"),
     "PENSION_FUND_FLOWS_YTD": (_pension_flows, 0.001, None, "NBK's file «Сведения по пенсионным накоплениям …_<год>»"),
+    "FDI_GROSS_INFLOW_BY_INDUSTRY": (_fdi_industry, 0.01, None, f"NBK's file «{FDI_GROSS_TITLE} …», sheet «Лист 1. отрасли»"),
+    "FDI_GROSS_INFLOW_BY_COUNTRY": (_fdi_country, 0.01, None, f"NBK's file «{FDI_GROSS_TITLE} …», sheet «Лист 2. страны»"),
+    "NBK_MONETARY_SURVEY": (_monetary_survey, 1.5, None, "the records of NBK's page «Монетарный обзор Национального Банка»"),
     "GOV_SECURITIES_OUTSTANDING_BY_TYPE": (_gs_stock, 0.5, None, "the records of NBK's page «Структура валюты ГЦБ в обращении»"),
     "GOV_SECURITIES_PRIMARY_AUCTIONS": (_gs_primary, 3.0, None, "the records of NBK's page «Первичный рынок ценных бумаг» "
                                         "(whole millions; instrument totals and TOTAL summed from the terms)"),
