@@ -788,3 +788,16 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   1116 tests pass.
 - Not covered: the item-level datasets of the same forms (LOANS_*_BY_*, LOAN_RATES_BY_*), the business survey, the balance of
   payments, external debt and the other API-only series.
+
+## 2026-12-11 -- CPI: months Taldau does not carry yet come from the BNS publication
+
+- On 2026-12-09 and 2026-12-11 CPI, CPI_YOY and CPI_YTD (Taldau index 703076) still ended at October 2026, though BNS had released
+  November in «Индекс потребительских цен и производные показатели» (Т-15-02-М, fetchers/bns_cpi.py; CPI_CONTRIBUTION_* and
+  CPI_DETAIL_* already had it). The publication's national TOTAL, FOOD, NONFOOD and SERVICES rows equal the Taldau series on all
+  268 shared months 2004-07..2026-10 (one exception: food y/y 2022-06, 119.3 against 119.2).
+- `bns.extend_from_publication`: for CPI, CPI_YOY, CPI_YTD and the food / non-food / services series (m/m and y/y), the
+  publication's months after Taldau's last are added when the two agree on the last 24 shared months; otherwise, or when the
+  publication cannot be read, the Taldau series is kept as it is and the note says why. Taldau's figure replaces the added month
+  once it arrives. The utilities groups have no matching publication row and are not extended.
+- November 2026: CPI 100.8 m/m, 109.2 y/y, 108.3 against December; food 100.4 / 106.9, non-food 100.8 / 110.3, services
+  101.3 / 111.3. `tests/test_cpi_publication_extension.py`; 1121 tests pass.

@@ -4136,6 +4136,68 @@ def splice_cpi_history(indicator_id: str, records: list[dict], history: dict[str
                      f"{len(shared)} months both carry ({shared[0][:7]}..{shared[-1][:7]})")
 
 
+# ---------------------------------------------------------------------------
+# TALDAU LAGS THE RELEASE (added 2026-12-11). BNS releases the CPI on the first working day of the next month in
+# its publication «Индекс потребительских цен и производные показатели» (Т-15-02-М, fetchers/bns_cpi.py, the
+# CPI_DETAIL_* datasets), but Taldau index 703076 can carry the month days later: on 2026-12-09 and 2026-12-11 it
+# still ended at October 2026 while the publication had November (100.8 m/m, 109.2 y/y, 108.3 against December).
+# The two are the same figures: on 2026-12-11 the national TOTAL, FOOD, NONFOOD and SERVICES rows equalled the
+# Taldau series on all 268 shared months 2004-07..2026-10 (one exception: food y/y 2022-06, 119.3 against 119.2).
+# So a month the publication has and Taldau has not yet is taken from the publication, after checking that the
+# two agree on the last CPI_PUBLICATION_CHECK_MONTHS shared months; Taldau's figure replaces it once it arrives.
+# If the publication cannot be read or disagrees, the Taldau series is returned as it is, with the reason in the note.
+# ---------------------------------------------------------------------------
+CPI_PUBLICATION_ITEMS = {        # indicator -> (publication measure, item code of the national row)
+    "CPI": ("mom", "TOTAL"), "CPI_YOY": ("yoy", "TOTAL"), "CPI_YTD": ("ytd", "TOTAL"),
+    "CPI_FOOD": ("mom", "FOOD"), "CPI_FOOD_YOY": ("yoy", "FOOD"),
+    "CPI_NONFOOD": ("mom", "NONFOOD"), "CPI_NONFOOD_YOY": ("yoy", "NONFOOD"),
+    "CPI_SERVICES": ("mom", "SERVICES"), "CPI_SERVICES_YOY": ("yoy", "SERVICES"),
+}
+CPI_PUBLICATION_CHECK_MONTHS = 24
+
+
+def cpi_publication_series(measure: str, item: str) -> dict[str, float]:
+    """{month: index} of the national row `item` of the publication: the stored CPI_DETAIL_<measure> dataset with the
+    editions read in this run (fetchers/bns_cpi.py, once per process) laid over it."""
+    from fetchers import bns_cpi
+    from lib import dims
+    ds_id = f"CPI_DETAIL_{measure.upper()}"
+    stored = dims.load_processed(ds_id)
+    out = {r["date"]: float(r["value"]) for r in stored if r["item_code"] == item and r["region"] == dims.NATIONAL}
+    fresh, _ = bns_cpi._latest_editions({r["date"] for r in stored})
+    out.update({r["date"]: float(r["value"]) for r in fresh.get(ds_id, [])
+                if r["item_code"] == item and r.get("region", dims.NATIONAL) == dims.NATIONAL})
+    return out
+
+
+def extend_from_publication(indicator_id: str, records: list[dict], publication: dict[str, float]) -> tuple[list[dict], str]:
+    """(records with the publication's months after Taldau's last added, note)."""
+    own = {r["date"]: float(r["value"]) for r in records}
+    last = max(own)
+    shared = sorted(set(own) & set(publication))[-CPI_PUBLICATION_CHECK_MONTHS:]
+    differ = [f"{d}: Taldau {own[d]}, publication {publication[d]}" for d in shared if abs(own[d] - publication[d]) > 1e-9]
+    if len(shared) < CPI_PUBLICATION_CHECK_MONTHS or differ:
+        return records, (f"not extended from the BNS publication: {len(differ)} of the last {len(shared)} shared months "
+                         f"differ ({'; '.join(differ[:3])})")
+    added = sorted(d for d in publication if d > last)
+    if not added:
+        return records, ""
+    return (records + [{"date": d, "value": publication[d]} for d in added],
+            f"{', '.join(d[:7] for d in added)} from the BNS publication Т-15-02-М (Taldau not yet updated; the two agree "
+            f"on the last {len(shared)} shared months)")
+
+
+def _extend_cpi(indicator_id: str, records: list[dict], manifest: dict) -> tuple[list[dict], dict]:
+    measure, item = CPI_PUBLICATION_ITEMS[indicator_id]
+    try:
+        publication = cpi_publication_series(measure, item)
+    except Exception as exc:   # the publication is a supplement: its failure must not cost the Taldau series
+        print(f"::warning title=CPI publication not read::{indicator_id}: {type(exc).__name__}: {exc}", file=sys.stderr)
+        return records, manifest
+    records, note = extend_from_publication(indicator_id, records, publication)
+    return records, ({**manifest, "note": f"{manifest['note']} Latest months: {note}."} if note else manifest)
+
+
 def _fetch_cpi_taldau(comparison_term: str, indicator_id: str, note: str,
                       history_measure: str) -> tuple[list[dict], dict]:
     records, manifest = _fetch_taldau_annual_index(
@@ -4143,7 +4205,7 @@ def _fetch_cpi_taldau(comparison_term: str, indicator_id: str, note: str,
         terms=f"{CORE_CPI_REGION_TERM},{comparison_term},{CPI_TALDAU_BASKET}",
         dic_ids=CPI_TALDAU_DICS, period_id=TALDAU_PERIOD_MONTHLY)
     records, history_note = splice_cpi_history(indicator_id, records, load_cpi_history(history_measure))
-    return records, {**manifest, "note": f"{manifest['note']} History: {history_note}."}
+    return _extend_cpi(indicator_id, records, {**manifest, "note": f"{manifest['note']} History: {history_note}."})
 
 
 def fetch_cpi() -> tuple[list[dict], dict]:
@@ -4231,7 +4293,7 @@ def _fetch_cpi_group(group: str, comparison_term: str, indicator_id: str) -> tup
         return records, manifest
     measure = "mom" if comparison_term == CPI_TERM_MOM else "yoy"
     records, history_note = splice_cpi_history(indicator_id, records, load_cpi_history(measure, item=group))
-    return records, {**manifest, "note": f"{manifest['note']} History: {history_note}."}
+    return _extend_cpi(indicator_id, records, {**manifest, "note": f"{manifest['note']} History: {history_note}."})
 
 
 def fetch_cpi_food() -> tuple[list[dict], dict]:
