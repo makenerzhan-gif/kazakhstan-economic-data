@@ -20,6 +20,9 @@ Sources (checked against the stored API datasets on 2026-12-11):
       communication, trade, other, and their overdue debt), households and totals from the analytics file and from
       «Кредиты банковского сектора экономике». Equal on all 120 and 254 shared points 2026-01..2026-11 (to 1 mln KZT).
       The stock's split by bank / non-bank (STB, NON_BANK) is not on the site and is absent from the months added.
+  GOV_SECURITIES_OUTSTANDING_BY_TYPE, GOV_SECURITIES_PRIMARY_AUCTIONS, NATIONAL_FUND_DOMESTIC_OPERATIONS, PENSION_FUND_FLOWS_YTD --
+      from the records, tables and workbooks described in fetchers/nbk_scalar_fallback.py (3 030, 643, 90 and 154 shared
+      points equal).
 Not covered, no site source with the same breakdown: LOANS_ISSUED_BY_PURPOSE and LOANS_STOCK_BY_PURPOSE (the site's
 purposes are grouped differently: «приобретение автотранспорта» apart, housing with new construction), LOANS_BY_CREDITOR_TYPE
 and LOANS_MICROFINANCE_* (the site's «Кредиты экономике в расширенном определении» has no borrower split by creditor),
@@ -266,6 +269,79 @@ def _loans_stock_by_industry() -> tuple[dict, str]:
     return values, url
 
 
+# Government securities (forms 430 and 17), from the records of NBK's statistics pages (fetchers/nbk_scalar_fallback.py):
+#   GOV_SECURITIES_OUTSTANDING_BY_TYPE -- «Структура валюты ГЦБ в обращении», million KZT at the end of the month (stored as
+#       at the next month's first day); TOTAL is the sum of the instruments, as stored (the page's own total_gs is rounded
+#       separately and once off by 29 999). Equal on all 202 shared dates 2010-02..2026-11; a null on the page is a stored 0.
+#   GOV_SECURITIES_PRIMARY_AUCTIONS -- «Первичный рынок ценных бумаг», fields <instrument>_<months>; an instrument's total and
+#       TOTAL are sums of the terms, NBK notes (nsc_sheet_music) and other (icb_120). 459 leaf cells equal to rounding.
+GS_STOCK_FIELDS = {"st_notes_nbk_volume": "NBK_NOTES", "mekkam_volume": "MEKKAM", "meokam_volume": "MEOKAM",
+                   "meykam_volume": "MEUKAM", "meyjkam_volume": "MEUZKAM", "meakam_volume": "MEAKAM", "meikam_volume": "MEIKAM",
+                   "metikam": "METIKAM", "metickam": "METICKAM", "myikam_volume": "MUIKAM", "maokam_volume": "MAOKAM",
+                   "maoko_volume": "MAOKO", "nso_volume": "SAVINGS_BONDS", "m_c_b_t_m_t": "MUNICIPAL"}
+
+
+def gs_stock_values(records: list[dict]) -> dict[tuple[str, str], float]:
+    missing = [f for f in GS_STOCK_FIELDS if records and f not in records[0]]
+    if missing:
+        site._structural(f"fields not in the records: {missing}", "GOV_SECURITIES_OUTSTANDING_BY_TYPE")
+    out: dict[tuple[str, str], float] = {}
+    for r in records:
+        d = site.next_month_start(str(r["reporting_date"])[:7] + "-01")
+        values = {item: float(r[f]) if r.get(f) not in (None, "") else 0.0 for f, item in GS_STOCK_FIELDS.items()}
+        if not any(values.values()):
+            continue
+        out.update({(d, item): v for item, v in values.items()})
+        out[(d, "TOTAL")] = sum(values.values())
+    return out
+
+
+def gs_primary_values(records: list[dict]) -> dict[tuple[str, str], float]:
+    out: dict[tuple[str, str], float] = {}
+    for r in records:
+        d = str(r["reporting_date"])[:7] + "-01"
+        total = 0.0
+        for field, v in r.items():
+            if v in (None, "") or not isinstance(v, (int, float)):
+                continue
+            if field == "nsc_sheet_music":
+                out[(d, "NBK_NOTES")] = float(v)
+            elif field == "icb_120":
+                out[(d, "OTHER")] = float(v)
+            else:
+                m = re.fullmatch(r"([a-z]+)_(\d+)", field)
+                if not m:
+                    continue
+                instrument = m.group(1).upper()
+                out[(d, f"{instrument}.T{m.group(2)}M")] = float(v)
+                out[(d, instrument)] = out.get((d, instrument), 0.0) + float(v)
+            total += float(v)
+        if total:
+            out[(d, "TOTAL")] = total
+    return out
+
+
+def _nf_operations() -> tuple[dict, str]:
+    from fetchers import nbk_scalar_fallback as scalar
+    return scalar.nf_values()
+
+
+def _pension_flows() -> tuple[dict, str]:
+    from fetchers import nbk_scalar_fallback as scalar
+    values, url = scalar.pension_savings()
+    return {k: v for k, v in values.items() if k[1] != "ASSETS"}, url
+
+
+def _gs_stock() -> tuple[dict, str]:
+    from fetchers import nbk_scalar_fallback as scalar
+    return gs_stock_values(scalar.page_records("GS_STOCK")), scalar.RECORDS_PAGES["GS_STOCK"]
+
+
+def _gs_primary() -> tuple[dict, str]:
+    from fetchers import nbk_scalar_fallback as scalar
+    return gs_primary_values(scalar.page_records("GS_PRIMARY")), scalar.RECORDS_PAGES["GS_PRIMARY"]
+
+
 # dataset id -> (reader returning ({(date, item): value}, url), tolerance, decimals the API publishes or None, description)
 SOURCES = {
     "LOAN_RATES_BY_MATURITY": (_rates_by_maturity, 1e-5, 6, "NBK's file «Ставки вознаграждения по кредитам, выданным БВУ»"),
@@ -276,6 +352,12 @@ SOURCES = {
     "LOANS_STOCK_BY_INDUSTRY": (_loans_stock_by_industry, 1.0, None,
                                 f"NBK's file «{LOANS_INDUSTRY_TITLE} …» (sheets «Остатки», «Просрочка»), the analytics file "
                                 "(overdue of households and in all) and «Кредиты банковского сектора экономике» (households)"),
+    "NATIONAL_FUND_DOMESTIC_OPERATIONS": (_nf_operations, 0.5, None,
+                                          "the tables of NBK's page «Операции Национального фонда …» (current year)"),
+    "PENSION_FUND_FLOWS_YTD": (_pension_flows, 0.001, None, "NBK's file «Сведения по пенсионным накоплениям …_<год>»"),
+    "GOV_SECURITIES_OUTSTANDING_BY_TYPE": (_gs_stock, 0.5, None, "the records of NBK's page «Структура валюты ГЦБ в обращении»"),
+    "GOV_SECURITIES_PRIMARY_AUCTIONS": (_gs_primary, 3.0, None, "the records of NBK's page «Первичный рынок ценных бумаг» "
+                                        "(whole millions; instrument totals and TOTAL summed from the terms)"),
 }
 
 

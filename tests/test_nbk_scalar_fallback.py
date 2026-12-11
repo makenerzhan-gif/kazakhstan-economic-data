@@ -71,3 +71,60 @@ def test_update_nbk_falls_back_only_for_registered_series_and_only_on_an_outage(
         raise requests.HTTPError(response=resp)
     with pytest.raises(requests.HTTPError):
         update_nbk._fetch("IIP_NET", not_found)
+
+
+def test_records_series_dates_flows_by_the_month_and_stocks_as_at_the_next():
+    recs = [{"reporting_date": "2026-10-30 09:00:00", "v_e_t_p_usd": 8526, "meykam_volume": 23292365},
+            {"reporting_date": "2026-11-28 09:20:00", "v_e_t_p_usd": 10485, "meykam_volume": None}]
+    assert fb.records_series(recs, "v_e_t_p_usd", 1e6) == {"2026-10-01": 8526e6, "2026-11-01": 10485e6}
+    assert fb.records_series(recs, "meykam_volume", 1.0, True) == {"2026-11-01": 23292365.0}
+    with pytest.raises(validation.StructuralChangeError):
+        fb.records_series(recs, "absent_field")
+
+
+def test_otc_sheet_reads_the_interbank_purchases_of_each_currency():
+    grid = [["Ежемесячные сведения по внебиржевым операциям за ноябрь 2026 года"], ["Наименование валюты", "Объем  сделки"],
+            ["1. USD/KZT"], ["1.1. Межбанковские операции,всего", 39900.60786318, 41299.97, 447.725053801621, 448.02],
+            ["1.1.1. с банками - резидентами", 3905.3, 3905.3, 451.6, 451.6], ["2. EUR"],
+            ["1.1. Межбанковские операции,всего", 1017.81727792, 992.5, 498.823311902665, 498.9]]
+    assert fb.parse_otc_sheet(grid) == {("2026-11-01", "VOL.USD"): 39900.60786318, ("2026-11-01", "RATE.USD"): 447.725053801621,
+                                        ("2026-11-01", "VOL.EUR"): 1017.81727792, ("2026-11-01", "RATE.EUR"): 498.823311902665}
+
+
+def test_national_fund_tables_treat_blanks_as_zero_and_drop_footnote_stars():
+    page = ("<table><tr><th>Период</th><th>Трансферт</th><th>Другие</th><th>млн</th><th>млрд</th></tr>"
+            "<tr><td>Октябрь 2026</td><td>233</td><td></td><td>430</td><td>193</td></tr>"
+            "<tr><td>Ноябрь 2026</td><td>1 414*</td><td>-</td><td>830</td><td>369</td></tr></table>"
+            "<table><tr><td>Ноябрь 2026</td><td>229</td><td>3 378</td><td>1 398</td><td>1 767</td><td>5 200</td></tr></table>")
+    out = fb.parse_nf_page(page)
+    assert out[("2026-11-01", "TRANSFERS")] == 1414.0 and out[("2026-10-01", "OTHER_OPS")] == 0.0
+    assert out[("2026-11-01", "EQUITY_FAIR")] == 5200.0 and out[("2026-11-01", "KZT_ACCOUNT")] == 229.0
+
+
+def test_pension_payments_are_stored_under_the_month_before_the_sheet_date():
+    sheet = [["Сведения о пенсионных выплатах"], ["1", "2", "3", "4", "5"],
+             ["100", "Выплаты пенсионных накоплений", "1074243", "6719692", "904637302"]]
+    assert fb.parse_pension_payments({"01.11.2026": sheet, "Лист1": sheet}) == {"2026-10-01": 904637.302}
+
+
+def test_bulletin_rows_are_found_inside_their_blocks():
+    grid = [["4.1. Основные показатели платежной системы"], [None, 2025, "08.26", "09.26", "10.26", "07.26", "06.26", "05.26"],
+            ["Платежные инструменты на территории Казахстана*"],
+            ["Количество платежей  - всего, тыс. транзакций**", 1, 1, 1, 1379316.953, 1, 1, 1],
+            ["Платежные карточки", 1, 1, 1, 1326078.219, 1, 1, 1],
+            ["Объем платежей, всего, млн. теңге**", 1, 1, 1, 85168714.17562482, 1, 1, 1],
+            ["Платежные карточки", 1, 1, 1, 19466959.22263206, 1, 1, 1],
+            ["Количество отправленных переводов (всего,тыс.транзакций), в том числе ", 1, 1, 1, 72.739, 1, 1, 1],
+            ["Количество полученных переводов (всего, тыс. транзакций), \nв том числе", 1, 1, 1, 41.993, 1, 1, 1],
+            ["Объем отправленных переводов (всего, млн. теңге), в том числе ", 1, 1, 1, 36681.951836727, 1, 1, 1]]
+    out = fb.parse_bulletin_payments(grid)
+    assert out["PAYMENTS_TOTAL_COUNT"]["2026-10-01"] == 1379316.953
+    assert out["PAYMENT_CARDS_VALUE"]["2026-10-01"] == pytest.approx(19466.95922263206)
+    assert out["REMITTANCES_RECEIVED_COUNT"]["2026-10-01"] == 41.993 and "2025-01-01" not in out["REMITTANCES_SENT"]
+
+
+def test_known_differences_are_neither_checked_nor_overwritten():
+    stored = {**STORED, "2021-04-01": 7.0}
+    merged, _, revised = fb.merge_release("PAYMENTS_TOTAL_COUNT", {**stored, "2025-01-01": 1.0},
+                                          {**stored, "2025-01-01": 2.0}, 0.06)
+    assert merged["2025-01-01"] == 1.0 and "2025-01-01" not in revised

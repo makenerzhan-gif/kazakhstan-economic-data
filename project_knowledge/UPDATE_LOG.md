@@ -801,3 +801,28 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   once it arrives. The utilities groups have no matching publication row and are not extended.
 - November 2026: CPI 100.8 m/m, 109.2 y/y, 108.3 against December; food 100.4 / 106.9, non-food 100.8 / 110.3, services
   101.3 / 111.3. `tests/test_cpi_publication_extension.py`; 1121 tests pass.
+
+## 2026-12-11 -- NBK site fallbacks for the other API series (user: «Делай резервные пути для остальных рядов НБК»)
+
+- Two registries, consulted only when data.nationalbank.kz does not answer (nbk._api_down; a 4xx is raised as before):
+  `fetchers/nbk_scalar_fallback.py` (update_nbk._fetch) and `fetchers/nbk_dims_fallback.py` (update_dims._fetch). The stored
+  series is kept; a site release may revise the latest 12 stored dates, every earlier shared date must agree (tolerance per
+  series), later dates are added; flows with date_basis next_period_start go back to the API's dating before update_nbk
+  shifts them. Dates known to differ when the fallback was built are listed (KNOWN_DIFFERENCES) and left alone.
+- Scalar (65): balance of payments, its parameters (reserves and National Fund, import cover, shares of GDP), IIP, external debt
+  in the standard and analytical presentations, private-sector debt, FDI net inflow (NBK's xlsx files, NBK_XLSX_FILES); KASE
+  volumes, MEUKAM outstanding, NBK notes on the secondary market (statistics-page records); OTC FX rates and volumes (xls);
+  National Fund transfers (page tables); pension savings and payments (workbooks); payments and remittances (sheet 4.1 of the
+  Statistical Bulletin tables). Item-level (8): loan rates by maturity and purpose, loans issued / outstanding by industry,
+  government securities outstanding and primary auctions, National Fund operations, pension fund flows.
+- Every source was compared with the stored API series on all shared dates (4 sub-agent reports, 2026-12-11); dry run with
+  the API down: November 2026 added to KASE volumes, OTC, NBK notes, primary auctions, the National Fund; 1 December to
+  government securities outstanding; October 2026 to payments and remittances. BoP, IIP, external debt and pensions add
+  nothing yet (the site ends where the store does).
+- No fallback: the enterprise survey (only PDFs, mostly seasonally adjusted, next edition 2027-Q1; the business activity
+  index xlsx is a revised vintage that differs from the API on every month), remittances by currency and NON_CASH_PAYMENTS_SHARE
+  (no figures on the site), cashless payments / cash withdrawals by card (two site sources disagree on 2026-10), REMITTANCES_RECEIVED
+  (2026-08 off by 1.76), insurance premiums (quarterly only), GOLD_BULLION_SALES, INFLATION_TARGET, the secondary-market dataset
+  (revised months), FDI gross inflow and the debt-service schedule (sources found, not wired), LOANS_*_BY_PURPOSE,
+  LOANS_BY_CREDITOR_TYPE, LOANS_MICROFINANCE_*, LOAN_PORTFOLIO_QUALITY. Superseded (stopped in 2024): CAPITAL_ADEQUACY_RATIO, NPL_RATIO,
+  BANK_ROA, BANK_ROE, LOANS_TO_ECONOMY. OFC_* and NBK_MONETARY_SURVEY are already read from the records (nbk_records.py).

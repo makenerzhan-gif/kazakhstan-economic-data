@@ -118,3 +118,19 @@ def test_update_dims_falls_back_only_for_registered_datasets_and_only_on_an_outa
     monkeypatch.setitem(update_dims.FETCHERS, "LOAN_RATES_BY_PURPOSE", not_found)
     with pytest.raises(requests.HTTPError):                                       # an answer, not an outage
         update_dims._fetch("LOAN_RATES_BY_PURPOSE")
+
+
+def test_gs_stock_total_is_the_sum_of_the_instruments_and_nulls_are_zero():
+    recs = [{"reporting_date": "2026-11-30", **{f: None for f in fb.GS_STOCK_FIELDS}, "meykam_volume": 23594075, "mekkam_volume": 400000,
+             "total_gs": 1}]
+    out = fb.gs_stock_values(recs)
+    assert out[("2026-12-01", "MEUKAM")] == 23594075.0 and out[("2026-12-01", "MAOKO")] == 0.0
+    assert out[("2026-12-01", "TOTAL")] == 23994075.0
+
+
+def test_gs_primary_instrument_totals_are_sums_of_terms():
+    out = fb.gs_primary_values([{"reporting_date": "2026-11-30", "meukam_72": 10.0, "meukam_96": 5.0, "nsc_sheet_music": 100.0,
+                                 "icb_120": 1.0, "meukam": None, "total_gs": None}])
+    assert out[("2026-11-01", "MEUKAM")] == 15.0 and out[("2026-11-01", "MEUKAM.T72M")] == 10.0
+    assert out[("2026-11-01", "NBK_NOTES")] == 100.0 and out[("2026-11-01", "OTHER")] == 1.0
+    assert out[("2026-11-01", "TOTAL")] == 116.0

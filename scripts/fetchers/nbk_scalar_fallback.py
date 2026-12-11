@@ -93,6 +93,7 @@ RECORDS_PAGES = {
     "KASE": "https://nationalbank.kz/ru/tradingresultskase/itogi-torgov-na-kazahstanskoy-fondovoy-birzhe-KASE-",
     "GS_STOCK": "https://nationalbank.kz/ru/structuresecurities/struktura-valyuty-gcb-v-obrashchenii",
     "GS_SECONDARY": "https://nationalbank.kz/ru/secondarygovernment/vtorichnyy-rynok-cennyh-bumag",
+    "GS_PRIMARY": "https://nationalbank.kz/ru/primarygovernmentmarket/pervichnyy-rynok-cennyh-bumag",
 }
 _RECORDS: dict[str, list[dict]] = {}
 
@@ -189,6 +190,213 @@ def _otc(item: str):
     return read
 
 
+# National Fund operations (form 470) -- the HTML tables of NBK's page «Операции Национального фонда и финансовые
+# инструменты казахстанских эмитентов» (the current year): table 1 «Период | Трансферт из Национального фонда | Другие
+# операции | Объем продажи (млн долл. США | млрд тенге)», table 2 «Остаток на тенговом счете | Долговые инструменты (по
+# номинальной | по справедливой) | Долевые инструменты (по цене покупки | по справедливой)», billion tenge; a blank cell is
+# a zero, footnote stars are dropped. From January 2026 the API dated each month by itself (before, by the next month's
+# first day), and the current year's page is dated the same way: equal on all 10 months 2026-01..2026-10.
+NF_PAGE = "https://nationalbank.kz/ru/news/operations-NF"
+NF_TABLE_KEYS = (("TRANSFERS", "OTHER_OPS", "FX_SALES_USD", "FX_SALES_KZT"),
+                 ("KZT_ACCOUNT", "DEBT_FACE", "DEBT_FAIR", "EQUITY_COST", "EQUITY_FAIR"))
+RU_MONTHS_NOMINATIVE = {"январь": 1, "февраль": 2, "март": 3, "апрель": 4, "май": 5, "июнь": 6, "июль": 7, "август": 8,
+                        "сентябрь": 9, "октябрь": 10, "ноябрь": 11, "декабрь": 12}
+
+
+def parse_nf_page(page_html: str) -> dict[tuple[str, str], float]:
+    import html as html_lib
+    tables = re.findall(r"<table.*?</table>", page_html, flags=re.S)
+    if len(tables) < 2:
+        site._structural(f"{len(tables)} tables on the page, two expected", NF_PAGE)
+    out: dict[tuple[str, str], float] = {}
+    for keys, table in zip(NF_TABLE_KEYS, tables[:2]):
+        for row in re.findall(r"<tr.*?</tr>", table, flags=re.S):
+            cells = [" ".join(html_lib.unescape(re.sub(r"<[^>]+>", " ", c)).split())
+                     for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, flags=re.S)]
+            m = re.fullmatch(r"([А-Яа-я]+)\s+(\d{4})", cells[0]) if cells else None
+            if not m or m.group(1).lower() not in RU_MONTHS_NOMINATIVE:
+                continue
+            d = f"{m.group(2)}-{RU_MONTHS_NOMINATIVE[m.group(1).lower()]:02d}-01"
+            for key, cell in zip(keys, cells[1:]):
+                text = cell.rstrip("*").replace(" ", "").replace("\xa0", "").replace(",", ".")
+                out[(d, key)] = 0.0 if text in ("", "-", "–") else float(text)
+    if not any(k == "TRANSFERS" for _, k in out):
+        site._structural("no month rows with the transfer", NF_PAGE)
+    return out
+
+
+def nf_values() -> tuple[dict[tuple[str, str], float], str]:
+    key = "NF_PAGE"
+    if key not in _RECORDS:
+        today = date.today()
+        resp = site._get(NF_PAGE)
+        raw_store.save_raw_bytes("nbk", "SITE_NF_OPERATIONS", today, "html", resp.content)
+        raw_store.write_download_manifest("nbk", "SITE_NF_OPERATIONS", today, {
+            "downloaded_at": datetime.now().isoformat(), "source_url": NF_PAGE,
+            "read_by": "site fallback while data.nationalbank.kz does not answer"})
+        _RECORDS[key] = parse_nf_page(resp.text)
+    return _RECORDS[key], NF_PAGE
+
+
+def _nf_transfers():
+    values, url = nf_values()
+    return {d: v for (d, k), v in values.items() if k == "TRANSFERS"}, url
+
+
+# Pension system -- NBK's page «Финансовые показатели» of the pension system (current year), two workbooks:
+#   «Сведения по пенсионным накоплениям и количеству пенсионных счетов вкладчиков_<год>», first sheet: rows «на 01.MM.YYYY г.»,
+#       columns numbered 1..31 on one row; 6..19 the year-to-date flows (PENSION_FUND_FLOWS_YTD), 20 the savings at the end
+#       of the period (PENSION_FUND_ASSETS); thousand KZT. Dated as the row, as stored: 46 shared dates, all 15 equal.
+#   «Сведения о пенсионных выплатах_<год>», one sheet per date «по состоянию на 01.MM.YYYY»: row code 100 «Выплаты пенсионных
+#       накоплений», column «сумма» of the current year to date (thousand KZT); stored under the month before (33 equal).
+PENSION_PAGE = "https://nationalbank.kz/ru/news/pension-system-performance"
+PENSION_SAVINGS_TITLE = "Сведения по пенсионным накоплениям и количеству пенсионных счетов вкладчиков"
+PENSION_PAYMENTS_TITLE = "Сведения о пенсионных выплатах"
+PENSION_COLUMNS = {6: "IN.CONTRIB.OPV", 7: "IN.CONTRIB.DPV", 8: "IN.CONTRIB.OPPV", 9: "IN.PENALTIES.LATE_OPV",
+                   10: "IN.PENALTIES.LATE_OPPV", 11: "IN.PENALTIES.LATE_SAVINGS", 12: "IN.PENALTIES.MGMT", 13: "IN.INV_INCOME.ALL",
+                   14: "IN.OTHER.ALL", 15: "OUT.PAYMENTS.ALL", 16: "OUT.PAYMENTS.TO_INSURERS", 17: "OUT.FEE.FROM_ASSETS",
+                   18: "OUT.FEE.FROM_INCOME", 19: "OUT.OTHER_EXP.ALL", 20: "ASSETS"}
+
+
+def _number(v) -> float | None:
+    if isinstance(v, (int, float)):
+        return float(v)
+    text = str(v or "").replace(" ", "").replace("\xa0", "").replace(",", ".")
+    try:
+        return float(text)
+    except ValueError:
+        return None
+
+
+def parse_pension_savings(grid: list[list]) -> dict[tuple[str, str], float]:
+    """{(date, item): million KZT} of the first sheet of the savings workbook; item ASSETS or a flow code."""
+    numbered = next((i for i, r in enumerate(grid) if len(r) > 1 and _number(r[0]) == 1 and _number(r[1]) == 2), None)
+    if numbered is None:
+        site._structural("no row of column numbers 1, 2, …", PENSION_SAVINGS_TITLE)
+    columns = {int(_number(c)): j for j, c in enumerate(grid[numbered]) if _number(c) is not None}
+    if not set(PENSION_COLUMNS) <= set(columns):
+        site._structural(f"columns {sorted(set(PENSION_COLUMNS) - set(columns))} not numbered", PENSION_SAVINGS_TITLE)
+    out: dict[tuple[str, str], float] = {}
+    for row in grid[numbered + 1:]:
+        m = re.match(r"на\s*(\d\d)\.(\d\d)\.(\d{4})", site._clean(row[0] if row else ""))
+        if not m:
+            continue
+        d = f"{m.group(3)}-{m.group(2)}-01"
+        for n, item in PENSION_COLUMNS.items():
+            v = _number(row[columns[n]]) if columns[n] < len(row) else None
+            if v is not None:
+                out[(d, item)] = v / 1000
+    return out
+
+
+def parse_pension_payments(grids: dict[str, list[list]]) -> dict[str, float]:
+    """{covered month: million KZT} -- the sheet dated 01.MM.YYYY holds the year to date through the month before."""
+    out: dict[str, float] = {}
+    for name, grid in grids.items():
+        m = re.fullmatch(r"\s*(\d\d)\.(\d\d)\.(\d{4})\s*", name)
+        row = next((r for r in grid if r and site._clean(r[0]) == "100"), None)
+        if not m or row is None or len(row) < 5 or _number(row[4]) is None:
+            continue
+        covered = periods.shift_back_one_period(f"{m.group(3)}-{m.group(2)}-01", "monthly")
+        out[covered] = _number(row[4]) / 1000
+    if not out:
+        site._structural("no dated sheet with row 100", PENSION_PAYMENTS_TITLE)
+    return out
+
+
+def pension_savings() -> tuple[dict[tuple[str, str], float], str]:
+    content, url = site._site_file(PENSION_PAGE, PENSION_SAVINGS_TITLE, "PENSION_SAVINGS_SITE_FILE", exact=False)
+    grids = site._grids(content)
+    return parse_pension_savings(next(iter(grids.values()))), url
+
+
+def _pension_assets():
+    values, url = pension_savings()
+    return {d: v for (d, k), v in values.items() if k == "ASSETS"}, url
+
+
+def _pension_payments():
+    content, url = site._site_file(PENSION_PAGE, PENSION_PAYMENTS_TITLE, "PENSION_PAYMENTS_SITE_FILE", exact=False)
+    return parse_pension_payments(site._grids(content)), url
+
+
+# Payments and remittances -- sheet «4.1» «Основные показатели платежной системы» of the tables of NBK's Statistical
+# Bulletin («№10, 2026 (Таблицы)», the newest issue with a «(Таблицы)» workbook), monthly columns «MM.YY». Counts in thousand
+# transactions, values in million KZT (payments stored in billion). Equal to the stored API series on 33 shared months
+# 2024-01..2026-09 to 0.05 for the remittances; the payment rows differ on 2024-10..12, 2025-01 and 2026-05 (the site
+# shows a revision; a revision of the latest 12 stored dates is taken from the site, an older one stops the series).
+# Not read: cashless payments and cash withdrawals by card (the bulletin's card block and the page «Статистика по
+# платежным инструментам» disagree on 2026-10), REMITTANCES_RECEIVED (2026-08 off by 1.76 against the monthly report).
+BULLETIN_PAGE = "https://nationalbank.kz/ru/news/statisticheskiy-byulleten"
+BULLETIN_ROWS = {   # indicator -> (label prefix of the block's head or None, label prefix of the row, nth match after it, divisor)
+    "PAYMENTS_TOTAL_COUNT": ("платежные инструменты на территории казахстана", "количество платежей - всего", 1, 1.0),
+    "PAYMENT_CARDS_COUNT": ("количество платежей - всего", "платежные карточки", 1, 1.0),
+    "PAYMENTS_TOTAL_VALUE": ("платежные инструменты на территории казахстана", "объем платежей, всего", 1, 1000.0),
+    "PAYMENT_CARDS_VALUE": ("объем платежей, всего", "платежные карточки", 1, 1000.0),
+    "REMITTANCES_SENT_COUNT": (None, "количество отправленных переводов", 1, 1.0),
+    "REMITTANCES_RECEIVED_COUNT": (None, "количество полученных переводов", 1, 1.0),
+    "REMITTANCES_SENT": (None, "объем отправленных переводов", 1, 1.0),
+}
+
+
+def bulletin_link(page_html: str) -> str:
+    links = []
+    for href, text in re.findall(r'<a[^>]+href="(/file/download/\d+)"[^>]*>(.*?)</a>', page_html, flags=re.S):
+        m = re.fullmatch(r"№\s*(\d+),\s*(\d{4})\s*\(Таблицы\)", site._clean(text))
+        if m:
+            links.append(((int(m.group(2)), int(m.group(1))), "https://nationalbank.kz" + href))
+    if not links:
+        site._structural("no «№N, YYYY (Таблицы)» workbook on the page", BULLETIN_PAGE)
+    return max(links)[1]
+
+
+def parse_bulletin_payments(grid: list[list]) -> dict[str, dict[str, float]]:
+    header = next((r for r in grid[:12] if sum(bool(re.fullmatch(r"\d\d\.\d\d", site._clean(c))) for c in r) >= 6), None)
+    if header is None:
+        site._structural("no header row of «MM.YY» months", "sheet 4.1")
+    cols = {j: f"20{site._clean(c)[3:5]}-{site._clean(c)[:2]}-01" for j, c in enumerate(header)
+            if re.fullmatch(r"\d\d\.\d\d", site._clean(c))}
+    labels = [site._clean(r[0] if r else "").lower() for r in grid]
+    out: dict[str, dict[str, float]] = {}
+    for ind, (after, prefix, nth, divisor) in BULLETIN_ROWS.items():
+        start = 0
+        if after:
+            start = next((i for i, lab in enumerate(labels) if lab.startswith(after)), None)
+            if start is None:
+                site._structural(f"no row «{after}»", "sheet 4.1")
+            start += 0 if after == "платежные инструменты на территории казахстана" else 1
+        hits = [i for i in range(start, len(labels)) if labels[i].startswith(prefix)]
+        if len(hits) < nth:
+            site._structural(f"no row «{prefix}» for {ind}", "sheet 4.1")
+        row = grid[hits[nth - 1]]
+        out[ind] = {d: float(row[j]) / divisor for j, d in cols.items() if j < len(row) and isinstance(row[j], (int, float))}
+    return out
+
+
+def bulletin_payments() -> tuple[dict[str, dict[str, float]], str]:
+    key = "BULLETIN_PAYMENTS"
+    if key not in _RECORDS:
+        url = bulletin_link(site._get(BULLETIN_PAGE).text)
+        content = site._get(url).content
+        today = date.today()
+        raw_store.save_raw_bytes("nbk", "SITE_STATISTICAL_BULLETIN_TABLES", today, "xlsx", content)
+        raw_store.write_download_manifest("nbk", "SITE_STATISTICAL_BULLETIN_TABLES", today, {
+            "downloaded_at": datetime.now().isoformat(), "source_url": url, "page": BULLETIN_PAGE,
+            "read_by": "site fallback while data.nationalbank.kz does not answer"})
+        grids = site._grids(content)
+        if "4.1" not in grids:
+            site._structural(f"no sheet «4.1»; sheets {list(grids)[:20]}", url)
+        _RECORDS[key] = (parse_bulletin_payments(grids["4.1"]), url)
+    return _RECORDS[key]
+
+
+def _bulletin(ind: str):
+    def read():
+        values, url = bulletin_payments()
+        return values[ind], url
+    return read
+
+
 ED_ANALYTIC_CODES = {"EXTERNAL_DEBT_DUE_WITHIN_YEAR": 6, "EXTERNAL_DEBT_GENERAL_GOVERNMENT": 8, "EXTERNAL_DEBT_CENTRAL_BANK": 9,
                      "EXTERNAL_DEBT_BANKS": 10, "EXTERNAL_DEBT_OTHER_SECTORS": 11, "EXTERNAL_DEBT_EX_INTERCOMPANY": 13,
                      "EXTERNAL_DEBT_STATE_CONTROLLED": 16, "EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED": 17,
@@ -250,6 +458,19 @@ SOURCES: dict[str, tuple] = {
        for c in ("USD", "EUR", "RUB")},
     **{f"EXCHANGE_RATE_{c}_OTC": (_otc(f"RATE.{c}"), 0.005, "NBK's file «Внебиржевые операции, январь - …», interbank purchases")
        for c in ("USD", "EUR", "RUB")},
+    "NATIONAL_FUND_TRANSFERS": (_nf_transfers, 0.5, "the table of NBK's page «Операции Национального фонда …» (current year)"),
+    "PENSION_FUND_ASSETS": (_pension_assets, 0.001, f"NBK's file «{PENSION_SAVINGS_TITLE}_<год>», column 20"),
+    "PENSION_PAYMENTS": (_pension_payments, 0.001, f"NBK's file «{PENSION_PAYMENTS_TITLE}_<год>», row 100"),
+    **{ind: (_bulletin(ind), 0.06, "sheet «4.1» of the tables of NBK's Statistical Bulletin") for ind in BULLETIN_ROWS},
+}
+
+
+# Dates on which a site source was found to differ from the stored API series when the fallback was built (2026-12-11):
+# left out of the check and never overwritten. Payments: the Statistical Bulletin shows revised figures for these months.
+KNOWN_DIFFERENCES = {
+    "PAYMENTS_TOTAL_COUNT": {"2025-01-01", "2026-05-01"}, "PAYMENTS_TOTAL_VALUE": {"2025-01-01", "2026-05-01"},
+    "PAYMENT_CARDS_COUNT": {"2024-10-01", "2024-11-01", "2024-12-01"},
+    "PAYMENT_CARDS_VALUE": {"2024-10-01", "2024-11-01", "2024-12-01"},
 }
 
 
@@ -260,7 +481,8 @@ def merge_release(indicator_id: str, stored: dict[str, float], site: dict[str, f
     if not stored or not site:
         raise validation.StructuralChangeError(f"nbk/{indicator_id} (site fallback): {'no stored series' if not stored else 'nothing read from the site'}")
     recent = set(sorted(stored)[-REVISABLE:])
-    shared = sorted(set(stored) & set(site))
+    known = KNOWN_DIFFERENCES.get(indicator_id, set())
+    shared = sorted((set(stored) & set(site)) - known)
     old_differ = [(d, stored[d], site[d]) for d in shared if d not in recent and abs(stored[d] - site[d]) > tolerance]
     if len(shared) < 4 or old_differ:
         raise validation.StructuralChangeError("\n".join([
