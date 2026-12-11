@@ -1,11 +1,11 @@
 {
-  "downloaded_at": "2026-12-11T09:02:01.306302",
-  "raw_file": "kase_swap_1d_2026-12-11_090201.json",
+  "downloaded_at": "2026-12-11T15:52:21.864638",
+  "raw_file": "kase_swap_1d_2026-12-11_155221.json",
   "source_url": "https://kase.kz/tv-charts/indicators/history",
   "params": {
     "symbol": "SWAP_1D",
     "resolution": "D",
     "from": 0,
-    "to": 1797066119
+    "to": 1797090739
   }
 }

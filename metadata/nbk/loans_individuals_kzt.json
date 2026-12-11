@@ -9,7 +9,7 @@
   "unit": "million KZT",
   "currency": "KZT",
   "geography": "Kazakhstan (national)",
-  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept and no date added from NBK's file «Кредиты банковского сектора экономике» (tenge / foreign-currency rows of business and households) (equal to the API on every shared date, checked in this run); the API's figure replaces it when the API answers again.",
+  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept and no date added from NBK's file «Кредиты банковского сектора экономике» (tenge / foreign-currency rows of business and households) (equal to the API on every shared date, checked in this run); the API's figure replaces it when the API answers again. Months the API lacks (2022-02..2023-06, 12) from NBK's monthly file «Кредиты банковского сектора экономике» (https://nationalbank.kz/file/download/140325), equal to the API on all 46 shared dates.",
   "publication_date": null,
   "last_update_date": "2026-12-11",
   "download_date": "2026-12-11",

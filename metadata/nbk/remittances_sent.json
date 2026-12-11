@@ -9,7 +9,7 @@
   "unit": "million KZT",
   "currency": "KZT",
   "geography": "Kazakhstan (national)",
-  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept; added 2026-10-01 from sheet «4.1» of the tables of NBK's Statistical Bulletin (equal to the API on every earlier shared date, checked in this run); the API's figures replace them when it answers again.",
+  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept; added no date from sheet «4.1» of the tables of NBK's Statistical Bulletin (equal to the API on every earlier shared date, checked in this run); the API's figures replace them when it answers again.",
   "publication_date": null,
   "last_update_date": "2026-12-11",
   "download_date": "2026-12-11",

@@ -9,7 +9,7 @@
   "unit": "million KZT",
   "currency": "KZT",
   "geography": "Kazakhstan (national)",
-  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept; added 2026-12-01 from the records of NBK's page «Структура валюты ГЦБ в обращении» (whole millions) (equal to the API on every earlier shared date, checked in this run); the API's figures replace them when it answers again.",
+  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept; added no date from the records of NBK's page «Структура валюты ГЦБ в обращении» (whole millions) (equal to the API on every earlier shared date, checked in this run); the API's figures replace them when it answers again.",
   "publication_date": null,
   "last_update_date": "2026-12-11",
   "download_date": "2026-12-11",

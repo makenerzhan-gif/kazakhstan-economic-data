@@ -125,7 +125,7 @@
  },
  "DOLLARIZATION": {
   "changed": "2026-12-11",
-  "sha": "07cc9b4ee1796e2e"
+  "sha": "4486faa835589fc1"
  },
  "EIA_INTL_KZ_OIL": {
   "changed": "2026-12-04",
@@ -701,7 +701,7 @@
  },
  "KASE_INDICES": {
   "changed": "2026-12-11",
-  "sha": "904ee4177c58a18b"
+  "sha": "8f8ee7b4e0abeec1"
  },
  "KEI_MONTHLY": {
   "changed": "2026-12-03",
@@ -821,7 +821,7 @@
  },
  "MONETARY_CONDITIONS": {
   "changed": "2026-12-11",
-  "sha": "292bfb9cea0753b1"
+  "sha": "c342a1bb84d42de3"
  },
  "MONEY_MULTIPLIER": {
   "changed": "2026-12-03",
@@ -848,8 +848,8 @@
   "sha": "f50b59c05ec820f9"
  },
  "NBK_MONETARY_SURVEY": {
-  "changed": "2026-12-03",
-  "sha": "22a78bc2b3a06381"
+  "changed": "2026-12-11",
+  "sha": "6c4abaa0dc52fdbd"
  },
  "NBK_OPEN_POSITION": {
   "changed": "2026-12-11",
@@ -1301,6 +1301,6 @@
  },
  "YIELD_CURVE_SPREADS": {
   "changed": "2026-12-11",
-  "sha": "0782a6ddf16b1991"
+  "sha": "f53bc16d592f7a25"
  }
 }

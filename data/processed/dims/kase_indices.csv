@@ -633,8 +633,8 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,INDEX_KASE.EOM,"Индекс KASE, на конец месяца",7916.32,level
 2026-11-01,national,INDEX_KASE.AVG,"Индекс KASE, в среднем за месяц",7825.6424,level
 2026-11-01,national,INDEX_KASE.EOM,"Индекс KASE, на конец месяца",7848.99,level
-2026-12-01,national,INDEX_KASE.AVG,"Индекс KASE, в среднем за месяц",7867.05,level
-2026-12-01,national,INDEX_KASE.EOM,"Индекс KASE, на конец месяца",7927.31,level
+2026-12-01,national,INDEX_KASE.AVG,"Индекс KASE, в среднем за месяц",7873.2944,level
+2026-12-01,national,INDEX_KASE.EOM,"Индекс KASE, на конец месяца",7923.25,level
 2024-12-01,national,KASE_TR.AVG,"Индекс KASE полной доходности (KASE_TR), в среднем за месяц",5636.66,level
 2024-12-01,national,KASE_TR.EOM,"Индекс KASE полной доходности (KASE_TR), на конец месяца",5636.66,level
 2025-01-01,national,KASE_TR.AVG,"Индекс KASE полной доходности (KASE_TR), в среднем за месяц",5780.4205,level
@@ -683,8 +683,8 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,KASE_TR.EOM,"Индекс KASE полной доходности (KASE_TR), на конец месяца",8771.82,level
 2026-11-01,national,KASE_TR.AVG,"Индекс KASE полной доходности (KASE_TR), в среднем за месяц",8671.339,level
 2026-11-01,national,KASE_TR.EOM,"Индекс KASE полной доходности (KASE_TR), на конец месяца",8697.22,level
-2026-12-01,national,KASE_TR.AVG,"Индекс KASE полной доходности (KASE_TR), в среднем за месяц",8717.225,level
-2026-12-01,national,KASE_TR.EOM,"Индекс KASE полной доходности (KASE_TR), на конец месяца",8784.0,level
+2026-12-01,national,KASE_TR.AVG,"Индекс KASE полной доходности (KASE_TR), в среднем за месяц",8724.1444,level
+2026-12-01,national,KASE_TR.EOM,"Индекс KASE полной доходности (KASE_TR), на конец месяца",8779.5,level
 2017-09-01,national,KASE_BMY.AVG,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, в среднем за месяц",10.293,level
 2017-09-01,national,KASE_BMY.EOM,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, на конец месяца",10.26,level
 2017-10-01,national,KASE_BMY.AVG,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, в среднем за месяц",10.2018,level
@@ -907,8 +907,8 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,KASE_BMY.EOM,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, на конец месяца",15.66,level
 2026-11-01,national,KASE_BMY.AVG,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, в среднем за месяц",15.5638,level
 2026-11-01,national,KASE_BMY.EOM,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, на конец месяца",15.46,level
-2026-12-01,national,KASE_BMY.AVG,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, в среднем за месяц",15.4938,level
-2026-12-01,national,KASE_BMY.EOM,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, на конец месяца",15.56,level
+2026-12-01,national,KASE_BMY.AVG,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, в среднем за месяц",15.4878,level
+2026-12-01,national,KASE_BMY.EOM,"Индекс доходности корпоративных облигаций KASE_BMY, % годовых, на конец месяца",15.44,level
 2017-09-01,national,KASE_BMC.AVG,"Ценовой индекс корпоративных облигаций KASE_BMC, в среднем за месяц",100.1165,level
 2017-09-01,national,KASE_BMC.EOM,"Ценовой индекс корпоративных облигаций KASE_BMC, на конец месяца",100.16,level
 2017-10-01,national,KASE_BMC.AVG,"Ценовой индекс корпоративных облигаций KASE_BMC, в среднем за месяц",100.1877,level
@@ -1131,8 +1131,8 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,KASE_BMC.EOM,"Ценовой индекс корпоративных облигаций KASE_BMC, на конец месяца",98.92,level
 2026-11-01,national,KASE_BMC.AVG,"Ценовой индекс корпоративных облигаций KASE_BMC, в среднем за месяц",99.0924,level
 2026-11-01,national,KASE_BMC.EOM,"Ценовой индекс корпоративных облигаций KASE_BMC, на конец месяца",99.09,level
-2026-12-01,national,KASE_BMC.AVG,"Ценовой индекс корпоративных облигаций KASE_BMC, в среднем за месяц",99.0925,level
-2026-12-01,national,KASE_BMC.EOM,"Ценовой индекс корпоративных облигаций KASE_BMC, на конец месяца",98.96,level
+2026-12-01,national,KASE_BMC.AVG,"Ценовой индекс корпоративных облигаций KASE_BMC, в среднем за месяц",99.1078,level
+2026-12-01,national,KASE_BMC.EOM,"Ценовой индекс корпоративных облигаций KASE_BMC, на конец месяца",99.23,level
 2010-01-01,national,MM_INDEX.AVG,"Индикатор денежного рынка MM_INDEX, % годовых, в среднем за месяц",-0.2322,level
 2010-01-01,national,MM_INDEX.EOM,"Индикатор денежного рынка MM_INDEX, % годовых, на конец месяца",0.1074,level
 2010-02-01,national,MM_INDEX.AVG,"Индикатор денежного рынка MM_INDEX, % годовых, в среднем за месяц",0.0506,level
@@ -1539,8 +1539,8 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,MM_INDEX.EOM,"Индикатор денежного рынка MM_INDEX, % годовых, на конец месяца",14.01,level
 2026-11-01,national,MM_INDEX.AVG,"Индикатор денежного рынка MM_INDEX, % годовых, в среднем за месяц",13.9567,level
 2026-11-01,national,MM_INDEX.EOM,"Индикатор денежного рынка MM_INDEX, % годовых, на конец месяца",14.44,level
-2026-12-01,national,MM_INDEX.AVG,"Индикатор денежного рынка MM_INDEX, % годовых, в среднем за месяц",14.1825,level
-2026-12-01,national,MM_INDEX.EOM,"Индикатор денежного рынка MM_INDEX, % годовых, на конец месяца",14.07,level
+2026-12-01,national,MM_INDEX.AVG,"Индикатор денежного рынка MM_INDEX, % годовых, в среднем за месяц",14.14,level
+2026-12-01,national,MM_INDEX.EOM,"Индикатор денежного рынка MM_INDEX, % годовых, на конец месяца",13.8,level
 2016-10-01,national,CAPBILLS_KZT.AVG,"Капитализация рынка ГЦБ, млрд тенге, в среднем за месяц",7652.1916,level
 2016-10-01,national,CAPBILLS_KZT.EOM,"Капитализация рынка ГЦБ, млрд тенге, на конец месяца",7793.8766,level
 2016-11-01,national,CAPBILLS_KZT.AVG,"Капитализация рынка ГЦБ, млрд тенге, в среднем за месяц",7734.3731,level
@@ -1785,5 +1785,5 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,CAPBILLS_KZT.EOM,"Капитализация рынка ГЦБ, млрд тенге, на конец месяца",37469.8395,level
 2026-11-01,national,CAPBILLS_KZT.AVG,"Капитализация рынка ГЦБ, млрд тенге, в среднем за месяц",37992.8673,level
 2026-11-01,national,CAPBILLS_KZT.EOM,"Капитализация рынка ГЦБ, млрд тенге, на конец месяца",38325.2472,level
-2026-12-01,national,CAPBILLS_KZT.AVG,"Капитализация рынка ГЦБ, млрд тенге, в среднем за месяц",38607.5726,level
-2026-12-01,national,CAPBILLS_KZT.EOM,"Капитализация рынка ГЦБ, млрд тенге, на конец месяца",38940.1262,level
+2026-12-01,national,CAPBILLS_KZT.AVG,"Капитализация рынка ГЦБ, млрд тенге, в среднем за месяц",38642.0028,level
+2026-12-01,national,CAPBILLS_KZT.EOM,"Капитализация рынка ГЦБ, млрд тенге, на конец месяца",38917.4449,level

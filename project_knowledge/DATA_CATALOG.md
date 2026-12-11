@@ -95,7 +95,7 @@ From config/source_issues.yaml (audit 2026-09-25). The values are what the offic
 
 Periods missing between a series' first and last observation (auto-generated from data/processed; missing means not published or deliberately left out, never zero). «In source issues» = an entry in the section above names the series; otherwise see the series' note in DATA_DICTIONARY.md.
 
-95 series have gaps.
+91 series have gaps.
 
 | Variable | Freq | Periods missing | Where | In source issues |
 |---|---|---|---|---|
@@ -113,10 +113,6 @@ Periods missing between a series' first and last observation (auto-generated fro
 | LOAN_RATE_ISSUED_LEGAL_KZT | monthly | 23 | 2007-10..2007-11, 2008-08..2008-12, 2009-02..2009-11, 2014-07..2014-12 |  |
 | KZ_EUROBOND_SPREAD | monthly | 21 | 2020-11..2022-07 |  |
 | KZ_EUROBOND_YIELD | monthly | 21 | 2020-11..2022-07 |  |
-| LOANS_BUSINESS_FX | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
-| LOANS_BUSINESS_KZT | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
-| LOANS_INDIVIDUALS_FX | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
-| LOANS_INDIVIDUALS_KZT | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
 | LOANS_MICROFINANCE_BUSINESS | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
 | LOANS_MICROFINANCE_INDIVIDUALS | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
 | STATE_CIT_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |

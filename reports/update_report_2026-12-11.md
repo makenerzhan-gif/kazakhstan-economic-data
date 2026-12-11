@@ -1,6 +1,6 @@
 # Update report — 2026-12-11
 
-Run timestamp: 2026-12-11T08:58:37.830399
+Run timestamp: 2026-12-11T15:49:20.722416
 Unified dataset updated: True
 Tests passed: True
 Cross-source checks failed: 0
@@ -54,23 +54,16 @@ Cross-source checks failed: 0
 - **nbk/REMITTANCES_RECEIVED_USD**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/OFC_NET_FOREIGN_ASSETS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/OFC_CLAIMS_ON_NONRESIDENTS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/OFC_LIABILITIES_TO_NONRESIDENTS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INFLATION_TARGET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/CAPACITY_UTILIZATION_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (probed again, still no answer; not requested)
 - **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_BY_CREDITOR_TYPE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/NBK_MONETARY_SURVEY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINISHED_GOODS_PRICE_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/DEMAND_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRICE_FACTORS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_ISSUED_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_STOCK_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_PORTFOLIO_QUALITY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -169,505 +162,105 @@ Cross-source checks failed: 0
 - bns/IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION: last 2026-07-01 — Taldau 19073959 ends at 2026-07 (checked 2026-11-30). The BNS bulletin «Индексы цен экспортных поставок и импортных поступлений» runs to 2026-09 but splits imports into CIS / rest of the world, not EAEU / non-EAEU, and b
 - bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION: last 2026-07-01 — Taldau 19073959 ends at 2026-07 (checked 2026-11-30). The BNS bulletin «Индексы цен экспортных поставок и импортных поступлений» runs to 2026-09 but splits imports into CIS / rest of the world, not EAEU / non-EAEU, and b
 
+## Stored history changed shape
+
+Compared with the data committed before this run (scripts/lib/history_guard.py). A source may have published back history; a fetcher may also have damaged what was stored -- look at each.
+
+- **nbk/loans_business_fx.csv**: 12 observations inserted inside the stored span (2022-02-01..2023-06-01)
+- **nbk/loans_business_kzt.csv**: 12 observations inserted inside the stored span (2022-02-01..2023-06-01)
+- **nbk/loans_individuals_fx.csv**: 12 observations inserted inside the stored span (2022-02-01..2023-06-01)
+- **nbk/loans_individuals_kzt.csv**: 12 observations inserted inside the stored span (2022-02-01..2023-06-01)
+
 ## Revisions of stored history
 
-25 series changed values that were already stored (631 observations; metadata/revisions/).
+27 series changed values that were already stored (647 observations; metadata/revisions/).
 
-### Seldom revised (fewer than 5 earlier dates): 6
+### Seldom revised (fewer than 5 earlier dates): 8
 
 - **DAMU_SUBSIDISED_LOANS_ANNUAL**: 151 observations, 2026-01-01..2026-01-01, largest change 296%; revised on 2 earlier dates
+- **AGRICULTURE_OUTPUT**: 1 observations, 2022-12-31..2022-12-31, largest change 11.7%; revised on 0 earlier dates
 - **NEER_EX_OIL**: 1 observations, 2026-10-01..2026-10-01, largest change 0.0723%; revised on 2 earlier dates
 - **NEER**: 1 observations, 2026-10-01..2026-10-01, largest change 0.0512%; revised on 2 earlier dates
 - **REER_EX_OIL**: 1 observations, 2026-09-01..2026-09-01, largest change 0.000749%; revised on 2 earlier dates
 - **REER**: 1 observations, 2026-09-01..2026-09-01, largest change 0.000528%; revised on 2 earlier dates
 - **RER_EUR**: 1 observations, 2026-09-01..2026-09-01, largest change 0.00971%; revised on 1 earlier dates
+- **SWAP_1D**: 1 observations, 2026-12-11..2026-12-11, largest change 0.388%; revised on 0 earlier dates
 
 ### Revised routinely: 19
 
-MONETARY_CONDITIONS (391), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (10), EUROBOND_PRICE_BY_ISSUE (9), EUROBOND_YTM_BY_ISSUE (9), EUROBOND_SPREAD_BY_ISSUE (5), YIELD_CURVE_SPREADS (5), NBK_DEPOSIT_AUCTIONS (4), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2), GS_YIELD_10Y (1), GS_YIELD_1Y (1), GS_YIELD_2Y (1), GS_YIELD_3M (1), GS_YIELD_5Y (1), GS_YIELD_6M (1), KZ_EUROBOND_SPREAD (1), KZ_EUROBOND_YIELD (1)
+MONETARY_CONDITIONS (392), KASE_INDICES (24), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NBK_OPEN_POSITION (10), EUROBOND_PRICE_BY_ISSUE (9), EUROBOND_YTM_BY_ISSUE (9), YIELD_CURVE_SPREADS (6), EUROBOND_SPREAD_BY_ISSUE (5), NBK_DEPOSIT_AUCTIONS (4), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2), GS_YIELD_10Y (1), GS_YIELD_1Y (1), GS_YIELD_2Y (1), GS_YIELD_3M (1), GS_YIELD_5Y (1), GS_YIELD_6M (1), KZ_EUROBOND_SPREAD (1), KZ_EUROBOND_YIELD (1)
 
 ## Warnings
 
-12657 in all: jump 11177, gap 1182, not listed 175, other 63, not re-downloaded 60. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
+12720 in all: jump 11262, gap 1157, not listed 178, other 63, not re-downloaded 60. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
 
-### New this run: 743 in 42 datasets
+### New this run: 90 in 3 datasets
 
-- **nbk/NATIONAL_FUND_TRANSFERS**
-  - Unexpected jump of 77.7% in value between 2026-10-01 (233.0) and 2026-11-01 (414.0).
-  - Unexpected jump of 54.0% in value between 2026-09-01 (507.0) and 2026-10-01 (233.0).
-  - Unexpected jump of 143.8% in value between 2026-08-01 (208.0) and 2026-09-01 (507.0).
-  - Unexpected jump of 54.8% in value between 2026-07-01 (460.0) and 2026-08-01 (208.0).
-  - Unexpected jump of 79.7% in value between 2025-01-01 (306.0) and 2025-02-01 (550.0).
-  - Unexpected jump of 51.8% in value between 2024-12-01 (635.0) and 2025-01-01 (306.0).
-  - Unexpected jump of 80.0% in value between 2024-08-01 (250.0) and 2024-09-01 (450.0).
-- **nbk/REMITTANCES_SENT**
-  - Unexpected jump of 50.4% in value between 2026-07-01 (56375.429860767) and 2026-08-01 (27938.922912448).
-- **nbk/FDI_NET_INFLOW**
-  - Unexpected jump of 184.1% in value between 2026-01-01 (2958.03374) and 2026-04-01 (-2487.406931).
-  - Unexpected jump of 216.4% in value between 2025-10-01 (-2542.090277) and 2026-01-01 (2958.03374).
-  - Unexpected jump of 454.9% in value between 2025-07-01 (716.250537) and 2025-10-01 (-2542.090277).
-  - Unexpected jump of 136.7% in value between 2025-04-01 (-1953.4107) and 2025-07-01 (716.250537).
-  - Unexpected jump of 167.8% in value between 2025-01-01 (2881.89961) and 2025-04-01 (-1953.4107).
-  - Unexpected jump of 929.5% in value between 2024-10-01 (-347.43038) and 2025-01-01 (2881.89961).
-  - Unexpected jump of 77.1% in value between 2024-07-01 (-1515.72186) and 2024-10-01 (-347.43038).
-  - Unexpected jump of 380.9% in value between 2024-04-01 (-315.165556) and 2024-07-01 (-1515.72186).
-  - Unexpected jump of 113.2% in value between 2024-01-01 (2383.307878) and 2024-04-01 (-315.165556).
-  - Unexpected jump of 334.5% in value between 2023-10-01 (-1016.17856) and 2024-01-01 (2383.307878).
-  - Unexpected jump of 317.1% in value between 2023-07-01 (468.012017) and 2023-10-01 (-1016.17856).
-  - Unexpected jump of 68.3% in value between 2023-04-01 (1476.959941) and 2023-07-01 (468.012017).
-  - Unexpected jump of 983.2% in value between 2022-10-01 (-301.459891) and 2023-01-01 (2662.456823).
-  - Unexpected jump of 106.5% in value between 2022-07-01 (4668.345663) and 2022-10-01 (-301.459891).
-  - Unexpected jump of 1055.8% in value between 2022-04-01 (403.921307) and 2022-07-01 (4668.345663).
-  - Unexpected jump of 77.2% in value between 2022-01-01 (1771.28898) and 2022-04-01 (403.921307).
-  - Unexpected jump of 644.7% in value between 2021-10-01 (-325.17931) and 2022-01-01 (1771.28898).
-  - Unexpected jump of 113.8% in value between 2021-07-01 (2349.42844) and 2021-10-01 (-325.17931).
-  - Unexpected jump of 109.3% in value between 2021-04-01 (1122.71464) and 2021-07-01 (2349.42844).
-  - Unexpected jump of 444.3% in value between 2021-01-01 (206.280745) and 2021-04-01 (1122.71464).
-  - ... and 34 more
-- **nbk/CURRENT_ACCOUNT_BALANCE**
-  - Unexpected jump of 498.3% in value between 2026-01-01 (-796.084017) and 2026-04-01 (3171.029227).
-  - Unexpected jump of 86.3% in value between 2025-10-01 (-5806.561159) and 2026-01-01 (-796.084017).
-  - Unexpected jump of 57.4% in value between 2025-07-01 (-3688.570148) and 2025-10-01 (-5806.561159).
-  - Unexpected jump of 60.9% in value between 2025-04-01 (-2292.444128) and 2025-07-01 (-3688.570148).
-  - Unexpected jump of 75.5% in value between 2025-01-01 (-1305.911926) and 2025-04-01 (-2292.444128).
-  - Unexpected jump of 63.8% in value between 2024-10-01 (-3612.047077) and 2025-01-01 (-1305.911926).
-  - Unexpected jump of 105.1% in value between 2024-07-01 (-1761.183847) and 2024-10-01 (-3612.047077).
-  - Unexpected jump of 6005.7% in value between 2024-01-01 (24.909268) and 2024-04-01 (-1471.056288).
-  - Unexpected jump of 101.1% in value between 2023-10-01 (-2285.645457) and 2024-01-01 (24.909268).
-  - Unexpected jump of 65.0% in value between 2023-07-01 (-1385.249082) and 2023-10-01 (-2285.645457).
-  - Unexpected jump of 56.8% in value between 2023-04-01 (-3208.279737) and 2023-07-01 (-1385.249082).
-  - Unexpected jump of 128.3% in value between 2023-01-01 (-1405.176198) and 2023-04-01 (-3208.279737).
-  - Unexpected jump of 282.3% in value between 2022-10-01 (-367.5249435) and 2023-01-01 (-1405.176198).
-  - Unexpected jump of 132.0% in value between 2022-07-01 (1146.724615) and 2022-10-01 (-367.5249435).
-  - Unexpected jump of 72.0% in value between 2022-01-01 (4420.288151) and 2022-04-01 (1236.914796).
-  - Unexpected jump of 10356.2% in value between 2021-10-01 (-43.09866828) and 2022-01-01 (4420.288151).
-  - Unexpected jump of 97.7% in value between 2021-07-01 (-1904.807968) and 2021-10-01 (-43.09866828).
-  - Unexpected jump of 125.4% in value between 2021-04-01 (-844.9059404) and 2021-07-01 (-1904.807968).
-  - Unexpected jump of 845.4% in value between 2021-01-01 (113.3538939) and 2021-04-01 (-844.9059404).
-  - Unexpected jump of 108.5% in value between 2020-10-01 (-1329.008226) and 2021-01-01 (113.3538939).
-  - ... and 60 more
-- **nbk/BOP_GOODS_BALANCE**
-  - Unexpected jump of 130.9% in value between 2026-01-01 (4883.924663) and 2026-04-01 (11278.217894).
-  - Unexpected jump of 1652.2% in value between 2025-10-01 (-314.65411) and 2026-01-01 (4883.924663).
-  - Unexpected jump of 110.4% in value between 2025-07-01 (3012.588013) and 2025-10-01 (-314.65411).
-  - Unexpected jump of 87.5% in value between 2024-10-01 (2437.075141) and 2025-01-01 (4569.833797).
-  - Unexpected jump of 60.9% in value between 2021-10-01 (7549.247832) and 2022-01-01 (12147.66415).
-  - Unexpected jump of 191.3% in value between 2020-10-01 (1915.301376) and 2021-01-01 (5578.72849).
-  - Unexpected jump of 2291.9% in value between 2020-07-01 (-87.38074753) and 2020-10-01 (1915.301376).
-  - Unexpected jump of 79.3% in value between 2020-04-01 (-48.73738356) and 2020-07-01 (-87.38074753).
-  - Unexpected jump of 101.2% in value between 2020-01-01 (4229.801801) and 2020-04-01 (-48.73738356).
-  - Unexpected jump of 74.4% in value between 2018-10-01 (4314.891504) and 2019-01-01 (7523.850746).
-  - Unexpected jump of 57.5% in value between 2016-10-01 (3083.274294) and 2017-01-01 (4856.938794).
-  - Unexpected jump of 153.2% in value between 2015-07-01 (673.572903) and 2015-10-01 (1705.634883).
-  - Unexpected jump of 65.8% in value between 2015-04-01 (1968.216915) and 2015-07-01 (673.572903).
-  - Unexpected jump of 60.8% in value between 2014-07-01 (6017.87841) and 2014-10-01 (2360.584084).
-  - Unexpected jump of 154.4% in value between 2010-10-01 (6822.637673) and 2011-01-01 (17355.677446).
-  - Unexpected jump of 55.6% in value between 2009-10-01 (6059.703208) and 2010-01-01 (9429.071188).
-  - Unexpected jump of 50.8% in value between 2009-01-01 (2835.074072) and 2009-04-01 (4276.587233).
-  - Unexpected jump of 189.2% in value between 2008-10-01 (980.393606) and 2009-01-01 (2835.074072).
-  - Unexpected jump of 83.3% in value between 2008-07-01 (5884.722741) and 2008-10-01 (980.393606).
-  - Unexpected jump of 72.1% in value between 2007-10-01 (6262.920231) and 2008-01-01 (10777.937715).
-  - ... and 9 more
-- **nbk/BOP_SERVICES_BALANCE**
-  - Unexpected jump of 681.2% in value between 2025-07-01 (-59.840093) and 2025-10-01 (-467.496384).
-  - Unexpected jump of 82.8% in value between 2025-04-01 (-347.863828) and 2025-07-01 (-59.840093).
-  - Unexpected jump of 163.7% in value between 2022-07-01 (-206.7770768) and 2022-10-01 (-545.2781485).
-  - Unexpected jump of 77.3% in value between 2016-04-01 (-729.593086) and 2016-07-01 (-1293.567833).
-  - Unexpected jump of 52.2% in value between 2014-10-01 (-1742.88508) and 2015-01-01 (-832.353533).
-  - Unexpected jump of 57.9% in value between 2010-10-01 (-2342.041418) and 2011-01-01 (-986.190309).
-  - Unexpected jump of 59.3% in value between 2005-01-01 (-794.829965) and 2005-04-01 (-1266.208562).
-  - Unexpected jump of 78.8% in value between 2002-01-01 (-317.740682) and 2002-04-01 (-568.163169).
-  - Unexpected jump of 76.3% in value between 2001-01-01 (-235.583058) and 2001-04-01 (-415.300791).
-  - Unexpected jump of 67.2% in value between 2000-04-01 (-193.564986) and 2000-07-01 (-323.632984).
-- **nbk/BOP_PRIMARY_INCOME**
-  - Unexpected jump of 95.9% in value between 2009-01-01 (-1657.26325) and 2009-04-01 (-3246.104566).
-  - Unexpected jump of 56.0% in value between 2008-10-01 (-3764.224413) and 2009-01-01 (-1657.26325).
-  - Unexpected jump of 53.8% in value between 2006-01-01 (-1591.274331) and 2006-04-01 (-2447.899248).
-  - Unexpected jump of 52.2% in value between 2004-04-01 (-585.603653) and 2004-07-01 (-891.274101).
-- **nbk/BOP_SECONDARY_INCOME**
-  - Unexpected jump of 224.5% in value between 2025-10-01 (-79.09401) and 2026-01-01 (98.504654).
-  - Unexpected jump of 285.7% in value between 2025-07-01 (-20.505007) and 2025-10-01 (-79.09401).
-  - Unexpected jump of 80.7% in value between 2025-04-01 (-106.081023) and 2025-07-01 (-20.505007).
-  - Unexpected jump of 384.5% in value between 2025-01-01 (37.282972) and 2025-04-01 (-106.081023).
-  - Unexpected jump of 389.4% in value between 2024-07-01 (-22.052465) and 2024-10-01 (63.822606).
-  - Unexpected jump of 136.6% in value between 2024-04-01 (60.231568) and 2024-07-01 (-22.052465).
-  - Unexpected jump of 178.2% in value between 2023-10-01 (-105.041077) and 2024-01-01 (82.157974).
-  - Unexpected jump of 219.5% in value between 2023-01-01 (-47.628945) and 2023-04-01 (-152.175767).
-  - Unexpected jump of 82.6% in value between 2022-10-01 (-274.3441226) and 2023-01-01 (-47.628945).
-  - Unexpected jump of 300.5% in value between 2021-10-01 (-83.11141562) and 2022-01-01 (-332.8594033).
-  - Unexpected jump of 58.2% in value between 2021-07-01 (-198.6415376) and 2021-10-01 (-83.11141562).
-  - Unexpected jump of 76.9% in value between 2021-01-01 (-127.4366969) and 2021-04-01 (-225.456334).
-  - Unexpected jump of 109.9% in value between 2020-10-01 (1281.56756) and 2021-01-01 (-127.4366969).
-  - Unexpected jump of 4296.7% in value between 2020-07-01 (29.14823717) and 2020-10-01 (1281.56756).
-  - Unexpected jump of 229.8% in value between 2020-04-01 (-22.45868373) and 2020-07-01 (29.14823717).
-  - Unexpected jump of 139.1% in value between 2020-01-01 (57.4467333) and 2020-04-01 (-22.45868373).
-  - Unexpected jump of 82.6% in value between 2019-10-01 (330.22138) and 2020-01-01 (57.4467333).
-  - Unexpected jump of 156.0% in value between 2018-04-01 (126.266414) and 2018-07-01 (323.235004).
-  - Unexpected jump of 395.9% in value between 2017-10-01 (-42.111706) and 2018-01-01 (124.594644).
-  - Unexpected jump of 684.1% in value between 2017-07-01 (-5.370672) and 2017-10-01 (-42.111706).
-  - ... and 40 more
-- **nbk/KASE_CNY_VOLUME**
-  - Unexpected jump of 58.8% in value between 2026-09-01 (4507189863.0) and 2026-10-01 (1858786074.0).
-  - Unexpected jump of 52.9% in value between 2026-08-01 (2947241264.0) and 2026-09-01 (4507189863.0).
-  - Unexpected jump of 52.6% in value between 2026-07-01 (1930871767.0) and 2026-08-01 (2947241264.0).
-  - Unexpected jump of 90.5% in value between 2026-05-01 (1096257932.0) and 2026-06-01 (2088053344.0).
-  - Unexpected jump of 65.0% in value between 2026-04-01 (3136384254.0) and 2026-05-01 (1096257932.0).
-  - Unexpected jump of 68.6% in value between 2026-03-01 (1860457507.0) and 2026-04-01 (3136384254.0).
-  - Unexpected jump of 111.4% in value between 2026-02-01 (880046786.0) and 2026-03-01 (1860457507.0).
-  - Unexpected jump of 55.7% in value between 2025-12-01 (2762728044.0) and 2026-01-01 (1223591921.0).
-  - Unexpected jump of 62.8% in value between 2025-11-01 (1697196914.0) and 2025-12-01 (2762728044.0).
-  - Unexpected jump of 82.6% in value between 2025-05-01 (760677000.0) and 2025-06-01 (1388679877.0).
-- **nbk/KASE_EUR_VOLUME**
-  - Unexpected jump of 64.6% in value between 2026-08-01 (60651714.0) and 2026-09-01 (99857190.0).
-  - Unexpected jump of 81.8% in value between 2025-06-01 (30062975.0) and 2025-07-01 (54643625.0).
-  - Unexpected jump of 69.0% in value between 2025-02-01 (149081157.0) and 2025-03-01 (46255660.0).
-  - Unexpected jump of 59.1% in value between 2025-01-01 (93731688.0) and 2025-02-01 (149081157.0).
-- **nbk/KASE_RUB_VOLUME**
-  - Unexpected jump of 63.8% in value between 2026-03-01 (70943760874.0) and 2026-04-01 (116228489175.0).
-  - Unexpected jump of 53.3% in value between 2025-12-01 (134560334406.0) and 2026-01-01 (62859414953.0).
-- **nbk/PAYMENTS_TOTAL_COUNT**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/PAYMENT_CARDS_COUNT**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/REMITTANCES_SENT_COUNT**
-  - Unexpected jump of 65.4% in value between 2026-07-01 (126.227) and 2026-08-01 (43.696).
-  - Unexpected jump of 53.0% in value between 2022-03-01 (167.585) and 2022-04-01 (256.327).
-  - Unexpected jump of 55.6% in value between 2021-12-01 (226.259) and 2022-01-01 (100.472).
-- **nbk/REMITTANCES_RECEIVED_COUNT**
-  - Unexpected jump of 86.5% in value between 2022-03-01 (96.643) and 2022-04-01 (180.237).
-- **nbk/PENSION_FUND_ASSETS**
-  - Gap of 61 days between 2025-08-01 and 2025-10-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/PENSION_PAYMENTS**
-  - Unexpected jump of 54.9% in own-period contribution between 2026-06-01 (145690.06300000002) and 2026-07-01 (65645.93099999998).
-  - Unexpected jump of 69.1% in own-period contribution between 2025-12-01 (282149.16500000004) and 2026-01-01 (87285.341).
-  - Unexpected jump of 145.9% in own-period contribution between 2025-11-01 (114757.06499999994) and 2025-12-01 (282149.16500000004).
-  - Unexpected jump of 53.6% in own-period contribution between 2024-11-01 (90237.47000000009) and 2024-12-01 (138622.61).
-  - Unexpected jump of 62.9% in own-period contribution between 2024-06-01 (62270.37400000001) and 2024-07-01 (101424.41700000002).
-  - Unexpected jump of 106.9% in own-period contribution between 2023-06-01 (35425.995000000024) and 2023-07-01 (73284.788).
-  - Unexpected jump of 97.3% in own-period contribution between 2022-12-01 (1155398.586) and 2023-01-01 (31166.536).
-- **nbk/PAYMENTS_TOTAL_VALUE**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/PAYMENT_CARDS_VALUE**
-  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
-- **nbk/EXTERNAL_DEBT_BANKS_LOANS_LT**
-  - Unexpected jump of 62.1% in value between 2025-04-01 (1852.913104) and 2025-07-01 (3002.922104).
-  - Unexpected jump of 61.5% in value between 2022-07-01 (4404.157104) and 2022-10-01 (1697.076104).
-  - Unexpected jump of 121.3% in value between 2022-01-01 (1541.171104) and 2022-04-01 (3411.103104).
-- **nbk/EXTERNAL_DEBT_BANKS_SECURITIES_LT**
-  - Unexpected jump of 60.3% in value between 2025-10-01 (2242.385139) and 2026-01-01 (3593.993792).
-  - Unexpected jump of 97.1% in value between 2024-04-01 (510.06002) and 2024-07-01 (1005.192055).
-- **nbk/GOV_SECURITIES_SECONDARY_NBK_NOTES**
-  - Unexpected jump of 62.9% in value between 2026-10-01 (495042.37125586) and 2026-11-01 (183762.0).
-  - Unexpected jump of 383.0% in value between 2026-08-01 (104458.59191936) and 2026-09-01 (504583.255701369).
-  - Unexpected jump of 77.6% in value between 2026-06-01 (109574.25879704) and 2026-07-01 (194549.94580431).
-  - Unexpected jump of 69.7% in value between 2026-02-01 (98317.28749319) and 2026-03-01 (166885.23968497).
-  - Unexpected jump of 239.5% in value between 2026-01-01 (28955.97168899) and 2026-02-01 (98317.28749319).
-  - Unexpected jump of 64.9% in value between 2025-12-01 (82567.22102183) and 2026-01-01 (28955.97168899).
-  - Unexpected jump of 939.1% in value between 2025-10-01 (5732.88289281) and 2025-11-01 (59568.01594448).
-  - Unexpected jump of 86.1% in value between 2025-09-01 (41286.17094888) and 2025-10-01 (5732.88289281).
-  - Unexpected jump of 70.4% in value between 2025-05-01 (127791.02688463) and 2025-06-01 (37844.52712701).
-  - Unexpected jump of 825.5% in value between 2025-02-01 (16605.6953883) and 2025-03-01 (153685.95133191).
-  - Unexpected jump of 89.8% in value between 2025-01-01 (162398.49656527) and 2025-02-01 (16605.6953883).
-  - Unexpected jump of 64.7% in value between 2024-04-01 (462654.3142991) and 2024-05-01 (163137.22263474).
-  - Unexpected jump of 375.4% in value between 2024-03-01 (97315.38623732) and 2024-04-01 (462654.3142991).
-  - Unexpected jump of 72.1% in value between 2024-02-01 (348934.50555998) and 2024-03-01 (97315.38623732).
-  - Unexpected jump of 181.7% in value between 2023-12-01 (120313.45265052) and 2024-01-01 (338872.23811407).
-  - Unexpected jump of 72.0% in value between 2023-11-01 (429668.1746287) and 2023-12-01 (120313.45265052).
-  - Unexpected jump of 109.6% in value between 2023-10-01 (204966.35872824) and 2023-11-01 (429668.1746287).
-  - Unexpected jump of 66.6% in value between 2023-07-01 (208770.41759544) and 2023-08-01 (347858.35572444).
-  - Unexpected jump of 82.2% in value between 2023-05-01 (900203.22013916) and 2023-06-01 (160459.44686594).
-- **nbk/FX_OTC_VOLUME_USD**
-  - Unexpected jump of 315.8% in value between 2025-09-01 (7673.19460581) and 2025-10-01 (31903.14004966).
-- **nbk/FX_OTC_VOLUME_EUR**
-  - Unexpected jump of 229.3% in value between 2025-08-01 (1007.12166264) and 2025-09-01 (3316.73066392).
-  - Unexpected jump of 2576.4% in value between 2025-07-01 (37.6295546) and 2025-08-01 (1007.12166264).
-  - Unexpected jump of 71.4% in value between 2025-06-01 (21.94826975) and 2025-07-01 (37.6295546).
-  - Unexpected jump of 98.2% in value between 2025-05-01 (1197.57744684) and 2025-06-01 (21.94826975).
-  - Unexpected jump of 38714.4% in value between 2025-03-01 (2.71311907) and 2025-04-01 (1053.08085191).
-  - Unexpected jump of 93.8% in value between 2025-02-01 (43.47637811) and 2025-03-01 (2.71311907).
-  - Unexpected jump of 84.2% in value between 2024-11-01 (33.89795482) and 2024-12-01 (62.44354394).
-  - Unexpected jump of 307.7% in value between 2024-10-01 (8.31511494) and 2024-11-01 (33.89795482).
-  - Unexpected jump of 58.4% in value between 2024-08-01 (22.48569887) and 2024-09-01 (9.35293447).
-  - Unexpected jump of 98.7% in value between 2024-07-01 (1724.06505769) and 2024-08-01 (22.48569887).
-  - Unexpected jump of 9764.8% in value between 2024-06-01 (17.47688425) and 2024-07-01 (1724.06505769).
-  - Unexpected jump of 63.2% in value between 2024-05-01 (47.55011162) and 2024-06-01 (17.47688425).
-  - Unexpected jump of 293.6% in value between 2023-11-01 (32.46711045) and 2023-12-01 (127.78599308).
-  - Unexpected jump of 86.9% in value between 2023-04-01 (51.50716283) and 2023-05-01 (96.27563099).
-  - Unexpected jump of 50.4% in value between 2023-03-01 (103.7886563) and 2023-04-01 (51.50716283).
-  - Unexpected jump of 278.1% in value between 2023-02-01 (27.45185617) and 2023-03-01 (103.7886563).
-- **nbk/FX_OTC_VOLUME_RUB**
-  - Unexpected jump of 87.7% in value between 2026-05-01 (11778.6457546) and 2026-06-01 (22113.81732956).
-  - Unexpected jump of 132.7% in value between 2026-02-01 (12708.96987589) and 2026-03-01 (29574.76288046).
-  - Unexpected jump of 56.3% in value between 2025-12-01 (56774.97777926) and 2026-01-01 (24799.4919284).
-  - Unexpected jump of 148.4% in value between 2025-01-01 (25358.91346323) and 2025-02-01 (62987.32398228).
-  - Unexpected jump of 63.4% in value between 2024-11-01 (17733.32086136) and 2024-12-01 (28975.18712813).
-  - Unexpected jump of 75.2% in value between 2024-10-01 (71639.23431021) and 2024-11-01 (17733.32086136).
-  - Unexpected jump of 257.6% in value between 2024-09-01 (20032.31138816) and 2024-10-01 (71639.23431021).
-  - Unexpected jump of 64.2% in value between 2024-03-01 (4312.92394988) and 2024-04-01 (7082.66701895).
-  - Unexpected jump of 60.2% in value between 2024-02-01 (10828.63096657) and 2024-03-01 (4312.92394988).
-  - Unexpected jump of 146.6% in value between 2023-11-01 (5689.16127649) and 2023-12-01 (14028.91267118).
-  - Unexpected jump of 83.6% in value between 2023-10-01 (34795.24853584) and 2023-11-01 (5689.16127649).
-  - Unexpected jump of 376.2% in value between 2023-09-01 (7307.38477158) and 2023-10-01 (34795.24853584).
-  - Unexpected jump of 99.0% in value between 2023-06-01 (8497.83758494) and 2023-07-01 (16914.13384886).
-  - Unexpected jump of 52.2% in value between 2023-04-01 (6328.62441345) and 2023-05-01 (9629.28545988).
-  - Unexpected jump of 94.0% in value between 2022-12-01 (105058.08166441) and 2023-01-01 (6277.93852608).
-- **nbk/EXTERNAL_DEBT_CENTRAL_BANK**
-  - Unexpected jump of 78.0% in value between 2021-07-01 (1714.690681) and 2021-10-01 (3051.342042).
-  - Unexpected jump of 65.0% in value between 2020-10-01 (805.595509) and 2021-01-01 (1329.369253).
-  - Unexpected jump of 105.0% in value between 2018-01-01 (926.315338) and 2018-04-01 (1899.180947).
-- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS**
-  - Unexpected jump of 66.9% in value between 2022-07-01 (2461.514757) and 2022-10-01 (4108.944138).
-- **nbk/EXTERNAL_DEBT_SDR**
-  - Unexpected jump of 315.7% in value between 2021-07-01 (495.690733) and 2021-10-01 (2060.49031).
-- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES**
-  - Unexpected jump of 84.5% in value between 2025-01-01 (2455.63062) and 2025-04-01 (4531.678568).
-  - Unexpected jump of 54.3% in value between 2021-10-01 (1292.050422) and 2022-01-01 (1993.129368).
-  - Unexpected jump of 68.3% in value between 2021-01-01 (799.938294) and 2021-04-01 (1346.108917).
-  - Unexpected jump of 57.5% in value between 2017-10-01 (2172.574489) and 2018-01-01 (923.512828).
-  - Unexpected jump of 50.3% in value between 2017-07-01 (1445.802869) and 2017-10-01 (2172.574489).
-- **nbk/RESERVE_ASSETS_GDP_SHARE**
-  - Unexpected jump of 97.5% in value between 2016-04-01 (11.629221) and 2016-07-01 (22.969044).
-- **nbk/FINANCIAL_ACCOUNT_BALANCE**
-  - Unexpected jump of 142.8% in value between 2026-01-01 (1583.191703) and 2026-04-01 (3843.320169).
-  - Unexpected jump of 147.8% in value between 2025-10-01 (-3313.188989) and 2026-01-01 (1583.191703).
-  - Unexpected jump of 264.3% in value between 2025-07-01 (-909.521501) and 2025-10-01 (-3313.188989).
-  - Unexpected jump of 143.0% in value between 2025-04-01 (2114.425759) and 2025-07-01 (-909.521501).
-  - Unexpected jump of 188.6% in value between 2025-01-01 (732.744262) and 2025-04-01 (2114.425759).
-  - Unexpected jump of 120.4% in value between 2024-10-01 (-3588.017666) and 2025-01-01 (732.744262).
-  - Unexpected jump of 375.7% in value between 2024-07-01 (-754.20349) and 2024-10-01 (-3588.017666).
-  - Unexpected jump of 161.1% in value between 2024-04-01 (1233.791491) and 2024-07-01 (-754.20349).
-  - Unexpected jump of 272.8% in value between 2024-01-01 (-713.875321) and 2024-04-01 (1233.791491).
-  - Unexpected jump of 55.4% in value between 2023-10-01 (-1600.300265) and 2024-01-01 (-713.875321).
-  - Unexpected jump of 314.2% in value between 2023-07-01 (747.108013) and 2023-10-01 (-1600.300265).
-  - Unexpected jump of 162.3% in value between 2023-04-01 (-1199.841612) and 2023-07-01 (747.108013).
-  - Unexpected jump of 426.8% in value between 2023-01-01 (367.120334) and 2023-04-01 (-1199.841612).
-  - Unexpected jump of 232.6% in value between 2022-10-01 (-276.831333) and 2023-01-01 (367.120334).
-  - Unexpected jump of 477.8% in value between 2022-07-01 (73.270242) and 2022-10-01 (-276.831333).
-  - Unexpected jump of 97.8% in value between 2022-04-01 (3314.275075) and 2022-07-01 (73.270242).
-  - Unexpected jump of 213.3% in value between 2021-07-01 (-3467.437175) and 2021-10-01 (3929.334441).
-  - Unexpected jump of 479.6% in value between 2021-01-01 (-402.894651) and 2021-04-01 (-2335.181491).
-  - Unexpected jump of 92.1% in value between 2020-10-01 (-5088.549054) and 2021-01-01 (-402.894651).
-  - Unexpected jump of 82.6% in value between 2020-07-01 (-2786.229651) and 2020-10-01 (-5088.549054).
-  - ... and 45 more
-- **nbk/BOP_OVERALL_BALANCE_GDP_SHARE**
-  - Unexpected jump of 85.5% in value between 2026-01-01 (4.011331) and 2026-04-01 (0.580275).
-  - Unexpected jump of 906.5% in value between 2025-10-01 (0.398537) and 2026-01-01 (4.011331).
-  - Unexpected jump of 84.8% in value between 2025-07-01 (2.629723) and 2025-10-01 (0.398537).
-  - Unexpected jump of 141.2% in value between 2024-10-01 (0.917813) and 2025-01-01 (2.214093).
-  - Unexpected jump of 231.4% in value between 2024-07-01 (-0.698363) and 2024-10-01 (0.917813).
-  - Unexpected jump of 140.9% in value between 2024-04-01 (-0.289872) and 2024-07-01 (-0.698363).
-  - Unexpected jump of 128.4% in value between 2024-01-01 (1.021658) and 2024-04-01 (-0.289872).
-  - Unexpected jump of 191.7% in value between 2023-10-01 (-1.113539) and 2024-01-01 (1.021658).
-  - Unexpected jump of 119.0% in value between 2023-07-01 (5.875824) and 2023-10-01 (-1.113539).
-  - Unexpected jump of 98.3% in value between 2023-04-01 (2.963561) and 2023-07-01 (5.875824).
-  - Unexpected jump of 679.3% in value between 2022-10-01 (0.434229) and 2023-01-01 (3.383904).
-  - Unexpected jump of 109.6% in value between 2022-07-01 (-4.500662) and 2022-10-01 (0.434229).
-  - Unexpected jump of 390.7% in value between 2022-04-01 (1.548226) and 2022-07-01 (-4.500662).
-  - Unexpected jump of 80.9% in value between 2022-01-01 (8.126961) and 2022-04-01 (1.548226).
-  - Unexpected jump of 53.6% in value between 2021-10-01 (5.291228) and 2022-01-01 (8.126961).
-  - Unexpected jump of 1508.9% in value between 2021-07-01 (-0.375566) and 2021-10-01 (5.291228).
-  - Unexpected jump of 110.4% in value between 2021-04-01 (3.598443) and 2021-07-01 (-0.375566).
-  - Unexpected jump of 692.4% in value between 2021-01-01 (-0.607402) and 2021-04-01 (3.598443).
-  - Unexpected jump of 165.5% in value between 2020-10-01 (0.926798) and 2021-01-01 (-0.607402).
-  - Unexpected jump of 84.1% in value between 2020-07-01 (5.823157) and 2020-10-01 (0.926798).
-  - ... and 54 more
-- **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS**
-  - [FX_SALES_KZT] Unexpected jump of 91.2% in value between 2026-10-01 (193.0) and 2026-11-01 (369.0).
-  - [FX_SALES_USD] Unexpected jump of 93.0% in value between 2026-10-01 (430.0) and 2026-11-01 (830.0).
-  - [KZT_ACCOUNT] Unexpected jump of 554.3% in value between 2026-10-01 (35.0) and 2026-11-01 (229.0).
-  - [TRANSFERS] Unexpected jump of 77.7% in value between 2026-10-01 (233.0) and 2026-11-01 (414.0).
-  - [TRANSFERS] Unexpected jump of 54.0% in value between 2026-09-01 (507.0) and 2026-10-01 (233.0).
-  - [FX_SALES_KZT] Unexpected jump of 229.0% in value between 2026-08-01 (93.0) and 2026-09-01 (306.0).
-  - [FX_SALES_USD] Unexpected jump of 240.0% in value between 2026-08-01 (200.0) and 2026-09-01 (680.0).
-  - [KZT_ACCOUNT] Unexpected jump of 80.4% in value between 2026-08-01 (214.0) and 2026-09-01 (42.0).
-  - [TRANSFERS] Unexpected jump of 143.8% in value between 2026-08-01 (208.0) and 2026-09-01 (507.0).
-  - [FX_SALES_KZT] Unexpected jump of 72.1% in value between 2026-07-01 (333.0) and 2026-08-01 (93.0).
-  - [FX_SALES_USD] Unexpected jump of 71.4% in value between 2026-07-01 (700.0) and 2026-08-01 (200.0).
-  - [KZT_ACCOUNT] Unexpected jump of 463.2% in value between 2026-07-01 (38.0) and 2026-08-01 (214.0).
-  - [TRANSFERS] Unexpected jump of 54.8% in value between 2026-07-01 (460.0) and 2026-08-01 (208.0).
-  - [KZT_ACCOUNT] Unexpected jump of 60.8% in value between 2026-06-01 (97.0) and 2026-07-01 (38.0).
-  - [FX_SALES_KZT] Unexpected jump of 67.4% in value between 2026-04-01 (141.0) and 2026-05-01 (236.0).
-  - [FX_SALES_USD] Unexpected jump of 66.7% in value between 2026-04-01 (300.0) and 2026-05-01 (500.0).
-  - [KZT_ACCOUNT] Unexpected jump of 153.3% in value between 2026-04-01 (60.0) and 2026-05-01 (152.0).
-  - [KZT_ACCOUNT] Unexpected jump of 66.2% in value between 2026-01-01 (130.0) and 2026-02-01 (216.0).
-  - [KZT_ACCOUNT] Unexpected jump of 147.8% in value between 2025-11-01 (90.0) and 2025-12-01 (223.0).
-  - [OTHER_OPS] Unexpected jump of 100.0% in value between 2025-11-01 (9.0) and 2025-12-01 (0.0).
+- **nbk/NBK_MONETARY_SURVEY**
+  - [3.1.4] Unexpected jump of 52.7% in value between 2026-10-01 (74471.24218) and 2026-11-01 (35205.0).
+  - [2.3] Unexpected jump of 52.9% in value between 2026-09-01 (-527424.8811) and 2026-10-01 (-806347.2594).
+  - [3.1.4] Unexpected jump of 437.6% in value between 2026-09-01 (13852.11396) and 2026-10-01 (74471.24218).
+  - [2.3] Unexpected jump of 69.5% in value between 2026-08-01 (-311173.6723) and 2026-09-01 (-527424.8811).
+  - [3.1.4] Unexpected jump of 90.5% in value between 2026-08-01 (7269.717155) and 2026-09-01 (13852.11396).
+  - [3.1.4] Unexpected jump of 91.3% in value between 2026-06-01 (3364.937914) and 2026-07-01 (6435.756876).
+  - [2.3] Unexpected jump of 60.0% in value between 2026-04-01 (-1029494.208) and 2026-05-01 (-411906.7456).
+  - [2.3] Unexpected jump of 98.5% in value between 2026-03-01 (-518589.1746) and 2026-04-01 (-1029494.208).
+  - [3.3] Unexpected jump of 120.9% in value between 2026-03-01 (571962.058051) and 2026-04-01 (1263428.07521).
+  - [2.3] Unexpected jump of 55.9% in value between 2026-02-01 (-332624.5073) and 2026-03-01 (-518589.1746).
+  - [3.3] Unexpected jump of 147.7% in value between 2026-02-01 (230948.179868) and 2026-03-01 (571962.058051).
+  - [2.3] Unexpected jump of 257.4% in value between 2026-01-01 (-93070.2833449198) and 2026-02-01 (-332624.5073).
+  - [2.3] Unexpected jump of 1009.9% in value between 2025-12-01 (10228.0918334) and 2026-01-01 (-93070.2833449198).
+  - [3.2] Unexpected jump of 71.6% in value between 2025-12-01 (803037.25037996) and 2026-01-01 (1377828.03247962).
+  - [2.3] Unexpected jump of 2886.9% in value between 2025-11-01 (-367.0) and 2025-12-01 (10228.0918334).
+  - [3.4] Gap of 153 days between 2025-07-01 and 2025-12-01 is outside expected range for frequency=monthly (25-40d).
+  - [3.5] Gap of 153 days between 2025-07-01 and 2025-12-01 is outside expected range for frequency=monthly (25-40d).
+  - [2.3] Unexpected jump of 99.1% in value between 2025-10-01 (-41123.0) and 2025-11-01 (-367.0).
+  - [3.2] Unexpected jump of 97.8% in value between 2025-10-01 (394483.0) and 2025-11-01 (780454.0).
+  - [2.3] Unexpected jump of 64.3% in value between 2025-07-01 (-124418.0) and 2025-08-01 (-44450.0).
   - ... and 10 more
-- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS**
-  - [AGKK.BORROWINGS] Unexpected jump of 156.6% in value between 2026-06-30 (87.509025) and 2026-09-30 (224.549057).
-  - [BRKZ.DEBT_SECURITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BRKZ.EQUITY] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BRKZ.FIN_LEASE] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BRKZ.GOV_SUBSIDIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BRKZ.LOANS_BANKS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BRKZ.LOANS_CUSTOMERS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BRKZ.PARENT_LOANS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BRKZ.TOTAL_ASSETS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BRKZ.TOTAL_LIABILITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.CUSTOMER_FUNDS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.DEBT_SECURITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.EQUITY] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.FIN_LEASE] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.GOV_LOANS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.GOV_SUBSIDIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.LOANS_BANKS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.LOANS_CUSTOMERS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.TOTAL_ASSETS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
-  - [BTRK.TOTAL_LIABILITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY**
+  - [B] Unexpected jump of 145.1% in value between 2026-01-01 (1486.3653299999999) and 2026-04-01 (-670.3560399999999).
+  - [B.METAL_ORES] Unexpected jump of 265.9% in value between 2026-01-01 (219.35311) and 2026-04-01 (802.68573).
+  - [B.OIL_GAS] Unexpected jump of 229.6% in value between 2026-01-01 (1180.4156) and 2026-04-01 (-1529.37978).
+  - [B.OTHER_MINING] Unexpected jump of 376.0% in value between 2026-01-01 (-3.38998) and 2026-04-01 (9.356).
+  - [C.ELECTRICAL] Unexpected jump of 197.1% in value between 2026-01-01 (-1.18883) and 2026-04-01 (1.15493).
+  - [C.ELECTRONICS] Unexpected jump of 1801.3% in value between 2026-01-01 (-0.57182) and 2026-04-01 (9.72838).
+  - [C.MACHINERY] Unexpected jump of 91.8% in value between 2026-01-01 (36.00043) and 2026-04-01 (69.03923).
+  - [C.METALS] Unexpected jump of 129.8% in value between 2026-01-01 (208.31448) and 2026-04-01 (-62.03663).
+  - [C.OTHER_MANUFACTURING] Unexpected jump of 324.4% in value between 2026-01-01 (-1.18549) and 2026-04-01 (-5.0317).
+  - [C.PHARMA] Unexpected jump of 416.5% in value between 2026-01-01 (7.10653) and 2026-04-01 (36.70771).
+  - [C.REFINING] Unexpected jump of 130.1% in value between 2026-01-01 (37.58158) and 2026-04-01 (-11.29332).
+  - [C.RUBBER_MINERALS] Unexpected jump of 406.5% in value between 2026-01-01 (21.87594) and 2026-04-01 (110.80247).
+  - [C.TEXTILES] Unexpected jump of 362.8% in value between 2026-01-01 (0.8315) and 2026-04-01 (3.84835).
+  - [C.TRANSPORT_EQUIPMENT] Unexpected jump of 58.0% in value between 2026-01-01 (-19.37033) and 2026-04-01 (-30.60085).
+  - [D] Unexpected jump of 56.3% in value between 2026-01-01 (193.10006) and 2026-04-01 (84.34165).
+  - [E] Unexpected jump of 196.2% in value between 2026-01-01 (0.67716) and 2026-04-01 (-0.65141).
+  - [F] Unexpected jump of 197.1% in value between 2026-01-01 (278.10305) and 2026-04-01 (826.18719).
+  - [H.AIR] Unexpected jump of 296.5% in value between 2026-01-01 (0.31005) and 2026-04-01 (-0.60913).
+  - [H.POSTAL] Unexpected jump of 109.1% in value between 2026-01-01 (-15.40197) and 2026-04-01 (1.39842).
+  - [H.WAREHOUSING] Unexpected jump of 100.3% in value between 2026-01-01 (170.37804) and 2026-04-01 (-0.53008).
   - ... and 10 more
-- **nbk/PENSION_FUND_FLOWS_YTD**
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 75.4% in value between 2026-08-01 (1137.203) and 2026-09-01 (1995.0430000000001).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 65.1% in value between 2026-07-01 (688.612) and 2026-08-01 (1137.203).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 87.7% in value between 2026-06-01 (366.938) and 2026-07-01 (688.612).
-  - [IN.INV_INCOME.ALL] Unexpected jump of 7390.1% in value between 2026-05-01 (10750.155) and 2026-06-01 (805193.0160000001).
-  - [OUT.FEE.FROM_INCOME] Unexpected jump of 6675.3% in value between 2026-05-01 (179.698) and 2026-06-01 (12175.139000000001).
-  - [IN.INV_INCOME.ALL] Unexpected jump of 96.1% in value between 2026-04-01 (278059.197) and 2026-05-01 (10750.155).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 264.2% in value between 2026-04-01 (89.311) and 2026-05-01 (325.247).
-  - [OUT.FEE.FROM_INCOME] Unexpected jump of 95.7% in value between 2026-04-01 (4145.078) and 2026-05-01 (179.698).
-  - [IN.CONTRIB.OPV] Unexpected jump of 50.9% in value between 2026-03-01 (446328.69) and 2026-04-01 (673414.711).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 329.2% in value between 2026-03-01 (20.81) and 2026-04-01 (89.311).
-  - [IN.PENALTIES.LATE_OPV] Unexpected jump of 56.8% in value between 2026-03-01 (531.761) and 2026-04-01 (834.023).
-  - [OUT.FEE.FROM_ASSETS] Unexpected jump of 50.0% in value between 2026-03-01 (3904.541) and 2026-04-01 (5857.79).
-  - [OUT.PAYMENTS.ALL] Unexpected jump of 51.8% in value between 2026-03-01 (237126.757) and 2026-04-01 (360024.71).
-  - [OUT.PAYMENTS.TO_INSURERS] Unexpected jump of 51.2% in value between 2026-03-01 (72731.908) and 2026-04-01 (109941.39).
-  - [IN.CONTRIB.DPV] Unexpected jump of 87.9% in value between 2026-02-01 (184.833) and 2026-03-01 (347.323).
-  - [IN.CONTRIB.OPPV] Unexpected jump of 92.1% in value between 2026-02-01 (13995.913) and 2026-03-01 (26886.04).
-  - [IN.CONTRIB.OPV] Unexpected jump of 110.8% in value between 2026-02-01 (211719.77300000002) and 2026-03-01 (446328.69).
-  - [IN.INV_INCOME.ALL] Unexpected jump of 128.5% in value between 2026-02-01 (227502.472) and 2026-03-01 (519778.526).
-  - [IN.OTHER.ALL] Unexpected jump of 67.0% in value between 2026-02-01 (20144.198) and 2026-03-01 (33635.223).
-  - [IN.PENALTIES.LATE_OPPV] Unexpected jump of 179.7% in value between 2026-02-01 (7.44) and 2026-03-01 (20.81).
-  - ... and 10 more
-- **nbk/LOANS_ISSUED_BY_INDUSTRY**
-  - [COMMUNICATION] Unexpected jump of 50.0% in value between 2026-08-01 (21010.74623399998) and 2026-09-01 (31525.976954).
-  - [INDUSTRY.MINING] Unexpected jump of 73.4% in value between 2026-08-01 (178810.59322599988) and 2026-09-01 (47490.18236999998).
-  - [INDUSTRY.OTHER_INDUSTRY] Unexpected jump of 58.2% in value between 2026-08-01 (83243.00263399997) and 2026-09-01 (34806.29839799999).
-  - [TRANSPORT] Unexpected jump of 201.1% in value between 2026-08-01 (59154.95846500003) and 2026-09-01 (178121.64750399988).
-  - [TRANSPORT] Unexpected jump of 58.5% in value between 2026-07-01 (142554.70079499995) and 2026-08-01 (59154.95846500003).
-  - [COMMUNICATION] Unexpected jump of 78.6% in value between 2026-06-01 (145546.11766599998) and 2026-07-01 (31088.183301999998).
-  - [INDUSTRY.MINING] Unexpected jump of 277.2% in value between 2026-06-01 (56743.97846499998) and 2026-07-01 (214053.2888600001).
-  - [COMMUNICATION] Unexpected jump of 2154.8% in value between 2026-05-01 (6454.977832000001) and 2026-06-01 (145546.11766599998).
-  - [CONSTRUCTION] Unexpected jump of 108.8% in value between 2026-05-01 (87346.639738) and 2026-06-01 (182366.4520399999).
-  - [INDUSTRY] Unexpected jump of 55.2% in value between 2026-05-01 (495283.5567170006) and 2026-06-01 (768704.904541).
-  - [INDUSTRY.MANUFACTURING] Unexpected jump of 83.7% in value between 2026-05-01 (316792.1445630001) and 2026-06-01 (581850.9424209996).
-  - [TRANSPORT] Unexpected jump of 216.3% in value between 2026-05-01 (70245.39164699998) and 2026-06-01 (222157.3222919999).
-  - [COMMUNICATION] Unexpected jump of 73.4% in value between 2026-04-01 (24285.069126) and 2026-05-01 (6454.977832000001).
-  - [INDUSTRY.MINING] Unexpected jump of 144.1% in value between 2026-03-01 (37608.894001) and 2026-04-01 (91793.172822).
-  - [INDUSTRY.OTHER_INDUSTRY] Unexpected jump of 71.5% in value between 2026-03-01 (48611.36592499998) and 2026-04-01 (83386.35776699996).
-  - [AGRICULTURE] Unexpected jump of 88.2% in value between 2026-02-01 (33734.177309000006) and 2026-03-01 (63480.49480599999).
-  - [INDUSTRY.OTHER_INDUSTRY] Unexpected jump of 102.4% in value between 2026-02-01 (24021.80558799999) and 2026-03-01 (48611.36592499998).
-  - [COMMUNICATION] Unexpected jump of 589.7% in value between 2026-01-01 (4055.487477) and 2026-02-01 (27968.89487699999).
-  - [AGRICULTURE] Unexpected jump of 65.0% in value between 2025-12-01 (69825.24259700002) and 2026-01-01 (24413.095589999997).
-  - [COMMUNICATION] Unexpected jump of 67.9% in value between 2025-12-01 (12628.256639999998) and 2026-01-01 (4055.487477).
-  - ... and 10 more
-- **nbk/LOANS_STOCK_BY_INDUSTRY**
-  - [CONSTRUCTION] Unexpected jump of 63.4% in value between 2026-07-01 (937398.2532719997) and 2026-08-01 (1531474.3984020005).
-  - [OTHER.OVERDUE] Unexpected jump of 52.7% in value between 2025-09-01 (94033.05630000007) and 2025-10-01 (143589.93216699996).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 56.5% in value between 2025-08-01 (32097.28817499999) and 2025-09-01 (13952.952077999997).
-  - [INDUSTRY.OVERDUE] Unexpected jump of 57.8% in value between 2025-08-01 (64051.961337000015) and 2025-09-01 (101093.35735400011).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 155.6% in value between 2025-07-01 (12555.398458000012) and 2025-08-01 (32097.28817499999).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 100.2% in value between 2025-07-01 (27202.74329700001) and 2025-08-01 (54455.544115).
-  - [OTHER.OVERDUE] Unexpected jump of 63.4% in value between 2025-06-01 (79070.85681500006) and 2025-07-01 (129178.478336).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 53.7% in value between 2025-05-01 (28036.348883000013) and 2025-06-01 (12967.83582).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 97.9% in value between 2025-04-01 (14168.102930999998) and 2025-05-01 (28036.348883000013).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 57.8% in value between 2025-04-01 (67287.39540799994) and 2025-05-01 (28383.664135000006).
-  - [AGRICULTURE.OVERDUE] Unexpected jump of 53.2% in value between 2025-01-01 (10880.386502999989) and 2025-02-01 (16668.280071999998).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 170.1% in value between 2025-01-01 (27246.604361) and 2025-02-01 (73581.19743499998).
-  - [TRANSPORT.OVERDUE] Unexpected jump of 72.9% in value between 2024-12-01 (12709.909697999994) and 2025-01-01 (21977.434841000006).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 58.1% in value between 2024-11-01 (73898.46654899996) and 2024-12-01 (30949.891176999987).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 143.3% in value between 2024-09-01 (30104.111692000006) and 2024-10-01 (73252.04038500003).
-  - [CONSTRUCTION.OVERDUE] Unexpected jump of 51.4% in value between 2024-01-01 (28730.67878399998) and 2024-02-01 (43498.43995600002).
-  - [COMMUNICATION.OVERDUE] Unexpected jump of 67.9% in value between 2023-06-01 (1600.0685489999998) and 2023-07-01 (513.1753010000001).
-  - [COMMUNICATION.OVERDUE] Unexpected jump of 239.0% in value between 2023-05-01 (472.01466200000004) and 2023-06-01 (1600.0685489999998).
-- **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE**
-  - [METICKAM] Unexpected jump of 55.2% in value between 2026-08-01 (367702.0) and 2026-09-01 (570737.0).
-  - [METICKAM] Unexpected jump of 60.4% in value between 2026-06-01 (199924.0) and 2026-07-01 (320729.0).
-  - [METICKAM] Unexpected jump of 589.4% in value between 2026-05-01 (29000.0) and 2026-06-01 (199924.0).
-  - [MUIKAM] Unexpected jump of 75.6% in value between 2026-04-01 (127025.0) and 2026-05-01 (223021.0).
-  - [MUIKAM] Unexpected jump of 56.5% in value between 2026-03-01 (81162.0) and 2026-04-01 (127025.0).
-  - [NBK_NOTES] Unexpected jump of 52.5% in value between 2026-03-01 (1123572.0) and 2026-04-01 (1713384.0).
-  - [NBK_NOTES] Unexpected jump of 97.7% in value between 2026-02-01 (568309.0) and 2026-03-01 (1123572.0).
-  - [METIKAM] Unexpected jump of 64.5% in value between 2022-11-01 (401538.0) and 2022-12-01 (660680.0).
-  - [METIKAM] Unexpected jump of 155.6% in value between 2022-10-01 (157097.0) and 2022-11-01 (401538.0).
-  - [METIKAM] Unexpected jump of 111.2% in value between 2022-09-01 (74374.0) and 2022-10-01 (157097.0).
-  - [MEKKAM] Unexpected jump of 147.6% in value between 2022-08-01 (71026.0) and 2022-09-01 (175876.0).
-  - [MEKKAM] Unexpected jump of 51.4% in value between 2022-04-01 (46898.0) and 2022-05-01 (71026.0).
-  - [MEKKAM] Unexpected jump of 72.6% in value between 2022-01-01 (143727.0) and 2022-02-01 (39415.0).
-  - [MEKKAM] Unexpected jump of 69.0% in value between 2021-05-01 (463090.0) and 2021-06-01 (143727.0).
-  - [MEKKAM] Unexpected jump of 137.1% in value between 2020-06-01 (106007.0) and 2020-07-01 (251310.0).
-  - [MUNICIPAL] Unexpected jump of 58.3% in value between 2020-06-01 (365301.0) and 2020-07-01 (578196.0).
-  - [MUNICIPAL] Unexpected jump of 95.6% in value between 2020-04-01 (188942.0) and 2020-05-01 (369512.0).
-  - [MEOKAM] Unexpected jump of 58.9% in value between 2017-07-01 (454290.0) and 2017-08-01 (721972.0).
-  - [MUNICIPAL] Unexpected jump of 1840.3% in value between 2016-08-01 (1700.0) and 2016-09-01 (32985.0).
-  - [NBK_NOTES] Unexpected jump of 176.4% in value between 2016-04-01 (408660.0) and 2016-05-01 (1129368.0).
-  - ... and 10 more
-- **nbk/NBK_DEPOSIT_AUCTIONS**
-  - [VOLUME] Unexpected jump of 58.5% in value between 2026-11-01 (24833.015) and 2026-12-01 (10306.295).
-  - [N] Unexpected jump of 57.1% in value between 2026-11-01 (21.0) and 2026-12-01 (9.0).
-- **nbk/LOAN_RATES_BY_PURPOSE**
-  - [FX.HH.OTHER] Gap of 92 days between 2026-07-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.OTHER] Unexpected jump of 100.0% in value between 2026-07-01 (3.1) and 2026-10-01 (0.0).
-  - [FX.HH.OTHER.LT] Gap of 92 days between 2026-07-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.OTHER.LT] Unexpected jump of 100.0% in value between 2026-07-01 (3.1) and 2026-10-01 (0.0).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 814.5% in value between 2026-08-01 (2.2537494283024064) and 2026-09-01 (20.61072608946335).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 85.8% in value between 2026-07-01 (15.92394592879059) and 2026-08-01 (2.2537494283024064).
-  - [FX.HH.CONSUMER.ST] Gap of 122 days between 2026-03-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.CONSUMER.ST] Unexpected jump of 137.5% in value between 2026-03-01 (4.0) and 2026-07-01 (9.5).
-  - [FX.HH.OTHER] Gap of 61 days between 2026-05-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.OTHER.LT] Gap of 61 days between 2026-05-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 232.0% in value between 2026-06-01 (4.795671509563313) and 2026-07-01 (15.92394592879059).
-  - [FX.HH] Unexpected jump of 64.9% in value between 2026-04-01 (4.594824368316831) and 2026-05-01 (7.578155941061783).
-  - [FX.HH.CONSUMER] Unexpected jump of 69.9% in value between 2026-04-01 (4.594823909542622) and 2026-05-01 (7.805619640266408).
-  - [FX.HH.CONSUMER.LT] Unexpected jump of 69.9% in value between 2026-04-01 (4.594823909542622) and 2026-05-01 (7.805619640266408).
-  - [FX.HH.OTHER] Unexpected jump of 100.0% in value between 2026-04-01 (24.0) and 2026-05-01 (0.0).
-  - [FX.HH.OTHER.LT] Unexpected jump of 100.0% in value between 2026-04-01 (24.0) and 2026-05-01 (0.0).
-  - [FX.HH.CONSUMER.ST] Gap of 516 days between 2024-10-01 and 2026-03-01 is outside expected range for frequency=monthly (25-40d).
-  - [KZT.HH.MORTGAGE.ST] Gap of 59 days between 2026-01-01 and 2026-03-01 is outside expected range for frequency=monthly (25-40d).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 601.7% in value between 2025-12-01 (0.6465543519231404) and 2026-01-01 (4.536664102969289).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 85.6% in value between 2025-11-01 (4.490283134532515) and 2025-12-01 (0.6465543519231404).
-  - ... and 10 more
-- **nbk/LOAN_RATES_BY_MATURITY**
-  - [FX.HH.M3_12] Gap of 61 days between 2026-08-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.ALL] Unexpected jump of 58.8% in value between 2026-08-01 (4.144092) and 2026-09-01 (6.581618).
-  - [FX.HH.M0_1] Gap of 62 days between 2026-07-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.Y1_5] Unexpected jump of 50.8% in value between 2026-08-01 (4.221718) and 2026-09-01 (2.075327).
-  - [FX.HH.M0_1] Gap of 1734 days between 2021-10-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.M3_12] Gap of 122 days between 2026-03-01 and 2026-07-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.M3_12] Unexpected jump of 127.6% in value between 2026-03-01 (4.0) and 2026-07-01 (9.102056).
-  - [FX.HH.Y1_5] Unexpected jump of 54.3% in value between 2026-06-01 (4.518377) and 2026-07-01 (6.973764).
-  - [FX.HH.ALL] Unexpected jump of 67.0% in value between 2026-04-01 (4.594824) and 2026-05-01 (7.673774).
-  - [FX.HH.Y1_5] Unexpected jump of 73.2% in value between 2026-04-01 (4.700735) and 2026-05-01 (8.140032).
-  - [FX.HH.Y5] Unexpected jump of 50.5% in value between 2026-04-01 (5.80711) and 2026-05-01 (8.742129).
-  - [FX.HH.M3_12] Gap of 669 days between 2024-05-01 and 2026-03-01 is outside expected range for frequency=monthly (25-40d).
-  - [FX.HH.Y5] Unexpected jump of 80.9% in value between 2025-12-01 (3.983659) and 2026-01-01 (7.206455).
-  - [FX.LEGAL.Y5] Unexpected jump of 52.0% in value between 2025-10-01 (4.623782) and 2025-11-01 (7.02879).
-  - [FX.HH.Y5] Unexpected jump of 106.9% in value between 2025-08-01 (3.516283) and 2025-09-01 (7.276671).
-  - [FX.HH.ALL] Unexpected jump of 72.3% in value between 2025-07-01 (3.635371) and 2025-08-01 (6.262723).
-  - [FX.HH.Y5] Unexpected jump of 56.5% in value between 2025-06-01 (6.684328) and 2025-07-01 (2.9105).
-  - [FX.HH.Y5] Unexpected jump of 55.7% in value between 2025-05-01 (4.293818) and 2025-06-01 (6.684328).
-  - [FX.LEGAL.Y5] Unexpected jump of 73.2% in value between 2025-03-01 (4.245474) and 2025-04-01 (7.351548).
-  - [FX.HH.Y1_5] Unexpected jump of 52.8% in value between 2025-02-01 (7.012956) and 2025-03-01 (3.313561).
-  - ... and 10 more
-- **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS**
-  - [MEOKAM] Unexpected jump of 78.1% in value between 2026-10-01 (177497.3321244) and 2026-11-01 (38807.0).
-  - [MEOKAM.T60M] Unexpected jump of 52.2% in value between 2026-10-01 (81265.63942674) and 2026-11-01 (38807.0).
-  - [METICKAM.T84M] Unexpected jump of 107.5% in value between 2026-10-01 (38276.95542116) and 2026-11-01 (79435.0).
-  - [MEUKAM] Unexpected jump of 88.9% in value between 2026-10-01 (187804.51778517) and 2026-11-01 (354729.0).
-  - [MEUKAM.T120M] Gap of 273 days between 2026-02-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEUKAM.T180M] Unexpected jump of 241.1% in value between 2026-10-01 (37033.24278518) and 2026-11-01 (126327.0).
-  - [MEUKAM.T300M] Gap of 61 days between 2026-09-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
-  - [OTHER] Unexpected jump of 64.8% in value between 2026-10-01 (80657.99477777) and 2026-11-01 (28385.0).
-  - [MEOKAM.T48M] Unexpected jump of 57.2% in value between 2026-09-01 (61228.58088434) and 2026-10-01 (96231.69269766).
-  - [MEUKAM] Unexpected jump of 60.7% in value between 2026-09-01 (477766.56745721) and 2026-10-01 (187804.51778517).
-  - [MEUKAM.T180M] Gap of 122 days between 2026-06-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEUKAM.T72M] Unexpected jump of 57.2% in value between 2026-09-01 (106539.55911553) and 2026-10-01 (45556.12).
-  - [MEKKAM] Unexpected jump of 90.3% in value between 2026-08-01 (64266.91858855) and 2026-09-01 (6239.14120343).
-  - [MEKKAM.T12M] Unexpected jump of 90.3% in value between 2026-08-01 (64266.91858855) and 2026-09-01 (6239.14120343).
-  - [METICKAM.T84M] Unexpected jump of 55.9% in value between 2026-08-01 (124173.66802022) and 2026-09-01 (54735.31232875).
-  - [MEUKAM.T144M] Gap of 274 days between 2025-12-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEUKAM.T144M] Unexpected jump of 301.9% in value between 2025-12-01 (30035.41569382) and 2026-09-01 (120713.69653629).
-  - [MEUKAM.T300M] Unexpected jump of 84.9% in value between 2026-08-01 (59082.23132329) and 2026-09-01 (109250.82783334).
-  - [MEOKAM.T48M] Gap of 334 days between 2025-09-01 and 2026-08-01 is outside expected range for frequency=monthly (25-40d).
-  - [MEOKAM.T60M] Unexpected jump of 108.9% in value between 2026-07-01 (54175.00436395) and 2026-08-01 (113155.60879686).
+- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY**
+  - [ARE] Unexpected jump of 87.5% in value between 2026-01-01 (632.38201) and 2026-04-01 (79.24632).
+  - [ARM] Unexpected jump of 96.6% in value between 2026-01-01 (-5.13853) and 2026-04-01 (-0.17533).
+  - [AUS] Unexpected jump of 56.7% in value between 2026-01-01 (5.79289) and 2026-04-01 (2.50745).
+  - [AUT] Unexpected jump of 74.8% in value between 2026-01-01 (40.27173) and 2026-04-01 (10.12969).
+  - [AZE] Unexpected jump of 89.5% in value between 2026-01-01 (3.13369) and 2026-04-01 (0.32961).
+  - [BGR] Unexpected jump of 104.5% in value between 2026-01-01 (3.03641) and 2026-04-01 (6.2082).
+  - [BHR] Unexpected jump of 490.6% in value between 2026-01-01 (-0.11685) and 2026-04-01 (0.45646).
+  - [BLR] Unexpected jump of 59.2% in value between 2026-01-01 (4.48357) and 2026-04-01 (1.82885).
+  - [CAN] Unexpected jump of 716.3% in value between 2026-01-01 (-3.10466) and 2026-04-01 (19.13325).
+  - [CHE] Unexpected jump of 204.1% in value between 2026-01-01 (247.65119) and 2026-04-01 (-257.891601).
+  - [CHN] Unexpected jump of 50.8% in value between 2026-01-01 (586.40707) and 2026-04-01 (884.59234).
+  - [CRI] Unexpected jump of 292.9% in value between 2026-01-01 (-0.12735) and 2026-04-01 (0.24563).
+  - [CYP] Unexpected jump of 146.2% in value between 2026-01-01 (142.57582) and 2026-04-01 (350.98301).
+  - [DNK] Unexpected jump of 58.2% in value between 2026-01-01 (6.32754) and 2026-04-01 (10.00715).
+  - [ESP] Unexpected jump of 221.6% in value between 2026-01-01 (2.83384) and 2026-04-01 (-3.44531).
+  - [EST] Unexpected jump of 193.3% in value between 2026-01-01 (3.04246) and 2026-04-01 (8.92307).
+  - [FIN] Unexpected jump of 186.2% in value between 2026-01-01 (1.51534) and 2026-04-01 (4.33681).
+  - [FRA] Unexpected jump of 54.9% in value between 2026-01-01 (114.7682) and 2026-04-01 (177.80122).
+  - [GEO] Unexpected jump of 214.4% in value between 2026-01-01 (69.07765) and 2026-04-01 (-79.04952).
+  - [GGY] Unexpected jump of 136.6% in value between 2026-01-01 (1.53462) and 2026-04-01 (-0.562).
   - ... and 10 more
 
 ## Per-dataset results
@@ -988,10 +581,10 @@ MONETARY_CONDITIONS (391), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (1
 - **nbk/HOUSEHOLD_DEPOSITS_DEMAND_FX** — fetch+validate+process: ok (downloaded=47, processed=47)
 - **nbk/HOUSEHOLD_DEPOSITS_SAVING_KZT** — fetch+validate+process: ok (downloaded=47, processed=47)
 - **nbk/HOUSEHOLD_DEPOSITS_SAVING_FX** — fetch+validate+process: ok (downloaded=47, processed=47)
-- **nbk/LOANS_BUSINESS_KZT** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=6)
-- **nbk/LOANS_BUSINESS_FX** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=6)
-- **nbk/LOANS_INDIVIDUALS_KZT** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=6)
-- **nbk/LOANS_INDIVIDUALS_FX** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=6)
+- **nbk/LOANS_BUSINESS_KZT** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **nbk/LOANS_BUSINESS_FX** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **nbk/LOANS_INDIVIDUALS_KZT** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **nbk/LOANS_INDIVIDUALS_FX** — fetch+validate+process: ok (downloaded=59, processed=59)
 - **nbk/BANK_LOANS_STB_TOTAL** — fetch+validate+process: ok (downloaded=370, processed=370)
 - **nbk/BANK_LOANS_STB_KZT** — fetch+validate+process: ok (downloaded=370, processed=370)
 - **nbk/BANK_LOANS_STB_FX** — fetch+validate+process: ok (downloaded=370, processed=370)
@@ -1034,14 +627,10 @@ MONETARY_CONDITIONS (391), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (1
 - **nbk/FX_OTC_VOLUME_USD** — fetch+validate+process: ok (downloaded=48, processed=48, warnings=1)
 - **nbk/FX_OTC_VOLUME_EUR** — fetch+validate+process: ok (downloaded=48, processed=48, warnings=16)
 - **nbk/FX_OTC_VOLUME_RUB** — fetch+validate+process: ok (downloaded=48, processed=48, warnings=15)
-- **nbk/OFC_NET_FOREIGN_ASSETS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/OFC_CLAIMS_ON_NONRESIDENTS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/OFC_LIABILITIES_TO_NONRESIDENTS** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OFC_NET_FOREIGN_ASSETS** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **nbk/OFC_CLAIMS_ON_NONRESIDENTS** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **nbk/OFC_LIABILITIES_TO_NONRESIDENTS** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM** — fetch+validate+process: ok (downloaded=16, processed=16)
 - **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT** — fetch+validate+process: ok (downloaded=50, processed=50)
 - **nbk/EXTERNAL_DEBT_CENTRAL_BANK** — fetch+validate+process: ok (downloaded=50, processed=50, warnings=3)
 - **nbk/EXTERNAL_DEBT_BANKS** — fetch+validate+process: ok (downloaded=50, processed=50)
@@ -1271,7 +860,7 @@ MONETARY_CONDITIONS (391), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (1
 - **ardfm/BANK_TOP5_LOANS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **ardfm/BANK_TOP5_DEPOSITS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **wb/OIL_PRICE_BRENT** — fetch+validate+process: ok (downloaded=803, processed=803, warnings=3)
-- **kase/TONIA** — fetch+validate+process: ok (downloaded=6246, processed=6246, warnings=891)
+- **kase/TONIA** — fetch+validate+process: ok (downloaded=6247, processed=6247, warnings=891)
 - **kase/SWAP_1D** — fetch+validate+process: ok (downloaded=2859, processed=2859, warnings=172)
 - **kase/GS_YIELD_3M** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/GS_YIELD_6M** — fetch+validate+process: ok (downloaded=86, processed=86)
@@ -1530,8 +1119,7 @@ MONETARY_CONDITIONS (391), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (1
 - **nbk/LOANS_BY_CREDITOR_TYPE** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS** — fetch+validate+process: ok (downloaded=306, processed=306, warnings=31)
-- **nbk/NBK_MONETARY_SURVEY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NBK_MONETARY_SURVEY** — fetch+validate+process: ok (downloaded=1194, processed=1194, warnings=31)
 - **nbk/NBK_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=8511, processed=8511, warnings=32)
 - **nbk/BANKS_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=9176, processed=9176, warnings=31)
 - **nbk/BANKING_SYSTEM_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=6761, processed=6761, warnings=31)
@@ -1577,10 +1165,8 @@ MONETARY_CONDITIONS (391), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (1
 - **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=32)
 - **cisstat/CIS_POPULATION** — fetch+validate+process: ok (downloaded=2814, processed=2814, warnings=13)
 - **cisstat/CIS_MIGRATION** — fetch+validate+process: ok (downloaded=3009, processed=3009, warnings=32)
-- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=4717, processed=4717, warnings=31)
+- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY** — fetch+validate+process: ok (downloaded=6929, processed=6929, warnings=31)
 - **nbk/LOANS_ISSUED_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=552, processed=552, warnings=31)
 - **nbk/LOANS_ISSUED_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -1655,7 +1241,7 @@ MONETARY_CONDITIONS (391), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (1
 - **bns/SOCIAL_FOOD_PRICES_WEEKLY** — fetch+validate+process: ok (downloaded=1457, processed=1457)
 - **bns/SOCIAL_FOOD_PRICES_WEEKLY_2022_2025** — fetch+validate+process: ok (downloaded=3933, processed=3933, warnings=2)
 - **bns/WAGE_ARREARS_QUARTERLY** — fetch+validate+process: ok (downloaded=1126, processed=1126, warnings=32)
-- **derived/DOLLARIZATION** — fetch+validate+process: ok (downloaded=1552, processed=1552, warnings=6)
+- **derived/DOLLARIZATION** — fetch+validate+process: ok (downloaded=1564, processed=1564)
 - **derived/MONEY_MULTIPLIER** — fetch+validate+process: ok (downloaded=1576, processed=1576, warnings=3)
 - **derived/MONEY_VELOCITY** — fetch+validate+process: ok (downloaded=252, processed=252)
 - **derived/LABOUR_COST_INDICATORS** — fetch+validate+process: ok (downloaded=358, processed=358)

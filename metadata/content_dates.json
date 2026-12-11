@@ -1,7 +1,7 @@
 {
  "AGRICULTURE_OUTPUT": {
-  "changed": "2026-12-04",
-  "sha": "03f497c6482e24c0"
+  "changed": "2026-12-11",
+  "sha": "f0ab19c42fd6053f"
  },
  "AVG_WAGE": {
   "changed": "2026-12-04",
@@ -1521,19 +1521,19 @@
  },
  "LOANS_BUSINESS_FX": {
   "changed": "2026-12-11",
-  "sha": "d61aaa01e90d1f04"
+  "sha": "fb806b7f96878f93"
  },
  "LOANS_BUSINESS_KZT": {
   "changed": "2026-12-11",
-  "sha": "77c8ba30b39c3b64"
+  "sha": "3d2bc95205c9f268"
  },
  "LOANS_INDIVIDUALS_FX": {
   "changed": "2026-12-11",
-  "sha": "436d2c8e37661787"
+  "sha": "600d4ec8dc5f0f84"
  },
  "LOANS_INDIVIDUALS_KZT": {
   "changed": "2026-12-11",
-  "sha": "f173920009f3d095"
+  "sha": "e5f41e9bc027feef"
  },
  "LOANS_MICROFINANCE_BUSINESS": {
   "changed": "2026-11-30",
@@ -2369,7 +2369,7 @@
  },
  "SWAP_1D": {
   "changed": "2026-12-11",
-  "sha": "9510989c1b42e714"
+  "sha": "d0b7a537912414da"
  },
  "TAXES_ON_PRODUCTS": {
   "changed": "2026-12-04",
@@ -2389,7 +2389,7 @@
  },
  "TONIA": {
   "changed": "2026-12-11",
-  "sha": "6afb24371e5b056b"
+  "sha": "16f426180a78fadf"
  },
  "TOTAL_CONSUMPTION_EXPENDITURE": {
   "changed": "2026-12-04",

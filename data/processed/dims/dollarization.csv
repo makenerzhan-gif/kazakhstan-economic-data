@@ -370,11 +370,23 @@ date,region,item_code,item_name,value,transformation
 2026-10-01,national,LOANS_FX_SHARE,"Доля кредитов банков экономике в иностранной валюте, %",10.0116,level
 2026-11-01,national,LOANS_FX_SHARE,"Доля кредитов банков экономике в иностранной валюте, %",10.6904,level
 2022-01-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",25.9428,level
+2022-02-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",25.008,level
+2022-03-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",27.0716,level
 2022-04-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",25.3808,level
+2022-05-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",24.1497,level
+2022-06-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",22.5592,level
 2022-07-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",24.5379,level
+2022-08-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",24.1702,level
+2022-09-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",23.7541,level
 2022-10-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",24.1941,level
+2022-11-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",23.7356,level
+2022-12-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",23.0627,level
 2023-01-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",22.8315,level
+2023-02-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",22.7241,level
+2023-03-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",21.7618,level
 2023-04-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",21.3062,level
+2023-05-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",20.927,level
+2023-06-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",20.4336,level
 2023-07-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",20.5377,level
 2023-08-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",20.2524,level
 2023-09-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",20.9713,level

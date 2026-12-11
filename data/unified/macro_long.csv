@@ -39525,7 +39525,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2010-12-30,KZ,national,daily,EXCHANGE_RATE_RUB,4.85,KZT per RUB,nbk,2026-12-11,level,2026-12-11
 2010-12-30,RUS,national,daily,RUB_USD,30.3592,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2010-12-30,KZ,national,daily,TONIA,0.11,% per annum,kase,2026-12-11,level,2026-12-11
-2010-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,1822074111331.89,KZT,bns,2026-12-04,level,2026-12-04
+2010-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,1822074111331.89,KZT,bns,2026-12-11,level,2026-12-11
 2010-12-31,KZ,national,annual,BIRTHS_TOTAL,367707.0,persons,bns,2026-12-04,level,2026-12-04
 2010-12-31,KZ,national,annual,CAPITAL_CONSUMPTION,3001706300000.0,KZT,bns,2026-12-04,level,2026-12-04
 2010-12-31,KZ,national,annual,COMPENSATION_EMPLOYEES,7492514900000.0,KZT,bns,2026-12-04,level,2026-12-04
@@ -42381,7 +42381,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2011-12-30,KZ,national,daily,EXCHANGE_RATE_RUB,4.61,KZT per RUB,nbk,2026-12-11,level,2026-12-11
 2011-12-30,RUS,national,daily,RUB_USD,32.0197,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2011-12-30,KZ,national,daily,TONIA,0.94,% per annum,kase,2026-12-11,level,2026-12-11
-2011-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,2720453410029.19,KZT,bns,2026-12-04,level,2026-12-04
+2011-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,2720453410029.19,KZT,bns,2026-12-11,level,2026-12-11
 2011-12-31,KZ,national,annual,BIRTHS_TOTAL,372690.0,persons,bns,2026-12-04,level,2026-12-04
 2011-12-31,KZ,national,annual,CAPITAL_CONSUMPTION,3588238500000.0,KZT,bns,2026-12-04,level,2026-12-04
 2011-12-31,KZ,national,annual,COMPENSATION_EMPLOYEES,9225682300000.0,KZT,bns,2026-12-04,level,2026-12-04
@@ -45271,7 +45271,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2012-12-29,RUS,national,daily,RUB_USD,30.3727,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2012-12-29,KZ,national,daily,TONIA,1.55,% per annum,kase,2026-12-11,level,2026-12-11
 2012-12-30,RUS,national,daily,RUB_USD,30.3727,RUB per USD,cbr,2026-12-11,level,2026-12-11
-2012-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,2393619005160.0,KZT,bns,2026-12-04,level,2026-12-04
+2012-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,2393619005160.0,KZT,bns,2026-12-11,level,2026-12-11
 2012-12-31,KZ,national,annual,AVG_WAGE,101263.0,KZT,bns,2026-12-04,level,2026-12-04
 2012-12-31,KZ,national,annual,BIRTHS_TOTAL,381153.0,persons,bns,2026-12-04,level,2026-12-04
 2012-12-31,KZ,national,annual,CAPITAL_CONSUMPTION,3732517100000.0,KZT,bns,2026-12-04,level,2026-12-04
@@ -48352,7 +48352,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2013-12-30,KZ,national,daily,EXCHANGE_RATE_EUR,211.47,KZT per EUR,nbk,2026-12-11,level,2026-12-11
 2013-12-30,KZ,national,daily,EXCHANGE_RATE_RUB,4.72,KZT per RUB,nbk,2026-12-11,level,2026-12-11
 2013-12-30,KZ,national,daily,TONIA,0.6,% per annum,kase,2026-12-11,level,2026-12-11
-2013-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,2949484984599.51,KZT,bns,2026-12-04,level,2026-12-04
+2013-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,2949484984599.51,KZT,bns,2026-12-11,level,2026-12-11
 2013-12-31,KZ,national,annual,AVG_WAGE,109140.8,KZT,bns,2026-12-04,level,2026-12-04
 2013-12-31,KZ,national,annual,BIRTHS_TOTAL,387256.0,persons,bns,2026-12-04,level,2026-12-04
 2013-12-31,KZ,national,annual,CAPITAL_CONSUMPTION,4352759900000.0,KZT,bns,2026-12-04,level,2026-12-04
@@ -51797,7 +51797,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2014-12-30,RUS,national,daily,RUB_USD,56.6801,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2014-12-30,KZ,national,daily,SWAP_1D,24.156693131000175,% per annum,kase,2026-12-11,level,2026-12-11
 2014-12-30,KZ,national,daily,TONIA,26.61,% per annum,kase,2026-12-11,level,2026-12-11
-2014-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,3143678116128.26,KZT,bns,2026-12-04,level,2026-12-04
+2014-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,3143678116128.26,KZT,bns,2026-12-11,level,2026-12-11
 2014-12-31,KZ,national,annual,AVG_WAGE,121020.6,KZT,bns,2026-12-04,level,2026-12-04
 2014-12-31,KZ,national,annual,BIRTHS_TOTAL,399309.0,persons,bns,2026-12-04,level,2026-12-04
 2014-12-31,KZ,national,annual,BUDGET_DEFICIT,-1081239.73636403,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -55586,7 +55586,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2015-12-30,RUS,national,daily,RUB_USD,72.5066,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2015-12-30,KZ,national,daily,SWAP_1D,79.79414153313324,% per annum,kase,2026-12-11,level,2026-12-11
 2015-12-30,KZ,national,daily,TONIA,79.19,% per annum,kase,2026-12-11,level,2026-12-11
-2015-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,3307009623819.5,KZT,bns,2026-12-04,level,2026-12-04
+2015-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,3307009623819.5,KZT,bns,2026-12-11,level,2026-12-11
 2015-12-31,KZ,national,annual,AVG_WAGE,126020.764588996,KZT,bns,2026-12-04,level,2026-12-04
 2015-12-31,KZ,national,annual,BIRTHS_TOTAL,398458.0,persons,bns,2026-12-04,level,2026-12-04
 2015-12-31,KZ,national,annual,BUDGET_DEFICIT,-912134.05699162,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -59538,7 +59538,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2016-12-30,RUS,national,daily,RUB_USD,60.273,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2016-12-30,KZ,national,daily,SWAP_1D,6.3872624798711755,% per annum,kase,2026-12-11,level,2026-12-11
 2016-12-30,KZ,national,daily,TONIA,12.16,% per annum,kase,2026-12-11,level,2026-12-11
-2016-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,3684393241168.0,KZT,bns,2026-12-04,level,2026-12-04
+2016-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,3684393241168.0,KZT,bns,2026-12-11,level,2026-12-11
 2016-12-31,KZ,national,annual,AVG_WAGE,142898.486382364,KZT,bns,2026-12-04,level,2026-12-04
 2016-12-31,KZ,national,annual,BIRTHS_TOTAL,400694.0,persons,bns,2026-12-04,level,2026-12-04
 2016-12-31,KZ,national,annual,BUDGET_DEFICIT,-741185.2309437799,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -63493,7 +63493,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2017-12-29,KZ,national,daily,SWAP_1D,9.89197347480106,% per annum,kase,2026-12-11,level,2026-12-11
 2017-12-29,KZ,national,daily,TONIA,9.33,% per annum,kase,2026-12-11,level,2026-12-11
 2017-12-30,RUS,national,daily,RUB_USD,57.6002,RUB per USD,cbr,2026-12-11,level,2026-12-11
-2017-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,4070916839756.13,KZT,bns,2026-12-04,level,2026-12-04
+2017-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,4070916839756.13,KZT,bns,2026-12-11,level,2026-12-11
 2017-12-31,KZ,national,annual,AVG_WAGE,150826.931241499,KZT,bns,2026-12-04,level,2026-12-04
 2017-12-31,KZ,national,annual,BIRTHS_TOTAL,390262.0,persons,bns,2026-12-04,level,2026-12-04
 2017-12-31,KZ,national,annual,BUDGET_DEFICIT,-1356975.10457842,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -67645,7 +67645,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2018-12-29,RUS,national,daily,RUB_USD,69.5218,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2018-12-29,KZ,national,daily,TONIA,8.26,% per annum,kase,2026-12-11,level,2026-12-11
 2018-12-30,RUS,national,daily,RUB_USD,69.4706,RUB per USD,cbr,2026-12-11,level,2026-12-11
-2018-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,4474088130930.0,KZT,bns,2026-12-04,level,2026-12-04
+2018-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,4474088130930.0,KZT,bns,2026-12-11,level,2026-12-11
 2018-12-31,KZ,national,annual,AVG_WAGE,162673.0,KZT,bns,2026-12-04,level,2026-12-04
 2018-12-31,KZ,national,annual,BIRTHS_TOTAL,397799.0,persons,bns,2026-12-04,level,2026-12-04
 2018-12-31,KZ,national,annual,BUDGET_DEFICIT,-729188.09148399,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -71904,7 +71904,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2019-12-30,KZ,national,daily,EXCHANGE_RATE_RUB,6.14,KZT per RUB,nbk,2026-12-11,level,2026-12-11
 2019-12-30,KZ,national,daily,SWAP_1D,10.0,% per annum,kase,2026-12-11,level,2026-12-11
 2019-12-30,KZ,national,daily,TONIA,8.95,% per annum,kase,2026-12-11,level,2026-12-11
-2019-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,5151162951650.0,KZT,bns,2026-12-04,level,2026-12-04
+2019-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,5151162951650.0,KZT,bns,2026-12-11,level,2026-12-11
 2019-12-31,KZ,national,annual,AVG_WAGE,186815.0,KZT,bns,2026-12-04,level,2026-12-04
 2019-12-31,KZ,national,annual,BIRTHS_TOTAL,402310.0,persons,bns,2026-12-04,level,2026-12-04
 2019-12-31,KZ,national,annual,BUDGET_DEFICIT,-1296265.92006654,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -76403,7 +76403,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2020-12-30,RUS,national,daily,RUB_USD,73.6567,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2020-12-30,KZ,national,daily,SWAP_1D,7.961467026071962,% per annum,kase,2026-12-11,level,2026-12-11
 2020-12-30,KZ,national,daily,TONIA,8.45,% per annum,kase,2026-12-11,level,2026-12-11
-2020-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,6334668832923.03,KZT,bns,2026-12-04,level,2026-12-04
+2020-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,6334668832923.03,KZT,bns,2026-12-11,level,2026-12-11
 2020-12-31,KZ,national,annual,AVG_WAGE,213003.0,KZT,bns,2026-12-04,level,2026-12-04
 2020-12-31,KZ,national,annual,BIRTHS_TOTAL,426824.0,persons,bns,2026-12-04,level,2026-12-04
 2020-12-31,KZ,national,annual,BUDGET_DEFICIT,-2185253.31915518,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -81008,7 +81008,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2021-12-30,RUS,national,daily,RUB_USD,73.6514,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2021-12-30,KZ,national,daily,SWAP_1D,10.47136552577341,% per annum,kase,2026-12-11,level,2026-12-11
 2021-12-30,KZ,national,daily,TONIA,10.61,% per annum,kase,2026-12-11,level,2026-12-11
-2021-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,7515433451345.67,KZT,bns,2026-12-04,level,2026-12-04
+2021-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,7515433451345.67,KZT,bns,2026-12-11,level,2026-12-11
 2021-12-31,KZ,national,annual,AVG_WAGE,250311.0,KZT,bns,2026-12-04,level,2026-12-04
 2021-12-31,KZ,national,annual,BIRTHS_TOTAL,446491.0,persons,bns,2026-12-04,level,2026-12-04
 2021-12-31,KZ,national,annual,BUDGET_DEFICIT,-2526271.2171565,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -81745,6 +81745,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-02-01,KZ,national,monthly,KZT_USD_RATE_DIFF_1Y,8.9122,percentage points,derived,2026-12-04,level,2026-12-04
 2022-02-01,KZ,national,monthly,KZT_USD_RATE_DIFF_ON,10.9465,percentage points,derived,2026-12-04,level,2026-12-04
 2022-02-01,KZ,national,monthly,LENDING_RATE,15.54652918851569,%,nbk,2026-11-30,level,2026-11-30
+2022-02-01,KZ,national,monthly,LOANS_BUSINESS_FX,2603641.91291095,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-02-01,KZ,national,monthly,LOANS_BUSINESS_KZT,7807579.79776971,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-02-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,17267.0530626,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-02-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,10071213.170969637,million KZT,nbk,2026-12-11,level,2026-12-11
 2022-02-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,18.43078,%,nbk,2026-11-30,level,2026-11-30
 2022-02-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,12.23103,%,nbk,2026-11-30,level,2026-11-30
 2022-02-01,KZ,national,monthly,M0,2990997.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -82070,6 +82074,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-03-01,KZ,national,monthly,KZT_USD_RATE_DIFF_1Y,9.8564,percentage points,derived,2026-12-04,level,2026-12-04
 2022-03-01,KZ,national,monthly,KZT_USD_RATE_DIFF_ON,13.8684,percentage points,derived,2026-12-04,level,2026-12-04
 2022-03-01,KZ,national,monthly,LENDING_RATE,16.13385058852557,%,nbk,2026-11-30,level,2026-11-30
+2022-03-01,KZ,national,monthly,LOANS_BUSINESS_FX,2951475.5849018805,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-03-01,KZ,national,monthly,LOANS_BUSINESS_KZT,7950998.76211432,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-03-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,18847.903329720008,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-03-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,10293230.55902611,million KZT,nbk,2026-12-11,level,2026-12-11
 2022-03-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,17.975229,%,nbk,2026-11-30,level,2026-11-30
 2022-03-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,14.520882,%,nbk,2026-11-30,level,2026-11-30
 2022-03-01,KZ,national,monthly,M0,2992529.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -82876,6 +82884,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-05-01,KZ,national,monthly,KZT_USD_RATE_DIFF_1Y,11.3368,percentage points,derived,2026-12-04,level,2026-12-04
 2022-05-01,KZ,national,monthly,KZT_USD_RATE_DIFF_ON,13.6195,percentage points,derived,2026-12-04,level,2026-12-04
 2022-05-01,KZ,national,monthly,LENDING_RATE,16.39309008834717,%,nbk,2026-11-30,level,2026-11-30
+2022-05-01,KZ,national,monthly,LOANS_BUSINESS_FX,2591997.7275734902,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-05-01,KZ,national,monthly,LOANS_BUSINESS_KZT,8141050.14767125,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-05-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,15368.060930159996,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-05-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,10640099.20941274,million KZT,nbk,2026-12-11,level,2026-12-11
 2022-05-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,16.975606,%,nbk,2026-11-30,level,2026-11-30
 2022-05-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,15.774864,%,nbk,2026-11-30,level,2026-11-30
 2022-05-01,KZ,national,monthly,M0,3106580.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -83207,6 +83219,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-06-01,KZ,national,monthly,KZT_USD_RATE_DIFF_1Y,10.7777,percentage points,derived,2026-12-04,level,2026-12-04
 2022-06-01,KZ,national,monthly,KZT_USD_RATE_DIFF_ON,12.3177,percentage points,derived,2026-12-04,level,2026-12-04
 2022-06-01,KZ,national,monthly,LENDING_RATE,16.45827906840441,%,nbk,2026-11-30,level,2026-11-30
+2022-06-01,KZ,national,monthly,LOANS_BUSINESS_FX,2377957.42481284,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-06-01,KZ,national,monthly,LOANS_BUSINESS_KZT,8162998.265788188,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-06-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,13054.56679366,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-06-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,10875264.74748083,million KZT,nbk,2026-12-11,level,2026-12-11
 2022-06-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,17.216312,%,nbk,2026-11-30,level,2026-11-30
 2022-06-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,15.762594,%,nbk,2026-11-30,level,2026-11-30
 2022-06-01,KZ,national,monthly,M0,3076771.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -84021,6 +84037,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-08-01,KZ,national,monthly,KZ_EUROBOND_SPREAD,293.5,basis points,kase,2026-12-11,level,2026-12-11
 2022-08-01,KZ,national,monthly,KZ_EUROBOND_YIELD,6.39,% per annum,kase,2026-12-11,level,2026-12-11
 2022-08-01,KZ,national,monthly,LENDING_RATE,17.07153305277927,%,nbk,2026-11-30,level,2026-11-30
+2022-08-01,KZ,national,monthly,LOANS_BUSINESS_FX,2611293.5852204105,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-08-01,KZ,national,monthly,LOANS_BUSINESS_KZT,8192500.03889027,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-08-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,8353.40279479,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-08-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,11585709.101412961,million KZT,nbk,2026-12-11,level,2026-12-11
 2022-08-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,17.75614,%,nbk,2026-11-30,level,2026-11-30
 2022-08-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,16.246022,%,nbk,2026-11-30,level,2026-11-30
 2022-08-01,KZ,national,monthly,M0,3344648.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -84361,6 +84381,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-09-01,KZ,national,monthly,KZ_EUROBOND_SPREAD,302.1,basis points,kase,2026-12-11,level,2026-12-11
 2022-09-01,KZ,national,monthly,KZ_EUROBOND_YIELD,7.02,% per annum,kase,2026-12-11,level,2026-12-11
 2022-09-01,KZ,national,monthly,LENDING_RATE,17.063559038391393,%,nbk,2026-11-30,level,2026-11-30
+2022-09-01,KZ,national,monthly,LOANS_BUSINESS_FX,2562697.07915253,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-09-01,KZ,national,monthly,LOANS_BUSINESS_KZT,8225742.982782342,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-09-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,8129.581002900008,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-09-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,11911285.769997487,million KZT,nbk,2026-12-11,level,2026-12-11
 2022-09-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,17.82924,%,nbk,2026-11-30,level,2026-11-30
 2022-09-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,16.229795,%,nbk,2026-11-30,level,2026-11-30
 2022-09-01,KZ,national,monthly,M0,3296689.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -85172,6 +85196,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-11-01,KZ,national,monthly,KZ_EUROBOND_SPREAD,220.3,basis points,kase,2026-12-11,level,2026-12-11
 2022-11-01,KZ,national,monthly,KZ_EUROBOND_YIELD,6.15,% per annum,kase,2026-12-11,level,2026-12-11
 2022-11-01,KZ,national,monthly,LENDING_RATE,16.465062137936577,%,nbk,2026-11-30,level,2026-11-30
+2022-11-01,KZ,national,monthly,LOANS_BUSINESS_FX,2616004.49077926,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-11-01,KZ,national,monthly,LOANS_BUSINESS_KZT,8405456.75725819,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-11-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,6694.124968649999,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-11-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,12470720.422619855,million KZT,nbk,2026-12-11,level,2026-12-11
 2022-11-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,15.295712,%,nbk,2026-11-30,level,2026-11-30
 2022-11-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,18.421907,%,nbk,2026-11-30,level,2026-11-30
 2022-11-01,KZ,national,monthly,M0,3309675.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -85516,6 +85544,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-12-01,KZ,national,monthly,KZ_EUROBOND_SPREAD,195.3,basis points,kase,2026-12-11,level,2026-12-11
 2022-12-01,KZ,national,monthly,KZ_EUROBOND_YIELD,6.05,% per annum,kase,2026-12-11,level,2026-12-11
 2022-12-01,KZ,national,monthly,LENDING_RATE,18.22994721811067,%,nbk,2026-11-30,level,2026-11-30
+2022-12-01,KZ,national,monthly,LOANS_BUSINESS_FX,2590537.7480599396,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-12-01,KZ,national,monthly,LOANS_BUSINESS_KZT,8642056.92800921,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-12-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,6531.005070930005,million KZT,nbk,2026-12-11,level,2026-12-11
+2022-12-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,12940483.932628524,million KZT,nbk,2026-12-11,level,2026-12-11
 2022-12-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,17.397804,%,nbk,2026-11-30,level,2026-11-30
 2022-12-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,19.197475,%,nbk,2026-11-30,level,2026-11-30
 2022-12-01,KZ,national,monthly,M0,3251187.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -85750,7 +85782,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2022-12-30,RUS,national,daily,RUB_USD,71.9778,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2022-12-30,KZ,national,daily,SWAP_1D,18.615686078167556,% per annum,kase,2026-12-11,level,2026-12-11
 2022-12-30,KZ,national,daily,TONIA,17.63,% per annum,kase,2026-12-11,level,2026-12-11
-2022-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,9481179839177.98,KZT,bns,2026-12-04,level,2026-12-04
+2022-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,8367689584255.27,KZT,bns,2026-12-11,level,2026-12-11
 2022-12-31,KZ,national,annual,AVG_WAGE,309697.0,KZT,bns,2026-12-04,level,2026-12-04
 2022-12-31,KZ,national,annual,BIRTHS_TOTAL,403893.0,persons,bns,2026-12-04,level,2026-12-04
 2022-12-31,KZ,national,annual,BUDGET_DEFICIT,-2390848.16405056,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -86554,6 +86586,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-02-01,KZ,national,monthly,KZ_EUROBOND_SPREAD,191.1,basis points,kase,2026-12-11,level,2026-12-11
 2023-02-01,KZ,national,monthly,KZ_EUROBOND_YIELD,5.97,% per annum,kase,2026-12-11,level,2026-12-11
 2023-02-01,KZ,national,monthly,LENDING_RATE,19.796053918159934,%,nbk,2026-11-30,level,2026-11-30
+2023-02-01,KZ,national,monthly,LOANS_BUSINESS_FX,2597953.9392183297,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-02-01,KZ,national,monthly,LOANS_BUSINESS_KZT,8834632.968642853,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-02-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,5578.206601090001,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-02-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,13258090.041778931,million KZT,nbk,2026-12-11,level,2026-12-11
 2023-02-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,20.051944,%,nbk,2026-11-30,level,2026-11-30
 2023-02-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,19.451957,%,nbk,2026-11-30,level,2026-11-30
 2023-02-01,KZ,national,monthly,M0,3251127.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -86897,6 +86933,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-03-01,KZ,national,monthly,KZ_EUROBOND_SPREAD,234.2,basis points,kase,2026-12-11,level,2026-12-11
 2023-03-01,KZ,national,monthly,KZ_EUROBOND_YIELD,6.12,% per annum,kase,2026-12-11,level,2026-12-11
 2023-03-01,KZ,national,monthly,LENDING_RATE,19.31735883546762,%,nbk,2026-11-30,level,2026-11-30
+2023-03-01,KZ,national,monthly,LOANS_BUSINESS_FX,2483278.62798603,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-03-01,KZ,national,monthly,LOANS_BUSINESS_KZT,8927884.502422327,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-03-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,5106.68125,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-03-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,13374041.150332343,million KZT,nbk,2026-12-11,level,2026-12-11
 2023-03-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,19.693154,%,nbk,2026-11-30,level,2026-11-30
 2023-03-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,18.810038,%,nbk,2026-11-30,level,2026-11-30
 2023-03-01,KZ,national,monthly,M0,3196089.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -87753,6 +87793,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-05-01,KZ,national,monthly,KZ_EUROBOND_SPREAD,217.4,basis points,kase,2026-12-11,level,2026-12-11
 2023-05-01,KZ,national,monthly,KZ_EUROBOND_YIELD,6.15,% per annum,kase,2026-12-11,level,2026-12-11
 2023-05-01,KZ,national,monthly,LENDING_RATE,19.34009129442089,%,nbk,2026-11-30,level,2026-11-30
+2023-05-01,KZ,national,monthly,LOANS_BUSINESS_FX,2469234.23240321,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-05-01,KZ,national,monthly,LOANS_BUSINESS_KZT,9330023.345802927,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-05-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,5097.531737359998,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-05-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,13816788.342563946,million KZT,nbk,2026-12-11,level,2026-12-11
 2023-05-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,19.817461,%,nbk,2026-11-30,level,2026-11-30
 2023-05-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,18.951812,%,nbk,2026-11-30,level,2026-11-30
 2023-05-01,KZ,national,monthly,M0,3363522.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -88108,6 +88152,10 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-06-01,KZ,national,monthly,KZ_EUROBOND_SPREAD,199.3,basis points,kase,2026-12-11,level,2026-12-11
 2023-06-01,KZ,national,monthly,KZ_EUROBOND_YIELD,6.01,% per annum,kase,2026-12-11,level,2026-12-11
 2023-06-01,KZ,national,monthly,LENDING_RATE,19.394703682405453,%,nbk,2026-11-30,level,2026-11-30
+2023-06-01,KZ,national,monthly,LOANS_BUSINESS_FX,2421014.19799664,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-06-01,KZ,national,monthly,LOANS_BUSINESS_KZT,9427212.990907501,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-06-01,KZ,national,monthly,LOANS_INDIVIDUALS_FX,4857.15597187,million KZT,nbk,2026-12-11,level,2026-12-11
+2023-06-01,KZ,national,monthly,LOANS_INDIVIDUALS_KZT,14093709.440819997,million KZT,nbk,2026-12-11,level,2026-12-11
 2023-06-01,KZ,national,monthly,LOAN_RATE_ISSUED_INDIVIDUAL_KZT,19.791665,%,nbk,2026-11-30,level,2026-11-30
 2023-06-01,KZ,national,monthly,LOAN_RATE_ISSUED_LEGAL_KZT,18.95908,%,nbk,2026-11-30,level,2026-11-30
 2023-06-01,KZ,national,monthly,M0,3351386.0,million KZT,nbk,2026-12-04,level,2026-12-04
@@ -90712,7 +90760,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2023-12-29,KZ,national,daily,SWAP_1D,9.601787271968558,% per annum,kase,2026-12-11,level,2026-12-11
 2023-12-29,KZ,national,daily,TONIA,16.19,% per annum,kase,2026-12-11,level,2026-12-11
 2023-12-30,RUS,national,daily,RUB_USD,89.6883,RUB per USD,cbr,2026-12-11,level,2026-12-11
-2023-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,7576533712826.38,KZT,bns,2026-12-04,level,2026-12-04
+2023-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,7576533712826.38,KZT,bns,2026-12-11,level,2026-12-11
 2023-12-31,KZ,national,annual,AVG_WAGE,364295.0,KZT,bns,2026-12-04,level,2026-12-04
 2023-12-31,KZ,national,annual,BIRTHS_TOTAL,388428.0,persons,bns,2026-12-04,level,2026-12-04
 2023-12-31,KZ,national,annual,BUDGET_DEFICIT,-3120850.28546301,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -95805,7 +95853,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2024-12-30,KZ,national,daily,EXCHANGE_RATE_RUB,5.05,KZT per RUB,nbk,2026-12-11,level,2026-12-11
 2024-12-30,KZ,national,daily,SWAP_1D,10.401101057032326,% per annum,kase,2026-12-11,level,2026-12-11
 2024-12-30,KZ,national,daily,TONIA,15.02,% per annum,kase,2026-12-11,level,2026-12-11
-2024-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,8310976713194.41,KZT,bns,2026-12-04,level,2026-12-04
+2024-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,8310976713194.41,KZT,bns,2026-12-11,level,2026-12-11
 2024-12-31,KZ,national,annual,AVG_WAGE,405416.0,KZT,bns,2026-12-04,level,2026-12-04
 2024-12-31,KZ,national,annual,BIRTHS_TOTAL,365923.0,persons,bns,2026-12-04,level,2026-12-04
 2024-12-31,KZ,national,annual,BUDGET_DEFICIT,-3648890.50318894,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -100980,7 +101028,7 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2025-12-30,RUS,national,daily,RUB_USD,77.4466,RUB per USD,cbr,2026-12-11,level,2026-12-11
 2025-12-30,KZ,national,daily,SWAP_1D,7.505790642949474,% per annum,kase,2026-12-11,level,2026-12-11
 2025-12-30,KZ,national,daily,TONIA,17.0,% per annum,kase,2026-12-11,level,2026-12-11
-2025-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,9704982009100.89,KZT,bns,2026-12-04,level,2026-12-04
+2025-12-31,KZ,national,annual,AGRICULTURE_OUTPUT,9704982009100.89,KZT,bns,2026-12-11,level,2026-12-11
 2025-12-31,KZ,national,annual,AVG_WAGE,443315.0,KZT,bns,2026-12-04,level,2026-12-04
 2025-12-31,KZ,national,annual,BIRTHS_TOTAL,335005.0,persons,bns,2026-12-04,level,2026-12-04
 2025-12-31,KZ,national,annual,BUDGET_DEFICIT,-4065222.8754779,million KZT,minfin,2026-12-04,level,2026-12-04
@@ -105775,4 +105823,5 @@ date,country,region,frequency,variable,value,unit,source,source_version,transfor
 2026-12-11,KZ,national,daily,EXCHANGE_RATE_EUR,507.15,KZT per EUR,nbk,2026-12-11,level,2026-12-11
 2026-12-11,KZ,national,daily,EXCHANGE_RATE_RUB,5.66,KZT per RUB,nbk,2026-12-11,level,2026-12-11
 2026-12-11,RUS,national,daily,RUB_USD,82.7717,RUB per USD,cbr,2026-12-11,level,2026-12-11
-2026-12-11,KZ,national,daily,SWAP_1D,10.863996154836167,% per annum,kase,2026-12-11,level,2026-12-11
+2026-12-11,KZ,national,daily,SWAP_1D,10.821803499886345,% per annum,kase,2026-12-11,level,2026-12-11
+2026-12-11,KZ,national,daily,TONIA,15.03,% per annum,kase,2026-12-11,level,2026-12-11

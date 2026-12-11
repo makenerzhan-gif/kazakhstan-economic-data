@@ -9,7 +9,7 @@
   "unit": "billion KZT (FX_SALES_USD: million USD)",
   "currency": "KZT",
   "geography": "Kazakhstan (national)",
-  "methodology": "NBK formId=470, monthly from 2024-02, dated report_date. DEBT_* = bonds of Kazakh issuers (quasi-public: Baiterek, KSF, Samruk-Kazyna and others) held by the National Fund -- the NF's financing of the quasi-public sector; EQUITY_* mainly the Samruk-Kazyna/KazMunayGas shares. TRANSFERS = the scalar NATIONAL_FUND_TRANSFERS. Units differ by item (see item_name). The API did not answer (HostUnreachable) on 2026-12-11: the stored dataset is kept and 2026-11-01 added from the tables of NBK's page «Операции Национального фонда …» (current year) (equal to the API on every shared point, checked in this run); the API's figures replace them when it answers again.",
+  "methodology": "NBK formId=470, monthly from 2024-02, dated report_date. DEBT_* = bonds of Kazakh issuers (quasi-public: Baiterek, KSF, Samruk-Kazyna and others) held by the National Fund -- the NF's financing of the quasi-public sector; EQUITY_* mainly the Samruk-Kazyna/KazMunayGas shares. TRANSFERS = the scalar NATIONAL_FUND_TRANSFERS. Units differ by item (see item_name). The API did not answer (HostUnreachable) on 2026-12-11: the stored dataset is kept and no date added from the tables of NBK's page «Операции Национального фонда …» (current year) (equal to the API on every shared point, checked in this run); the API's figures replace them when it answers again.",
   "publication_date": null,
   "last_update_date": "2026-12-11",
   "download_date": "2026-12-11",
