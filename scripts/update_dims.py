@@ -20,6 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib import dims, metadata, pipeline_logging, revisions, validation  # noqa: E402
 from fetchers import analytics, nbk_deposits, bns_balances, bns_cpi, cisstat, comtrade, cpi_weights, gdp_discrete, krem_tariffs, minfin_quasifiscal, nbk_balance_groups, nbk_records, tariff_jumps, damu, gfss, minfin_regions, neer_import, kase_ifrs, nbk_expectations, nbk_fx, bns_dims, bns_living, bns_resource_use, bns_trade, eia, gravity, imf_dims, kase_dims, kase_eurobonds, kmg, manual_vintages, nbk_cube, nbk_operations, nbk_dims, regional_balance, taldau_dims, wb, world_misc  # noqa: E402
 from fetchers import energy_resources, kgd_nf, minfin_classification, tax_by_industry  # noqa: E402
+from fetchers import nbk, nbk_dims_fallback  # noqa: E402
 
 # Keyed by a dataset's `fetcher` when it names one, else by its agency.
 AGENCY_FETCHERS = {"bns": bns_dims.fetch, "bns_trade": bns_trade.fetch, "wb": wb.fetch, "eia": eia.fetch, "eia_intl": eia.fetch_intl,
@@ -76,6 +77,17 @@ DATASET_IDS = list(DATASETS)
 FETCHERS = {ds_id: (lambda ds=ds: AGENCY_FETCHERS[ds.get("fetcher", ds["agency"])](ds)) for ds_id, ds in DATASETS.items()}
 
 
+def _fetch(ds_id: str) -> tuple[list[dict], dict]:
+    """The dataset's fetcher; for an NBK dataset with a site fallback (fetchers/nbk_dims_fallback.py), NBK's main site
+    when the open-data API does not answer."""
+    try:
+        return FETCHERS[ds_id]()
+    except Exception as exc:  # noqa: BLE001
+        if DATASETS[ds_id]["agency"] == "nbk" and nbk_dims_fallback.has_fallback(ds_id) and nbk._api_down(exc):
+            return nbk_dims_fallback.fallback(DATASETS[ds_id], exc)
+        raise
+
+
 def _geography(ds: dict, records: list[dict]) -> str:
     if ds.get("geography"):
         return ds["geography"]
@@ -91,7 +103,7 @@ def run(run_logger: pipeline_logging.RunLogger, only: set[str] | None = None) ->
         if only and ds_id not in only and agency not in only:
             continue
         try:
-            records, manifest_info = FETCHERS[ds_id]()
+            records, manifest_info = _fetch(ds_id)
         except validation.StructuralChangeError as exc:
             run_logger.log(pipeline_logging.LogEntry(
                 timestamp=datetime.now().isoformat(), source=agency, dataset=ds_id,

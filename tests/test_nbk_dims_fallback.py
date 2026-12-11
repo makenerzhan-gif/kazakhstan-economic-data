@@ -1,0 +1,120 @@
+"""Site fallbacks for NBK item-level datasets (scripts/fetchers/nbk_dims_fallback.py), used by update_dims when the API does
+not answer. Grids are trimmed to the layout of the files read on 2026-12-11; figures are those files' own."""
+import sys
+from datetime import datetime
+from pathlib import Path
+
+import pytest
+import requests
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import update_dims  # noqa: E402
+from fetchers import nbk_dims_fallback as fb  # noqa: E402
+from lib import preflight, validation  # noqa: E402
+
+MATURITY = [["Ставки вознаграждения* по кредитам, выданным БВУ"], [None], ["в процентах"], [None],
+            [None, " 01.97", None] + [x for m in range(2, 13) for x in (f" {m:02d}.97", None)] + [datetime(2026, 10, 1), None],
+            [None] * 27,
+            [None] + ["KZT", " СКВ"] * 12 + ["в нац.валюте", "в ин.валюте"],
+            ["Кредиты "],
+            ["юридическим лицам", 36.2, 20.7] + [1.0] * 22 + [19.067607519369744, 6.881707276656372],
+            ["из них сроком:"],
+            ["  до 1 месяца", 47.7, 25.1] + [1.0] * 22 + [19.40012107822074, 5.39147726748772],
+            ["  от 1 года до 3 лет***", "-", "-"] + ["-"] * 24,
+            ["Кредиты"],
+            ["физическим лицам**", 32.6, 18.0] + [1.0] * 22 + [21.465984486813255, 6.371419280598406],
+            ["  свыше 5 лет", "-", "-"] + [1.0] * 22 + [15.5071083644379, 7.25139753277852]]
+
+PURPOSE = [["Ставки вознаграждения по кредитам, выданным банковским сектором экономике"], [None], ["ставка, в %"],
+           [None, "за сентябрь 2026", None, "за октябрь 2026", None],
+           [None, "в национальной валюте", "в иностранной валюте", "в национальной валюте", "в иностранной валюте"],
+           ["По всем кредитам:", 20.5, 6.6, 20.4190303856461, 6.8525535781349],
+           ["в том числе:"],
+           ["по кредитам, выданным субъектам предпринимательства", 20.9, 6.6, 20.8098878953449, 6.85494504623848],
+           ["в том числе по срокам погашения"],
+           ["  до 1 месяца", 17.0, 5.0, 17.7437661754407, 5.39147726748766],
+           ["субъектам крупного предпринимательства", 18.0, 6.4, 18.2446208658557, 6.71064554182525],
+           [" краткосрочные", 18.1, 6.4, 18.3642690516756, 6.80070707092701],
+           [" долгосрочные", 17.0, 6.6, 16.8475950811105, 6.31359522473225],
+           ["по кредитам, выданным населению", 20.0, 3.0, 20.0726192445339, 3.75507373130725],
+           ["по ипотечным займам", 11.0, None, 11.0417711395796, 10.887774104292],
+           [" краткосрочные", 20.6, None, 20.6107260894633, 19.9341372626756]]
+
+INDUSTRY_STOCK = [["Кредиты банковского сектора субъектам предпринимательства по видам экономической деятельности"], [None],
+                  [" млн. теңге, на конец периода"], [None, "01.09.26", "01.10.26", "01.11.26"],
+                  ["Всего кредиты субъектам предпринимательства ", 0.0, 19769758.7, 20184635.6], ["из них по отраслям экономики:"],
+                  [" Промышленность ", 0.0, 7384594.03756, 7515943.8], ["в том числе:"],
+                  ["1. Горнодобывающая промышленность и разработка карьеров", 0.0, 1149903.0, 1198565.1],
+                  ["2. Обрабатывающая промышленность ", 0.0, 4771100.9, 4835634.8], ["3. Прочие отрасли промышленности", 0.0, 1463590.1, 1481743.9],
+                  ["Сельское, лесное и рыбное хозяйство ", 0.0, 645663.7047180008, 658687.0], [" Строительство", 0.0, 1745753.3, 1914403.8],
+                  [" Транспорт и складирование", 0.0, 1187573.2, 1200000.0], [" Информация и связь", 0.0, 439927.6, 442979.0],
+                  ["Оптовая и розничная торговля; ремонт автомобилей и мотоциклов", 0.0, 4345834.8, 4400000.0],
+                  [" Другие (непроизводственная сфера, индивидуальная предпринимательская деятельность)", 0.0, 4020412.1, 4017950.1],
+                  ["Краткосрочные кредиты субъектам предпринимательства"],
+                  ["Сельское, лесное и рыбное хозяйство ", 0.0, 1.0, 2.0]]
+
+
+def test_rates_by_maturity_read_both_currencies_and_the_buckets():
+    out = fb.parse_rates_by_maturity(MATURITY)
+    assert out[("1997-01-01", "KZT.LEGAL.ALL")] == 36.2 and out[("1997-01-01", "FX.LEGAL.ALL")] == 20.7
+    assert out[("2026-10-01", "KZT.LEGAL.M0_1")] == 19.40012107822074
+    assert out[("2026-10-01", "FX.HH.ALL")] == 6.371419280598406 and out[("2026-10-01", "KZT.HH.Y5")] == 15.5071083644379
+    assert not any(k[1].endswith("Y1_3_OLD") for k in out)               # «-» is no value
+
+
+def test_rates_by_purpose_keep_the_term_rows_under_their_parent_and_skip_maturity_buckets():
+    out = fb.parse_rates_by_purpose(PURPOSE)
+    assert out[("2026-10-01", "KZT.ALL")] == 20.4190303856461
+    assert out[("2026-10-01", "KZT.BUS.LARGE.ST")] == 18.3642690516756 and out[("2026-10-01", "FX.BUS.LARGE.LT")] == 6.31359522473225
+    assert out[("2026-10-01", "FX.HH.MORTGAGE")] == 10.887774104292 and ("2026-09-01", "FX.HH.MORTGAGE") not in out
+    assert out[("2026-10-01", "KZT.HH.MORTGAGE.ST")] == 20.6107260894633
+    assert not any("M0_1" in k[1] or k[1].endswith("BUS.ST") for k in out)
+
+
+def test_industry_sheet_reads_the_first_block_only():
+    out = fb.parse_industry_sheet(INDUSTRY_STOCK)
+    assert out[("2026-10-01", "AGRICULTURE")] == 645663.7047180008 and out[("2026-11-01", "AGRICULTURE")] == 658687.0
+    assert out[("2026-10-01", "INDUSTRY")] == 7384594.03756 and ("2026-10-01", "OTHER") in out
+    with pytest.raises(validation.StructuralChangeError):
+        fb.parse_industry_sheet([r for r in INDUSTRY_STOCK if "Строительство" not in str(r[0])])
+
+
+STORED = [{"date": "2026-09-01", "region": "national", "item_code": "KZT.ALL", "item_name": "в тенге | все заёмщики",
+           "value": "20.5", "transformation": "level"},
+          {"date": "2026-09-01", "region": "national", "item_code": "FX.ALL", "item_name": "в иностранной валюте | все заёмщики",
+           "value": "6.6", "transformation": "level"}]
+
+
+def test_extend_dims_adds_later_dates_of_known_items_only():
+    site = {("2026-09-01", "KZT.ALL"): 20.5, ("2026-10-01", "KZT.ALL"): 20.42, ("2026-10-01", "FX.ALL"): 6.85,
+            ("2026-10-01", "NEW.ITEM"): 1.0}
+    records, added = fb.extend_dims("X", STORED, site, 1e-6)
+    assert added == ["2026-10-01"]
+    assert {(r["date"], r["item_code"]) for r in records} == {("2026-09-01", "KZT.ALL"), ("2026-09-01", "FX.ALL"),
+                                                              ("2026-10-01", "KZT.ALL"), ("2026-10-01", "FX.ALL")}
+    assert all("transformation" not in r and isinstance(r["value"], float) for r in records)
+    assert next(r for r in records if r["date"] == "2026-10-01" and r["item_code"] == "FX.ALL")["item_name"] == "в иностранной валюте | все заёмщики"
+    with pytest.raises(validation.StructuralChangeError):
+        fb.extend_dims("X", STORED, {("2026-09-01", "KZT.ALL"): 20.6}, 1e-6)
+
+
+def _down():
+    raise preflight.HostUnreachable("data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)")
+
+
+def test_update_dims_falls_back_only_for_registered_datasets_and_only_on_an_outage(monkeypatch):
+    monkeypatch.setitem(update_dims.FETCHERS, "LOAN_RATES_BY_PURPOSE", _down)
+    monkeypatch.setattr(fb, "fallback", lambda ds, exc: (["site"], {"note": ds["id"]}))
+    assert update_dims._fetch("LOAN_RATES_BY_PURPOSE") == (["site"], {"note": "LOAN_RATES_BY_PURPOSE"})
+    monkeypatch.setitem(update_dims.FETCHERS, "LOAN_PORTFOLIO_QUALITY", _down)
+    with pytest.raises(requests.ConnectionError):                                 # no site source: fails as before
+        update_dims._fetch("LOAN_PORTFOLIO_QUALITY")
+
+    def not_found():
+        resp = requests.Response()
+        resp.status_code = 404
+        raise requests.HTTPError(response=resp)
+    monkeypatch.setitem(update_dims.FETCHERS, "LOAN_RATES_BY_PURPOSE", not_found)
+    with pytest.raises(requests.HTTPError):                                       # an answer, not an outage
+        update_dims._fetch("LOAN_RATES_BY_PURPOSE")
