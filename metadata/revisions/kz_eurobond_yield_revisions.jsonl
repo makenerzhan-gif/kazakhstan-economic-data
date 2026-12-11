@@ -32,3 +32,4 @@
 {"indicator_id": "KZ_EUROBOND_YIELD", "period": "2026-11-01", "old_value": 5.53, "new_value": 6.34, "detected_date": "2026-11-30", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "KZ_EUROBOND_YIELD", "period": "2026-12-01", "old_value": 6.45, "new_value": 6.47, "detected_date": "2026-12-05", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "KZ_EUROBOND_YIELD", "period": "2026-12-01", "old_value": 6.47, "new_value": 6.49, "detected_date": "2026-12-09", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KZ_EUROBOND_YIELD", "period": "2026-12-01", "old_value": 6.49, "new_value": 6.48, "detected_date": "2026-12-11", "source": "kase", "reason": "not stated by source"}

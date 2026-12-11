@@ -1,0 +1,11 @@
+{
+  "downloaded_at": "2026-12-11T05:25:01.537792",
+  "source_url": "https://nationalbank.kz/ru/depositspopulation/vklady-naseleniya-v-bankah-kazahstana/records",
+  "params": {
+    "beginMount": 1,
+    "beginYear": 2024,
+    "endMount": 12,
+    "endYear": 2026
+  },
+  "read_by": "HOUSEHOLD_DEPOSITS_* (fallback while data.nationalbank.kz does not answer)"
+}

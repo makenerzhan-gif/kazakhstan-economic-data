@@ -415,6 +415,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",31.8214,level
 2026-09-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",31.75,level
 2026-10-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",31.0879,level
+2026-11-01,national,BUSINESS_LOANS_FX_SHARE,"Доля кредитов бизнесу в иностранной валюте, %",32.6334,level
 2023-01-01,national,HOUSEHOLD_DEPOSITS_FX_SHARE,"Доля вкладов населения в иностранной валюте, %",33.9613,level
 2023-02-01,national,HOUSEHOLD_DEPOSITS_FX_SHARE,"Доля вкладов населения в иностранной валюте, %",34.1418,level
 2023-03-01,national,HOUSEHOLD_DEPOSITS_FX_SHARE,"Доля вкладов населения в иностранной валюте, %",32.7347,level
@@ -461,6 +462,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,HOUSEHOLD_DEPOSITS_FX_SHARE,"Доля вкладов населения в иностранной валюте, %",19.2663,level
 2026-09-01,national,HOUSEHOLD_DEPOSITS_FX_SHARE,"Доля вкладов населения в иностранной валюте, %",19.1752,level
 2026-10-01,national,HOUSEHOLD_DEPOSITS_FX_SHARE,"Доля вкладов населения в иностранной валюте, %",17.8755,level
+2026-11-01,national,HOUSEHOLD_DEPOSITS_FX_SHARE,"Доля вкладов населения в иностранной валюте, %",17.585,level
 2023-01-01,national,HOUSEHOLD_TERM_DEPOSITS_FX_SHARE,"Доля срочных вкладов населения в иностранной валюте, %",36.4252,level
 2023-02-01,national,HOUSEHOLD_TERM_DEPOSITS_FX_SHARE,"Доля срочных вкладов населения в иностранной валюте, %",36.1436,level
 2023-03-01,national,HOUSEHOLD_TERM_DEPOSITS_FX_SHARE,"Доля срочных вкладов населения в иностранной валюте, %",34.6016,level
@@ -507,6 +509,7 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,HOUSEHOLD_TERM_DEPOSITS_FX_SHARE,"Доля срочных вкладов населения в иностранной валюте, %",19.4553,level
 2026-09-01,national,HOUSEHOLD_TERM_DEPOSITS_FX_SHARE,"Доля срочных вкладов населения в иностранной валюте, %",19.1038,level
 2026-10-01,national,HOUSEHOLD_TERM_DEPOSITS_FX_SHARE,"Доля срочных вкладов населения в иностранной валюте, %",17.865,level
+2026-11-01,national,HOUSEHOLD_TERM_DEPOSITS_FX_SHARE,"Доля срочных вкладов населения в иностранной валюте, %",17.5388,level
 1998-01-01,national,DEPOSITS_FX_SHARE,"Доля депозитов в иностранной валюте, все депозиты в депозитных организациях, %",23.2385,level
 1998-02-01,national,DEPOSITS_FX_SHARE,"Доля депозитов в иностранной валюте, все депозиты в депозитных организациях, %",26.2372,level
 1998-03-01,national,DEPOSITS_FX_SHARE,"Доля депозитов в иностранной валюте, все депозиты в депозитных организациях, %",26.4162,level

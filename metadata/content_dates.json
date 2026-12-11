@@ -548,32 +548,32 @@
   "sha": "1a1e7a2bac5a9a51"
  },
  "EXCHANGE_RATE": {
-  "changed": "2026-12-09",
-  "sha": "476012f833ea21ff"
+  "changed": "2026-12-11",
+  "sha": "9ec8ab56890f84fa"
  },
  "EXCHANGE_RATE_AVG": {
   "changed": "2026-12-04",
   "sha": "9fda20e06bd1f2d3"
  },
  "EXCHANGE_RATE_CNY": {
-  "changed": "2026-12-09",
-  "sha": "c321e3a1b67d8ee8"
+  "changed": "2026-12-11",
+  "sha": "66ea08d12826ad95"
  },
  "EXCHANGE_RATE_CNY_KASE": {
   "changed": "2026-11-30",
   "sha": "19978e072caa6dfb"
  },
  "EXCHANGE_RATE_EUR": {
-  "changed": "2026-12-09",
-  "sha": "c3c1d10154b7b46d"
+  "changed": "2026-12-11",
+  "sha": "2265ed1faf31b9fc"
  },
  "EXCHANGE_RATE_EUR_OTC": {
   "changed": "2026-11-30",
   "sha": "4cfada2d4d7fc4c1"
  },
  "EXCHANGE_RATE_RUB": {
-  "changed": "2026-12-09",
-  "sha": "7167bbab26005f7b"
+  "changed": "2026-12-11",
+  "sha": "7d6fafdf121392cf"
  },
  "EXCHANGE_RATE_RUB_OTC": {
   "changed": "2026-11-30",
@@ -1068,28 +1068,28 @@
   "sha": "48e0c6d2db2678ea"
  },
  "GS_YIELD_10Y": {
-  "changed": "2026-12-09",
-  "sha": "87adf1ece77ec027"
+  "changed": "2026-12-11",
+  "sha": "2b6d2d42c09c5f47"
  },
  "GS_YIELD_1Y": {
-  "changed": "2026-12-09",
-  "sha": "47136e9d388cc56f"
+  "changed": "2026-12-11",
+  "sha": "f6b4fbbe18d71cdc"
  },
  "GS_YIELD_2Y": {
-  "changed": "2026-12-09",
-  "sha": "8eed26a50ff2ca77"
+  "changed": "2026-12-11",
+  "sha": "e7280a571cce978c"
  },
  "GS_YIELD_3M": {
-  "changed": "2026-12-09",
-  "sha": "7507e8c6803fe2d5"
+  "changed": "2026-12-11",
+  "sha": "0e12eebb62030716"
  },
  "GS_YIELD_5Y": {
-  "changed": "2026-12-09",
-  "sha": "d8b2adb920be6978"
+  "changed": "2026-12-11",
+  "sha": "837fe73dd22aa9ec"
  },
  "GS_YIELD_6M": {
-  "changed": "2026-12-09",
-  "sha": "768f5fee4c03e21e"
+  "changed": "2026-12-11",
+  "sha": "7d28884ebe4ed576"
  },
  "GVA_MINING_OIL": {
   "changed": "2026-12-04",
@@ -1144,28 +1144,28 @@
   "sha": "21c7ad99271d87cb"
  },
  "HOUSEHOLD_DEPOSITS_DEMAND_FX": {
-  "changed": "2026-11-30",
-  "sha": "1f578f7a5458f185"
+  "changed": "2026-12-11",
+  "sha": "21b77492b11a64e7"
  },
  "HOUSEHOLD_DEPOSITS_DEMAND_KZT": {
-  "changed": "2026-11-30",
-  "sha": "be9c6355b3310660"
+  "changed": "2026-12-11",
+  "sha": "e28467cae1d1359b"
  },
  "HOUSEHOLD_DEPOSITS_FIXED_TERM_FX": {
-  "changed": "2026-11-30",
-  "sha": "2b998d3b92a4f9c9"
+  "changed": "2026-12-11",
+  "sha": "b2294626106f068b"
  },
  "HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT": {
-  "changed": "2026-11-30",
-  "sha": "7d2ceccb339bacff"
+  "changed": "2026-12-11",
+  "sha": "03aa6c784c120f11"
  },
  "HOUSEHOLD_DEPOSITS_SAVING_FX": {
-  "changed": "2026-11-30",
-  "sha": "93921e83f4c5b39c"
+  "changed": "2026-12-11",
+  "sha": "19d654354b8133d7"
  },
  "HOUSEHOLD_DEPOSITS_SAVING_KZT": {
-  "changed": "2026-11-30",
-  "sha": "2ec74a24fe864df2"
+  "changed": "2026-12-11",
+  "sha": "2a3094106080c34f"
  },
  "HOUSING_COMMISSIONED": {
   "changed": "2026-12-04",
@@ -1392,8 +1392,8 @@
   "sha": "209d449a9640c832"
  },
  "INFLATION_EXPECTATIONS": {
-  "changed": "2026-11-30",
-  "sha": "e76e49e288f17604"
+  "changed": "2026-12-11",
+  "sha": "eeba52704ddb9021"
  },
  "INFLATION_TARGET": {
   "changed": "2026-11-30",
@@ -1488,12 +1488,12 @@
   "sha": "4a5098d734844ae6"
  },
  "KZ_EUROBOND_SPREAD": {
-  "changed": "2026-12-09",
-  "sha": "c506fc79c66d70bb"
+  "changed": "2026-12-11",
+  "sha": "0f73661cbfd4b07a"
  },
  "KZ_EUROBOND_YIELD": {
-  "changed": "2026-12-09",
-  "sha": "729431306ee7a398"
+  "changed": "2026-12-11",
+  "sha": "3f409981c0f8434d"
  },
  "LABOR_FORCE": {
   "changed": "2026-12-04",
@@ -1520,20 +1520,20 @@
   "sha": "36a6cb4784ca4e05"
  },
  "LOANS_BUSINESS_FX": {
-  "changed": "2026-11-30",
-  "sha": "a2335b8a7d9024be"
+  "changed": "2026-12-11",
+  "sha": "d61aaa01e90d1f04"
  },
  "LOANS_BUSINESS_KZT": {
-  "changed": "2026-11-30",
-  "sha": "b1df88f7c7b05c00"
+  "changed": "2026-12-11",
+  "sha": "77c8ba30b39c3b64"
  },
  "LOANS_INDIVIDUALS_FX": {
-  "changed": "2026-11-30",
-  "sha": "b1972f611c96cc94"
+  "changed": "2026-12-11",
+  "sha": "436d2c8e37661787"
  },
  "LOANS_INDIVIDUALS_KZT": {
-  "changed": "2026-11-30",
-  "sha": "39555a5921a9270b"
+  "changed": "2026-12-11",
+  "sha": "f173920009f3d095"
  },
  "LOANS_MICROFINANCE_BUSINESS": {
   "changed": "2026-11-30",
@@ -1708,12 +1708,12 @@
   "sha": "e0eb3f5108971501"
  },
  "NEER": {
-  "changed": "2026-11-30",
-  "sha": "df04adab2d769cab"
+  "changed": "2026-12-11",
+  "sha": "32eb0d88fde7a143"
  },
  "NEER_EX_OIL": {
-  "changed": "2026-11-30",
-  "sha": "c92c8be260adc3c7"
+  "changed": "2026-12-11",
+  "sha": "f601d12254a93062"
  },
  "NET_BUDGET_LENDING": {
   "changed": "2026-12-04",
@@ -2060,12 +2060,12 @@
   "sha": "521991708a5c3914"
  },
  "REER": {
-  "changed": "2026-12-05",
-  "sha": "5e169fbbf5010b2c"
+  "changed": "2026-12-11",
+  "sha": "72cc527df5713acf"
  },
  "REER_EX_OIL": {
-  "changed": "2026-12-05",
-  "sha": "e828b83080a3b190"
+  "changed": "2026-12-11",
+  "sha": "01da084da338437b"
  },
  "REFINED_PRODUCTS_OUTPUT": {
   "changed": "2026-12-04",
@@ -2140,20 +2140,20 @@
   "sha": "1e4ac6c494981fa0"
  },
  "RER_CNY": {
-  "changed": "2026-11-30",
-  "sha": "7b2e4529675af8ed"
+  "changed": "2026-12-11",
+  "sha": "6d8fcd50d8c8510d"
  },
  "RER_EUR": {
-  "changed": "2026-11-30",
-  "sha": "f8e0ad32da1c04e8"
+  "changed": "2026-12-11",
+  "sha": "ad1aef013846d5cf"
  },
  "RER_RUB": {
-  "changed": "2026-12-05",
-  "sha": "8b6bd70e0f032588"
+  "changed": "2026-12-11",
+  "sha": "614eee038f89e206"
  },
  "RER_USD": {
-  "changed": "2026-11-30",
-  "sha": "a9730e96379390c9"
+  "changed": "2026-12-11",
+  "sha": "5201e1b3ccc19b27"
  },
  "RESERVES_AND_NATIONAL_FUND": {
   "changed": "2026-11-30",
@@ -2204,8 +2204,8 @@
   "sha": "f6a3033aed5f5e3a"
  },
  "RUB_USD": {
-  "changed": "2026-12-09",
-  "sha": "d14d38d5010a3f45"
+  "changed": "2026-12-11",
+  "sha": "f8d7134c49dfb9be"
  },
  "RU_CPI_MOM": {
   "changed": "2026-12-04",
@@ -2368,8 +2368,8 @@
   "sha": "c01bc0b935e107d1"
  },
  "SWAP_1D": {
-  "changed": "2026-12-09",
-  "sha": "9752725d7789404f"
+  "changed": "2026-12-11",
+  "sha": "13c93eb376b4bc1e"
  },
  "TAXES_ON_PRODUCTS": {
   "changed": "2026-12-04",
@@ -2388,8 +2388,8 @@
   "sha": "fef95622595c1982"
  },
  "TONIA": {
-  "changed": "2026-12-09",
-  "sha": "ad9b077bd22716a6"
+  "changed": "2026-12-11",
+  "sha": "6afb24371e5b056b"
  },
  "TOTAL_CONSUMPTION_EXPENDITURE": {
   "changed": "2026-12-04",
@@ -2468,8 +2468,8 @@
   "sha": "74e56949aa9bd318"
  },
  "US_CPI": {
-  "changed": "2026-12-04",
-  "sha": "61bdc220f1ccb159"
+  "changed": "2026-12-11",
+  "sha": "d27acdc069eb644d"
  },
  "US_FED_FUNDS": {
   "changed": "2026-12-04",
