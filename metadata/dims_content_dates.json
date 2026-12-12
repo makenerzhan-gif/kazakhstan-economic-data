@@ -208,8 +208,8 @@
   "sha": "b9f0c7ab71d2bff2"
  },
  "EUROBOND_SPREAD_BY_ISSUE": {
-  "changed": "2026-12-11",
-  "sha": "f7f12d2aea41f97b"
+  "changed": "2026-12-12",
+  "sha": "246660ba63f3d57a"
  },
  "EUROBOND_YTM_BY_ISSUE": {
   "changed": "2026-12-11",
@@ -924,8 +924,8 @@
   "sha": "42b8c4ee381e8fd5"
  },
  "OUTPUT_GAP": {
-  "changed": "2026-12-11",
-  "sha": "4324c689d78aae61"
+  "changed": "2026-12-12",
+  "sha": "eb2b8cd106fffe31"
  },
  "PENSION_FUND_FLOWS_YTD": {
   "changed": "2026-12-03",
@@ -1160,8 +1160,8 @@
   "sha": "d3ec59ab585a01a3"
  },
  "TARIFF_DECISIONS": {
-  "changed": "2026-12-11",
-  "sha": "a8924af354d75e9a"
+  "changed": "2026-12-12",
+  "sha": "deee2804dd9d03a7"
  },
  "TAX_RATES": {
   "changed": "2026-12-03",

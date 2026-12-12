@@ -268,8 +268,8 @@
   "sha": "ce950f2ecc96e7de"
  },
  "BUSINESS_ACTIVITY_INDEX": {
-  "changed": "2026-11-30",
-  "sha": "d03e27ba083279a4"
+  "changed": "2026-12-12",
+  "sha": "e676fb99c5c09347"
  },
  "BY_CPI_YOY": {
   "changed": "2026-12-04",
@@ -312,8 +312,8 @@
   "sha": "a352c6538098e018"
  },
  "CHROMIUM_PRICE": {
-  "changed": "2026-12-04",
-  "sha": "bf534971d41e7e10"
+  "changed": "2026-12-12",
+  "sha": "82853a9d74245bd1"
  },
  "CN_CPI_YOY": {
   "changed": "2026-12-04",
@@ -1488,8 +1488,8 @@
   "sha": "4a5098d734844ae6"
  },
  "KZ_EUROBOND_SPREAD": {
-  "changed": "2026-12-11",
-  "sha": "0f73661cbfd4b07a"
+  "changed": "2026-12-12",
+  "sha": "37ecc7510a6e40eb"
  },
  "KZ_EUROBOND_YIELD": {
   "changed": "2026-12-11",
@@ -1640,8 +1640,8 @@
   "sha": "85ae56912eb24b78"
  },
  "MANGANESE_PRICE": {
-  "changed": "2026-12-04",
-  "sha": "7c16f412e971e57f"
+  "changed": "2026-12-12",
+  "sha": "86884ab8b25c2e4b"
  },
  "MANUFACTURING_OUTPUT": {
   "changed": "2026-12-04",
@@ -1856,8 +1856,8 @@
   "sha": "40a68f1b12365537"
  },
  "OIL_PRICE": {
-  "changed": "2026-12-04",
-  "sha": "652726b8021f44d1"
+  "changed": "2026-12-12",
+  "sha": "f6a2480548985c62"
  },
  "OIL_PRICE_BRENT": {
   "changed": "2026-12-04",
@@ -2204,8 +2204,8 @@
   "sha": "f6a3033aed5f5e3a"
  },
  "RUB_USD": {
-  "changed": "2026-12-11",
-  "sha": "f8d7134c49dfb9be"
+  "changed": "2026-12-12",
+  "sha": "91ba18e0d706fb94"
  },
  "RU_CPI_MOM": {
   "changed": "2026-12-04",
@@ -2452,8 +2452,8 @@
   "sha": "f848f23e4227aeea"
  },
  "URANIUM_PRICE": {
-  "changed": "2026-12-04",
-  "sha": "9dc1eb79db128602"
+  "changed": "2026-12-12",
+  "sha": "558455878655167c"
  },
  "USD_BROAD_INDEX": {
   "changed": "2026-12-09",
