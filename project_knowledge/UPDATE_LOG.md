@@ -840,3 +840,18 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
 - config/source_issues.yaml: seea_oil_extraction_2019 (BNS books 2019 oil extraction as a 94.5 Mt downward reappraisal;
   extraction 0.0).
 - 1145 tests pass.
+
+## 2026-12-12 -- NBK enterprise survey from its PDFs (user: «заранее начни разбор PDF опроса предприятий»)
+
+- `fetchers/nbk_survey_pdf.py`: the quarterly review «Конъюнктурный обзор. Результаты опросов предприятий по экономике» and the
+  monthly «Индекс деловой активности» are PDFs only; read with pypdf (pdftotext is not in the CI image). Site fallbacks
+  (nbk_scalar_fallback, used only while the API does not answer) for DEMAND_DIFFUSION_INDEX, DEMAND_EXPECTATIONS_DIFFUSION_INDEX
+  (the raw DI row of the demand table, checked against стр1 + 0,5*(стр2+стр4)), ENTERPRISE_DEBT_BURDEN, EXPORTERS_SHARE,
+  IMPORTERS_SHARE, LOAN_RATE_ACCEPTABLE_FX (from the text) -- the latest 4 editions -- and BUSINESS_ACTIVITY_INDEX (first figure of
+  the latest 3 monthly PDFs).
+- These are first releases to one decimal: FIRST_RELEASE sources never revise a stored API figure and must agree with it on every
+  shared date (2 at least). Checked 2026-12-12: the six latest quarterly editions equal the API on every shared date (demand DI:
+  15 quarters); the monthly index equals it 2026-03..2026-10; adds BUSINESS_ACTIVITY_INDEX 2026-11 = 51.8. The quarterly series
+  add nothing until the 2026-Q4 edition (late January 2027).
+- Not read: LOAN_RATE_ACCEPTABLE_KZT (NBK revised the first release twice in 2026), loan terms, overdue shares, capacity
+  utilisation, production / price / inventory indices (seasonally adjusted or absent in the PDFs), the by-sector datasets.

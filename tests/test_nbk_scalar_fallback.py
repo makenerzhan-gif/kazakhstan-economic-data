@@ -63,7 +63,7 @@ def test_update_nbk_falls_back_only_for_registered_series_and_only_on_an_outage(
     monkeypatch.setattr(fb, "fallback", lambda i, exc, meta: (["site"], {"note": i}))
     assert update_nbk._fetch("IIP_NET", _down) == (["site"], {"note": "IIP_NET"})
     with pytest.raises(requests.ConnectionError):
-        update_nbk._fetch("BUSINESS_ACTIVITY_INDEX", _down)                   # no site source: fails as before
+        update_nbk._fetch("NON_CASH_PAYMENTS_SHARE", _down)                   # no site source: fails as before
 
     def not_found():
         resp = requests.Response()
