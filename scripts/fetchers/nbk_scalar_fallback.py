@@ -414,6 +414,25 @@ def _ofc(key: str):
     return lambda: survey_series("OFC", key)
 
 
+# Enterprise monitoring survey -- NBK's PDFs (fetchers/nbk_survey_pdf.py). Tolerance: half the printed decimal, a little more
+# for the export / import shares (three editions of 26 are truncated, not rounded).
+SURVEY_TOLERANCE = {"DEMAND_DIFFUSION_INDEX": 0.051, "DEMAND_EXPECTATIONS_DIFFUSION_INDEX": 0.051, "ENTERPRISE_DEBT_BURDEN": 0.051,
+                    "EXPORTERS_SHARE": 0.1, "IMPORTERS_SHARE": 0.1, "LOAN_RATE_ACCEPTABLE_FX": 0.051}
+
+
+def _survey(ind: str):
+    def read():
+        from fetchers import nbk_survey_pdf
+        values, url = nbk_survey_pdf.quarterly_values()
+        return values.get(ind, {}), url
+    return read
+
+
+def _bai():
+    from fetchers import nbk_survey_pdf
+    return nbk_survey_pdf.monthly_values()
+
+
 ED_ANALYTIC_CODES = {"EXTERNAL_DEBT_DUE_WITHIN_YEAR": 6, "EXTERNAL_DEBT_GENERAL_GOVERNMENT": 8, "EXTERNAL_DEBT_CENTRAL_BANK": 9,
                      "EXTERNAL_DEBT_BANKS": 10, "EXTERNAL_DEBT_OTHER_SECTORS": 11, "EXTERNAL_DEBT_EX_INTERCOMPANY": 13,
                      "EXTERNAL_DEBT_STATE_CONTROLLED": 16, "EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED": 17,
@@ -480,6 +499,9 @@ SOURCES: dict[str, tuple] = {
     "PENSION_PAYMENTS": (_pension_payments, 0.001, f"NBK's file «{PENSION_PAYMENTS_TITLE}_<год>», row 100"),
     **{ind: (_bulletin(ind), 0.06, "sheet «4.1» of the tables of NBK's Statistical Bulletin") for ind in BULLETIN_ROWS},
     **{ind: (_ofc(key), 1.0, "the records of NBK's page «Обзор других финансовых организаций»") for ind, key in OFC_KEYS.items()},
+    **{ind: (_survey(ind), tol, "NBK's PDF «Конъюнктурный обзор. Результаты опросов предприятий по экономике» (latest editions, "
+             "one decimal)") for ind, tol in SURVEY_TOLERANCE.items()},
+    "BUSINESS_ACTIVITY_INDEX": (_bai, 0.051, "NBK's monthly PDF «Индекс деловой активности» (latest editions, one decimal)"),
 }
 
 
@@ -492,17 +514,25 @@ KNOWN_DIFFERENCES = {
 }
 
 
+# Sources that are first releases, rounded to one decimal (the survey PDFs): they never revise a stored API figure, and two
+# shared dates are enough (an edition gives one date of most series).
+FIRST_RELEASE = {"DEMAND_DIFFUSION_INDEX", "DEMAND_EXPECTATIONS_DIFFUSION_INDEX", "ENTERPRISE_DEBT_BURDEN", "EXPORTERS_SHARE",
+                 "IMPORTERS_SHARE", "LOAN_RATE_ACCEPTABLE_FX", "BUSINESS_ACTIVITY_INDEX"}
+
+
 def merge_release(indicator_id: str, stored: dict[str, float], site: dict[str, float], tolerance: float) -> tuple[dict[str, float], list[str], list[str]]:
     """(merged series, dates added, dates revised). A new release may revise the latest REVISABLE stored dates (NBK's
     regular revisions of the last quarters); every earlier shared date must be equal within `tolerance`, or the series
-    stops: a disagreement deep in the history means a wrong row, not a revision."""
+    stops: a disagreement deep in the history means a wrong row, not a revision. A FIRST_RELEASE source revises nothing:
+    every shared date must agree."""
     if not stored or not site:
         raise validation.StructuralChangeError(f"nbk/{indicator_id} (site fallback): {'no stored series' if not stored else 'nothing read from the site'}")
-    recent = set(sorted(stored)[-REVISABLE:])
+    first_release = indicator_id in FIRST_RELEASE
+    recent = set() if first_release else set(sorted(stored)[-REVISABLE:])
     known = KNOWN_DIFFERENCES.get(indicator_id, set())
     shared = sorted((set(stored) & set(site)) - known)
     old_differ = [(d, stored[d], site[d]) for d in shared if d not in recent and abs(stored[d] - site[d]) > tolerance]
-    if len(shared) < 4 or old_differ:
+    if len(shared) < (2 if first_release else 4) or old_differ:
         raise validation.StructuralChangeError("\n".join([
             f"STRUCTURAL CHANGE DETECTED in nbk/{indicator_id} (site fallback)",
             f"WHAT CHANGED: {len(shared)} shared dates; {len(old_differ)} of those before the latest {REVISABLE} differ"
