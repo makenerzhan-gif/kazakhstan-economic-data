@@ -171,3 +171,29 @@ def test_loan_months_missing_inside_the_api_series_are_filled_from_the_site(monk
     assert "2022-02..2022-03, 2" in manifest["note"]
     monkeypatch.setattr(fb, "loans_stock", lambda: ({"LOANS_BUSINESS_KZT": {**site, "2022-04-01": 1.0}}, "url"))
     assert nbk._fill_loan_months("LOANS_BUSINESS_KZT", (api, {"note": "API."}))[0] == api               # disagreement: no fill
+
+
+def test_a_site_request_that_times_out_is_tried_once_more(monkeypatch):
+    calls = []
+
+    class Resp:
+        def raise_for_status(self):
+            pass
+
+    def get(url, **kw):
+        calls.append(url)
+        if len(calls) == 1:
+            raise requests.ReadTimeout("read timeout=40")
+        return Resp()
+    monkeypatch.setattr(fb.requests, "get", get)
+    assert isinstance(fb._get("https://nationalbank.kz/x"), Resp) and len(calls) == 2
+
+    calls.clear()
+
+    def always(url, **kw):
+        calls.append(url)
+        raise requests.ReadTimeout("read timeout=40")
+    monkeypatch.setattr(fb.requests, "get", always)
+    with pytest.raises(requests.ReadTimeout):
+        fb._get("https://nationalbank.kz/x")
+    assert len(calls) == fb.GET_TRIES

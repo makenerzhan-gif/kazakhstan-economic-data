@@ -45,8 +45,20 @@ RESERVES_FIELDS = {"FX_RESERVES": "gross_international_reserve_volume_million_do
 _PAGES: dict[str, str] = {}
 
 
+GET_TIMEOUT = 40
+GET_TRIES = 2         # nationalbank.kz now and then sends nothing for 40 s and answers at once on the next request
+                      # (REER 2026-12-06 twice, LOAN_RATES_BY_MATURITY 2026-12-12): one more try on a timeout or a dropped
+                      # connection; an HTTP error is an answer and is raised at once
+
+
 def _get(url: str, params: dict | None = None) -> requests.Response:
-    resp = requests.get(url, headers=HEADERS, params=params, timeout=40)
+    for attempt in range(GET_TRIES):
+        try:
+            resp = requests.get(url, headers=HEADERS, params=params, timeout=GET_TIMEOUT)
+            break
+        except (requests.Timeout, requests.ConnectionError):
+            if attempt + 1 == GET_TRIES:
+                raise
     resp.raise_for_status()
     return resp
 
