@@ -11,11 +11,11 @@
   "geography": "Kazakhstan (national)",
   "methodology": "Gross fixed capital formation, national accounts, KZT. Distinct from the BNS/INVESTMENT enterprise-survey series. Taldau indexId 700906.",
   "publication_date": null,
-  "last_update_date": "2026-12-12",
-  "download_date": "2026-12-12",
+  "last_update_date": "2026-12-19",
+  "download_date": "2026-12-19",
   "period_start": "2000-12-31",
   "period_end": "2025-12-31",
   "next_update_date": null,
   "transformation": "level",
-  "revision_status": "original"
+  "revision_status": "revised"
 }

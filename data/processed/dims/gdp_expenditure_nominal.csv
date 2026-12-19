@@ -17,7 +17,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,EXPORTS,экспорт товаров и услуг,43134297.5,level
 2023-12-31,national,EXPORTS,экспорт товаров и услуг,41387443.1,level
 2024-12-31,national,EXPORTS,экспорт товаров и услуг,42644271.2,level
-2025-12-31,national,EXPORTS,экспорт товаров и услуг,47092760.9,level
+2025-12-31,national,EXPORTS,экспорт товаров и услуг,47051162.0,level
 2007-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,7215844.7,level
 2008-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,8764943.0,level
 2009-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,10066102.700000001,level
@@ -36,7 +36,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,62193315.900000006,level
 2023-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,75154867.3,level
 2024-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,88245450.30000001,level
-2025-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,105045369.9,level
+2025-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,106027016.0,level
 2007-12-31,national,GDP,Валовой внутренний продукт,12849794.000000002,level
 2008-12-31,national,GDP,Валовой внутренний продукт,16052919.2,level
 2009-12-31,national,GDP,Валовой внутренний продукт,17007647.0,level
@@ -55,7 +55,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,GDP,Валовой внутренний продукт,103765518.2,level
 2023-12-31,national,GDP,Валовой внутренний продукт,119442289.69999999,level
 2024-12-31,national,GDP,Валовой внутренний продукт,136693318.3,level
-2025-12-31,national,GDP,Валовой внутренний продукт,159583750.7,level
+2025-12-31,national,GDP,Валовой внутренний продукт,159608552.9,level
 2007-12-31,national,GFCF,валовое накопление основного капитала,3857191.9,level
 2008-12-31,national,GFCF,валовое накопление основного капитала,4308792.9,level
 2009-12-31,national,GFCF,валовое накопление основного капитала,4726718.7,level
@@ -74,7 +74,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,GFCF,валовое накопление основного капитала,22958808.4,level
 2023-12-31,national,GFCF,валовое накопление основного капитала,29811815.9,level
 2024-12-31,national,GFCF,валовое накопление основного капитала,33469209.9,level
-2025-12-31,national,GFCF,валовое накопление основного капитала,39170101.3,level
+2025-12-31,national,GFCF,валовое накопление основного капитала,39683589.2,level
 2007-12-31,national,GOVERNMENT,органов государственного управления,1420406.3,level
 2008-12-31,national,GOVERNMENT,органов государственного управления,1635550.6,level
 2009-12-31,national,GOVERNMENT,органов государственного управления,1983589.3,level
@@ -150,7 +150,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,25916382.0,level
 2023-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,33631527.4,level
 2024-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,37457431.1,level
-2025-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,45016860.599999994,level
+2025-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,44782785.2,level
 2007-12-31,national,HOUSEHOLDS,домашних хозяйств,5641240.9,level
 2008-12-31,national,HOUSEHOLDS,домашних хозяйств,6970468.5,level
 2009-12-31,national,HOUSEHOLDS,домашних хозяйств,7912607.0,level
@@ -169,7 +169,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,HOUSEHOLDS,домашних хозяйств,50951517.7,level
 2023-12-31,national,HOUSEHOLDS,домашних хозяйств,61348463.0,level
 2024-12-31,national,HOUSEHOLDS,домашних хозяйств,73171015.4,level
-2025-12-31,national,HOUSEHOLDS,домашних хозяйств,88162257.5,level
+2025-12-31,national,HOUSEHOLDS,домашних хозяйств,89180394.9,level
 2007-12-31,national,IMPORTS,импорт товаров и услуг,5505984.1,level
 2008-12-31,national,IMPORTS,импорт товаров и услуг,5963405.8,level
 2009-12-31,national,IMPORTS,импорт товаров и услуг,5770294.1,level
@@ -188,7 +188,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,IMPORTS,импорт товаров и услуг,27773158.3,level
 2023-12-31,national,IMPORTS,импорт товаров и услуг,33066052.7,level
 2024-12-31,national,IMPORTS,импорт товаров и услуг,35189319.1,level
-2025-12-31,national,IMPORTS,импорт товаров и услуг,41918767.7,level
+2025-12-31,national,IMPORTS,импорт товаров и услуг,42230675.2,level
 2007-12-31,national,INVENTORIES,изменение запасов материальных оборотных средств,707915.8,level
 2008-12-31,national,INVENTORIES,изменение запасов материальных оборотных средств,106800.8,level
 2009-12-31,national,INVENTORIES,изменение запасов материальных оборотных средств,276006.6,level
@@ -207,7 +207,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,INVENTORIES,изменение запасов материальных оборотных средств,2957573.6,level
 2023-12-31,national,INVENTORIES,изменение запасов материальных оборотных средств,3778012.4,level
 2024-12-31,national,INVENTORIES,изменение запасов материальных оборотных средств,3918307.7,level
-2025-12-31,national,INVENTORIES,изменение запасов материальных оборотных средств,5846759.3,level
+2025-12-31,national,INVENTORIES,изменение запасов материальных оборотных средств,5039324.1,level
 2007-12-31,national,NET_EXPORTS,Чистый экспорт,830611.8000000007,level
 2008-12-31,national,NET_EXPORTS,Чистый экспорт,3210257.2,level
 2009-12-31,national,NET_EXPORTS,Чистый экспорт,1345437.1000000006,level
@@ -226,7 +226,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,NET_EXPORTS,Чистый экспорт,15361139.2,level
 2023-12-31,national,NET_EXPORTS,Чистый экспорт,8321390.400000002,level
 2024-12-31,national,NET_EXPORTS,Чистый экспорт,7454952.1000000015,level
-2025-12-31,national,NET_EXPORTS,Чистый экспорт,5173993.1999999955,level
+2025-12-31,national,NET_EXPORTS,Чистый экспорт,4820486.8,level
 2007-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",154197.5,level
 2008-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",158923.9,level
 2009-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",169906.4,level
@@ -245,7 +245,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",347176.5,level
 2023-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",372582.5,level
 2024-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",324837.9,level
-2025-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",385070.7,level
+2025-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",348579.4,level
 2007-12-31,national,STAT_DISCREPANCY,Статистическое расхождение,238229.8,level
 2008-12-31,national,STAT_DISCREPANCY,Статистическое расхождение,-337874.7,level
 2009-12-31,national,STAT_DISCREPANCY,Статистическое расхождение,593381.9,level
@@ -264,6 +264,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,STAT_DISCREPANCY,Статистическое расхождение,294681.1,level
 2023-12-31,national,STAT_DISCREPANCY,Статистическое расхождение,2334504.6,level
 2024-12-31,national,STAT_DISCREPANCY,Статистическое расхождение,3535484.8,level
-2025-12-31,national,STAT_DISCREPANCY,Статистическое расхождение,4347527.0,level
+2025-12-31,national,STAT_DISCREPANCY,Статистическое расхождение,3978264.9,level
 2023-12-31,national,VALUABLES,приобретение минус выбытие ценностей,41699.1,level
 2024-12-31,national,VALUABLES,приобретение минус выбытие ценностей,69913.5,level
+2025-12-31,national,VALUABLES,приобретение минус выбытие ценностей,59871.9,level

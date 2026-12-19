@@ -46,6 +46,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,APPLES,"Яблоки, кг",667.76,level
 2026-11-18,national,APPLES,"Яблоки, кг",663.54,level
 2026-11-25,national,APPLES,"Яблоки, кг",657.55,level
+2026-12-02,national,APPLES,"Яблоки, кг",651.37,level
+2026-12-09,national,APPLES,"Яблоки, кг",655.04,level
 2026-01-07,national,BEEF_BONELESS,"Говядина бескостная, кг",4895.09,level
 2026-01-14,national,BEEF_BONELESS,"Говядина бескостная, кг",4882.0,level
 2026-01-21,national,BEEF_BONELESS,"Говядина бескостная, кг",4872.38,level
@@ -93,6 +95,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,BEEF_BONELESS,"Говядина бескостная, кг",5028.55,level
 2026-11-18,national,BEEF_BONELESS,"Говядина бескостная, кг",5030.4,level
 2026-11-25,national,BEEF_BONELESS,"Говядина бескостная, кг",5032.08,level
+2026-12-02,national,BEEF_BONELESS,"Говядина бескостная, кг",5026.15,level
+2026-12-09,national,BEEF_BONELESS,"Говядина бескостная, кг",5023.51,level
 2026-01-07,national,BEEF_BONE_IN,"Говядина с костями, кг",3608.1,level
 2026-01-14,national,BEEF_BONE_IN,"Говядина с костями, кг",3608.9,level
 2026-01-21,national,BEEF_BONE_IN,"Говядина с костями, кг",3619.4,level
@@ -140,6 +144,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,BEEF_BONE_IN,"Говядина с костями, кг",3808.38,level
 2026-11-18,national,BEEF_BONE_IN,"Говядина с костями, кг",3809.09,level
 2026-11-25,national,BEEF_BONE_IN,"Говядина с костями, кг",3808.02,level
+2026-12-02,national,BEEF_BONE_IN,"Говядина с костями, кг",3808.44,level
+2026-12-09,national,BEEF_BONE_IN,"Говядина с костями, кг",3811.42,level
 2026-01-07,national,BREAD,"Хлеб пшеничный из муки первого сорта, кг",222.75,level
 2026-01-14,national,BREAD,"Хлеб пшеничный из муки первого сорта, кг",225.85,level
 2026-01-21,national,BREAD,"Хлеб пшеничный из муки первого сорта, кг",224.89,level
@@ -187,6 +193,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,BREAD,"Хлеб пшеничный из муки первого сорта, кг",232.49,level
 2026-11-18,national,BREAD,"Хлеб пшеничный из муки первого сорта, кг",232.49,level
 2026-11-25,national,BREAD,"Хлеб пшеничный из муки первого сорта, кг",232.49,level
+2026-12-02,national,BREAD,"Хлеб пшеничный из муки первого сорта, кг",232.49,level
+2026-12-09,national,BREAD,"Хлеб пшеничный из муки первого сорта, кг",232.49,level
 2026-01-07,national,BUCKWHEAT,"Крупа гречневая, кг",409.11,level
 2026-01-14,national,BUCKWHEAT,"Крупа гречневая, кг",413.63,level
 2026-01-21,national,BUCKWHEAT,"Крупа гречневая, кг",418.87,level
@@ -234,6 +242,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,BUCKWHEAT,"Крупа гречневая, кг",451.4,level
 2026-11-18,national,BUCKWHEAT,"Крупа гречневая, кг",458.84,level
 2026-11-25,national,BUCKWHEAT,"Крупа гречневая, кг",465.47,level
+2026-12-02,national,BUCKWHEAT,"Крупа гречневая, кг",478.76,level
+2026-12-09,national,BUCKWHEAT,"Крупа гречневая, кг",485.95,level
 2026-01-07,national,BUTTER,"Масло сливочное, кг",5251.65,level
 2026-01-14,national,BUTTER,"Масло сливочное, кг",5264.72,level
 2026-01-21,national,BUTTER,"Масло сливочное, кг",5289.46,level
@@ -281,6 +291,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,BUTTER,"Масло сливочное, кг",5696.82,level
 2026-11-18,national,BUTTER,"Масло сливочное, кг",5683.77,level
 2026-11-25,national,BUTTER,"Масло сливочное, кг",5675.01,level
+2026-12-02,national,BUTTER,"Масло сливочное, кг",5676.49,level
+2026-12-09,national,BUTTER,"Масло сливочное, кг",5683.38,level
 2026-01-07,national,CABBAGE,"Капуста белокочанная, кг",164.85,level
 2026-01-14,national,CABBAGE,"Капуста белокочанная, кг",171.08,level
 2026-01-21,national,CABBAGE,"Капуста белокочанная, кг",171.73,level
@@ -328,6 +340,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,CABBAGE,"Капуста белокочанная, кг",171.68,level
 2026-11-18,national,CABBAGE,"Капуста белокочанная, кг",171.18,level
 2026-11-25,national,CABBAGE,"Капуста белокочанная, кг",171.89,level
+2026-12-02,national,CABBAGE,"Капуста белокочанная, кг",171.65,level
+2026-12-09,national,CABBAGE,"Капуста белокочанная, кг",173.12,level
 2026-01-07,national,CARROT,"Морковь, кг",174.14,level
 2026-01-14,national,CARROT,"Морковь, кг",176.08,level
 2026-01-21,national,CARROT,"Морковь, кг",177.2,level
@@ -375,6 +389,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,CARROT,"Морковь, кг",204.87,level
 2026-11-18,national,CARROT,"Морковь, кг",204.79,level
 2026-11-25,national,CARROT,"Морковь, кг",204.02,level
+2026-12-02,national,CARROT,"Морковь, кг",205.44,level
+2026-12-09,national,CARROT,"Морковь, кг",205.91,level
 2026-01-07,national,CHEESE,"Сыр твёрдый, кг",5917.68,level
 2026-01-14,national,CHEESE,"Сыр твёрдый, кг",5897.8,level
 2026-01-21,national,CHEESE,"Сыр твёрдый, кг",5911.08,level
@@ -422,6 +438,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,CHEESE,"Сыр твёрдый, кг",6161.82,level
 2026-11-18,national,CHEESE,"Сыр твёрдый, кг",6151.33,level
 2026-11-25,national,CHEESE,"Сыр твёрдый, кг",6145.49,level
+2026-12-02,national,CHEESE,"Сыр твёрдый, кг",6145.61,level
+2026-12-09,national,CHEESE,"Сыр твёрдый, кг",6152.71,level
 2026-01-07,national,CHICKEN,"Куры, кг",1710.33,level
 2026-01-14,national,CHICKEN,"Куры, кг",1694.21,level
 2026-01-21,national,CHICKEN,"Куры, кг",1683.47,level
@@ -469,6 +487,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,CHICKEN,"Куры, кг",1745.75,level
 2026-11-18,national,CHICKEN,"Куры, кг",1746.98,level
 2026-11-25,national,CHICKEN,"Куры, кг",1746.3,level
+2026-12-02,national,CHICKEN,"Куры, кг",1749.15,level
+2026-12-09,national,CHICKEN,"Куры, кг",1751.36,level
 2026-01-07,national,CHICKEN_PARTS,"Части курицы, кг",1670.57,level
 2026-01-14,national,CHICKEN_PARTS,"Части курицы, кг",1668.23,level
 2026-01-21,national,CHICKEN_PARTS,"Части курицы, кг",1675.39,level
@@ -516,6 +536,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,CHICKEN_PARTS,"Части курицы, кг",1777.66,level
 2026-11-18,national,CHICKEN_PARTS,"Части курицы, кг",1775.06,level
 2026-11-25,national,CHICKEN_PARTS,"Части курицы, кг",1775.64,level
+2026-12-02,national,CHICKEN_PARTS,"Части курицы, кг",1774.34,level
+2026-12-09,national,CHICKEN_PARTS,"Части курицы, кг",1773.65,level
 2026-01-07,national,COTTAGE_CHEESE,"Творог, кг",2296.92,level
 2026-01-14,national,COTTAGE_CHEESE,"Творог, кг",2311.6,level
 2026-01-21,national,COTTAGE_CHEESE,"Творог, кг",2331.26,level
@@ -563,6 +585,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,COTTAGE_CHEESE,"Творог, кг",2531.62,level
 2026-11-18,national,COTTAGE_CHEESE,"Творог, кг",2537.97,level
 2026-11-25,national,COTTAGE_CHEESE,"Творог, кг",2535.04,level
+2026-12-02,national,COTTAGE_CHEESE,"Творог, кг",2538.33,level
+2026-12-09,national,COTTAGE_CHEESE,"Творог, кг",2536.66,level
 2026-01-07,national,CUCUMBER,"Огурцы, кг",1598.63,level
 2026-01-14,national,CUCUMBER,"Огурцы, кг",1545.57,level
 2026-01-21,national,CUCUMBER,"Огурцы, кг",1525.76,level
@@ -610,6 +634,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,CUCUMBER,"Огурцы, кг",671.14,level
 2026-11-18,national,CUCUMBER,"Огурцы, кг",712.16,level
 2026-11-25,national,CUCUMBER,"Огурцы, кг",754.05,level
+2026-12-02,national,CUCUMBER,"Огурцы, кг",816.58,level
+2026-12-09,national,CUCUMBER,"Огурцы, кг",863.46,level
 2026-01-07,national,EGGS,"Яйца I категории, десяток",560.43,level
 2026-01-14,national,EGGS,"Яйца I категории, десяток",563.84,level
 2026-01-21,national,EGGS,"Яйца I категории, десяток",565.76,level
@@ -657,6 +683,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,EGGS,"Яйца I категории, десяток",613.05,level
 2026-11-18,national,EGGS,"Яйца I категории, десяток",612.48,level
 2026-11-25,national,EGGS,"Яйца I категории, десяток",612.88,level
+2026-12-02,national,EGGS,"Яйца I категории, десяток",613.62,level
+2026-12-09,national,EGGS,"Яйца I категории, десяток",613.77,level
 2026-01-07,national,FISH,"Рыба свежая или мороженая, кг",1833.97,level
 2026-01-14,national,FISH,"Рыба свежая или мороженая, кг",1835.98,level
 2026-01-21,national,FISH,"Рыба свежая или мороженая, кг",1825.74,level
@@ -704,6 +732,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,FISH,"Рыба свежая или мороженая, кг",1722.27,level
 2026-11-18,national,FISH,"Рыба свежая или мороженая, кг",1720.59,level
 2026-11-25,national,FISH,"Рыба свежая или мороженая, кг",1703.89,level
+2026-12-02,national,FISH,"Рыба свежая или мороженая, кг",1702.93,level
+2026-12-09,national,FISH,"Рыба свежая или мороженая, кг",1688.53,level
 2026-01-07,national,FLOUR,"Мука пшеничная первого сорта, кг",246.48,level
 2026-01-14,national,FLOUR,"Мука пшеничная первого сорта, кг",247.8,level
 2026-01-21,national,FLOUR,"Мука пшеничная первого сорта, кг",247.41,level
@@ -751,6 +781,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,FLOUR,"Мука пшеничная первого сорта, кг",251.93,level
 2026-11-18,national,FLOUR,"Мука пшеничная первого сорта, кг",252.17,level
 2026-11-25,national,FLOUR,"Мука пшеничная первого сорта, кг",252.07,level
+2026-12-02,national,FLOUR,"Мука пшеничная первого сорта, кг",252.08,level
+2026-12-09,national,FLOUR,"Мука пшеничная первого сорта, кг",252.11,level
 2026-01-07,national,HORSE_MEAT,"Конина, кг",4077.09,level
 2026-01-14,national,HORSE_MEAT,"Конина, кг",4079.24,level
 2026-01-21,national,HORSE_MEAT,"Конина, кг",4073.72,level
@@ -798,6 +830,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,HORSE_MEAT,"Конина, кг",4336.99,level
 2026-11-18,national,HORSE_MEAT,"Конина, кг",4329.52,level
 2026-11-25,national,HORSE_MEAT,"Конина, кг",4329.52,level
+2026-12-02,national,HORSE_MEAT,"Конина, кг",4326.2,level
+2026-12-09,national,HORSE_MEAT,"Конина, кг",4325.26,level
 2026-01-07,national,KEFIR,"Кефир 2-3 %, литр",569.14,level
 2026-01-14,national,KEFIR,"Кефир 2-3 %, литр",576.68,level
 2026-01-21,national,KEFIR,"Кефир 2-3 %, литр",575.42,level
@@ -845,6 +879,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,KEFIR,"Кефир 2-3 %, литр",614.11,level
 2026-11-18,national,KEFIR,"Кефир 2-3 %, литр",614.6,level
 2026-11-25,national,KEFIR,"Кефир 2-3 %, литр",612.07,level
+2026-12-02,national,KEFIR,"Кефир 2-3 %, литр",613.68,level
+2026-12-09,national,KEFIR,"Кефир 2-3 %, литр",613.83,level
 2026-01-07,national,MILK,"Молоко, литр",651.9,level
 2026-01-14,national,MILK,"Молоко, литр",648.77,level
 2026-01-21,national,MILK,"Молоко, литр",650.72,level
@@ -892,6 +928,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,MILK,"Молоко, литр",673.58,level
 2026-11-18,national,MILK,"Молоко, литр",672.07,level
 2026-11-25,national,MILK,"Молоко, литр",671.68,level
+2026-12-02,national,MILK,"Молоко, литр",671.41,level
+2026-12-09,national,MILK,"Молоко, литр",673.01,level
 2026-01-07,national,MINCED_MEAT,"Мясной фарш, кг",4157.13,level
 2026-01-14,national,MINCED_MEAT,"Мясной фарш, кг",4168.34,level
 2026-01-21,national,MINCED_MEAT,"Мясной фарш, кг",4185.1,level
@@ -939,6 +977,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,MINCED_MEAT,"Мясной фарш, кг",4336.08,level
 2026-11-18,national,MINCED_MEAT,"Мясной фарш, кг",4322.17,level
 2026-11-25,national,MINCED_MEAT,"Мясной фарш, кг",4316.38,level
+2026-12-02,national,MINCED_MEAT,"Мясной фарш, кг",4311.43,level
+2026-12-09,national,MINCED_MEAT,"Мясной фарш, кг",4308.8,level
 2026-01-07,national,MUTTON,"Баранина, кг",3810.45,level
 2026-01-14,national,MUTTON,"Баранина, кг",3824.78,level
 2026-01-21,national,MUTTON,"Баранина, кг",3840.2,level
@@ -986,6 +1026,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,MUTTON,"Баранина, кг",4460.53,level
 2026-11-18,national,MUTTON,"Баранина, кг",4451.61,level
 2026-11-25,national,MUTTON,"Баранина, кг",4447.55,level
+2026-12-02,national,MUTTON,"Баранина, кг",4444.13,level
+2026-12-09,national,MUTTON,"Баранина, кг",4442.3,level
 2026-01-07,national,ONION,"Лук репчатый, кг",128.7,level
 2026-01-14,national,ONION,"Лук репчатый, кг",130.08,level
 2026-01-21,national,ONION,"Лук репчатый, кг",128.34,level
@@ -1033,6 +1075,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,ONION,"Лук репчатый, кг",123.96,level
 2026-11-18,national,ONION,"Лук репчатый, кг",127.12,level
 2026-11-25,national,ONION,"Лук репчатый, кг",133.29,level
+2026-12-02,national,ONION,"Лук репчатый, кг",139.4,level
+2026-12-09,national,ONION,"Лук репчатый, кг",144.92,level
 2026-01-07,national,PASTA,"Рожки, кг",478.81,level
 2026-01-14,national,PASTA,"Рожки, кг",489.73,level
 2026-01-21,national,PASTA,"Рожки, кг",493.08,level
@@ -1080,6 +1124,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,PASTA,"Рожки, кг",521.52,level
 2026-11-18,national,PASTA,"Рожки, кг",521.45,level
 2026-11-25,national,PASTA,"Рожки, кг",521.45,level
+2026-12-02,national,PASTA,"Рожки, кг",520.57,level
+2026-12-09,national,PASTA,"Рожки, кг",520.19,level
 2026-01-07,national,POTATO,"Картофель, кг",194.62,level
 2026-01-14,national,POTATO,"Картофель, кг",197.29,level
 2026-01-21,national,POTATO,"Картофель, кг",199.85,level
@@ -1127,6 +1173,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,POTATO,"Картофель, кг",212.92,level
 2026-11-18,national,POTATO,"Картофель, кг",213.11,level
 2026-11-25,national,POTATO,"Картофель, кг",212.82,level
+2026-12-02,national,POTATO,"Картофель, кг",213.21,level
+2026-12-09,national,POTATO,"Картофель, кг",214.11,level
 2026-01-07,national,RICE,"Рис шлифованный, кг",552.69,level
 2026-01-14,national,RICE,"Рис шлифованный, кг",550.88,level
 2026-01-21,national,RICE,"Рис шлифованный, кг",549.53,level
@@ -1174,6 +1222,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,RICE,"Рис шлифованный, кг",542.43,level
 2026-11-18,national,RICE,"Рис шлифованный, кг",542.15,level
 2026-11-25,national,RICE,"Рис шлифованный, кг",543.11,level
+2026-12-02,national,RICE,"Рис шлифованный, кг",543.81,level
+2026-12-09,national,RICE,"Рис шлифованный, кг",542.47,level
 2026-01-07,national,SALT,"Соль, кг",87.89,level
 2026-01-14,national,SALT,"Соль, кг",88.26,level
 2026-01-21,national,SALT,"Соль, кг",88.65,level
@@ -1221,6 +1271,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,SALT,"Соль, кг",102.58,level
 2026-11-18,national,SALT,"Соль, кг",103.17,level
 2026-11-25,national,SALT,"Соль, кг",103.44,level
+2026-12-02,national,SALT,"Соль, кг",103.25,level
+2026-12-09,national,SALT,"Соль, кг",104.44,level
 2026-01-07,national,SOUR_CREAM,"Сметана, кг",2245.01,level
 2026-01-14,national,SOUR_CREAM,"Сметана, кг",2243.06,level
 2026-01-21,national,SOUR_CREAM,"Сметана, кг",2243.06,level
@@ -1268,6 +1320,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,SOUR_CREAM,"Сметана, кг",2378.93,level
 2026-11-18,national,SOUR_CREAM,"Сметана, кг",2375.01,level
 2026-11-25,national,SOUR_CREAM,"Сметана, кг",2371.91,level
+2026-12-02,national,SOUR_CREAM,"Сметана, кг",2370.95,level
+2026-12-09,national,SOUR_CREAM,"Сметана, кг",2371.51,level
 2026-01-07,national,SUGAR,"Сахар-песок, кг",413.29,level
 2026-01-14,national,SUGAR,"Сахар-песок, кг",414.29,level
 2026-01-21,national,SUGAR,"Сахар-песок, кг",415.33,level
@@ -1315,6 +1369,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,SUGAR,"Сахар-песок, кг",391.44,level
 2026-11-18,national,SUGAR,"Сахар-песок, кг",386.66,level
 2026-11-25,national,SUGAR,"Сахар-песок, кг",383.4,level
+2026-12-02,national,SUGAR,"Сахар-песок, кг",381.31,level
+2026-12-09,national,SUGAR,"Сахар-песок, кг",376.62,level
 2026-01-07,national,SUNFLOWER_OIL,"Масло подсолнечное, литр",869.27,level
 2026-01-14,national,SUNFLOWER_OIL,"Масло подсолнечное, литр",875.52,level
 2026-01-21,national,SUNFLOWER_OIL,"Масло подсолнечное, литр",880.62,level
@@ -1362,6 +1418,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,SUNFLOWER_OIL,"Масло подсолнечное, литр",894.21,level
 2026-11-18,national,SUNFLOWER_OIL,"Масло подсолнечное, литр",892.91,level
 2026-11-25,national,SUNFLOWER_OIL,"Масло подсолнечное, литр",889.35,level
+2026-12-02,national,SUNFLOWER_OIL,"Масло подсолнечное, литр",890.0,level
+2026-12-09,national,SUNFLOWER_OIL,"Масло подсолнечное, литр",886.41,level
 2026-01-07,national,TEA,"Чай чёрный, кг",5827.69,level
 2026-01-14,national,TEA,"Чай чёрный, кг",5795.71,level
 2026-01-21,national,TEA,"Чай чёрный, кг",5744.1,level
@@ -1409,6 +1467,8 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,TEA,"Чай чёрный, кг",6050.13,level
 2026-11-18,national,TEA,"Чай чёрный, кг",6046.81,level
 2026-11-25,national,TEA,"Чай чёрный, кг",6057.52,level
+2026-12-02,national,TEA,"Чай чёрный, кг",6049.71,level
+2026-12-09,national,TEA,"Чай чёрный, кг",6052.64,level
 2026-01-07,national,TOMATO,"Помидоры, кг",995.37,level
 2026-01-14,national,TOMATO,"Помидоры, кг",989.33,level
 2026-01-21,national,TOMATO,"Помидоры, кг",1012.58,level
@@ -1456,3 +1516,5 @@ date,region,item_code,item_name,value,transformation
 2026-11-11,national,TOMATO,"Помидоры, кг",781.11,level
 2026-11-18,national,TOMATO,"Помидоры, кг",795.59,level
 2026-11-25,national,TOMATO,"Помидоры, кг",798.43,level
+2026-12-02,national,TOMATO,"Помидоры, кг",793.12,level
+2026-12-09,national,TOMATO,"Помидоры, кг",774.56,level

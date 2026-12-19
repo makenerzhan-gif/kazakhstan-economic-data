@@ -294,3 +294,7 @@
 {"indicator_id": "REGIONAL_PRODUCT_BALANCE", "period": "2026-04-01 SUNFLOWER_OIL.APPARENT_USE", "old_value": 4235.629, "new_value": 4300.629, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
 {"indicator_id": "REGIONAL_PRODUCT_BALANCE", "period": "2026-08-01 SUNFLOWER_OIL.EXP", "old_value": 59941.58, "new_value": 59922.053, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
 {"indicator_id": "REGIONAL_PRODUCT_BALANCE", "period": "2026-08-01 SUNFLOWER_OIL.APPARENT_USE", "old_value": 19866.119, "new_value": 19885.645, "detected_date": "2026-11-30", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "REGIONAL_PRODUCT_BALANCE", "period": "2026-09-01 FLAT_ROLLED.IMP", "old_value": 85657.198, "new_value": 85657.472, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "REGIONAL_PRODUCT_BALANCE", "period": "2026-09-01 FLAT_ROLLED.APPARENT_USE", "old_value": 140895.046, "new_value": 140895.32, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "REGIONAL_PRODUCT_BALANCE", "period": "2026-01-01 LEAD.IMP", "old_value": 189.691, "new_value": 189.802, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "REGIONAL_PRODUCT_BALANCE", "period": "2026-01-01 LEAD.APPARENT_USE", "old_value": 5666.452, "new_value": 5666.563, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}

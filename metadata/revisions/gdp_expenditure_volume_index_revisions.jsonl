@@ -1,0 +1,7 @@
+{"indicator_id": "GDP_EXPENDITURE_VOLUME_INDEX", "period": "2025-12-31 EXPORTS", "old_value": 101.9, "new_value": 102.6, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_VOLUME_INDEX", "period": "2025-12-31 FINAL_CONSUMPTION", "old_value": 107.3, "new_value": 108.4, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_VOLUME_INDEX", "period": "2025-12-31 GFCF", "old_value": 110.4, "new_value": 109.7, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_VOLUME_INDEX", "period": "2025-12-31 GROSS_CAPITAL_FORMATION", "old_value": 112.2, "new_value": 109.9, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_VOLUME_INDEX", "period": "2025-12-31 HOUSEHOLDS", "old_value": 108.1, "new_value": 109.4, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_VOLUME_INDEX", "period": "2025-12-31 IMPORTS", "old_value": 109.0, "new_value": 110.3, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_VOLUME_INDEX", "period": "2025-12-31 NPISH", "old_value": 105.5, "new_value": 104.2, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}

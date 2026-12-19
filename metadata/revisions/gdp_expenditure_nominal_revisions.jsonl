@@ -1,0 +1,11 @@
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 EXPORTS", "old_value": 47092760.9, "new_value": 47051162.0, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 FINAL_CONSUMPTION", "old_value": 105045369.9, "new_value": 106027016.0, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 GDP", "old_value": 159583750.7, "new_value": 159608552.9, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 GFCF", "old_value": 39170101.3, "new_value": 39683589.2, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 GROSS_CAPITAL_FORMATION", "old_value": 45016860.599999994, "new_value": 44782785.2, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 HOUSEHOLDS", "old_value": 88162257.5, "new_value": 89180394.9, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 IMPORTS", "old_value": 41918767.7, "new_value": 42230675.2, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 INVENTORIES", "old_value": 5846759.3, "new_value": 5039324.1, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 NET_EXPORTS", "old_value": 5173993.1999999955, "new_value": 4820486.8, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 NPISH", "old_value": 385070.7, "new_value": 348579.4, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "GDP_EXPENDITURE_NOMINAL", "period": "2025-12-31 STAT_DISCREPANCY", "old_value": 4347527.0, "new_value": 3978264.9, "detected_date": "2026-12-19", "source": "bns", "reason": "not stated by source"}

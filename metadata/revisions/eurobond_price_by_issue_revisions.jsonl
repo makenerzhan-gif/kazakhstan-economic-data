@@ -284,3 +284,12 @@
 {"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS3093658014", "old_value": 95.20877737670392, "new_value": 95.37530418461783, "detected_date": "2026-12-11", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS3212533262", "old_value": 96.718, "new_value": 96.412, "detected_date": "2026-12-11", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS3517357599", "old_value": 100.139, "new_value": 100.327, "detected_date": "2026-12-11", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS1120709826", "old_value": 84.53, "new_value": 84.698, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS1263139856", "old_value": 100.166, "new_value": 100.293, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS1901718335", "old_value": 97.662, "new_value": 97.707, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS2050933626", "old_value": 82.096, "new_value": 82.231, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS2914770545", "old_value": 92.774, "new_value": 92.674, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS3093655341", "old_value": 96.807, "new_value": 96.77, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS3093658014", "old_value": 95.37530418461783, "new_value": 95.3948332140528, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS3212533262", "old_value": 96.412, "new_value": 96.362, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_PRICE_BY_ISSUE", "period": "2026-12-01 XS3517357599", "old_value": 100.327, "new_value": 100.389, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}

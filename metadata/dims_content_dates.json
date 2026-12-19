@@ -8,20 +8,20 @@
   "sha": "147d5de1994a6bd3"
  },
  "AGRI_PRODUCER_PRICE_INDEX_BY_REGION": {
-  "changed": "2026-12-03",
-  "sha": "e4b039801df891ff"
+  "changed": "2026-12-19",
+  "sha": "a3083d3efe6da7a5"
  },
  "BANKING_SYSTEM_SURVEY_HISTORY": {
-  "changed": "2026-12-03",
-  "sha": "b7905730632e943e"
+  "changed": "2026-12-19",
+  "sha": "a33e4c4bd402d931"
  },
  "BANKS_GOV_HOLDING_BORROWINGS": {
   "changed": "2026-12-03",
   "sha": "d8563045201801a7"
  },
  "BANKS_SURVEY_HISTORY": {
-  "changed": "2026-12-03",
-  "sha": "8fbd49933ea351f4"
+  "changed": "2026-12-19",
+  "sha": "f0e6adb0c8150187"
  },
  "BUDGET_EXPENDITURE_ECONOMIC_2005_2012_YTD": {
   "changed": "2026-12-03",
@@ -52,16 +52,16 @@
   "sha": "c3ae35bbce213a93"
  },
  "CIS_POPULATION": {
-  "changed": "2026-12-03",
-  "sha": "9c6ecd1238d24b6e"
+  "changed": "2026-12-19",
+  "sha": "c380e3a51c347184"
  },
  "COMMUNICATION_TARIFF_INDEX": {
-  "changed": "2026-12-03",
-  "sha": "59ce3044ac6feab9"
+  "changed": "2026-12-19",
+  "sha": "decf8f0cd56d2798"
  },
  "CONSTRUCTION_PRICE_INDEX_BY_REGION": {
-  "changed": "2026-12-03",
-  "sha": "94b3d94ee6efe398"
+  "changed": "2026-12-19",
+  "sha": "cc7674b56601d832"
  },
  "CORE_INFLATION_MEASURES": {
   "changed": "2026-12-09",
@@ -116,20 +116,20 @@
   "sha": "76ca59c365cda2fd"
  },
  "DEPOSITS_BY_CURRENCY": {
-  "changed": "2026-12-03",
-  "sha": "71cc994b087e03d7"
+  "changed": "2026-12-19",
+  "sha": "a17df4cf681a69b9"
  },
  "DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS": {
   "changed": "2026-12-03",
   "sha": "3f44b45260f81ef7"
  },
  "DOLLARIZATION": {
-  "changed": "2026-12-11",
-  "sha": "4486faa835589fc1"
+  "changed": "2026-12-19",
+  "sha": "aabd37ee70f84d13"
  },
  "EIA_INTL_KZ_OIL": {
-  "changed": "2026-12-04",
-  "sha": "e706c590239d8f51"
+  "changed": "2026-12-19",
+  "sha": "a3c22ff0318c1730"
  },
  "EIA_STEO_KZ_CRUDE": {
   "changed": "2026-12-09",
@@ -204,20 +204,20 @@
   "sha": "6a6305e5c16a7845"
  },
  "EUROBOND_PRICE_BY_ISSUE": {
-  "changed": "2026-12-11",
-  "sha": "b9f0c7ab71d2bff2"
+  "changed": "2026-12-19",
+  "sha": "11bba96ec7169ea4"
  },
  "EUROBOND_SPREAD_BY_ISSUE": {
-  "changed": "2026-12-12",
-  "sha": "246660ba63f3d57a"
+  "changed": "2026-12-19",
+  "sha": "ffa5f77a6583d723"
  },
  "EUROBOND_YTM_BY_ISSUE": {
-  "changed": "2026-12-11",
-  "sha": "9255a6e3d56ee1dc"
+  "changed": "2026-12-19",
+  "sha": "023a7ea08592028d"
  },
  "EXCHANGE_RATES_OFFICIAL_MONTHLY": {
-  "changed": "2026-12-11",
-  "sha": "13a3903ba8bb54be"
+  "changed": "2026-12-19",
+  "sha": "38bb45d33eee2ba8"
  },
  "EXPORTS_VALUE_BY_COMMODITY_GROUP": {
   "changed": "2026-12-03",
@@ -296,16 +296,16 @@
   "sha": "5c9fe1c73301a9ad"
  },
  "FREIGHT_BY_MODE_MONTHLY": {
-  "changed": "2026-12-03",
-  "sha": "2b65f2a166b9c709"
+  "changed": "2026-12-19",
+  "sha": "925158363c80e3ab"
  },
  "FREIGHT_TARIFF_INDEX_BY_REGION": {
-  "changed": "2026-12-03",
-  "sha": "f8e2999c44f38a10"
+  "changed": "2026-12-19",
+  "sha": "f8c054780e3decfc"
  },
  "FREIGHT_TURNOVER_BY_MODE_MONTHLY": {
-  "changed": "2026-12-03",
-  "sha": "4bdbb5b015dabdb2"
+  "changed": "2026-12-19",
+  "sha": "5a54fad0ba04cf74"
  },
  "FUEL_PRICES_BY_CITY": {
   "changed": "2026-12-03",
@@ -344,32 +344,32 @@
   "sha": "3529ff8829439e3e"
  },
  "GDP_EXPENDITURE_DEFLATOR": {
-  "changed": "2026-12-03",
-  "sha": "396ba71bd9851147"
+  "changed": "2026-12-19",
+  "sha": "93b548e8d50e32ce"
  },
  "GDP_EXPENDITURE_DEFLATOR_QUARTERLY": {
-  "changed": "2026-12-03",
-  "sha": "f06b9c556fd09e87"
+  "changed": "2026-12-19",
+  "sha": "20400c3298ea2d24"
  },
  "GDP_EXPENDITURE_NOMINAL": {
-  "changed": "2026-12-03",
-  "sha": "c41cdaccfbaea97d"
+  "changed": "2026-12-19",
+  "sha": "647bdc6ca87e15b3"
  },
  "GDP_EXPENDITURE_NOMINAL_1993_2006": {
   "changed": "2026-12-03",
   "sha": "621f67b0755aaeec"
  },
  "GDP_EXPENDITURE_NOMINAL_QUARTERLY": {
-  "changed": "2026-12-03",
-  "sha": "66aeb930b135b977"
+  "changed": "2026-12-19",
+  "sha": "22a6b788ed8cde17"
  },
  "GDP_EXPENDITURE_VOLUME_INDEX": {
-  "changed": "2026-12-03",
-  "sha": "1d95fd7556febd46"
+  "changed": "2026-12-19",
+  "sha": "c468421d3cbf8dd1"
  },
  "GDP_EXPENDITURE_VOLUME_INDEX_QUARTERLY": {
-  "changed": "2026-12-03",
-  "sha": "74efe1da1766b070"
+  "changed": "2026-12-19",
+  "sha": "6b123740f4cc0282"
  },
  "GDP_PRODUCTION_AGGREGATES": {
   "changed": "2026-12-03",
@@ -488,12 +488,12 @@
   "sha": "edcb8c302b081655"
  },
  "HOUSING_PRICE_INDEX_BY_CITY": {
-  "changed": "2026-12-03",
-  "sha": "f0b5b1a393531e85"
+  "changed": "2026-12-19",
+  "sha": "c406acfc7f7893e1"
  },
  "HOUSING_PRICE_M2_BY_CITY": {
-  "changed": "2026-12-03",
-  "sha": "2c5b59f5c38d6623"
+  "changed": "2026-12-19",
+  "sha": "1cb3e75bf139f887"
  },
  "IMF_BOP_ANNUAL": {
   "changed": "2026-12-03",
@@ -552,40 +552,40 @@
   "sha": "15c354434106e8f3"
  },
  "IMPORTS_VALUE_BY_HS_CHAPTER": {
-  "changed": "2026-12-03",
-  "sha": "16587e4cf17b2706"
+  "changed": "2026-12-19",
+  "sha": "16fca6a9c9d68f0f"
  },
  "IMPORTS_VALUE_BY_REGION_HS_SECTION": {
-  "changed": "2026-12-03",
-  "sha": "f1cbac4058ea752b"
+  "changed": "2026-12-19",
+  "sha": "e944969bd9c51d5e"
  },
  "IMPORTS_VOLUME_BY_HS_CHAPTER": {
-  "changed": "2026-12-03",
-  "sha": "e9cfb79e0bd98cb2"
+  "changed": "2026-12-19",
+  "sha": "efdbdc01db76338d"
  },
  "IMPORTS_VOLUME_BY_REGION_HS_SECTION": {
-  "changed": "2026-12-03",
-  "sha": "fcf73cc61e6f16ef"
+  "changed": "2026-12-19",
+  "sha": "ec807ec34253b34f"
  },
  "IMPORTS_VOLUME_BY_REGION_PRODUCT": {
-  "changed": "2026-12-03",
-  "sha": "9c8554711e9b53c5"
+  "changed": "2026-12-19",
+  "sha": "254f584c32276f5a"
  },
  "IMPORT_PRICE_EXPECTATIONS_BY_SECTOR": {
   "changed": "2026-12-03",
   "sha": "156d52f865d5201a"
  },
  "IMPORT_PRICE_INDEX_BY_HS_SECTION": {
-  "changed": "2026-12-03",
-  "sha": "4ba5e6ad95fd2723"
+  "changed": "2026-12-19",
+  "sha": "b2f3276da9222e4f"
  },
  "IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION": {
-  "changed": "2026-12-03",
-  "sha": "c3369b8b063242db"
+  "changed": "2026-12-19",
+  "sha": "86e7b85067fe75cc"
  },
  "IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION": {
-  "changed": "2026-12-03",
-  "sha": "09bdd963df100fd6"
+  "changed": "2026-12-19",
+  "sha": "dcec0521993d6f9b"
  },
  "IMPORT_PRICE_INDEX_YOY_BY_HS_SECTION": {
   "changed": "2026-12-03",
@@ -700,28 +700,28 @@
   "sha": "eb1ce88a2e40a07f"
  },
  "KASE_INDICES": {
-  "changed": "2026-12-11",
-  "sha": "8f8ee7b4e0abeec1"
+  "changed": "2026-12-19",
+  "sha": "38af69c4c5d77bf1"
  },
  "KEI_MONTHLY": {
-  "changed": "2026-12-03",
-  "sha": "85322f2b06d05fef"
+  "changed": "2026-12-19",
+  "sha": "07f75f9b1c8268a3"
  },
  "KEI_VOLUME_INDEX_BY_REGION_ACTIVITY_YTD": {
-  "changed": "2026-12-03",
-  "sha": "f8cb4179f364e9d7"
+  "changed": "2026-12-19",
+  "sha": "aa297aed47e33cb4"
  },
  "KEI_VOLUME_INDEX_BY_REGION_YTD": {
-  "changed": "2026-12-03",
-  "sha": "2b8524aa94eb17b5"
+  "changed": "2026-12-19",
+  "sha": "aaecd9f6edc6b76b"
  },
  "KEI_VOLUME_INDEX_YTD": {
-  "changed": "2026-12-03",
-  "sha": "29c6fd569a184c0c"
+  "changed": "2026-12-19",
+  "sha": "7df1c111cfdff799"
  },
  "KEI_YTD": {
-  "changed": "2026-12-03",
-  "sha": "34e358e84ecc827d"
+  "changed": "2026-12-19",
+  "sha": "a722abbe5a70a034"
  },
  "KMG_OIL_PRODUCTION_AND_TRANSPORT": {
   "changed": "2026-12-03",
@@ -820,12 +820,12 @@
   "sha": "80de96e8f5bf816e"
  },
  "MONETARY_CONDITIONS": {
-  "changed": "2026-12-11",
-  "sha": "c342a1bb84d42de3"
+  "changed": "2026-12-19",
+  "sha": "c9b0d23519a9cf64"
  },
  "MONEY_MULTIPLIER": {
-  "changed": "2026-12-03",
-  "sha": "1c32068172dad148"
+  "changed": "2026-12-19",
+  "sha": "f6fc56e11752c658"
  },
  "MONEY_VELOCITY": {
   "changed": "2026-12-03",
@@ -836,8 +836,8 @@
   "sha": "190dd54539e3003e"
  },
  "NBK_DEPOSIT_AUCTIONS": {
-  "changed": "2026-12-11",
-  "sha": "301ea77abf522e1e"
+  "changed": "2026-12-19",
+  "sha": "01f4c41d65bb4bed"
  },
  "NBK_FORECAST_ROUNDS": {
   "changed": "2026-12-03",
@@ -852,16 +852,16 @@
   "sha": "6c4abaa0dc52fdbd"
  },
  "NBK_OPEN_POSITION": {
-  "changed": "2026-12-11",
-  "sha": "8c34d203805c47c6"
+  "changed": "2026-12-19",
+  "sha": "4a2982efc4ca893d"
  },
  "NBK_SURVEY_HISTORY": {
   "changed": "2026-12-09",
   "sha": "994f69a940b1f8c6"
  },
  "NEER_IMPORT_WEIGHTED": {
-  "changed": "2026-12-11",
-  "sha": "d7f72c962dc629c6"
+  "changed": "2026-12-19",
+  "sha": "f6ef07b2d8bc1376"
  },
  "NEER_IMPORT_WEIGHTS": {
   "changed": "2026-12-03",
@@ -1076,8 +1076,8 @@
   "sha": "6d0949ec9d9c0bd4"
  },
  "REGIONAL_PRODUCT_BALANCE": {
-  "changed": "2026-12-03",
-  "sha": "5efa61f3af42a044"
+  "changed": "2026-12-19",
+  "sha": "b5da9221b5a18d78"
  },
  "REGISTERED_UNEMPLOYED": {
   "changed": "2026-12-03",
@@ -1136,8 +1136,8 @@
   "sha": "f15273cf3f0fa043"
  },
  "SOCIAL_FOOD_PRICES_WEEKLY": {
-  "changed": "2026-12-03",
-  "sha": "99bca8594ac832c5"
+  "changed": "2026-12-19",
+  "sha": "cc1d66e6995a976a"
  },
  "SOCIAL_FOOD_PRICES_WEEKLY_2022_2025": {
   "changed": "2026-12-03",
@@ -1160,8 +1160,8 @@
   "sha": "d3ec59ab585a01a3"
  },
  "TARIFF_DECISIONS": {
-  "changed": "2026-12-12",
-  "sha": "deee2804dd9d03a7"
+  "changed": "2026-12-19",
+  "sha": "42f7530537006460"
  },
  "TAX_RATES": {
   "changed": "2026-12-03",
@@ -1300,7 +1300,7 @@
   "sha": "30b8abe33b055fc4"
  },
  "YIELD_CURVE_SPREADS": {
-  "changed": "2026-12-11",
-  "sha": "f53bc16d592f7a25"
+  "changed": "2026-12-19",
+  "sha": "c8f7b88af2e98e18"
  }
 }

@@ -17,7 +17,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,EXPORTS,экспорт товаров и услуг,109.6,level
 2023-12-31,national,EXPORTS,экспорт товаров и услуг,101.8,level
 2024-12-31,national,EXPORTS,экспорт товаров и услуг,100.0,level
-2025-12-31,national,EXPORTS,экспорт товаров и услуг,101.9,level
+2025-12-31,national,EXPORTS,экспорт товаров и услуг,102.6,level
 2007-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,111.4,level
 2008-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,106.4,level
 2009-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,100.5,level
@@ -36,7 +36,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,104.0,level
 2023-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,107.5,level
 2024-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,107.9,level
-2025-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,107.3,level
+2025-12-31,national,FINAL_CONSUMPTION,Расходы на конечное потребление,108.4,level
 2007-12-31,national,GDP,Валовой внутренний продукт,108.9,level
 2008-12-31,national,GDP,Валовой внутренний продукт,103.3,level
 2009-12-31,national,GDP,Валовой внутренний продукт,101.2,level
@@ -74,7 +74,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,GFCF,валовое накопление основного капитала,103.8,level
 2023-12-31,national,GFCF,валовое накопление основного капитала,117.1,level
 2024-12-31,national,GFCF,валовое накопление основного капитала,106.5,level
-2025-12-31,national,GFCF,валовое накопление основного капитала,110.4,level
+2025-12-31,national,GFCF,валовое накопление основного капитала,109.7,level
 2007-12-31,national,GOVERNMENT,органов государственного управления,114.0,level
 2008-12-31,national,GOVERNMENT,органов государственного управления,102.6,level
 2009-12-31,national,GOVERNMENT,органов государственного управления,101.0,level
@@ -150,7 +150,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,102.1,level
 2023-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,116.4,level
 2024-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,105.4,level
-2025-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,112.2,level
+2025-12-31,national,GROSS_CAPITAL_FORMATION,Валовое накопление,109.9,level
 2007-12-31,national,HOUSEHOLDS,домашних хозяйств,110.9,level
 2008-12-31,national,HOUSEHOLDS,домашних хозяйств,107.8,level
 2009-12-31,national,HOUSEHOLDS,домашних хозяйств,100.6,level
@@ -169,7 +169,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,HOUSEHOLDS,домашних хозяйств,104.0,level
 2023-12-31,national,HOUSEHOLDS,домашних хозяйств,107.6,level
 2024-12-31,national,HOUSEHOLDS,домашних хозяйств,109.6,level
-2025-12-31,national,HOUSEHOLDS,домашних хозяйств,108.1,level
+2025-12-31,national,HOUSEHOLDS,домашних хозяйств,109.4,level
 2007-12-31,national,IMPORTS,импорт товаров и услуг,126.1,level
 2008-12-31,national,IMPORTS,импорт товаров и услуг,88.5,level
 2009-12-31,national,IMPORTS,импорт товаров и услуг,84.3,level
@@ -188,7 +188,7 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,IMPORTS,импорт товаров и услуг,113.1,level
 2023-12-31,national,IMPORTS,импорт товаров и услуг,115.6,level
 2024-12-31,national,IMPORTS,импорт товаров и услуг,105.8,level
-2025-12-31,national,IMPORTS,импорт товаров и услуг,109.0,level
+2025-12-31,national,IMPORTS,импорт товаров и услуг,110.3,level
 2007-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",107.5,level
 2008-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",90.4,level
 2009-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",93.8,level
@@ -207,4 +207,4 @@ date,region,item_code,item_name,value,transformation
 2022-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",98.7,level
 2023-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",97.0,level
 2024-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",81.8,level
-2025-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",105.5,level
+2025-12-31,national,NPISH,"некоммерческих организаций, обслуживающих домашние хозяйства",104.2,level

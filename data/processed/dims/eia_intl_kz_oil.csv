@@ -402,6 +402,7 @@ date,region,item_code,item_name,value,transformation
 2026-05-01,national,INTL.53-1-KAZ-TBPD.M,"Нефть и другие жидкие углеводороды, всего, тыс. барр./сутки",2208.5174602845836,level
 2026-06-01,national,INTL.53-1-KAZ-TBPD.M,"Нефть и другие жидкие углеводороды, всего, тыс. барр./сутки",2249.94019232359,level
 2026-07-01,national,INTL.53-1-KAZ-TBPD.M,"Нефть и другие жидкие углеводороды, всего, тыс. барр./сутки",1942.5952329048096,level
+2026-08-01,national,INTL.53-1-KAZ-TBPD.M,"Нефть и другие жидкие углеводороды, всего, тыс. барр./сутки",2160.5681873038534,level
 1992-01-01,national,INTL.57-1-KAZ-TBPD.M,"Нефть, включая конденсат (crude oil including lease condensate), тыс. барр./сутки",437.0,level
 1992-02-01,national,INTL.57-1-KAZ-TBPD.M,"Нефть, включая конденсат (crude oil including lease condensate), тыс. барр./сутки",437.0,level
 1992-03-01,national,INTL.57-1-KAZ-TBPD.M,"Нефть, включая конденсат (crude oil including lease condensate), тыс. барр./сутки",437.0,level
@@ -817,6 +818,7 @@ date,region,item_code,item_name,value,transformation
 2026-05-01,national,INTL.57-1-KAZ-TBPD.M,"Нефть, включая конденсат (crude oil including lease condensate), тыс. барр./сутки",2105.7457537825835,level
 2026-06-01,national,INTL.57-1-KAZ-TBPD.M,"Нефть, включая конденсат (crude oil including lease condensate), тыс. барр./сутки",2147.1020637555903,level
 2026-07-01,national,INTL.57-1-KAZ-TBPD.M,"Нефть, включая конденсат (crude oil including lease condensate), тыс. барр./сутки",1839.7466740542595,level
+2026-08-01,national,INTL.57-1-KAZ-TBPD.M,"Нефть, включая конденсат (crude oil including lease condensate), тыс. барр./сутки",2057.6818892103033,level
 1992-01-01,national,INTL.58-1-KAZ-TBPD.M,"Жидкие продукты газопереработки (NGPL), тыс. барр./сутки",97.0,level
 1992-02-01,national,INTL.58-1-KAZ-TBPD.M,"Жидкие продукты газопереработки (NGPL), тыс. барр./сутки",97.0,level
 1992-03-01,national,INTL.58-1-KAZ-TBPD.M,"Жидкие продукты газопереработки (NGPL), тыс. барр./сутки",97.0,level
@@ -1216,3 +1218,4 @@ date,region,item_code,item_name,value,transformation
 2026-05-01,national,INTL.58-1-KAZ-TBPD.M,"Жидкие продукты газопереработки (NGPL), тыс. барр./сутки",100.4,level
 2026-06-01,national,INTL.58-1-KAZ-TBPD.M,"Жидкие продукты газопереработки (NGPL), тыс. барр./сутки",100.4,level
 2026-07-01,national,INTL.58-1-KAZ-TBPD.M,"Жидкие продукты газопереработки (NGPL), тыс. барр./сутки",100.41430941555,level
+2026-08-01,national,INTL.58-1-KAZ-TBPD.M,"Жидкие продукты газопереработки (NGPL), тыс. барр./сутки",100.41430941555,level

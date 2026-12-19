@@ -43,8 +43,8 @@ From config/source_issues.yaml (audit 2026-09-25). The values are what the offic
 | PENSION_CONTRIBUTIONS_ARREARS | 2025-01-01 | inconsistent | still in the data | Do not use without confirming against the Minfin/ЕНПФ publication. |
 | GDP_NOMINAL | - | caveat | caveat | For discrete quarters use the QNA_* datasets, not GDP_NOMINAL decumulated. |
 | POVERTY_HEADCOUNT | - | caveat | caveat | Check the Taldau definition (index 2928350) before using it as the poverty rate. |
-| EUROBOND_SPREAD_BY_ISSUE | 2022-05-01, 2022-06-01 | caveat | still in the data | Do not use the 2044 bond for 2020-11 to 2023. The headline KZ_EUROBOND_SPREAD / KZ_EUROBOND_YIELD leave 2020-11 to 2022-07 missing and switch to the 2045 bond from 2022-08. |
-| EUROBOND_SPREAD_BY_ISSUE | 2023-06-01, 2023-07-01 | caveat | still in the data | Do not use the 2024 and 2025 bonds' spreads from 2022-04 on. |
+| EUROBOND_SPREAD_BY_ISSUE | 2022-05-01, 2022-06-01 | caveat | no longer in the data -- source corrected? remove the entry | Do not use the 2044 bond for 2020-11 to 2023. The headline KZ_EUROBOND_SPREAD / KZ_EUROBOND_YIELD leave 2020-11 to 2022-07 missing and switch to the 2045 bond from 2022-08. |
+| EUROBOND_SPREAD_BY_ISSUE | 2023-06-01, 2023-07-01 | caveat | no longer in the data -- source corrected? remove the entry | Do not use the 2024 and 2025 bonds' spreads from 2022-04 on. |
 | BANK_LOANS_STB_SHORT_TERM | 2000-08-01 | error | still in the data | Use 99 402 (total less long-term) or treat as missing. |
 | STATE_BUDGET_DEFICIT_YTD | 2021-09-30 | inconsistent | still in the data | For January-September 2021 derive the deficit from its components, or check the Q3 2021 figure against the annual report. |
 | IMPORTS_VALUE_BY_REGION_HS_SECTION | 2022-09-01 | inconsistent | still in the data | For September 2022 prefer the sum of the regions (national TOTAL + 3.8 % for imports, + 1.1 % for exports in USD). |
@@ -95,7 +95,7 @@ From config/source_issues.yaml (audit 2026-09-25). The values are what the offic
 
 Periods missing between a series' first and last observation (auto-generated from data/processed; missing means not published or deliberately left out, never zero). «In source issues» = an entry in the section above names the series; otherwise see the series' note in DATA_DICTIONARY.md.
 
-91 series have gaps.
+90 series have gaps.
 
 | Variable | Freq | Periods missing | Where | In source issues |
 |---|---|---|---|---|
@@ -113,6 +113,11 @@ Periods missing between a series' first and last observation (auto-generated fro
 | LOAN_RATE_ISSUED_LEGAL_KZT | monthly | 23 | 2007-10..2007-11, 2008-08..2008-12, 2009-02..2009-11, 2014-07..2014-12 |  |
 | KZ_EUROBOND_SPREAD | monthly | 21 | 2020-11..2022-07 |  |
 | KZ_EUROBOND_YIELD | monthly | 21 | 2020-11..2022-07 |  |
+| TOURISM_EMPLOYMENT | annual | 16 | 2005..2020 | yes |
+| TOURISM_GDP_SHARE | annual | 16 | 2005..2020 |  |
+| TOURISM_INBOUND_CONSUMPTION | annual | 16 | 2005..2020 |  |
+| TOURISM_OUTBOUND_CONSUMPTION | annual | 16 | 2005..2020 |  |
+| TOURISM_VALUE_ADDED | annual | 16 | 2005..2020 |  |
 | LOANS_MICROFINANCE_BUSINESS | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
 | LOANS_MICROFINANCE_INDIVIDUALS | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
 | STATE_CIT_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
@@ -123,11 +128,6 @@ Periods missing between a series' first and last observation (auto-generated fro
 | STATE_VAT_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
 | INSURANCE_PREMIUMS_GENERAL | monthly | 11 | 2025-01..2025-11 |  |
 | INSURANCE_PREMIUMS_LIFE | monthly | 11 | 2025-01..2025-11 |  |
-| TOURISM_EMPLOYMENT | annual | 9 | 2005..2010, 2012..2013, 2015 | yes |
-| TOURISM_GDP_SHARE | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
-| TOURISM_INBOUND_CONSUMPTION | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
-| TOURISM_OUTBOUND_CONSUMPTION | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
-| TOURISM_VALUE_ADDED | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
 | CASHLESS_PAYMENTS_COUNT | monthly | 7 | 2025-09..2026-03 |  |
 | CASHLESS_PAYMENTS_VALUE | monthly | 7 | 2025-09..2026-03 |  |
 | CASH_WITHDRAWALS_COUNT | monthly | 7 | 2025-09..2026-03 |  |
@@ -161,7 +161,6 @@ Periods missing between a series' first and last observation (auto-generated fro
 | GOV_DEBT | quarterly | 3 | 2018Q3..2018Q4, 2019Q2 |  |
 | GOV_DEBT_DOMESTIC | quarterly | 3 | 2018Q3..2018Q4, 2019Q2 |  |
 | GOV_DEBT_EXTERNAL | quarterly | 3 | 2018Q3..2018Q4, 2019Q2 |  |
-| TOURISM_EMPLOYMENT_SHARE | annual | 3 | 2012..2013, 2015 |  |
 | GG_CASH_SURPLUS_DEFICIT | quarterly | 2 | 2020Q3..2020Q4 | yes |
 | GG_INTEREST | quarterly | 2 | 2020Q3..2020Q4 | yes |
 | GG_SOCIAL_CONTRIBUTIONS | quarterly | 2 | 2020Q3..2020Q4 | yes |

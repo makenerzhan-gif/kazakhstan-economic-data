@@ -869,6 +869,7 @@ date,region,item_code,item_name,value,transformation
 2026-09-01,national,DEPOSITS_FX_SHARE,"Доля депозитов в иностранной валюте, все депозиты в депозитных организациях, %",18.3342,level
 2026-10-01,national,DEPOSITS_FX_SHARE,"Доля депозитов в иностранной валюте, все депозиты в депозитных организациях, %",18.6747,level
 2026-11-01,national,DEPOSITS_FX_SHARE,"Доля депозитов в иностранной валюте, все депозиты в депозитных организациях, %",19.0145,level
+2026-12-01,national,DEPOSITS_FX_SHARE,"Доля депозитов в иностранной валюте, все депозиты в депозитных организациях, %",19.2988,level
 1998-01-01,national,LEGAL_ENTITY_DEPOSITS_FX_SHARE,"Доля депозитов небанковских юридических лиц в иностранной валюте, %",22.378,level
 1998-02-01,national,LEGAL_ENTITY_DEPOSITS_FX_SHARE,"Доля депозитов небанковских юридических лиц в иностранной валюте, %",25.7251,level
 1998-03-01,national,LEGAL_ENTITY_DEPOSITS_FX_SHARE,"Доля депозитов небанковских юридических лиц в иностранной валюте, %",26.3957,level
@@ -1216,6 +1217,7 @@ date,region,item_code,item_name,value,transformation
 2026-09-01,national,LEGAL_ENTITY_DEPOSITS_FX_SHARE,"Доля депозитов небанковских юридических лиц в иностранной валюте, %",22.1435,level
 2026-10-01,national,LEGAL_ENTITY_DEPOSITS_FX_SHARE,"Доля депозитов небанковских юридических лиц в иностранной валюте, %",24.167,level
 2026-11-01,national,LEGAL_ENTITY_DEPOSITS_FX_SHARE,"Доля депозитов небанковских юридических лиц в иностранной валюте, %",25.2495,level
+2026-12-01,national,LEGAL_ENTITY_DEPOSITS_FX_SHARE,"Доля депозитов небанковских юридических лиц в иностранной валюте, %",23.4766,level
 1998-01-01,national,INDIVIDUALS_DEPOSITS_FX_SHARE,"Доля депозитов физических лиц в иностранной валюте (обзор депозитных организаций), %",24.8814,level
 1998-02-01,national,INDIVIDUALS_DEPOSITS_FX_SHARE,"Доля депозитов физических лиц в иностранной валюте (обзор депозитных организаций), %",27.075,level
 1998-03-01,national,INDIVIDUALS_DEPOSITS_FX_SHARE,"Доля депозитов физических лиц в иностранной валюте (обзор депозитных организаций), %",26.4473,level
@@ -1563,3 +1565,4 @@ date,region,item_code,item_name,value,transformation
 2026-09-01,national,INDIVIDUALS_DEPOSITS_FX_SHARE,"Доля депозитов физических лиц в иностранной валюте (обзор депозитных организаций), %",15.4486,level
 2026-10-01,national,INDIVIDUALS_DEPOSITS_FX_SHARE,"Доля депозитов физических лиц в иностранной валюте (обзор депозитных организаций), %",14.2872,level
 2026-11-01,national,INDIVIDUALS_DEPOSITS_FX_SHARE,"Доля депозитов физических лиц в иностранной валюте (обзор депозитных организаций), %",14.0369,level
+2026-12-01,national,INDIVIDUALS_DEPOSITS_FX_SHARE,"Доля депозитов физических лиц в иностранной валюте (обзор депозитных организаций), %",16.1801,level
