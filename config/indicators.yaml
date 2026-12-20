@@ -2948,6 +2948,7 @@ indicators:
     observation_evidence: "паспорт: часть валовой добавленной стоимости — поток СНС"
     stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
     stale_ok_until: "2027-05-15"
+    keep_dropped_dates: "On 2026-12-19 Taldau stopped returning 2011, 2014 and 2016-2020 of the Tourism Satellite Account (answer of 2026-11-25 archived in data/raw/bns); the years it still returns did not change, so the stored ones are kept."
 
   - id: TOURISM_GDP_SHARE
     name_ru: "Доля валовой добавленной стоимости туризма в ВВП"
@@ -2961,6 +2962,7 @@ indicators:
     observation_evidence: "паспорт: отношение к базе (доля )"
     stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
     stale_ok_until: "2027-05-15"
+    keep_dropped_dates: "On 2026-12-19 Taldau stopped returning 2011, 2014 and 2016-2020 of the Tourism Satellite Account (answer of 2026-11-25 archived in data/raw/bns); the years it still returns did not change, so the stored ones are kept."
 
   - id: TOURISM_EMPLOYMENT
     name_ru: "Численность занятых в отраслях туризма"
@@ -2972,6 +2974,7 @@ indicators:
     source_status: confirmed
     stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
     stale_ok_until: "2027-05-15"
+    keep_dropped_dates: "On 2026-12-19 Taldau stopped returning 2011, 2014 and 2016-2020 of the Tourism Satellite Account (answer of 2026-11-25 archived in data/raw/bns); the years it still returns did not change, so the stored ones are kept."
 
   - id: TOURISM_EMPLOYMENT_SHARE
     name_ru: "Доля занятых в туризме в общей численности занятых"
@@ -2985,6 +2988,7 @@ indicators:
     observation_evidence: "паспорт: отношение к базе (доля )"
     stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
     stale_ok_until: "2027-05-15"
+    keep_dropped_dates: "On 2026-12-19 Taldau stopped returning 2011, 2014 and 2016-2020 of the Tourism Satellite Account (answer of 2026-11-25 archived in data/raw/bns); the years it still returns did not change, so the stored ones are kept."
 
   - id: TOURISM_INBOUND_CONSUMPTION
     name_ru: "Потребление, относящееся к въездному туризму"
@@ -2998,6 +3002,7 @@ indicators:
     observation_evidence: "паспорт: поток за период (потребление, относящееся)"
     stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
     stale_ok_until: "2027-05-15"
+    keep_dropped_dates: "On 2026-12-19 Taldau stopped returning 2011, 2014 and 2016-2020 of the Tourism Satellite Account (answer of 2026-11-25 archived in data/raw/bns); the years it still returns did not change, so the stored ones are kept."
 
   - id: TOURISM_OUTBOUND_CONSUMPTION
     name_ru: "Потребление, относящееся к выездному туризму"
@@ -3011,6 +3016,7 @@ indicators:
     observation_evidence: "паспорт: поток за период (потребление, относящееся)"
     stale_ok: "BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publications, checked 2026-12-04)."
     stale_ok_until: "2027-05-15"
+    keep_dropped_dates: "On 2026-12-19 Taldau stopped returning 2011, 2014 and 2016-2020 of the Tourism Satellite Account (answer of 2026-11-25 archived in data/raw/bns); the years it still returns did not change, so the stored ones are kept."
 
   - id: TOURISM_INBOUND_TRIPS
     name_ru: "Количество поездок въездного туризма"

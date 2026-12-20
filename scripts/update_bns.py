@@ -351,6 +351,18 @@ def _load_old_processed(indicator_id: str) -> list[dict]:
         return list(csv.DictReader(f))
 
 
+def keep_dropped_dates(records: list[dict], old_records: list[dict]) -> tuple[list[dict], list[str]]:
+    """Put back the stored dates a release no longer carries (indicators with `keep_dropped_dates`).
+
+    Taldau sometimes stops returning older years of a series without changing the
+    years it still returns; the stored values are the source's own earlier release,
+    so they stay. Dates the release does carry are taken from the release."""
+    have = {r["date"] for r in records}
+    kept = [{"date": r["date"], "value": float(r["value"])} for r in old_records
+            if r.get("date") and r["date"] not in have and r.get("value") not in (None, "")]
+    return sorted(records + kept, key=lambda r: r["date"]), [r["date"] for r in kept]
+
+
 def run(run_logger: pipeline_logging.RunLogger) -> None:
     today = date.today()
     for indicator_id in INDICATOR_IDS:
@@ -393,8 +405,15 @@ def run(run_logger: pipeline_logging.RunLogger) -> None:
         records = periods.normalise(
             records, manifest_info.get("frequency") or _meta["frequency"],
             _meta.get("observation_type"))
+        kept_warnings: list[str] = []
+        if _meta.get("keep_dropped_dates"):
+            records, kept = keep_dropped_dates(records, _load_old_processed(indicator_id))
+            if kept:
+                kept_warnings.append(f"{len(kept)} stored date(s) the source no longer returns are kept "
+                                     f"({kept[0]}..{kept[-1]}; keep_dropped_dates in config/indicators.yaml)")
         result = validation.run_all(records, indicator_id, expected_frequency=manifest_info.get("frequency", "monthly"),
                                      cumulation=_meta.get("cumulation"))
+        result.warnings[:0] = kept_warnings
         if not result.ok:
             run_logger.log(pipeline_logging.LogEntry(
                 timestamp=datetime.now().isoformat(),

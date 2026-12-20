@@ -855,3 +855,15 @@ against the 20 % at which the run is discarded (run 115 was, at 28 %).
   add nothing until the 2026-Q4 edition (late January 2027).
 - Not read: LOAN_RATE_ACCEPTABLE_KZT (NBK revised the first release twice in 2026), loan terms, overdue shares, capacity
   utilisation, production / price / inventory indices (seasonally adjusted or absent in the PDFs), the by-sector datasets.
+
+## 2026-12-20 — Tourism Satellite Account keeps the years Taldau stopped returning (user: «Restore tourism history»)
+
+**What happened.** On 2026-12-19 Taldau returned only 2003-2004 and 2021-2024 for six TSA series (TOURISM_VALUE_ADDED,
+_GDP_SHARE, _EMPLOYMENT, _EMPLOYMENT_SHARE, _INBOUND_CONSUMPTION, _OUTBOUND_CONSUMPTION); 2011, 2014 and 2016-2020
+were gone (raw answers of 2026-11-25 and 2026-12-19 in data/raw/bns). The years still returned did not change, and
+the run replaced each series whole, so history_guard reported 7 removed observations per series.
+
+**Fix.** `keep_dropped_dates: "<reason>"` on an indicator: `update_bns.keep_dropped_dates` puts back the stored dates
+a release no longer carries (before validation), the release wins on every date it carries, and the run logs a
+warning naming the kept dates. Set on the six series; the 2011-2020 years are restored from commit 97e6b3448.
+data/unified and model_data pick them up at the next run. Test: tests/test_bns_keep_dropped_dates.py.
