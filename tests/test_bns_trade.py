@@ -113,3 +113,17 @@ def test_kazakh_region_headings_and_footnote_marks_on_codes_read_as_before():
     assert bns_trade.region_of("г. Алматы") == "ALA" and bns_trade.region_of("Солтүстік  Қазақстан") == "SKO"
     assert bns_trade.region_of("Республики Казахстан") is None and bns_trade.region_of("Нечто") is None
 
+
+
+def test_national_total_row_may_read_in_either_case_form():
+    """The January-October 2026 files (2026-12-23) label the total row «Республика Казахстан»."""
+    wb = openpyxl.load_workbook(io.BytesIO(_workbook()))
+    wb["2025"]["A4"].value = "Республика Казахстан"
+    buf = io.BytesIO()
+    wb.save(buf)
+    assert bns_trade.parse_groups(buf.getvalue(), GROUPS, DS) == bns_trade.parse_groups(_workbook(), GROUPS, DS)
+    wb["2025"]["A4"].value = "Итого"
+    buf = io.BytesIO()
+    wb.save(buf)
+    with pytest.raises(validation.StructuralChangeError):
+        bns_trade.parse_groups(buf.getvalue(), GROUPS, DS)

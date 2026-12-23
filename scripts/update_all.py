@@ -215,7 +215,7 @@ def main() -> int:
     # The agencies' scalar updaters read and write only their own files, so they run side by side
     # (PARALLEL_GROUPS); the rest follows in order. update_derived last: its scalar series are
     # written from the item-level datasets.
-    preflight.run()         # one probe of data.nationalbank.kz: when it is down its series fail at once, not after 30 s each
+    preflight.run()         # one probe per fragile host (NBK, Taldau, gov.kz): when one is down its series fail at once, not after a timeout each
     run_parallel(PARALLEL_GROUPS, logger)
     for module in (update_foreign, update_dims, update_derived):
         module.run(logger)
@@ -298,7 +298,9 @@ def _write_report(run_ts: str, logger: pipeline_logging.RunLogger, unified_updat
                   "revision; see config/source_issues.yaml.", ""]
         lines += [f"- `{f[:300]}`" for f in cross_source_failed]
         lines.append("")
-    failed = [e for e in logger.entries if e.status == "error"]
+    # A structural change also keeps the previous data; it was left out here until 2026-12-23, so the export tables
+    # stopped on 2026-12-19 without a line in this section or in the run's issue.
+    failed = [e for e in logger.entries if e.status in ("error", "structural_change")]
     if failed:
         lines += ["## Failed this run — previous data kept", ""]
         lines += [f"- **{e.source}/{e.dataset}**: {(e.errors[0].splitlines()[0] if e.errors else '')[:300]}"

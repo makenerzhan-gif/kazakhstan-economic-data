@@ -20,7 +20,13 @@ from urllib.parse import urlparse
 
 import requests
 
-PROBES = {"data.nationalbank.kz": "https://data.nationalbank.kz/api/v1/data?formId=34&page=0&pageSize=1"}
+PROBES = {
+    "data.nationalbank.kz": "https://data.nationalbank.kz/api/v1/data?formId=34&page=0&pageSize=1",
+    # 2026-12-23 run 132: neither accepted connections all run; 101 BNS (Taldau) and 88 Minfin/ARDFM (gov.kz) series
+    # failed on connect timeouts, more than the failure limit, and the run committed nothing.
+    "taldau.stat.gov.kz": "https://taldau.stat.gov.kz/ru",
+    "www.gov.kz": "https://www.gov.kz/",
+}
 PROBE_TIMEOUT = 10
 PROBE_TRIES = 2
 PROBE_PAUSE = 10
@@ -42,6 +48,8 @@ def probe(url: str, tries: int = PROBE_TRIES, timeout: float = PROBE_TIMEOUT, pa
         try:
             _original_request(requests.Session(), "GET", url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0 (compatible; KZEconDataPipeline/1.0)"})
             return True
+        except requests.ReadTimeout:
+            return True             # connected, only slow to answer: the host is up (Taldau often takes longer than the probe)
         except requests.RequestException:
             if attempt + 1 < tries:
                 time.sleep(pause)

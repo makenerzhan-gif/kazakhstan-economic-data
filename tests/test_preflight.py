@@ -96,3 +96,15 @@ def test_a_host_outage_does_not_trip_the_failure_gate_but_real_failures_do():
     real = [_entry("imf", f"X{i}", "error", "HTTP 500") for i in range(70)]    # 70 of 370 (19 %) + the outage: still fine
     assert update_all.failure_gate(ok + outage + real)[0]
     assert not update_all.failure_gate(ok + outage + [_entry("imf", f"Y{i}", "error", "HTTP 500") for i in range(100)])[0]
+
+
+def test_a_host_that_connects_but_is_slow_to_answer_is_up(net, monkeypatch):
+    def slow(self, m, u, *a, **k):
+        raise requests.ReadTimeout("read timed out")
+    monkeypatch.setattr(preflight, "_original_request", slow)
+    assert preflight.probe("https://taldau.example/ru", pause=0)
+
+
+def test_taldau_and_gov_kz_are_probed():
+    """2026-12-23 run 132: both refused connections all run and their 189 series stopped the commit."""
+    assert {"data.nationalbank.kz", "taldau.stat.gov.kz", "www.gov.kz"} <= set(preflight.PROBES)

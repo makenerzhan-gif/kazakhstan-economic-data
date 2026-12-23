@@ -192,3 +192,17 @@ def test_a_skipped_debt_document_is_recorded_with_its_reason_and_file(monkeypatc
     detail = manifests[-1]["skipped_documents"]
     assert detail[0]["id"] == 2 and detail[0]["file"] == "/bad.xlsx" and "Total State and State Guaranteed debt" in detail[0]["reason"]
     assert "GOV_DEBT_SKIPPED_2" in saved
+
+
+def test_a_structural_change_is_listed_among_the_failures_of_the_run(tmp_path, monkeypatch):
+    """2026-12-19: seven export tables stopped on a structural change and the report's failure list did not show them."""
+    import update_all
+    from lib.pipeline_logging import LogEntry, RunLogger
+    monkeypatch.setattr(update_all, "REPO_ROOT", tmp_path)
+    logger = RunLogger(run_timestamp="t")
+    logger.log(LogEntry(timestamp="t", source="bns", dataset="EXPORTS_VALUE_BY_HS_CHAPTER", action="fetch",
+                        status="structural_change", errors=["STRUCTURAL CHANGE DETECTED in bns/EXPORTS_VALUE_BY_HS_CHAPTER"]))
+    update_all._write_report("t", logger, unified_updated=True, tests_passed=True)
+    report = next((tmp_path / "reports").glob("update_report_*.md")).read_text(encoding="utf-8")
+    failed = report.split("## Failed this run", 1)[1].split("\n## ", 1)[0]
+    assert "bns/EXPORTS_VALUE_BY_HS_CHAPTER" in failed
