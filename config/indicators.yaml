@@ -5453,7 +5453,7 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     cumulation: year_to_date
-    observation_evidence: "Отчёт МФ о поступлениях и использовании Национального фонда «на 1 <месяц>» = январь–предыдущий месяц; гарантированный + целевые трансферты; помесячные потоки с 2024 г. — NATIONAL_FUND_TRANSFERS (НБК)"
+    observation_evidence: "Отчёт МФ о поступлениях и использовании Национального фонда «на 1 <месяц>» = январь–предыдущий месяц; гарантированный + целевые трансферты; помесячные потоки с 2024 г. — NATIONAL_FUND_TRANSFERS (НБК). Расхождение с STATE_TRANSFERS_RECEIVED_YTD: «на 1 октября 2026» (док. 1115950) даёт 2 770 000 гарантированного + 264 378,3 целевого трансферта, а Статбюллетень на 1 октября и 1 ноября 2026 — 2 770 000 полученных трансфертов (целевой трансферт III кв. 2026 в этой строке не отражён)"
     stale_ok: "Minfin has posted no «Отчёт о поступлениях и использовании Национального фонда» after the edition «на 1 июля 2026» (doc 1066025, posted 2026-09-14); the editions for 1 May and 1 June 2026 were never posted either (checked 2026-11-13 under activities 7294 and 9394 and by title). Transfers from the Fund continue in STATE_TRANSFERS_RECEIVED_YTD (Statistical Bulletin; equal to NF_TRANSFERS_YTD in 2025-06, 2025-11, 2026-06)."
 
   - id: GG_SOCIAL_CONTRIBUTIONS

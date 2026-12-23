@@ -22,6 +22,7 @@ import gzip
 import io
 import json
 import sys
+import time
 from datetime import date, datetime
 from pathlib import Path
 
@@ -34,6 +35,10 @@ TREE_URL = "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; KZEconDataPipeline/1.0; +https://github.com/)",
            "X-Requested-With": "XMLHttpRequest"}
 NATIONAL_TERM = "741880"
+# An answer without the national node is asked again after this pause (seconds): on 2026-12-23,
+# while Taldau timed out on other calls, it answered seven regional indexes with no national node
+# for any item; the same calls answered in full an hour later (identical bytes to 2026-11-25).
+EMPTY_ANSWER_RETRIES, EMPTY_ANSWER_PAUSE = 2, 10.0
 
 
 def _tree(ds: dict, parent: str = "", pos: str = "0", term: str = NATIONAL_TERM) -> list[dict]:
@@ -201,7 +206,7 @@ def fetch_regional(ds: dict) -> tuple[list[dict], dict]:
     segments = ds.get("segments") or [{"dic_ids": ds["dic_ids"], "terms": ds["terms"]}]
     region_terms = {str(k): v for k, v in (ds.get("region_terms") or {}).items()}
     out: dict[tuple[str, str, str], dict] = {}
-    raw, unknown, missing = [], set(), []
+    raw, unknown, missing, empty = [], set(), [], []
     for seg in segments:
         base = seg["terms"].split(",")
         nt = str(seg.get("national_term", ds.get("national_term", NATIONAL_TERM)))   # 77397431 under region dictionary 4843 (2025+)
@@ -221,6 +226,14 @@ def fetch_regional(ds: dict) -> tuple[list[dict], dict]:
                 code = f"{item['code']}{var['suffix']}"
                 root = _post(ids, tstr, term=nt)
                 top = [n for n in root if str(n.get("id")) == nt]
+                for _ in range(EMPTY_ANSWER_RETRIES if not top else 0):
+                    time.sleep(EMPTY_ANSWER_PAUSE)
+                    root = _post(ids, tstr, term=nt)
+                    top = [n for n in root if str(n.get("id")) == nt]
+                    if top:
+                        break
+                if not top and not root:
+                    empty.append(code)
                 if ds.get("flat_regions"):
                     regions = [n for n in root if str(n.get("id")) != nt]
                 elif ds.get("national_only"):
@@ -260,6 +273,10 @@ def fetch_regional(ds: dict) -> tuple[list[dict], dict]:
         where = "the dataset's region_terms" if region_terms else "dictionaries/regions.csv"
         _structural(ds, f"region nodes matching no entry of {where}: {sorted(unknown)}")
     if len(missing) > len(ds["items"]) * len(variants) * len(segments) * 0.2:
+        if empty and len(empty) == len(missing):
+            # every miss was an empty tree, not a tree without the node: Taldau did not answer
+            raise RuntimeError(f"taldau.stat.gov.kz answered with an empty tree for {missing} "
+                               f"(also after {EMPTY_ANSWER_RETRIES} retries) -- an outage, not a change of the index")
         _structural(ds, f"no national node for {missing}")
     records = sorted(out.values(), key=lambda r: (r["item_code"], r["region"], r["date"]))
     # gzip with a fixed mtime: an unchanged answer gives identical bytes (raw_store dedups them)
