@@ -159,7 +159,7 @@ def scan(content: bytes, dictionaries: dict[str, list[dict]], ds: dict) -> Scan:
             if i == 3:
                 national_row = row
                 label = (row[0] or "").strip() if row and row[0] else ""
-                if label != bns.TRADE_TOTAL_ROW_LABEL:
+                if label not in bns.TRADE_TOTAL_ROW_LABELS:
                     _structural(ds, f"row 4 of sheet {sheet_name!r} is not the national total", bns.TRADE_TOTAL_ROW_LABEL, label)
                 continue
             if i < 4 or not row or row[0] is None:

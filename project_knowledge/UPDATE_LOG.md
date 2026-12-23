@@ -867,3 +867,22 @@ the run replaced each series whole, so history_guard reported 7 removed observat
 a release no longer carries (before validation), the release wins on every date it carries, and the run logs a
 warning naming the kept dates. Set on the six series; the 2011-2020 years are restored from commit 97e6b3448.
 data/unified and model_data pick them up at the next run. Test: tests/test_bns_keep_dropped_dates.py.
+
+## 2026-12-23 — run 132 stopped by two unreachable hosts; export tables read «Республика Казахстан» (user: «Да, сделай»)
+
+**Run 132 (2026-12-23).** 245 dataset updates errored, above the 20 % limit, and nothing was committed: taldau.stat.gov.kz
+(101 BNS series) and www.gov.kz (70 Minfin, 18 ARDFM) refused connections the whole run, on top of the 54 NBK series.
+
+**Preflight.** `lib/preflight.PROBES` now also probes taldau.stat.gov.kz and www.gov.kz: when one does not answer, its
+series are not requested and do not count against the failure limit, as for data.nationalbank.kz. A probe that connects
+but times out reading counts as up (Taldau is often slower than the 10-second probe).
+
+**Export tables.** From the January-October 2026 file (element 446905, already on 2026-12-19) the national-total row
+reads «Республика Казахстан» instead of «Республики Казахстан»; seven export datasets stopped on a structural change
+on 2026-12-19 and 2026-12-23. `bns.TRADE_TOTAL_ROW_LABELS` takes both forms; the live file parses through 2026-10.
+
+**Report.** A `structural_change` now appears under «Failed this run — previous data kept» (and so in the run's issue);
+until now only `error` did, which is why the 2026-12-19 report did not show the export tables.
+
+**Not fixed.** SECTOR_ACCOUNTS: element 358455 («Национальные счета Республики Казахстан (2010-2024гг.)») is gone
+(404); the next edition is not yet listed among stat.gov.kz collections (name=17236), so the previous data stay.

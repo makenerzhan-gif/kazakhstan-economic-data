@@ -132,6 +132,8 @@ RU_MONTHS = {
 }
 MONTH_HEADER_RE = re.compile(r"^(\S+)\s+(\d{4})\s+года\*?$")
 TRADE_TOTAL_ROW_LABEL = "Республики Казахстан"
+# The national-total row label, in either case form: the January-October 2026 files say «Республика Казахстан».
+TRADE_TOTAL_ROW_LABELS = frozenset({"Республики Казахстан", "Республика Казахстан"})
 
 
 def _parse_trade_workbook(content: bytes, indicator_id: str, url: str) -> list[dict]:
@@ -176,7 +178,7 @@ def _parse_trade_workbook(content: bytes, indicator_id: str, url: str) -> list[d
             )
 
         label = (total_row[0] or "").strip()
-        if label != TRADE_TOTAL_ROW_LABEL:
+        if label not in TRADE_TOTAL_ROW_LABELS:
             raise validation.StructuralChangeError(
                 "\n".join([
                     f"STRUCTURAL CHANGE DETECTED in bns/{indicator_id}",
