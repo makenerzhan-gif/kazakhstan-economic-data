@@ -1,0 +1,11 @@
+{
+  "downloaded_at": "2026-12-24T04:02:37.858012",
+  "source_url": "https://nationalbank.kz/ru/monetarybase/denezhnaya-baza-i-agregaty-shirokoy-denezhnoy-massy/records",
+  "params": {
+    "beginMount": 1,
+    "beginYear": 1995,
+    "endMount": 12,
+    "endYear": 2026
+  },
+  "raw_file": "nbk_nbk_monetary_page_2026-12-19.json"
+}

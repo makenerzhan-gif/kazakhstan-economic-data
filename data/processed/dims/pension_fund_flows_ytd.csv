@@ -643,3 +643,17 @@ date,region,item_code,item_name,value,transformation
 2026-09-01,national,OUT.PAYMENTS.TO_INSURERS,Выбытия | пенсионные выплаты | Transfers to insurance companies,470476.496,level
 2026-10-01,national,OUT.PAYMENTS.TO_INSURERS,Выбытия | пенсионные выплаты | Transfers to insurance companies,564393.424,level
 2026-11-01,national,OUT.PAYMENTS.TO_INSURERS,Выбытия | пенсионные выплаты | Transfers to insurance companies,662106.757,level
+2026-12-01,national,IN.CONTRIB.DPV,Поступления | пенсионные взносы | добровольные (ДПВ),2064.479,level
+2026-12-01,national,IN.CONTRIB.OPPV,Поступления | пенсионные взносы | обязательные профессиональные (ОППВ),139378.482,level
+2026-12-01,national,IN.CONTRIB.OPV,Поступления | пенсионные взносы | обязательные (ОПВ),2571870.145,level
+2026-12-01,national,IN.INV_INCOME.ALL,Поступления | начисленный инвестиционный доход | всего,1576712.713,level
+2026-12-01,national,IN.OTHER.ALL,Поступления | прочие поступления | всего,114571.02,level
+2026-12-01,national,IN.PENALTIES.LATE_OPPV,Поступления | пени и штрафы | For late transfer of compulsory professional pension contributions,2924.438,level
+2026-12-01,national,IN.PENALTIES.LATE_OPV,Поступления | пени и штрафы | For late transfer of compulsory pension contributions,3769.977,level
+2026-12-01,national,IN.PENALTIES.LATE_SAVINGS,Поступления | пени и штрафы | For late transfers of pension savings,0.0,level
+2026-12-01,national,IN.PENALTIES.MGMT,Поступления | пени и штрафы | For improper management of pension assets,0.0,level
+2026-12-01,national,OUT.FEE.FROM_ASSETS,Выбытия | комиссия ЕНПФ | From pension assets,21588.182,level
+2026-12-01,national,OUT.FEE.FROM_INCOME,Выбытия | комиссия ЕНПФ | From investment income/loss on placed pension assets,24067.855,level
+2026-12-01,national,OUT.OTHER_EXP.ALL,Выбытия | прочие выбытия | всего,0.0,level
+2026-12-01,national,OUT.PAYMENTS.ALL,Выбытия | пенсионные выплаты | всего,1828894.804,level
+2026-12-01,national,OUT.PAYMENTS.TO_INSURERS,Выбытия | пенсионные выплаты | Transfers to insurance companies,848915.718,level

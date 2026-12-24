@@ -169,3 +169,15 @@
 {"indicator_id": "KASE_INDICES", "period": "2026-12-01 MM_INDEX.AVG", "old_value": 14.14, "new_value": 14.0285, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "KASE_INDICES", "period": "2026-12-01 CAPBILLS_KZT.AVG", "old_value": 38642.0028, "new_value": 38714.5543, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "KASE_INDICES", "period": "2026-12-01 CAPBILLS_KZT.EOM", "old_value": 38917.4449, "new_value": 38805.0039, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 INDEX_KASE.AVG", "old_value": 7888.9138, "new_value": 7893.2481, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 INDEX_KASE.EOM", "old_value": 7904.57, "new_value": 7936.84, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 KASE_TR.AVG", "old_value": 8741.4523, "new_value": 8746.2537, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 KASE_TR.EOM", "old_value": 8758.8, "new_value": 8794.55, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 KASE_BMY.AVG", "old_value": 15.4862, "new_value": 15.4875, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 KASE_BMY.EOM", "old_value": 15.45, "new_value": 15.46, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 KASE_BMC.AVG", "old_value": 99.11, "new_value": 99.1044, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 KASE_BMC.EOM", "old_value": 99.18, "new_value": 99.19, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 MM_INDEX.AVG", "old_value": 14.0285, "new_value": 13.9644, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 MM_INDEX.EOM", "old_value": 13.8, "new_value": 13.58, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 CAPBILLS_KZT.AVG", "old_value": 38714.5543, "new_value": 38730.766, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "KASE_INDICES", "period": "2026-12-01 CAPBILLS_KZT.EOM", "old_value": 38805.0039, "new_value": 38805.9514, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}

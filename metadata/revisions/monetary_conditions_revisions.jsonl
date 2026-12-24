@@ -1095,3 +1095,4 @@
 {"indicator_id": "MONETARY_CONDITIONS", "period": "2026-09-01 MCI_REER_PART", "old_value": 9.1431, "new_value": 9.0626, "detected_date": "2026-12-11", "source": "derived", "reason": "not stated by source"}
 {"indicator_id": "MONETARY_CONDITIONS", "period": "2026-12-01 TONIA", "old_value": 15.4413, "new_value": 15.3956, "detected_date": "2026-12-11", "source": "derived", "reason": "not stated by source"}
 {"indicator_id": "MONETARY_CONDITIONS", "period": "2026-12-01 TONIA", "old_value": 15.3956, "new_value": 15.2923, "detected_date": "2026-12-19", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "MONETARY_CONDITIONS", "period": "2026-12-01 TONIA", "old_value": 15.2923, "new_value": 15.2619, "detected_date": "2026-12-24", "source": "derived", "reason": "not stated by source"}

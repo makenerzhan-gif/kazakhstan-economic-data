@@ -1,0 +1,1660 @@
+# Update report — 2026-12-24
+
+Run timestamp: 2026-12-24T04:00:01.572800
+Unified dataset updated: True
+Tests passed: True
+Cross-source checks failed: 0
+
+## Failed this run — previous data kept
+
+- **nbk/REMITTANCES_RECEIVED**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NON_CASH_PAYMENTS_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CAPITAL_ADEQUACY_RATIO**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NPL_RATIO**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_TO_ECONOMY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXCHANGE_RATE_CNY_KASE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASHLESS_PAYMENTS_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASH_WITHDRAWALS_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BANK_ROA**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BANK_ROE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INSURANCE_PREMIUMS_GENERAL**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INSURANCE_PREMIUMS_LIFE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRODUCTION_VOLUME_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRODUCTION_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_RATE_ACCEPTABLE_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_TERM_ACCEPTABLE_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_TERM_ACCEPTABLE_FX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INVENTORIES_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INVENTORIES_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORT_PRICE_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORT_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RAW_MATERIALS_PRICE_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CAPACITY_UTILIZATION**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OVERDUE_ACCOUNTS_PAYABLE_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OVERDUE_ACCOUNTS_RECEIVABLE_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OVERDUE_BANK_LOANS_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASHLESS_PAYMENTS_VALUE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASH_WITHDRAWALS_VALUE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_MICROFINANCE_INDIVIDUALS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_MICROFINANCE_BUSINESS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/GOLD_BULLION_SALES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_USD**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_USD**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INFLATION_TARGET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **bns/RESOURCE_USE_MONTHLY**: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+- **nbk/CAPACITY_UTILIZATION_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (probed again, still no answer; not requested)
+- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_BY_CREDITOR_TYPE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/DEMAND_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRICE_FACTORS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_ISSUED_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_STOCK_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_PORTFOLIO_QUALITY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/GOV_SECURITIES_SECONDARY_MARKET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **bns/SECTOR_ACCOUNTS**: 404 Client Error: Not Found for url: https://stat.gov.kz:443/404/
+
+## Stopped series with a known reason
+
+- bns/PASSENGER_TURNOVER: last 2016-12-31 — superseded_not_spliceable, see PASSENGER_TURNOVER_MONTHLY
+- bns/DOCTORS_PER_10K: last 2023-12-31 — stale_source
+- bns/HOSPITAL_BEDS_PER_10K: last 2023-12-31 — stale_source
+- nbk/BANK_ROA: last 2024-01-01 — superseded, see FSI_ROA
+- nbk/BANK_ROE: last 2024-01-01 — superseded, see FSI_ROE
+- nbk/CAPITAL_ADEQUACY_RATIO: last 2024-04-01 — superseded, see FSI_CAPITAL_ADEQUACY
+- nbk/NPL_RATIO: last 2024-04-01 — superseded_not_spliceable, see BANK_NPL_90_SHARE
+- nbk/LOANS_TO_ECONOMY: last 2024-04-01 — superseded_not_spliceable, see BANK_LOANS_TOTAL
+- bns/TOURISM_VALUE_ADDED: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/TOURISM_GDP_SHARE: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/TOURISM_EMPLOYMENT: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/TOURISM_EMPLOYMENT_SHARE: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/TOURISM_INBOUND_CONSUMPTION: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/TOURISM_OUTBOUND_CONSUMPTION: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/TOURISM_INBOUND_TRIPS: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/TOURISM_DOMESTIC_TRIPS: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/TOURISM_OUTBOUND_TRIPS: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/TOURISM_INBOUND_NIGHTS: last 2024-12-31 — BNS publishes the Tourism Satellite Account once a year on 30 April for the year before last: the 2024 edition (element 306156) came out on 30.04.2026, so 2025 is due on 30.04.2027 (stat.gov.kz national-accounts publicat
+- bns/POVERTY_HEADCOUNT: last 2024-12-31 — Taldau has 2024 as the newest year (re-read by run 120, 2026-12-04); BNS has not published 2025 in this table and gives no release date, so this is a date to look again, not a promised release. (expected by 2027-03-01)
+- minfin/NBK_DEBT: last 2025-10-01 — Zero at 2025-07-01 and 2025-10-01; from 2026-01-01 the Statistical Bulletin (табл 22 кв, row 2) leaves the cell blank, and the sheet's identity closes with it at zero. The blank is not written as a number.
+- bns/AVG_WAGE_QUARTERLY: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/REAL_WAGE_INDEX_QUARTERLY: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/AVG_WAGE_MINING: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/REAL_WAGE_INDEX_MINING: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/AVG_WAGE_MANUFACTURING: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/REAL_WAGE_INDEX_MANUFACTURING: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/AVG_WAGE_AGRICULTURE: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/REAL_WAGE_INDEX_AGRICULTURE: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/AVG_WAGE_CONSTRUCTION: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/REAL_WAGE_INDEX_CONSTRUCTION: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/AVG_WAGE_FINANCE: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/REAL_WAGE_INDEX_FINANCE: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/AVG_WAGE_EDUCATION: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- bns/REAL_WAGE_INDEX_EDUCATION: last 2026-01-01 — BNS has not published a quarter after 2026 Q1 for wages «с учетом малых предприятий»: the Q1 edition (stat.gov.kz element 346883, 15.07.2026) announced the next for 28.09.2026, and on 2026-11-28 neither the wages page no
+- imf/COMMODITY_TERMS_OF_TRADE: last 2026-07-01 — The IMF CTOT dataset (5.0.1) ends 2026-M05 for every country (the USA too; checked 2026-11-13): it is updated in irregular batches.
+- imf/COMMODITY_TERMS_OF_TRADE_FIXED_WEIGHTS: last 2026-07-01 — The IMF CTOT dataset (5.0.1) ends 2026-M05 for every country (checked 2026-11-13): it is updated in irregular batches.
+- bns/GDP_EXPENDITURE_NOMINAL_1993_2006: last 2006-12-31 — Historical by design: the sheet closes in 2006; GDP_EXPENDITURE_NOMINAL continues it from 2007.
+- bns/GDP_VOLUME_INDEX_AGGREGATES: last 2009-12-31 — Historical by design: hand-kept 1991-2009, fills GDP_REAL before 2000.
+- bns/GDP_DEFLATOR_AGGREGATES: last 2009-12-31 — Historical by design: hand-kept 1991-2009, fills GDP_DEFLATOR before 2000.
+- bns/GDP_PRODUCTION_AGGREGATES: last 2009-12-31 — Historical by design: 1993-2009, fills GDP_INCOME_METHOD before 2000.
+- minfin/BUDGET_EXPENDITURE_ECONOMIC_2005_2012_YTD: last 2012-12-01 — Historical by design: the classification of 2005-2012; BUDGET_EXPENDITURE_ECONOMIC_YTD continues from 2013.
+- bns/IMPORT_PRICE_INDEX_YOY_BY_HS_SECTION: last 2019-12-01 — Historical by design: the Taldau segment with the y/y basis covers 2016-01 to 2019-12; IMPORT_PRICE_INDEX_BY_HS_SECTION continues from 2020.
+- bns/EMPLOYED_BY_SECTION_LONG: last 2019-12-31 — Historical by design: the Taldau segment on ОКЭД-2 stops in 2019; EMPLOYED_BY_SECTION continues.
+- wits/WITS_KZ_EXPORTS_BY_PARTNER: last 2023-12-31 — WITS serves Kazakhstan's partner data to 2023 (download of 2026-11-18); the BNS series KZ_EXPORTS_BY_PARTNER is current.
+- wits/WITS_KZ_IMPORTS_BY_PARTNER: last 2023-12-31 — WITS serves Kazakhstan's partner data to 2023 (download of 2026-11-18); the BNS series KZ_IMPORTS_BY_PARTNER is current.
+- wits/KZ_TARIFF_AVERAGES: last 2023-12-31 — WITS TradeStats-Tariff serves Kazakhstan to 2023 (download of 2026-11-18).
+- wits/KZ_TARIFF_APPLIED_BY_PARTNER: last 2023-12-31 — WITS TradeStats-Tariff serves Kazakhstan to 2023 (download of 2026-11-18).
+- imf/IMF_GFS_OPERATIONS_KZT: last 2023-12-31 — The IMF GFS dataflow serves Kazakhstan to 2023 (download of 2026-11-18).
+- imf/IMF_GFS_OPERATIONS_PCT_GDP: last 2023-12-31 — The IMF GFS dataflow serves Kazakhstan to 2023 (download of 2026-11-18).
+- imf/IMF_GFS_COFOG_KZT: last 2023-12-31 — The IMF GFS dataflow serves Kazakhstan to 2023 (download of 2026-11-18).
+- imf/IMF_GFS_COFOG_PCT_GDP: last 2023-12-31 — The IMF GFS dataflow serves Kazakhstan to 2023 (download of 2026-11-18).
+- imf/IMF_GFS_BALANCE_SHEET_KZT: last 2023-12-31 — The IMF GFS dataflow serves Kazakhstan to 2023 (download of 2026-11-18).
+- imf/IMF_GFS_BALANCE_SHEET_PCT_GDP: last 2023-12-31 — The IMF GFS dataflow serves Kazakhstan to 2023 (download of 2026-11-18).
+- imf/IMF_FSI_HOUSEHOLDS: last 2024-03-31 — The IMF FSI dataflow for households stops at 2024 Q1 (download of 2026-11-18).
+- bns/HH_EXPENDITURE_BOTTOM_TOP_DECILE: last 2024-12-31 — Taldau has 2024 as the newest year (re-read by run 120, 2026-12-04); BNS has not published 2025 in this table and gives no release date, so this is a date to look again, not a promised release. (expected by 2027-03-01)
+- bns/INFORMAL_EMPLOYMENT_SHARE: last 2024-12-31 — Taldau has 2024 as the newest year (re-read by run 120, 2026-12-04); BNS has not published 2025 in this table and gives no release date, so this is a date to look again, not a promised release. (expected by 2027-03-01)
+- bns/NET_LENDING_BY_SECTOR: last 2024-12-31 — BNS's annual national accounts (bulletin «Национальные счета Республики Казахстан», «Динамика агрегатов») come out once a year in late December: the 2010-2024 edition on 22.12.2025, so 2025 is due around 22.12.2026 (chec
+- bns/SECTOR_ACCOUNTS: last 2024-12-31 — BNS's annual national accounts (bulletin «Национальные счета Республики Казахстан», «Динамика агрегатов») come out once a year in late December: the 2010-2024 edition on 22.12.2025, so 2025 is due around 22.12.2026 (chec
+- imf/IMF_QGFS_KZT: last 2025-10-01 — The IMF QGFS dataflow serves Kazakhstan to 2025 Q4 (download of 2026-11-18); dated at the quarter's start.
+- bns/QNA_GVA_BY_REGION_SECTION: last 2026-01-01 — stat.gov.kz element 471384 «Валовой региональный продукт на квартальной основе» ends at 2026 Q1 (file read 2026-11-28); the regional quarterly accounts come out later than the national ones.
+- bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY: last 2026-06-01 — Taldau index 701622 has no month after 2026-06 (checked 2026-11-22: its only segment, region dictionary 68, ends there; the other regional industry indices 701592 and 701608 run to 2026-09 and 2026-10). Remove when it re
+
+## Stored history changed shape
+
+Compared with the data committed before this run (scripts/lib/history_guard.py). A source may have published back history; a fetcher may also have damaged what was stored -- look at each.
+
+- **dims/wdi_kaz.csv**: 8 stored observations removed (2000-12-31..2025-12-31)
+
+## Revisions of stored history
+
+36 series changed values that were already stored (4965 observations; metadata/revisions/).
+
+### Seldom revised (fewer than 5 earlier dates): 17
+
+- **RESOURCE_USE_YTD**: 1869 observations, 2025-10-01..2026-09-01, largest change 6.9e+03%; revised on 2 earlier dates
+- **WDI_KAZ**: 1681 observations, 1981-12-31..2025-12-31, largest change 150%; revised on 2 earlier dates
+- **EXPORTS_VALUE_BY_REGION_HS_SECTION**: 127 observations, 2026-02-01..2026-09-01, largest change 294%; revised on 2 earlier dates
+- **EXPORTS_VOLUME_BY_REGION_HS_SECTION**: 111 observations, 2026-02-01..2026-09-01, largest change 36.5%; revised on 2 earlier dates
+- **EXPORTS_VOLUME_BY_REGION_PRODUCT**: 80 observations, 2026-02-01..2026-09-01, largest change 667%; revised on 2 earlier dates
+- **REGIONAL_PRODUCT_BALANCE**: 62 observations, 2026-03-01..2026-09-01, largest change 667%; revised on 3 earlier dates
+- **EXPORTS_VALUE_BY_HS_CHAPTER**: 46 observations, 2026-02-01..2026-09-01, largest change 3.58%; revised on 2 earlier dates
+- **EXPORTS_VOLUME_BY_HS_CHAPTER**: 39 observations, 2026-02-01..2026-09-01, largest change 3.31%; revised on 2 earlier dates
+- **EXPORTS_VALUE_BY_COMMODITY_GROUP**: 30 observations, 2026-02-01..2026-09-01, largest change 3.1e+03%; revised on 3 earlier dates
+- **EXPORTS_VOLUME_BY_COMMODITY_GROUP**: 25 observations, 2026-02-01..2026-09-01, largest change 4.74%; revised on 3 earlier dates
+- **EXPORTS**: 6 observations, 2026-03-01..2026-09-01, largest change 1.46%; revised on 3 earlier dates
+- **SNA_AGGREGATES**: 6 observations, 2024-12-31..2024-12-31, largest change 0.832%; revised on 0 earlier dates
+- **EXPORTS_FUELS_SHARE**: 4 observations, 2026-06-01..2026-09-01, largest change 1.11%; revised on 0 earlier dates
+- **EXPORTS_OIL_SHARE**: 4 observations, 2026-06-01..2026-09-01, largest change 1.45%; revised on 0 earlier dates
+- **OIL_EXPORTS_VALUE**: 2 observations, 2026-08-01..2026-09-01, largest change 1.43%; revised on 3 earlier dates
+- **OIL_EXPORTS_VOLUME**: 2 observations, 2026-08-01..2026-09-01, largest change 1.03%; revised on 3 earlier dates
+- **US_GDP_REAL**: 1 observations, 2026-07-01..2026-07-01, largest change 0.00746%; revised on 2 earlier dates
+
+### Revised routinely: 19
+
+EUROBOND_SPREAD_BY_ISSUE (423), US_NFCI (248), KZ_EUROBOND_SPREAD (125), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (10), EUROBOND_PRICE_BY_ISSUE (9), EUROBOND_YTM_BY_ISSUE (8), YIELD_CURVE_SPREADS (5), NBK_DEPOSIT_AUCTIONS (2), NEER_IMPORT_WEIGHTED (2), GS_YIELD_10Y (1), GS_YIELD_1Y (1), GS_YIELD_2Y (1), GS_YIELD_3M (1), GS_YIELD_5Y (1), GS_YIELD_6M (1), KZ_EUROBOND_YIELD (1), MONETARY_CONDITIONS (1)
+
+## Warnings
+
+12656 in all: jump 11209, gap 1150, not listed 175, other 72, not re-downloaded 50. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
+
+### New this run: 588 in 47 datasets
+
+- **bns/TOURISM_VALUE_ADDED**
+  - 7 stored date(s) the source no longer returns are kept (2011-12-31..2020-12-31; keep_dropped_dates in config/indicators.yaml)
+  - Unexpected jump of 50.0% in value between 2019-12-31 (821469043000.0) and 2020-12-31 (410454652000.0).
+  - Gap of 731 days between 2014-12-31 and 2016-12-31 is outside expected range for frequency=annual (350-380d).
+  - Unexpected jump of 65.9% in value between 2014-12-31 (336751232000.0) and 2016-12-31 (558768504000.0).
+  - Gap of 1096 days between 2011-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
+  - Gap of 2556 days between 2004-12-31 and 2011-12-31 is outside expected range for frequency=annual (350-380d).
+  - Unexpected jump of 260.5% in value between 2004-12-31 (101010227800.0) and 2011-12-31 (364147563700.0).
+- **bns/TOURISM_GDP_SHARE**
+  - 7 stored date(s) the source no longer returns are kept (2011-12-31..2020-12-31; keep_dropped_dates in config/indicators.yaml)
+  - Gap of 731 days between 2014-12-31 and 2016-12-31 is outside expected range for frequency=annual (350-380d).
+  - Gap of 1096 days between 2011-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
+  - Gap of 2556 days between 2004-12-31 and 2011-12-31 is outside expected range for frequency=annual (350-380d).
+- **bns/TOURISM_EMPLOYMENT**
+  - 7 stored date(s) the source no longer returns are kept (2011-12-31..2020-12-31; keep_dropped_dates in config/indicators.yaml)
+  - Gap of 731 days between 2014-12-31 and 2016-12-31 is outside expected range for frequency=annual (350-380d).
+  - Gap of 1096 days between 2011-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
+  - Gap of 2556 days between 2004-12-31 and 2011-12-31 is outside expected range for frequency=annual (350-380d).
+- **bns/TOURISM_EMPLOYMENT_SHARE**
+  - 7 stored date(s) the source no longer returns are kept (2011-12-31..2020-12-31; keep_dropped_dates in config/indicators.yaml)
+  - Gap of 731 days between 2014-12-31 and 2016-12-31 is outside expected range for frequency=annual (350-380d).
+  - Gap of 1096 days between 2011-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
+- **bns/TOURISM_INBOUND_CONSUMPTION**
+  - 7 stored date(s) the source no longer returns are kept (2011-12-31..2020-12-31; keep_dropped_dates in config/indicators.yaml)
+  - Unexpected jump of 79.2% in value between 2019-12-31 (1120107522000.0) and 2020-12-31 (233106182000.0).
+  - Gap of 731 days between 2014-12-31 and 2016-12-31 is outside expected range for frequency=annual (350-380d).
+  - Unexpected jump of 92.6% in value between 2014-12-31 (304841612000.0) and 2016-12-31 (587156825000.0).
+  - Gap of 1096 days between 2011-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
+  - Unexpected jump of 79.3% in value between 2011-12-31 (170050898500.0) and 2014-12-31 (304841612000.0).
+  - Gap of 2556 days between 2004-12-31 and 2011-12-31 is outside expected range for frequency=annual (350-380d).
+  - Unexpected jump of 124.1% in value between 2004-12-31 (75884150000.0) and 2011-12-31 (170050898500.0).
+- **bns/TOURISM_OUTBOUND_CONSUMPTION**
+  - Unexpected jump of 107.3% in value between 2020-12-31 (350973718000.0) and 2021-12-31 (727678375000.0).
+  - 7 stored date(s) the source no longer returns are kept (2011-12-31..2020-12-31; keep_dropped_dates in config/indicators.yaml)
+  - Unexpected jump of 69.0% in value between 2019-12-31 (1132230210000.0) and 2020-12-31 (350973718000.0).
+  - Gap of 731 days between 2014-12-31 and 2016-12-31 is outside expected range for frequency=annual (350-380d).
+  - Unexpected jump of 56.2% in value between 2014-12-31 (387668606000.0) and 2016-12-31 (605352893000.0).
+  - Gap of 1096 days between 2011-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
+  - Gap of 2556 days between 2004-12-31 and 2011-12-31 is outside expected range for frequency=annual (350-380d).
+  - Unexpected jump of 195.7% in value between 2004-12-31 (91742400000.0) and 2011-12-31 (271326097900.0).
+- **minfin/NF_OIL_CIT_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+- **minfin/NF_EXCESS_PROFIT_TAX_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - Unexpected jump of 102.0% in own-period contribution between 2026-06-01 (21906.5563) and 2026-09-01 (-444.2623999999996).
+- **minfin/NF_BONUSES_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - Unexpected jump of 130.1% in own-period contribution between 2026-06-01 (140.77710000000002) and 2026-09-01 (323.9447).
+- **minfin/NF_MET_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - Unexpected jump of 344.3% in own-period contribution between 2026-06-01 (99760.17300000001) and 2026-09-01 (443248.32489999995).
+- **minfin/NF_RENT_TAX_EXPORT_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - Unexpected jump of 70.6% in own-period contribution between 2026-06-01 (110109.8627) and 2026-09-01 (187829.7155).
+- **minfin/NF_PSA_SHARE_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+- **minfin/NF_PSA_ADDITIONAL_PAYMENT_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+- **minfin/NF_OIL_DIRECT_TAXES_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - Unexpected jump of 61.6% in own-period contribution between 2026-06-01 (1003358.5761000001) and 2026-09-01 (1621622.1338999998).
+- **minfin/NF_OIL_OTHER_RECEIPTS_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - Unexpected jump of 51.0% in own-period contribution between 2026-06-01 (2660.1749) and 2026-09-01 (4017.6605).
+- **minfin/NF_OIL_RECEIPTS_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - Unexpected jump of 61.6% in own-period contribution between 2026-06-01 (1006018.7509999999) and 2026-09-01 (1625639.7944000002).
+- **minfin/NF_PRIVATIZATION_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - Unexpected jump of 91.1% in own-period contribution between 2026-06-01 (250.33180000000002) and 2026-09-01 (22.33009999999996).
+- **minfin/NF_INVESTMENT_INCOME_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - Unexpected jump of 285.0% in own-period contribution between 2026-06-01 (1404681.965) and 2026-09-01 (-2599268.969).
+- **minfin/NF_GUARANTEED_TRANSFER_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+- **minfin/NF_TARGETED_TRANSFERS_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+- **minfin/NF_TRANSFERS_YTD**
+  - Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+- **kase/KZ_EUROBOND_SPREAD**
+  - Unexpected jump of 158.6% in value between 2020-10-01 (113.5) and 2022-08-01 (293.5).
+  - Unexpected jump of 83.0% in value between 2020-02-01 (150.9) and 2020-03-01 (276.1).
+- **fred/US_FED_FUNDS**
+  - Unexpected jump of 57.1% in value between 2022-05-01 (0.77) and 2022-06-01 (1.21).
+  - Unexpected jump of 133.3% in value between 2022-04-01 (0.33) and 2022-05-01 (0.77).
+  - Unexpected jump of 65.0% in value between 2022-03-01 (0.2) and 2022-04-01 (0.33).
+  - Unexpected jump of 150.0% in value between 2022-02-01 (0.08) and 2022-03-01 (0.2).
+  - Unexpected jump of 60.0% in value between 2020-05-01 (0.05) and 2020-06-01 (0.08).
+  - Unexpected jump of 92.3% in value between 2020-03-01 (0.65) and 2020-04-01 (0.05).
+  - Unexpected jump of 58.9% in value between 2020-02-01 (1.58) and 2020-03-01 (0.65).
+  - Unexpected jump of 100.0% in value between 2015-11-01 (0.12) and 2015-12-01 (0.24).
+  - Unexpected jump of 59.0% in value between 2008-11-01 (0.39) and 2008-12-01 (0.16).
+  - Unexpected jump of 59.8% in value between 2008-10-01 (0.97) and 2008-11-01 (0.39).
+  - Unexpected jump of 70.9% in value between 1961-07-01 (1.17) and 1961-08-01 (2.0).
+  - Unexpected jump of 75.2% in value between 1961-01-01 (1.45) and 1961-02-01 (2.54).
+  - Unexpected jump of 125.0% in value between 1958-07-01 (0.68) and 1958-08-01 (1.53).
+  - Unexpected jump of 54.2% in value between 1954-11-01 (0.83) and 1954-12-01 (1.28).
+  - Unexpected jump of 52.5% in value between 1954-07-01 (0.8) and 1954-08-01 (1.22).
+- **fred/US_TREASURY_1Y**
+  - Unexpected jump of 81.8% in value between 2022-01-01 (0.55) and 2022-02-01 (1.0).
+  - Unexpected jump of 83.3% in value between 2021-12-01 (0.3) and 2022-01-01 (0.55).
+  - Unexpected jump of 66.7% in value between 2021-11-01 (0.18) and 2021-12-01 (0.3).
+  - Unexpected jump of 63.6% in value between 2021-10-01 (0.11) and 2021-11-01 (0.18).
+  - Unexpected jump of 76.6% in value between 2020-02-01 (1.41) and 2020-03-01 (0.33).
+  - Unexpected jump of 84.6% in value between 2015-10-01 (0.26) and 2015-11-01 (0.48).
+  - Unexpected jump of 61.5% in value between 2014-11-01 (0.13) and 2014-12-01 (0.21).
+  - Unexpected jump of 54.2% in value between 2008-11-01 (1.07) and 2008-12-01 (0.49).
+  - Unexpected jump of 55.3% in value between 1958-07-01 (1.61) and 1958-08-01 (2.5).
+- **fred/US_TREASURY_2Y**
+  - Unexpected jump of 62.5% in value between 2021-09-01 (0.24) and 2021-10-01 (0.39).
+  - Unexpected jump of 51.1% in value between 2020-03-01 (0.45) and 2020-04-01 (0.22).
+  - Unexpected jump of 66.2% in value between 2020-02-01 (1.33) and 2020-03-01 (0.45).
+- **fred/US_CPI**
+  - Gap of 61 days between 2025-09-01 and 2025-11-01 is outside expected range for frequency=monthly (25-40d).
+- **fred/US_NFCI**
+  - Unexpected jump of 209.2% in value between 2020-05-01 (-0.114) and 2020-06-01 (-0.3525).
+  - Unexpected jump of 145.9% in value between 2020-04-01 (0.2485) and 2020-05-01 (-0.114).
+  - Unexpected jump of 50.9% in value between 2011-07-01 (-0.4568) and 2011-08-01 (-0.2245).
+  - Unexpected jump of 358.7% in value between 2010-06-01 (-0.0375) and 2010-07-01 (-0.172).
+  - Unexpected jump of 76.4% in value between 2010-05-01 (-0.1588) and 2010-06-01 (-0.0375).
+  - Unexpected jump of 66.8% in value between 2010-02-01 (-0.205) and 2010-03-01 (-0.342).
+  - Unexpected jump of 100.2% in value between 2009-12-01 (-0.0922) and 2010-01-01 (-0.1846).
+  - Unexpected jump of 97.4% in value between 2009-10-01 (0.057) and 2009-11-01 (0.0015).
+  - Unexpected jump of 64.2% in value between 2009-09-01 (0.159) and 2009-10-01 (0.057).
+  - Unexpected jump of 78.4% in value between 2008-09-01 (1.3925) and 2008-10-01 (2.4846).
+  - Unexpected jump of 91.8% in value between 2008-08-01 (0.726) and 2008-09-01 (1.3925).
+  - Unexpected jump of 100.0% in value between 2007-11-01 (0.2752) and 2007-12-01 (0.5503).
+  - Unexpected jump of 105.0% in value between 2007-09-01 (0.1588) and 2007-10-01 (-0.008).
+  - Unexpected jump of 336.3% in value between 2007-08-01 (0.0364) and 2007-09-01 (0.1588).
+  - Unexpected jump of 108.8% in value between 2000-04-01 (-0.051) and 2000-05-01 (0.0045).
+  - Unexpected jump of 60.5% in value between 2000-03-01 (-0.1292) and 2000-04-01 (-0.051).
+  - Unexpected jump of 59.4% in value between 1999-10-01 (-0.0936) and 1999-11-01 (-0.1492).
+  - Unexpected jump of 246.3% in value between 1991-03-01 (-0.0594) and 1991-04-01 (-0.2057).
+  - Unexpected jump of 127.5% in value between 1991-02-01 (0.216) and 1991-03-01 (-0.0594).
+  - Unexpected jump of 53.4% in value between 1991-01-01 (0.464) and 1991-02-01 (0.216).
+  - ... and 53 more
+- **jodi/OIL_NGL_PRODUCTION_JODI**
+  - Unexpected jump of 79.3% in value between 2026-08-01 (1005.0) and 2026-09-01 (208.0).
+- **bns/EXPORTS_VALUE_BY_COMMODITY_GROUP**
+  - [CHROME_ORE] Unexpected jump of 78.1% in value between 2026-09-01 (5688.5452700000005) and 2026-10-01 (10132.405999999999).
+  - [PETROLEUM_PRODUCTS] Unexpected jump of 50.7% in value between 2026-09-01 (43563.47111) and 2026-10-01 (65633.46902).
+  - [NATURAL_GAS] Unexpected jump of 816.4% in value between 2026-09-01 (904.649) and 2026-10-01 (8289.825).
+  - [LEAD] Unexpected jump of 58.9% in value between 2026-09-01 (18094.94421) and 2026-10-01 (7431.20665).
+  - [ZINC_ORE] Unexpected jump of 70.5% in value between 2026-08-01 (35175.3747) and 2026-09-01 (59965.31446000001).
+  - [NATURAL_GAS] Unexpected jump of 81.3% in value between 2026-08-01 (4824.817) and 2026-09-01 (904.649).
+  - [GOLD] Unexpected jump of 239.2% in value between 2026-08-01 (33686.99862) and 2026-09-01 (114276.37966).
+  - [FERROALLOYS] Unexpected jump of 93.2% in value between 2026-08-01 (144985.01925999997) and 2026-09-01 (280100.28757).
+  - [LEAD] Unexpected jump of 14265.7% in value between 2026-08-01 (125.95942) and 2026-09-01 (18094.94421).
+  - [NATURAL_GAS] Unexpected jump of 96.9% in value between 2026-07-01 (154963.85348) and 2026-08-01 (4824.817).
+  - [GOLD] Unexpected jump of 63.9% in value between 2026-07-01 (93196.42698999999) and 2026-08-01 (33686.99862).
+  - [LEAD] Unexpected jump of 98.8% in value between 2026-07-01 (10302.1411) and 2026-08-01 (125.95942).
+  - [TRANSPORT] Unexpected jump of 67.4% in value between 2026-07-01 (107526.86364000001) and 2026-08-01 (35085.359229999995).
+  - [LEAD] Unexpected jump of 384.5% in value between 2026-06-01 (2126.1773300000004) and 2026-07-01 (10302.1411).
+  - [ZINC] Unexpected jump of 160.5% in value between 2026-06-01 (30157.55732) and 2026-07-01 (78573.53203999999).
+  - [TRANSPORT] Unexpected jump of 127.6% in value between 2026-06-01 (47248.352309999995) and 2026-07-01 (107526.86364000001).
+  - [ZINC_ORE] Unexpected jump of 233.0% in value between 2026-05-01 (10849.95284) and 2026-06-01 (36125.97221).
+  - [CHROME_ORE] Unexpected jump of 57.9% in value between 2026-05-01 (3355.01618) and 2026-06-01 (5298.85114).
+  - [CRUDE_OIL] Unexpected jump of 86.9% in value between 2026-05-01 (2768427.89497) and 2026-06-01 (5173038.197679999).
+  - [PETROLEUM_PRODUCTS] Unexpected jump of 106.7% in value between 2026-05-01 (26423.85497) and 2026-06-01 (54616.46699).
+  - ... and 10 more
+- **bns/EXPORTS_VOLUME_BY_COMMODITY_GROUP**
+  - [CHROME_ORE] Unexpected jump of 52.0% in value between 2026-09-01 (15373.3) and 2026-10-01 (23361.2).
+  - [LEAD] Unexpected jump of 57.0% in value between 2026-09-01 (10313.152) and 2026-10-01 (4430.41616).
+  - [IRON_ORE] Unexpected jump of 56.7% in value between 2026-08-01 (962393.6909999999) and 2026-09-01 (1508166.3059999999).
+  - [ZINC_ORE] Unexpected jump of 73.2% in value between 2026-08-01 (32184.52) and 2026-09-01 (55734.478).
+  - [GOLD] Unexpected jump of 224.4% in value between 2026-08-01 (0.25045) and 2026-09-01 (0.81246).
+  - [FERROALLOYS] Unexpected jump of 98.7% in value between 2026-08-01 (101726.804) and 2026-09-01 (202153.109).
+  - [LEAD] Unexpected jump of 16750.4% in value between 2026-08-01 (61.204100000000004) and 2026-09-01 (10313.152).
+  - [GOLD] Unexpected jump of 65.9% in value between 2026-07-01 (0.7334299999999999) and 2026-08-01 (0.25045).
+  - [LEAD] Unexpected jump of 98.9% in value between 2026-07-01 (5664.582) and 2026-08-01 (61.204100000000004).
+  - [TOTAL] Unexpected jump of 74.4% in value between 2026-07-01 (14373594.536419962) and 2026-08-01 (25063664.658200037).
+  - [LEAD] Unexpected jump of 368.7% in value between 2026-06-01 (1208.498) and 2026-07-01 (5664.582).
+  - [ZINC] Unexpected jump of 145.4% in value between 2026-06-01 (9479.978000000001) and 2026-07-01 (23267.788).
+  - [ZINC_ORE] Unexpected jump of 113.0% in value between 2026-05-01 (15779.974) and 2026-06-01 (33604.597).
+  - [CHROME_ORE] Unexpected jump of 50.4% in value between 2026-05-01 (9498.75) and 2026-06-01 (14288.35).
+  - [PETROLEUM_PRODUCTS] Unexpected jump of 93.4% in value between 2026-05-01 (51153.2004) and 2026-06-01 (98953.59019).
+  - [SILVER] Unexpected jump of 80.9% in value between 2026-05-01 (47.94014) and 2026-06-01 (86.7404).
+  - [GOLD] Unexpected jump of 53.5% in value between 2026-05-01 (0.34523) and 2026-06-01 (0.52981).
+  - [LEAD] Unexpected jump of 85.5% in value between 2026-05-01 (8333.633000000002) and 2026-06-01 (1208.498).
+  - [ALUMINIUM] Unexpected jump of 230.2% in value between 2026-05-01 (8636.7233) and 2026-06-01 (28514.783400000004).
+  - [ZINC_ORE] Unexpected jump of 55.6% in value between 2026-04-01 (35510.967) and 2026-05-01 (15779.974).
+  - ... and 10 more
+- **bns/EXPORTS_VALUE_BY_HS_CHAPTER**
+  - [HS36] Unexpected jump of 76.3% in value between 2026-09-01 (606.3763) and 2026-10-01 (143.59578).
+  - [HS37] Unexpected jump of 80.0% in value between 2026-09-01 (418.24539000000004) and 2026-10-01 (83.80744000000001).
+  - [HS43] Unexpected jump of 54.1% in value between 2026-09-01 (136.80868) and 2026-10-01 (62.860769999999995).
+  - [HS45] Unexpected jump of 240.5% in value between 2026-09-01 (1.7767) and 2026-10-01 (6.048959999999999).
+  - [HS46] Unexpected jump of 98.1% in value between 2026-09-01 (22.246180000000003) and 2026-10-01 (0.42833999999999994).
+  - [HS47] Unexpected jump of 507.8% in value between 2026-09-01 (5.486219999999999) and 2026-10-01 (33.34585).
+  - [HS49] Unexpected jump of 66.7% in value between 2026-09-01 (1412.7561600000004) and 2026-10-01 (2354.6083).
+  - [HS50] Unexpected jump of 100.0% in value between 2026-09-01 (11.4521) and 2026-10-01 (0.0).
+  - [HS51] Unexpected jump of 98.5% in value between 2026-09-01 (64.2937) and 2026-10-01 (127.63375).
+  - [HS52] Unexpected jump of 590.3% in value between 2026-09-01 (8683.577870000001) and 2026-10-01 (59942.92495).
+  - [HS54] Unexpected jump of 546.3% in value between 2026-09-01 (583.72572) and 2026-10-01 (3772.8000300000003).
+  - [HS55] Unexpected jump of 368.9% in value between 2026-09-01 (20.59151) and 2026-10-01 (96.54569000000001).
+  - [HS57] Unexpected jump of 62.9% in value between 2026-09-01 (1704.6729199999997) and 2026-10-01 (631.62114).
+  - [HS58] Unexpected jump of 782.8% in value between 2026-09-01 (8.68981) and 2026-10-01 (76.70988).
+  - [HS60] Unexpected jump of 104.8% in value between 2026-09-01 (88.54054999999998) and 2026-10-01 (181.33147999999997).
+  - [HS65] Unexpected jump of 66.7% in value between 2026-09-01 (400.01846) and 2026-10-01 (133.06692999999999).
+  - [HS66] Unexpected jump of 58932.2% in value between 2026-09-01 (0.0009) and 2026-10-01 (0.53129).
+  - [HS78] Unexpected jump of 58.9% in value between 2026-09-01 (18094.94421) and 2026-10-01 (7431.20665).
+  - [HS80] Unexpected jump of 100.0% in value between 2026-09-01 (0.16975) and 2026-10-01 (0.0).
+  - [HS85] Unexpected jump of 54.4% in value between 2026-09-01 (77871.57270999995) and 2026-10-01 (120247.98625999993).
+  - ... and 10 more
+- **bns/EXPORTS_VOLUME_BY_HS_CHAPTER**
+  - [HS06] Unexpected jump of 130.7% in value between 2026-09-01 (86.21431999999997) and 2026-10-01 (198.92753).
+  - [HS13] Unexpected jump of 66.1% in value between 2026-09-01 (6.557350000000001) and 2026-10-01 (2.22524).
+  - [HS29] Unexpected jump of 77.1% in value between 2026-09-01 (4466.701230000004) and 2026-10-01 (7908.341119999996).
+  - [HS30] Unexpected jump of 68.5% in value between 2026-09-01 (800.69938) and 2026-10-01 (1348.90656).
+  - [HS31] Unexpected jump of 55.5% in value between 2026-09-01 (41081.9697) and 2026-10-01 (63887.507249999995).
+  - [HS36] Unexpected jump of 75.9% in value between 2026-09-01 (286.55005) and 2026-10-01 (68.984).
+  - [HS43] Unexpected jump of 61.2% in value between 2026-09-01 (0.16508000000000003) and 2026-10-01 (0.06397).
+  - [HS45] Unexpected jump of 1664.7% in value between 2026-09-01 (0.00331) and 2026-10-01 (0.058410000000000004).
+  - [HS46] Unexpected jump of 98.8% in value between 2026-09-01 (7.321340000000001) and 2026-10-01 (0.08575).
+  - [HS50] Unexpected jump of 100.0% in value between 2026-09-01 (0.01701) and 2026-10-01 (0.0).
+  - [HS51] Unexpected jump of 97.9% in value between 2026-09-01 (294.453) and 2026-10-01 (582.635).
+  - [HS52] Unexpected jump of 562.0% in value between 2026-09-01 (4869.85224) and 2026-10-01 (32238.702839999998).
+  - [HS53] Unexpected jump of 398.9% in value between 2026-09-01 (28.655880000000003) and 2026-10-01 (142.96).
+  - [HS55] Unexpected jump of 524.3% in value between 2026-09-01 (1.9532399999999999) and 2026-10-01 (12.194659999999999).
+  - [HS57] Unexpected jump of 78.9% in value between 2026-09-01 (988.12495) and 2026-10-01 (208.40404).
+  - [HS58] Unexpected jump of 621.1% in value between 2026-09-01 (1.11592) and 2026-10-01 (8.04661).
+  - [HS60] Unexpected jump of 181.7% in value between 2026-09-01 (21.081619999999997) and 2026-10-01 (59.38586).
+  - [HS65] Unexpected jump of 59.1% in value between 2026-09-01 (2.67013) and 2026-10-01 (1.09322).
+  - [HS66] Unexpected jump of 338.2% in value between 2026-09-01 (0.0010999999999999998) and 2026-10-01 (0.0048200000000000005).
+  - [HS67] Unexpected jump of 60.9% in value between 2026-09-01 (0.7132499999999999) and 2026-10-01 (0.27882).
+  - ... and 10 more
+- **bns/EXPORTS_VOLUME_BY_REGION_PRODUCT**
+  - [CHROME_ORE] Unexpected jump of 52.0% in value between 2026-09-01 (15373.3) and 2026-10-01 (23361.2).
+  - [PIG_IRON] Unexpected jump of 100.0% in value between 2026-09-01 (68.9) and 2026-10-01 (0.0).
+  - [LEAD] Unexpected jump of 57.0% in value between 2026-09-01 (10313.152) and 2026-10-01 (4430.41616).
+  - [SUNFLOWER_OIL] Unexpected jump of 60.0% in value between 2026-09-01 (50276.4442) and 2026-10-01 (80431.75791999999).
+  - [FERTILIZERS] Unexpected jump of 55.5% in value between 2026-09-01 (41081.9697) and 2026-10-01 (63887.507249999995).
+  - [SUNFLOWER_OIL@AKM] Unexpected jump of 78.1% in value between 2026-09-01 (4781.469) and 2026-10-01 (1048.0).
+  - [OIL_PRODUCTS@AKT] Unexpected jump of 175.1% in value between 2026-09-01 (1812.35) and 2026-10-01 (4986.444).
+  - [CHROME_ORE@AKT] Unexpected jump of 52.0% in value between 2026-09-01 (15373.3) and 2026-10-01 (23361.2).
+  - [FERROALLOYS@AKT] Unexpected jump of 97.7% in value between 2026-09-01 (28513.4) and 2026-10-01 (649.888).
+  - [FLOUR@AKT] Unexpected jump of 566.1% in value between 2026-09-01 (2.98) and 2026-10-01 (19.85).
+  - [SUNFLOWER_OIL@AKT] Unexpected jump of 71.1% in value between 2026-09-01 (3197.1) and 2026-10-01 (922.7).
+  - [OIL_PRODUCTS@ALM] Unexpected jump of 54.9% in value between 2026-09-01 (297.11023) and 2026-10-01 (134.01258).
+  - [ALUMINIUM@ALM] Unexpected jump of 250.8% in value between 2026-09-01 (31.386) and 2026-10-01 (110.103).
+  - [LEAD@ALM] Unexpected jump of 59.7% in value between 2026-09-01 (108.77) and 2026-10-01 (43.86).
+  - [SUGAR_WHITE@ALM] Unexpected jump of 100.0% in value between 2026-09-01 (202.5) and 2026-10-01 (0.0).
+  - [SUNFLOWER_OIL@ALM] Unexpected jump of 119.2% in value between 2026-09-01 (598.0) and 2026-10-01 (1311.0).
+  - [FERTILIZERS@ALM] Unexpected jump of 89.5% in value between 2026-09-01 (71.4882) and 2026-10-01 (135.4482).
+  - [OIL_PRODUCTS@ATY] Unexpected jump of 112.5% in value between 2026-09-01 (17434.850000000002) and 2026-10-01 (37044.647).
+  - [SUGAR_WHITE@ATY] Unexpected jump of 183.9% in value between 2026-09-01 (575.0) and 2026-10-01 (1632.5).
+  - [SUNFLOWER_OIL@ATY] Unexpected jump of 89.0% in value between 2026-09-01 (503.205) and 2026-10-01 (951.10911).
+  - ... and 10 more
+- **bns/EXPORTS_VALUE_BY_REGION_HS_SECTION**
+  - [XI] Unexpected jump of 196.3% in value between 2026-09-01 (25499.4286) and 2026-10-01 (75556.33991000004).
+  - [XXI] Unexpected jump of 232.3% in value between 2026-09-01 (12.84855) and 2026-10-01 (42.7).
+  - [OTHER] Unexpected jump of 243.7% in value between 2026-09-01 (262.63519999999994) and 2026-10-01 (902.6684).
+  - [I@AKM] Unexpected jump of 150.0% in value between 2026-09-01 (262.37951999999996) and 2026-10-01 (656.04027).
+  - [III@AKM] Unexpected jump of 85.5% in value between 2026-09-01 (8310.09468) and 2026-10-01 (1207.2).
+  - [V@AKM] Unexpected jump of 492.5% in value between 2026-09-01 (249.28933999999998) and 2026-10-01 (1477.04372).
+  - [VII@AKM] Unexpected jump of 150.6% in value between 2026-09-01 (467.85866999999996) and 2026-10-01 (1172.58338).
+  - [X@AKM] Unexpected jump of 63.5% in value between 2026-09-01 (3.8258) and 2026-10-01 (1.398).
+  - [XI@AKM] Unexpected jump of 50.4% in value between 2026-09-01 (352.283) and 2026-10-01 (174.80095999999998).
+  - [XIII@AKM] Unexpected jump of 59.0% in value between 2026-09-01 (31.335269999999998) and 2026-10-01 (12.83435).
+  - [XV@AKM] Unexpected jump of 83.2% in value between 2026-09-01 (872.8312800000001) and 2026-10-01 (1599.0597200000002).
+  - [XVII@AKM] Unexpected jump of 1147.7% in value between 2026-09-01 (37.34561) and 2026-10-01 (465.94454).
+  - [XVIII@AKM] Unexpected jump of 57.4% in value between 2026-09-01 (347.16772999999995) and 2026-10-01 (147.74002000000002).
+  - [XX@AKM] Unexpected jump of 84.9% in value between 2026-09-01 (27.43793) and 2026-10-01 (4.15676).
+  - [TOTAL@AKT] Unexpected jump of 50.9% in value between 2026-09-01 (91544.01669000002) and 2026-10-01 (44932.576709999994).
+  - [I@AKT] Unexpected jump of 100.0% in value between 2026-09-01 (58.077) and 2026-10-01 (0.0).
+  - [III@AKT] Unexpected jump of 73.2% in value between 2026-09-01 (4047.20778) and 2026-10-01 (1086.61548).
+  - [X@AKT] Unexpected jump of 96.4% in value between 2026-09-01 (0.38062) and 2026-10-01 (0.01384).
+  - [XV@AKT] Unexpected jump of 95.1% in value between 2026-09-01 (43238.11999) and 2026-10-01 (2102.0737).
+  - [XVI@AKT] Unexpected jump of 73.4% in value between 2026-09-01 (987.3575000000001) and 2026-10-01 (262.51018999999997).
+  - ... and 10 more
+- **bns/EXPORTS_VOLUME_BY_REGION_HS_SECTION**
+  - [XI] Unexpected jump of 241.5% in value between 2026-09-01 (11120.432640000005) and 2026-10-01 (37977.09815000001).
+  - [XIV] Unexpected jump of 162.6% in value between 2026-09-01 (110.73455000000004) and 2026-10-01 (290.78752000000003).
+  - [XVIII] Unexpected jump of 60.7% in value between 2026-09-01 (142.48663999999988) and 2026-10-01 (55.98612).
+  - [XXI] Unexpected jump of 77.9% in value between 2026-09-01 (0.4386) and 2026-10-01 (0.097).
+  - [III@AKM] Unexpected jump of 83.8% in value between 2026-09-01 (6471.091) and 2026-10-01 (1048.0).
+  - [VII@AKM] Unexpected jump of 122.3% in value between 2026-09-01 (394.51221) and 2026-10-01 (877.1824399999999).
+  - [X@AKM] Unexpected jump of 50.1% in value between 2026-09-01 (42.08623) and 2026-10-01 (21.0).
+  - [XI@AKM] Unexpected jump of 50.5% in value between 2026-09-01 (131.76) and 2026-10-01 (65.272).
+  - [XVII@AKM] Unexpected jump of 3590.8% in value between 2026-09-01 (2.15733) and 2026-10-01 (79.62176000000001).
+  - [XX@AKM] Unexpected jump of 89.6% in value between 2026-09-01 (3.8335299999999997) and 2026-10-01 (0.4001).
+  - [I@AKT] Unexpected jump of 100.0% in value between 2026-09-01 (60.594) and 2026-10-01 (0.0).
+  - [III@AKT] Unexpected jump of 70.0% in value between 2026-09-01 (3444.057) and 2026-10-01 (1033.092).
+  - [VI@AKT] Unexpected jump of 221.9% in value between 2026-09-01 (926.8679999999999) and 2026-10-01 (2983.4696599999997).
+  - [VII@AKT] Unexpected jump of 395.9% in value between 2026-09-01 (22.04791) and 2026-10-01 (109.32825000000001).
+  - [IX@AKT] Unexpected jump of 99.4% in value between 2026-09-01 (0.0865) and 2026-10-01 (0.00056).
+  - [X@AKT] Unexpected jump of 100.0% in value between 2026-09-01 (0.5376000000000001) and 2026-10-01 (0.00021).
+  - [XV@AKT] Unexpected jump of 96.4% in value between 2026-09-01 (28861.287729999993) and 2026-10-01 (1046.2912400000002).
+  - [XVI@AKT] Unexpected jump of 86.0% in value between 2026-09-01 (16.091890000000003) and 2026-10-01 (2.2508200000000005).
+  - [XVII@AKT] Unexpected jump of 430.9% in value between 2026-09-01 (17.6043) and 2026-10-01 (93.46436999999999).
+  - [XVIII@AKT] Unexpected jump of 213.7% in value between 2026-09-01 (0.79342) and 2026-10-01 (2.4891699999999997).
+  - ... and 10 more
+- **bns/RESOURCE_USE_YTD**
+  - [akkumulyatory_elektricheskie_nikelkadmievye_nikelgidridnye_litievoionnye_litievopol_76e093.DOM] Unexpected jump of 54.7% in own-period contribution between 2026-09-01 (57932.0) and 2026-10-01 (89624.0).
+  - [akkumulyatory_elektricheskie_nikelkadmievye_nikelgidridnye_litievoionnye_litievopol_76e093.EXP] Unexpected jump of 57.9% in own-period contribution between 2026-09-01 (104093.0) and 2026-10-01 (43835.0).
+  - [akkumulyatory_elektricheskie_svintsovokislotnye_krome_akkumulyatorov_svintsovokislo_49b361.EXP] Unexpected jump of 98.0% in own-period contribution between 2026-09-01 (1812.0) and 2026-10-01 (36.0).
+  - [aminosmoly_prochie_smoly_fenolnye_i_poliuretany_v_pervichnykh_formakh_tonn.EXP] Unexpected jump of 154.7% in own-period contribution between 2026-09-01 (93.38999999999987) and 2026-10-01 (237.89900000000011).
+  - [antibiotiki_kg.EXP] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (32.730000000000004) and 2026-10-01 (0.0).
+  - [antibiotiki_kg.PROD] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (63.0) and 2026-10-01 (0.0).
+  - [asbest_tonn.DOM] Unexpected jump of 370.9% in own-period contribution between 2026-09-01 (-1313.25) and 2026-10-01 (-6183.499999999998).
+  - [asbest_tonn.IMP] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (2144.999999999998) and 2026-10-01 (0.0).
+  - [avtomobili_dlya_perevozki_desyati_ili_bolee_chelovek_shtuk.DOM] Unexpected jump of 82.6% in own-period contribution between 2026-09-01 (178.0) and 2026-10-01 (325.0).
+  - [avtomobili_dlya_perevozki_desyati_ili_bolee_chelovek_shtuk.PROD] Unexpected jump of 107.0% in own-period contribution between 2026-09-01 (143.0) and 2026-10-01 (296.0).
+  - [avtomobili_dlya_perevozki_desyati_ili_bolee_chelovek_shtuk.RES] Unexpected jump of 82.1% in own-period contribution between 2026-09-01 (179.0) and 2026-10-01 (326.0).
+  - [avtomobili_dlya_perevozki_desyati_ili_bolee_chelovek_shtuk.USE] Unexpected jump of 82.1% in own-period contribution between 2026-09-01 (179.0) and 2026-10-01 (326.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.DOM] Unexpected jump of 111.0% in own-period contribution between 2026-09-01 (-15359.0) and 2026-10-01 (1692.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.EXP] Unexpected jump of 516.7% in own-period contribution between 2026-09-01 (6.0) and 2026-10-01 (37.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.IMP] Unexpected jump of 110.9% in own-period contribution between 2026-09-01 (-15393.0) and 2026-10-01 (1679.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.RES] Unexpected jump of 111.3% in own-period contribution between 2026-09-01 (-15353.0) and 2026-10-01 (1729.0).
+  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.USE] Unexpected jump of 111.3% in own-period contribution between 2026-09-01 (-15353.0) and 2026-10-01 (1729.0).
+  - [avtomobilisamosvaly_dlya_ispolzovaniya_v_usloviyakh_bezdorozhya_shtuk.EXP] Unexpected jump of 100.0% in own-period contribution between 2026-09-01 (3.0) and 2026-10-01 (6.0).
+  - [banki_dlya_konservirovaniya_probki_kryshki_i_izdeliya_analogichnye_iz_stekla_tys_shtuk.DOM] Unexpected jump of 52.7% in own-period contribution between 2026-09-01 (3960.885000000002) and 2026-10-01 (6049.195).
+  - [banki_dlya_konservirovaniya_probki_kryshki_i_izdeliya_analogichnye_iz_stekla_tys_shtuk.EXP] Unexpected jump of 85.1% in own-period contribution between 2026-09-01 (194.08399999999983) and 2026-10-01 (28.99699999999939).
+  - ... and 10 more
+- **bns/REGIONAL_PRODUCT_BALANCE**
+  - [ALUMINIUM.EXP@ALM] Unexpected jump of 250.8% in value between 2026-09-01 (31.386) and 2026-10-01 (110.103).
+  - [ALUMINIUM.APPARENT_USE@AST] Unexpected jump of 115.3% in value between 2026-09-01 (-228.962) and 2026-10-01 (-492.995).
+  - [ALUMINIUM.IMP@KRG] Unexpected jump of 51.7% in value between 2026-09-01 (371.742) and 2026-10-01 (179.652).
+  - [ALUMINIUM.APPARENT_USE@KRG] Unexpected jump of 51.7% in value between 2026-09-01 (328.742) and 2026-10-01 (158.652).
+  - [ALUMINIUM.APPARENT_USE@PVL] Unexpected jump of 141.4% in value between 2026-09-01 (1786.199) and 2026-10-01 (4311.477).
+  - [ALUMINIUM.IMP@SHM] Unexpected jump of 100.0% in value between 2026-09-01 (20.0) and 2026-10-01 (0.0).
+  - [ALUMINIUM.EXP@SKO] Unexpected jump of 100.0% in value between 2026-09-01 (109.963) and 2026-10-01 (0.0).
+  - [ALUMINIUM.APPARENT_USE@SKO] Unexpected jump of 612.2% in value between 2026-09-01 (-17.963) and 2026-10-01 (92.0).
+  - [ALUMINIUM.APPARENT_USE] Unexpected jump of 745.8% in value between 2026-09-01 (323.851) and 2026-10-01 (2739.187).
+  - [CEMENT.EXP@KRG] Unexpected jump of 98.6% in value between 2026-09-01 (764.1) and 2026-10-01 (1517.822).
+  - [CEMENT.IMP@KRG] Unexpected jump of 100.0% in value between 2026-09-01 (60.0) and 2026-10-01 (0.0).
+  - [CEMENT.EXP@SHM] Unexpected jump of 70.2% in value between 2026-09-01 (9747.4) and 2026-10-01 (2901.7).
+  - [CHROME_ORE.EXP@AKT] Unexpected jump of 52.0% in value between 2026-09-01 (15373.3) and 2026-10-01 (23361.2).
+  - [CHROME_ORE.IMP@AKT] Unexpected jump of 100.0% in value between 2026-09-01 (1889.26) and 2026-10-01 (0.0).
+  - [CHROME_ORE.EXP] Unexpected jump of 52.0% in value between 2026-09-01 (15373.3) and 2026-10-01 (23361.2).
+  - [CHROME_ORE.IMP] Unexpected jump of 99.0% in value between 2026-09-01 (1909.26) and 2026-10-01 (20.0).
+  - [COAL.IMP@ALM] Unexpected jump of 100.0% in value between 2026-09-01 (1.958) and 2026-10-01 (0.0).
+  - [COAL.EXP@KRG] Unexpected jump of 101.9% in value between 2026-09-01 (749697.28) and 2026-10-01 (1513852.318).
+  - [COAL.IMP@PVL] Unexpected jump of 81.5% in value between 2026-09-01 (897.45) and 2026-10-01 (165.785).
+  - [COAL.IMP@ZHM] Unexpected jump of 85.3% in value between 2026-09-01 (1172.3) and 2026-10-01 (172.2).
+  - ... and 8 more
+- **kase/EUROBOND_SPREAD_BY_ISSUE**
+  - [XS1120709826] Unexpected jump of 325.2% in value between 2025-04-01 (23.8) and 2025-05-01 (101.2).
+  - [XS1120709826] Unexpected jump of 72.3% in value between 2025-03-01 (85.8) and 2025-04-01 (23.8).
+  - [XS1120709826] Unexpected jump of 58.5% in value between 2024-06-01 (44.3) and 2024-07-01 (70.2).
+  - [XS1263054519] Unexpected jump of 303.9% in value between 2024-04-01 (-10.3) and 2024-05-01 (21.0).
+  - [XS1263054519] Unexpected jump of 53.8% in value between 2024-03-01 (-22.3) and 2024-04-01 (-10.3).
+  - [XS1263054519] Unexpected jump of 145.2% in value between 2024-01-01 (-10.4) and 2024-02-01 (-25.5).
+  - [XS1263054519] Unexpected jump of 85.3% in value between 2023-11-01 (-9.5) and 2023-12-01 (-17.6).
+  - [XS1263054519] Unexpected jump of 55.4% in value between 2023-10-01 (-21.3) and 2023-11-01 (-9.5).
+  - [XS1263054519] Unexpected jump of 70.1% in value between 2023-09-01 (-71.2) and 2023-10-01 (-21.3).
+  - [XS1120709826] Unexpected jump of 77.9% in value between 2023-05-01 (89.2) and 2023-06-01 (158.7).
+  - [XS1263054519] Unexpected jump of 75.0% in value between 2023-05-01 (-59.9) and 2023-06-01 (-104.8).
+  - [XS1120709669] Unexpected jump of 64.8% in value between 2023-04-01 (-55.7) and 2023-05-01 (-91.8).
+  - [XS1263054519] Unexpected jump of 181.2% in value between 2023-04-01 (-21.3) and 2023-05-01 (-59.9).
+  - [XS1120709669] Unexpected jump of 257.3% in value between 2023-03-01 (35.4) and 2023-04-01 (-55.7).
+  - [XS1263054519] Unexpected jump of 169.4% in value between 2023-03-01 (30.7) and 2023-04-01 (-21.3).
+  - [XS1120709669] Unexpected jump of 64.7% in value between 2023-02-01 (100.2) and 2023-03-01 (35.4).
+  - [XS1120709826] Unexpected jump of 101.7% in value between 2023-02-01 (94.8) and 2023-03-01 (191.2).
+  - [XS1263054519] Unexpected jump of 68.3% in value between 2023-02-01 (96.8) and 2023-03-01 (30.7).
+  - [XS1120709669] Unexpected jump of 427.4% in value between 2023-01-01 (19.0) and 2023-02-01 (100.2).
+  - [XS1263054519] Unexpected jump of 310.2% in value between 2023-01-01 (23.6) and 2023-02-01 (96.8).
+  - ... and 10 more
+- **wb/WDI_KAZ**
+  - [SM.POP.RHCR.EA] Unexpected jump of 93.4% in value between 2024-12-31 (65833.0) and 2025-12-31 (4377.0).
+  - [GOV_WGI_CC_EST] Unexpected jump of 263.5% in value between 2024-12-31 (-0.072109) and 2025-12-31 (-0.2620996).
+  - [MS.MIL.MPRT.KD] Unexpected jump of 96.1% in value between 2024-12-31 (460000000.0) and 2025-12-31 (18000000.0).
+  - [CM.MKT.INDX.ZG] Unexpected jump of 69.9% in value between 2024-12-31 (16.1362517595472) and 2025-12-31 (4.85404599094903).
+  - [FM.AST.CGOV.ZG.M3] Unexpected jump of 177.9% in value between 2024-12-31 (4.37221648113181) and 2025-12-31 (-3.4053682175052).
+  - [NY.TRF.NCTR.CD] Unexpected jump of 191.4% in value between 2024-12-31 (184159683.770024) and 2025-12-31 (-168397067.183587).
+  - [NY.TRF.NCTR.CN] Unexpected jump of 201.6% in value between 2024-12-31 (86363985700.0) and 2025-12-31 (-87740765900.0).
+  - [NV.IND.TOTL.KD.ZG] Unexpected jump of 76.5% in value between 2024-12-31 (5.38221496349864) and 2025-12-31 (9.50000000028746).
+  - [NE.IMP.GNFS.KD.ZG] Unexpected jump of 328.6% in value between 2024-12-31 (2.10000000093974) and 2025-12-31 (9.00000000020886).
+  - [NE.GDI.FTOT.KD.ZG] Unexpected jump of 60.0% in value between 2024-12-31 (6.50000000078856) and 2025-12-31 (10.399999999509).
+  - [NE.GDI.TOTL.KD.ZG] Unexpected jump of 117.9% in value between 2024-12-31 (5.59999999944529) and 2025-12-31 (12.1999999995854).
+  - [NE.CON.GOVT.KD.ZG] Unexpected jump of 240.0% in value between 2024-12-31 (0.999999999903054) and 2025-12-31 (3.39999999879055).
+  - [NE.EXP.GNFS.KD.ZG] Unexpected jump of 533.3% in value between 2024-12-31 (0.299999999675563) and 2025-12-31 (1.89999999979416).
+  - [NV.AGR.TOTL.KD.ZG] Unexpected jump of 58.4% in value between 2024-12-31 (13.699999996309) and 2025-12-31 (5.70000000089917).
+  - [DT.NFL.PRVT.CD] Unexpected jump of 1384.3% in value between 2024-12-31 (633128000.0) and 2025-12-31 (9397226000.0).
+  - [DT.NFL.PROP.CD] Unexpected jump of 78.9% in value between 2024-12-31 (143558000.0) and 2025-12-31 (256889000.0).
+  - [DT.NFL.OFFT.CD] Unexpected jump of 106.3% in value between 2024-12-31 (1493537922.8) and 2025-12-31 (-94751871.2).
+  - [DT.NFL.PCBK.CD] Unexpected jump of 815.6% in value between 2024-12-31 (579027000.0) and 2025-12-31 (5301733000.0).
+  - [DT.NFL.PBND.CD] Unexpected jump of 4391.0% in value between 2024-12-31 (-89457000.0) and 2025-12-31 (3838604000.0).
+  - [DT.NFL.BOND.CD] Unexpected jump of 6313.2% in value between 2024-12-31 (-89457000.0) and 2025-12-31 (5558144000.0).
+  - ... and 10 more
+- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS**
+  - [AGKK.BORROWINGS] Unexpected jump of 156.6% in value between 2026-06-30 (87.509025) and 2026-09-30 (224.549057).
+  - [BRKZ.DEBT_SECURITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.EQUITY] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.FIN_LEASE] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.GOV_SUBSIDIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.LOANS_BANKS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.LOANS_CUSTOMERS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.PARENT_LOANS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.TOTAL_ASSETS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.TOTAL_LIABILITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.CUSTOMER_FUNDS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.DEBT_SECURITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.EQUITY] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.FIN_LEASE] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.GOV_LOANS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.GOV_SUBSIDIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.LOANS_BANKS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.LOANS_CUSTOMERS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.TOTAL_ASSETS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.TOTAL_LIABILITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - ... and 10 more
+- **krem/TARIFF_DECISIONS**
+  - records by source: {'documents': 3597, 'news': 90, 'electricity caps': 20, 'gas caps': 202}
+  - documents skipped by reason: {'estimate_only': 4, 'kazakh': 72, 'no_date': 165, 'no_service': 15, 'not_a_decision': 723, 'out_of_scope': 57}
+- **nbk/NBK_OPEN_POSITION**
+  - [REVERSE_REPO.AVG] Unexpected jump of 668.5% in value between 2024-11-01 (0.4767) and 2024-12-01 (3.6633).
+  - [REVERSE_REPO.AVG] Unexpected jump of 100.0% in value between 2024-07-01 (1.3873) and 2024-08-01 (0.0).
+- **minfin/RESOURCE_PAYMENTS_YTD**
+  - [OIL_SECTOR_NF] Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+  - [OIL_SECTOR_NF] Unexpected jump of 61.6% in own-period contribution between 2026-06-01 (1003358.5761000001) and 2026-09-01 (1621622.1338999998).
+  - [OIL_TOTAL] Gap of 92 days between 2026-06-01 and 2026-09-01 is outside expected range for frequency=monthly (25-40d).
+- **bns/LIVESTOCK_PRODUCTION_MONTHLY**
+  - [MEAT_LIVE@KRG] Unexpected jump of 51.5% in value between 2026-09-01 (13.880315) and 2026-10-01 (6.730964).
+  - [MEAT_LIVE@ULT] Unexpected jump of 50.1% in value between 2026-09-01 (3.65158) and 2026-10-01 (1.82148).
+  - [MEAT_LIVE.CATTLE@KRG] Unexpected jump of 54.1% in value between 2026-09-01 (6.231549) and 2026-10-01 (2.859882).
+  - [MEAT_LIVE.CATTLE@KST] Unexpected jump of 57.4% in value between 2026-09-01 (3.62414) and 2026-10-01 (1.545416).
+  - [MEAT_LIVE.CATTLE@PVL] Unexpected jump of 56.3% in value between 2026-09-01 (2.725173) and 2026-10-01 (4.260532).
+  - [MEAT_LIVE.CATTLE@SKO] Unexpected jump of 53.6% in value between 2026-09-01 (4.763666) and 2026-10-01 (2.209922).
+  - [MEAT_LIVE.HORSES@ABY] Unexpected jump of 53.9% in value between 2026-09-01 (6.70057) and 2026-10-01 (3.089631).
+  - [MEAT_LIVE.HORSES@KRG] Unexpected jump of 59.8% in value between 2026-09-01 (3.284514) and 2026-10-01 (1.320083).
+  - [MEAT_LIVE.HORSES@SKO] Unexpected jump of 59.5% in value between 2026-09-01 (2.256513) and 2026-10-01 (0.913627).
+  - [MEAT_LIVE.HORSES@TRK] Unexpected jump of 57.2% in value between 2026-09-01 (4.033) and 2026-10-01 (6.33966).
+  - [MEAT_LIVE.HORSES@ULT] Unexpected jump of 61.5% in value between 2026-09-01 (1.7724) and 2026-10-01 (0.6824).
+  - [MEAT_LIVE.POULTRY@AKT] Unexpected jump of 423.5% in value between 2026-09-01 (0.0017) and 2026-10-01 (0.0089).
+  - [MEAT_LIVE.POULTRY@KZL] Unexpected jump of 107.2% in value between 2026-09-01 (0.004499) and 2026-10-01 (0.009324).
+  - [MEAT_LIVE.POULTRY@ZHT] Unexpected jump of 1928.6% in value between 2026-09-01 (0.0098) and 2026-10-01 (0.1988).
+  - [MEAT_LIVE.SHEEP_GOATS@ALM] Unexpected jump of 65.1% in value between 2026-09-01 (5.433699) and 2026-10-01 (1.89695).
+  - [MEAT_LIVE.SHEEP_GOATS@KRG] Unexpected jump of 77.1% in value between 2026-09-01 (2.562983) and 2026-10-01 (0.587103).
+  - [MEAT_LIVE.SHEEP_GOATS@SKO] Unexpected jump of 58.3% in value between 2026-09-01 (0.708896) and 2026-10-01 (0.295785).
+  - [EGGS@ULT] Unexpected jump of 69.1% in value between 2026-08-01 (1.55349) and 2026-09-01 (2.62729).
+  - [MEAT_LIVE@ALM] Unexpected jump of 61.5% in value between 2026-08-01 (19.201019) and 2026-09-01 (31.009035).
+  - [MEAT_LIVE@KRG] Unexpected jump of 74.0% in value between 2026-08-01 (7.977067) and 2026-09-01 (13.880315).
+  - ... and 9 more
+- **bns/FUEL_PRICES_BY_CITY**
+  - [DIESEL_WINTER@ABY] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@AKM] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@AKT] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@AST] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@ATY] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@KRG] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@KST] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@MNG] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@PVL] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@SKO] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@ULT] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@VKO] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER@ZKO] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [DIESEL_WINTER] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+  - [AI92@ULT] Gap of 92 days between 2026-07-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
+  - [AI98@ABY] Gap of 61 days between 2026-08-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
+  - [AI98@AKM] Gap of 61 days between 2026-08-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
+  - [AI98@AKT] Gap of 61 days between 2026-08-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
+  - [AI98@ALA] Gap of 61 days between 2026-08-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
+  - [AI98@ALM] Gap of 61 days between 2026-08-01 and 2026-10-01 is outside expected range for frequency=monthly (25-40d).
+  - ... and 10 more
+- **bns/EXPORTS**
+  - Unexpected jump of 58.4% in value between 2026-05-01 (6275515.3020300055) and 2026-06-01 (9939726.718930013).
+- **bns/FUEL_PRICE_DIESEL_WINTER**
+  - Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
+
+## Per-dataset results
+
+- **bns/GDP_REAL** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/CPI** — fetch+validate+process: ok (downloaded=431, processed=431, warnings=3)
+- **bns/UNEMPLOYMENT** — fetch+validate+process: ok (downloaded=103, processed=103)
+- **bns/IMPORTS** — fetch+validate+process: ok (downloaded=142, processed=142)
+- **bns/GDP_PER_CAPITA** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/GDP_DEFLATOR** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/GFCF** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=3)
+- **bns/GFCF_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=1)
+- **bns/NET_EXPORTS** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=14)
+- **bns/HOUSEHOLD_CONSUMPTION** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=2)
+- **bns/COMPENSATION_EMPLOYEES** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/AVG_WAGE** — fetch+validate+process: ok (downloaded=14, processed=14)
+- **bns/GDP_INCOME_METHOD** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/GROSS_OUTPUT** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/TAXES_ON_PRODUCTS** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=3)
+- **bns/NET_TAXES_ON_PRODUCTS** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=2)
+- **bns/SUBSIDIES** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=6)
+- **bns/INTERMEDIATE_CONSUMPTION** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/GROSS_ACCUMULATION** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=4)
+- **bns/IMPORT_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=1)
+- **bns/EXPORT_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=1)
+- **bns/TOTAL_CONSUMPTION_EXPENDITURE** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=2)
+- **bns/CAPITAL_CONSUMPTION** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/RETAIL_TRADE** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/CONSTRUCTION** — fetch+validate+process: ok (downloaded=10, processed=10)
+- **bns/REAL_WAGE_INDEX** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=1)
+- **bns/BIRTHS_TOTAL** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/DEATHS_TOTAL** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/HOUSING_COMMISSIONED** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **bns/PPI** — fetch+validate+process: ok (downloaded=15, processed=15)
+- **bns/WHOLESALE_TRADE** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=1)
+- **bns/RETAIL_TRADE_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/EMISSIONS** — fetch+validate+process: ok (downloaded=13, processed=13)
+- **bns/FREIGHT_TURNOVER** — fetch+validate+process: ok (downloaded=9, processed=9)
+- **bns/PASSENGER_TURNOVER** — fetch+validate+process: ok (downloaded=3, processed=3)
+- **bns/AGRICULTURE_OUTPUT** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **bns/PER_CAPITA_INCOME** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/REAL_INCOME_INDEX** — fetch+validate+process: ok (downloaded=25, processed=25)
+- **bns/TELECOM_SERVICES** — fetch+validate+process: ok (downloaded=9, processed=9)
+- **bns/DOCTORS_TOTAL** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **bns/ENERGY_INTENSITY** — fetch+validate+process: ok (downloaded=11, processed=11)
+- **bns/ENERGY_CONSUMPTION** — fetch+validate+process: ok (downloaded=11, processed=11)
+- **bns/FINAL_ENERGY_CONSUMPTION** — fetch+validate+process: ok (downloaded=35, processed=35)
+- **bns/RENEWABLE_ENERGY_SHARE** — fetch+validate+process: ok (downloaded=5, processed=5)
+- **bns/POVERTY_HEADCOUNT** — fetch+validate+process: ok (downloaded=15, processed=15, warnings=1)
+- **bns/MIGRATION_ARRIVALS** — fetch+validate+process: ok (downloaded=25, processed=25, warnings=1)
+- **bns/MIGRATION_DEPARTURES** — fetch+validate+process: ok (downloaded=25, processed=25)
+- **bns/LABOR_PRODUCTIVITY** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/TOURISM_VALUE_ADDED** — fetch+validate+process: ok (downloaded=13, processed=13, warnings=8)
+- **bns/TOURISM_GDP_SHARE** — fetch+validate+process: ok (downloaded=13, processed=13, warnings=4)
+- **bns/TOURISM_EMPLOYMENT** — fetch+validate+process: ok (downloaded=13, processed=13, warnings=4)
+- **bns/TOURISM_EMPLOYMENT_SHARE** — fetch+validate+process: ok (downloaded=11, processed=11, warnings=3)
+- **bns/TOURISM_INBOUND_CONSUMPTION** — fetch+validate+process: ok (downloaded=13, processed=13, warnings=9)
+- **bns/TOURISM_OUTBOUND_CONSUMPTION** — fetch+validate+process: ok (downloaded=13, processed=13, warnings=9)
+- **bns/TOURISM_INBOUND_TRIPS** — fetch+validate+process: ok (downloaded=4, processed=4, warnings=3)
+- **bns/TOURISM_DOMESTIC_TRIPS** — fetch+validate+process: ok (downloaded=4, processed=4, warnings=2)
+- **bns/TOURISM_OUTBOUND_TRIPS** — fetch+validate+process: ok (downloaded=4, processed=4, warnings=2)
+- **bns/TOURISM_INBOUND_NIGHTS** — fetch+validate+process: ok (downloaded=4, processed=4, warnings=3)
+- **bns/LIFE_EXPECTANCY** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/CRUDE_BIRTH_RATE** — fetch+validate+process: ok (downloaded=24, processed=24, warnings=1)
+- **bns/TOTAL_FERTILITY_RATE** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/CRUDE_DEATH_RATE** — fetch+validate+process: ok (downloaded=24, processed=24, warnings=1)
+- **bns/INFANT_MORTALITY_RATE** — fetch+validate+process: ok (downloaded=24, processed=24, warnings=1)
+- **bns/UNDER5_MORTALITY_RATE** — fetch+validate+process: ok (downloaded=13, processed=13)
+- **bns/STILLBIRTH_RATE** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **bns/INNOVATION_EXPENDITURE** — fetch+validate+process: ok (downloaded=4, processed=4)
+- **bns/ORGANIZATIONS_USING_COMPUTERS** — fetch+validate+process: ok (downloaded=21, processed=21, warnings=1)
+- **bns/COMPUTERS_IN_ORGANIZATIONS** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=1)
+- **bns/COMPUTERS_INTERNET_CONNECTED** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=2)
+- **bns/WORKERS_USING_COMPUTERS** — fetch+validate+process: ok (downloaded=20, processed=20, warnings=2)
+- **bns/WORKERS_USING_INTERNET** — fetch+validate+process: ok (downloaded=20, processed=20, warnings=2)
+- **bns/ECOMMERCE_RETAIL_ORDERS** — fetch+validate+process: ok (downloaded=4, processed=4, warnings=1)
+- **bns/ECOMMERCE_SERVICES_VALUE** — fetch+validate+process: ok (downloaded=4, processed=4)
+- **bns/DOCTORS_PER_10K** — fetch+validate+process: ok (downloaded=10, processed=10)
+- **bns/HOSPITAL_BEDS** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **bns/HOSPITAL_BEDS_PER_10K** — fetch+validate+process: ok (downloaded=10, processed=10)
+- **bns/SME_GDP_SHARE** — fetch+validate+process: ok (downloaded=21, processed=21, warnings=2)
+- **bns/SMALL_BUSINESS_GDP_SHARE** — fetch+validate+process: ok (downloaded=21, processed=21, warnings=1)
+- **bns/MEDIUM_BUSINESS_GDP_SHARE** — fetch+validate+process: ok (downloaded=21, processed=21, warnings=1)
+- **bns/SMALL_BUSINESS_VALUE_ADDED** — fetch+validate+process: ok (downloaded=21, processed=21, warnings=1)
+- **bns/MEDIUM_BUSINESS_VALUE_ADDED** — fetch+validate+process: ok (downloaded=21, processed=21, warnings=2)
+- **bns/HOUSING_INVESTMENT** — fetch+validate+process: ok (downloaded=13, processed=13)
+- **bns/ICT_SPECIALISTS** — fetch+validate+process: ok (downloaded=10, processed=10)
+- **bns/GRADUATES_HIRED** — fetch+validate+process: ok (downloaded=25, processed=25, warnings=2)
+- **bns/OIL_PRODUCTION** — fetch+validate+process: ok (downloaded=167, processed=167)
+- **bns/OIL_PRODUCTION_ANNUAL** — fetch+validate+process: ok (downloaded=35, processed=35)
+- **bns/OIL_PRODUCTION_EI** — fetch+validate+process: ok (downloaded=41, processed=41)
+- **bns/REFINED_PRODUCTS_OUTPUT** — fetch+validate+process: ok (downloaded=155, processed=155, warnings=1)
+- **bns/GASOLINE_OUTPUT** — fetch+validate+process: ok (downloaded=155, processed=155, warnings=1)
+- **bns/DIESEL_OUTPUT** — fetch+validate+process: ok (downloaded=143, processed=143, warnings=2)
+- **bns/JET_FUEL_OUTPUT** — fetch+validate+process: ok (downloaded=95, processed=95, warnings=6)
+- **bns/FUEL_OIL_OUTPUT** — fetch+validate+process: ok (downloaded=155, processed=155, warnings=1)
+- **bns/REFINING_RATIO** — fetch+validate+process: ok (downloaded=155, processed=155, warnings=2)
+- **bns/INVESTMENT_OIL_GAS** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=2)
+- **bns/INVESTMENT_OIL_GAS_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=20, processed=20, warnings=4)
+- **bns/EMPLOYEES_OIL_GAS** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/EMPLOYEES_OIL_GAS_QUARTERLY** — fetch+validate+process: ok (downloaded=46, processed=46)
+- **bns/PPI_OIL_EXTRACTION_MOM** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/PPI_OIL_EXTRACTION_YOY** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/PPI_OIL_EXTRACTION_DEC_ANNUAL** — fetch+validate+process: ok (downloaded=34, processed=34, warnings=9)
+- **bns/PPI_OIL_EXTRACTION_AVG_ANNUAL** — fetch+validate+process: ok (downloaded=28, processed=28, warnings=5)
+- **bns/GAS_PRODUCTION** — fetch+validate+process: ok (downloaded=155, processed=155, warnings=1)
+- **bns/GAS_PRODUCTION_ASSOCIATED** — fetch+validate+process: ok (downloaded=143, processed=143, warnings=3)
+- **bns/INDUSTRIAL_OUTPUT** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/INDUSTRIAL_PRODUCTION_INDEX** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **bns/MINING_OUTPUT** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/MANUFACTURING_OUTPUT** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/INVESTMENT_FIXED_CAPITAL** — fetch+validate+process: ok (downloaded=9, processed=9, warnings=2)
+- **bns/INVESTMENT_INDEX** — fetch+validate+process: ok (downloaded=9, processed=9)
+- **bns/RETAIL_TRADE_MONTHLY** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/WHOLESALE_TRADE_MONTHLY** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/RETAIL_TRADE_INDEX_MONTHLY** — fetch+validate+process: ok (downloaded=130, processed=130, warnings=1)
+- **bns/RETAIL_TRADE_INDEX_FOOD_MONTHLY** — fetch+validate+process: ok (downloaded=130, processed=130, warnings=1)
+- **bns/RETAIL_TRADE_INDEX_NONFOOD_MONTHLY** — fetch+validate+process: ok (downloaded=130, processed=130, warnings=4)
+- **bns/RETAIL_TRADE_INDEX_YTD** — fetch+validate+process: ok (downloaded=130, processed=130, warnings=1)
+- **bns/WHOLESALE_TRADE_INDEX_MONTHLY** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/CONSTRUCTION_OUTPUT** — fetch+validate+process: ok (downloaded=8, processed=8, warnings=3)
+- **bns/CONSTRUCTION_INDEX** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **bns/LABOR_FORCE** — fetch+validate+process: ok (downloaded=3, processed=3)
+- **bns/LABOR_FORCE_PARTICIPATION_RATE** — fetch+validate+process: ok (downloaded=3, processed=3)
+- **bns/EMPLOYED_QUARTERLY** — fetch+validate+process: ok (downloaded=3, processed=3)
+- **bns/UNEMPLOYED_PERSONS** — fetch+validate+process: ok (downloaded=3, processed=3)
+- **bns/YOUTH_UNEMPLOYMENT_RATE** — fetch+validate+process: ok (downloaded=3, processed=3)
+- **bns/LONG_TERM_UNEMPLOYMENT_RATE** — fetch+validate+process: ok (downloaded=3, processed=3)
+- **bns/AVG_WAGE_QUARTERLY** — fetch+validate+process: ok (downloaded=41, processed=41)
+- **bns/REAL_WAGE_INDEX_QUARTERLY** — fetch+validate+process: ok (downloaded=33, processed=33)
+- **bns/FREIGHT_TURNOVER_MONTHLY** — fetch+validate+process: ok (downloaded=7, processed=7, warnings=1)
+- **bns/PASSENGER_TURNOVER_MONTHLY** — fetch+validate+process: ok (downloaded=71, processed=71, warnings=1)
+- **bns/FREIGHT_CARRIED** — fetch+validate+process: ok (downloaded=7, processed=7, warnings=1)
+- **bns/PASSENGERS_CARRIED** — fetch+validate+process: ok (downloaded=7, processed=7, warnings=1)
+- **bns/GINI_COEFFICIENT** — fetch+validate+process: ok (downloaded=58, processed=58, warnings=2)
+- **bns/DECILE_INCOME_RATIO** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **bns/POVERTY_DEPTH** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **bns/POVERTY_SEVERITY** — fetch+validate+process: ok (downloaded=16, processed=16, warnings=1)
+- **bns/CORE_CPI_YOY_EX3** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/CORE_CPI_MOM_EX3** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/CORE_CPI_YOY_EX7** — fetch+validate+process: ok (downloaded=47, processed=47)
+- **bns/CORE_CPI_MOM_EX7** — fetch+validate+process: ok (downloaded=47, processed=47)
+- **bns/AVG_WAGE_MINING** — fetch+validate+process: ok (downloaded=41, processed=41)
+- **bns/REAL_WAGE_INDEX_MINING** — fetch+validate+process: ok (downloaded=33, processed=33)
+- **bns/AVG_WAGE_MANUFACTURING** — fetch+validate+process: ok (downloaded=41, processed=41)
+- **bns/REAL_WAGE_INDEX_MANUFACTURING** — fetch+validate+process: ok (downloaded=33, processed=33)
+- **bns/AVG_WAGE_AGRICULTURE** — fetch+validate+process: ok (downloaded=41, processed=41)
+- **bns/REAL_WAGE_INDEX_AGRICULTURE** — fetch+validate+process: ok (downloaded=33, processed=33)
+- **bns/AVG_WAGE_CONSTRUCTION** — fetch+validate+process: ok (downloaded=41, processed=41)
+- **bns/REAL_WAGE_INDEX_CONSTRUCTION** — fetch+validate+process: ok (downloaded=33, processed=33)
+- **bns/AVG_WAGE_FINANCE** — fetch+validate+process: ok (downloaded=41, processed=41)
+- **bns/REAL_WAGE_INDEX_FINANCE** — fetch+validate+process: ok (downloaded=33, processed=33)
+- **bns/AVG_WAGE_EDUCATION** — fetch+validate+process: ok (downloaded=41, processed=41)
+- **bns/REAL_WAGE_INDEX_EDUCATION** — fetch+validate+process: ok (downloaded=33, processed=33)
+- **bns/EXPORT_PRICE_INDEX** — fetch+validate+process: ok (downloaded=5, processed=5)
+- **bns/IMPORT_PRICE_INDEX** — fetch+validate+process: ok (downloaded=5, processed=5)
+- **bns/CPI_YOY** — fetch+validate+process: ok (downloaded=395, processed=395)
+- **bns/CPI_YTD** — fetch+validate+process: ok (downloaded=431, processed=431, warnings=5)
+- **bns/CPI_FOOD** — fetch+validate+process: ok (downloaded=431, processed=431, warnings=2)
+- **bns/CPI_FOOD_YOY** — fetch+validate+process: ok (downloaded=395, processed=395)
+- **bns/CPI_NONFOOD** — fetch+validate+process: ok (downloaded=431, processed=431, warnings=2)
+- **bns/CPI_NONFOOD_YOY** — fetch+validate+process: ok (downloaded=395, processed=395)
+- **bns/CPI_SERVICES** — fetch+validate+process: ok (downloaded=431, processed=431, warnings=3)
+- **bns/CPI_SERVICES_YOY** — fetch+validate+process: ok (downloaded=395, processed=395)
+- **bns/CPI_UTILITIES** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/CPI_UTILITIES_YOY** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/CPI_REGULATED_UTILITIES** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/CPI_REGULATED_UTILITIES_YOY** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/PPI_MONTHLY** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/PPI_YOY_MONTHLY** — fetch+validate+process: ok (downloaded=191, processed=191)
+- **bns/IND_PROD_MONTHLY_YOY** — fetch+validate+process: ok (downloaded=154, processed=154)
+- **bns/IND_PROD_MONTHLY_MOM** — fetch+validate+process: ok (downloaded=154, processed=154, warnings=1)
+- **bns/IND_PROD_YTD_YOY** — fetch+validate+process: ok (downloaded=154, processed=154)
+- **bns/AVG_WAGE_1T_QUARTERLY** — fetch+validate+process: ok (downloaded=47, processed=47)
+- **bns/FIXED_ASSETS_GROSS** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/FIXED_ASSETS_GROSS_START** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=1)
+- **bns/FIXED_ASSETS_NET** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=1)
+- **bns/FIXED_ASSETS_COMMISSIONED** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=1)
+- **bns/FIXED_ASSETS_DEPRECIATION** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=2)
+- **bns/FIXED_ASSETS_WEAR** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/FIXED_ASSETS_RENEWAL** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=1)
+- **bns/HOURS_WORKED** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=1)
+- **bns/HOURS_WORKED_QUARTERLY** — fetch+validate+process: ok (downloaded=42, processed=42)
+- **bns/HOURS_PER_EMPLOYEE** — fetch+validate+process: ok (downloaded=13, processed=13)
+- **bns/GINI_COEFFICIENT_ANNUAL** — fetch+validate+process: ok (downloaded=25, processed=25)
+- **bns/DECILE_INCOME_RATIO_ANNUAL** — fetch+validate+process: ok (downloaded=15, processed=15)
+- **nbk/BASE_RATE** — fetch+validate+process: ok (downloaded=93, processed=93)
+- **nbk/EXCHANGE_RATE** — fetch+validate+process: ok (downloaded=8597, processed=8597, warnings=3)
+- **nbk/EXCHANGE_RATE_AVG** — fetch+validate+process: ok (downloaded=119, processed=119)
+- **nbk/EXCHANGE_RATE_EUR** — fetch+validate+process: ok (downloaded=7260, processed=7260, warnings=3)
+- **nbk/EXCHANGE_RATE_CNY** — fetch+validate+process: ok (downloaded=8015, processed=8015, warnings=4)
+- **nbk/EXCHANGE_RATE_RUB** — fetch+validate+process: ok (downloaded=8597, processed=8597, warnings=3)
+- **nbk/M2** — fetch+validate+process: ok (downloaded=395, processed=395, warnings=2)
+- **nbk/M3** — fetch+validate+process: ok (downloaded=395, processed=395, warnings=2)
+- **nbk/MONETARY_BASE** — fetch+validate+process: ok (downloaded=395, processed=395, warnings=1)
+- **nbk/M0** — fetch+validate+process: ok (downloaded=395, processed=395)
+- **nbk/M1** — fetch+validate+process: ok (downloaded=395, processed=395, warnings=2)
+- **nbk/FX_RESERVES** — fetch+validate+process: ok (downloaded=383, processed=383)
+- **nbk/NATIONAL_FUND_ASSETS** — fetch+validate+process: ok (downloaded=311, processed=311)
+- **nbk/REER** — fetch+validate+process: ok (downloaded=382, processed=382)
+- **nbk/NEER** — fetch+validate+process: ok (downloaded=383, processed=383)
+- **nbk/DEPOSITS_TOTAL** — fetch+validate+process: ok (downloaded=395, processed=395, warnings=2)
+- **nbk/EXTERNAL_DEBT** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **nbk/LENDING_RATE** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **nbk/DEPOSIT_RATE** — fetch+validate+process: ok (downloaded=359, processed=359, warnings=8)
+- **nbk/LOAN_RATE_ISSUED_LEGAL_KZT** — fetch+validate+process: ok (downloaded=335, processed=335, warnings=6)
+- **nbk/LOAN_RATE_ISSUED_INDIVIDUAL_KZT** — fetch+validate+process: ok (downloaded=335, processed=335, warnings=6)
+- **nbk/NATIONAL_FUND_TRANSFERS** — fetch+validate+process: ok (downloaded=34, processed=34, warnings=7)
+- **nbk/KASE_USD_VOLUME** — fetch+validate+process: ok (downloaded=24, processed=24)
+- **nbk/REMITTANCES_SENT** — fetch+validate+process: ok (downloaded=62, processed=62, warnings=1)
+- **nbk/REMITTANCES_RECEIVED** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INFLATION_EXPECTATIONS** — fetch+validate+process: ok (downloaded=130, processed=130, warnings=2)
+- **nbk/BUSINESS_ACTIVITY_INDEX** — fetch+validate+process: ok (downloaded=83, processed=83)
+- **nbk/NON_CASH_PAYMENTS_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CAPITAL_ADEQUACY_RATIO** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NPL_RATIO** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_TO_ECONOMY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FDI_NET_INFLOW** — fetch+validate+process: ok (downloaded=86, processed=86, warnings=54)
+- **nbk/GOV_SECURITIES_MEUKAM** — fetch+validate+process: ok (downloaded=203, processed=203)
+- **nbk/IIP_NET** — fetch+validate+process: ok (downloaded=103, processed=103)
+- **nbk/IIP_ASSETS** — fetch+validate+process: ok (downloaded=23, processed=23)
+- **nbk/IIP_LIABILITIES** — fetch+validate+process: ok (downloaded=23, processed=23)
+- **nbk/CURRENT_ACCOUNT_BALANCE** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=80)
+- **nbk/BOP_GOODS_EXPORTS** — fetch+validate+process: ok (downloaded=106, processed=106)
+- **nbk/BOP_SERVICES_EXPORTS** — fetch+validate+process: ok (downloaded=106, processed=106)
+- **nbk/IIP_PORTFOLIO_LIABILITIES** — fetch+validate+process: ok (downloaded=103, processed=103, warnings=3)
+- **nbk/M3_OTHER_FX_DEPOSITS_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=383, processed=383, warnings=1)
+- **nbk/M3_OTHER_FX_DEPOSITS_NONBANK** — fetch+validate+process: ok (downloaded=383, processed=383, warnings=7)
+- **nbk/BOP_GOODS_BALANCE** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=29)
+- **nbk/BOP_SERVICES_BALANCE** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=10)
+- **nbk/BOP_PRIMARY_INCOME** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=4)
+- **nbk/BOP_SECONDARY_INCOME** — fetch+validate+process: ok (downloaded=106, processed=106, warnings=60)
+- **nbk/EXCHANGE_RATE_CNY_KASE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/KASE_CNY_VOLUME** — fetch+validate+process: ok (downloaded=24, processed=24, warnings=10)
+- **nbk/KASE_EUR_VOLUME** — fetch+validate+process: ok (downloaded=24, processed=24, warnings=4)
+- **nbk/KASE_RUB_VOLUME** — fetch+validate+process: ok (downloaded=24, processed=24, warnings=2)
+- **nbk/PAYMENTS_TOTAL_COUNT** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
+- **nbk/PAYMENT_CARDS_COUNT** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
+- **nbk/CASHLESS_PAYMENTS_COUNT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASH_WITHDRAWALS_COUNT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_COUNT** — fetch+validate+process: ok (downloaded=62, processed=62, warnings=3)
+- **nbk/REMITTANCES_RECEIVED_COUNT** — fetch+validate+process: ok (downloaded=62, processed=62, warnings=1)
+- **nbk/BANK_ROA** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BANK_ROE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PENSION_FUND_ASSETS** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=1)
+- **nbk/INSURANCE_PREMIUMS_GENERAL** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INSURANCE_PREMIUMS_LIFE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PENSION_PAYMENTS** — fetch+validate+process: ok (downloaded=48, processed=48, warnings=7)
+- **nbk/RESERVES_IMPORT_COVER** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/PRODUCTION_VOLUME_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRODUCTION_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/DEMAND_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=87, processed=87)
+- **nbk/DEMAND_EXPECTATIONS_DIFFUSION_INDEX** — fetch+validate+process: ok (downloaded=87, processed=87)
+- **nbk/LOAN_RATE_ACCEPTABLE_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_RATE_ACCEPTABLE_FX** — fetch+validate+process: ok (downloaded=43, processed=43)
+- **nbk/LOAN_TERM_ACCEPTABLE_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOAN_TERM_ACCEPTABLE_FX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INVENTORIES_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/INVENTORIES_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORT_PRICE_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORT_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RAW_MATERIALS_PRICE_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CAPACITY_UTILIZATION** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_DIFFUSION_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OVERDUE_ACCOUNTS_PAYABLE_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OVERDUE_ACCOUNTS_RECEIVABLE_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/OVERDUE_BANK_LOANS_SHARE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/ENTERPRISE_DEBT_BURDEN** — fetch+validate+process: ok (downloaded=27, processed=27)
+- **nbk/EXPORTERS_SHARE** — fetch+validate+process: ok (downloaded=27, processed=27)
+- **nbk/IMPORTERS_SHARE** — fetch+validate+process: ok (downloaded=27, processed=27)
+- **nbk/PAYMENTS_TOTAL_VALUE** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
+- **nbk/CASHLESS_PAYMENTS_VALUE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASH_WITHDRAWALS_VALUE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PAYMENT_CARDS_VALUE** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
+- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT** — fetch+validate+process: ok (downloaded=47, processed=47)
+- **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_FX** — fetch+validate+process: ok (downloaded=47, processed=47)
+- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_KZT** — fetch+validate+process: ok (downloaded=47, processed=47)
+- **nbk/HOUSEHOLD_DEPOSITS_DEMAND_FX** — fetch+validate+process: ok (downloaded=47, processed=47)
+- **nbk/HOUSEHOLD_DEPOSITS_SAVING_KZT** — fetch+validate+process: ok (downloaded=47, processed=47)
+- **nbk/HOUSEHOLD_DEPOSITS_SAVING_FX** — fetch+validate+process: ok (downloaded=47, processed=47)
+- **nbk/LOANS_BUSINESS_KZT** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **nbk/LOANS_BUSINESS_FX** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **nbk/LOANS_INDIVIDUALS_KZT** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **nbk/LOANS_INDIVIDUALS_FX** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **nbk/BANK_LOANS_STB_TOTAL** — fetch+validate+process: ok (downloaded=370, processed=370)
+- **nbk/BANK_LOANS_STB_KZT** — fetch+validate+process: ok (downloaded=370, processed=370)
+- **nbk/BANK_LOANS_STB_FX** — fetch+validate+process: ok (downloaded=370, processed=370)
+- **nbk/BANK_LOANS_STB_SHORT_TERM** — fetch+validate+process: ok (downloaded=370, processed=370, warnings=2)
+- **nbk/BANK_LOANS_STB_LONG_TERM** — fetch+validate+process: ok (downloaded=370, processed=370, warnings=1)
+- **nbk/BANK_LOANS_STB_LEGAL_ENTITIES** — fetch+validate+process: ok (downloaded=370, processed=370)
+- **nbk/BANK_LOANS_STB_INDIVIDUALS** — fetch+validate+process: ok (downloaded=370, processed=370)
+- **nbk/BANK_LOANS_STB_BUSINESS** — fetch+validate+process: ok (downloaded=286, processed=286)
+- **nbk/BANK_LOANS_STB_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=286, processed=286)
+- **nbk/LOANS_MICROFINANCE_INDIVIDUALS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/LOANS_MICROFINANCE_BUSINESS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_LONG_TERM** — fetch+validate+process: ok (downloaded=48, processed=48)
+- **nbk/EXTERNAL_DEBT_SHORT_TERM** — fetch+validate+process: ok (downloaded=103, processed=103)
+- **nbk/PRIVATE_EXTERNAL_DEBT_INTERCOMPANY** — fetch+validate+process: ok (downloaded=48, processed=48)
+- **nbk/PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT** — fetch+validate+process: ok (downloaded=48, processed=48)
+- **nbk/GOLD_BULLION_SALES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_USD** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_SENT_RUB** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_USD** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_KZT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED_RUB** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_GOV_LOANS_LT** — fetch+validate+process: ok (downloaded=27, processed=27)
+- **nbk/EXTERNAL_DEBT_BANKS_LOANS_LT** — fetch+validate+process: ok (downloaded=27, processed=27, warnings=3)
+- **nbk/EXTERNAL_DEBT_BANKS_SECURITIES_LT** — fetch+validate+process: ok (downloaded=27, processed=27, warnings=2)
+- **nbk/EXTERNAL_DEBT_OTHER_SECURITIES_LT** — fetch+validate+process: ok (downloaded=27, processed=27)
+- **nbk/GOV_SECURITIES_SECONDARY_NBK_NOTES** — fetch+validate+process: ok (downloaded=48, processed=48, warnings=19)
+- **nbk/EXCHANGE_RATE_EUR_OTC** — fetch+validate+process: ok (downloaded=48, processed=48)
+- **nbk/EXCHANGE_RATE_RUB_OTC** — fetch+validate+process: ok (downloaded=48, processed=48)
+- **nbk/EXCHANGE_RATE_USD_OTC** — fetch+validate+process: ok (downloaded=48, processed=48)
+- **nbk/FX_OTC_VOLUME_USD** — fetch+validate+process: ok (downloaded=48, processed=48, warnings=1)
+- **nbk/FX_OTC_VOLUME_EUR** — fetch+validate+process: ok (downloaded=48, processed=48, warnings=16)
+- **nbk/FX_OTC_VOLUME_RUB** — fetch+validate+process: ok (downloaded=48, processed=48, warnings=15)
+- **nbk/OFC_NET_FOREIGN_ASSETS** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **nbk/OFC_CLAIMS_ON_NONRESIDENTS** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **nbk/OFC_LIABILITIES_TO_NONRESIDENTS** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM** — fetch+validate+process: ok (downloaded=16, processed=16)
+- **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_CENTRAL_BANK** — fetch+validate+process: ok (downloaded=50, processed=50, warnings=3)
+- **nbk/EXTERNAL_DEBT_BANKS** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_OTHER_SECTORS** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_GOV_GUARANTEED** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_LOANS** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_TRADE_CREDITS** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS** — fetch+validate+process: ok (downloaded=50, processed=50, warnings=1)
+- **nbk/EXTERNAL_DEBT_SDR** — fetch+validate+process: ok (downloaded=50, processed=50, warnings=1)
+- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES** — fetch+validate+process: ok (downloaded=50, processed=50, warnings=5)
+- **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **nbk/RESERVES_AND_NATIONAL_FUND** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **nbk/RESERVES_AND_NF_IMPORT_COVER** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **nbk/RESERVES_AND_NF_GDP_SHARE** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **nbk/NATIONAL_FUND_GDP_SHARE** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **nbk/RESERVE_ASSETS_GDP_SHARE** — fetch+validate+process: ok (downloaded=86, processed=86, warnings=1)
+- **nbk/FINANCIAL_ACCOUNT_BALANCE** — fetch+validate+process: ok (downloaded=86, processed=86, warnings=65)
+- **nbk/BOP_OVERALL_BALANCE_GDP_SHARE** — fetch+validate+process: ok (downloaded=86, processed=86, warnings=74)
+- **nbk/INFLATION_TARGET** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RER_USD** — fetch+validate+process: ok (downloaded=382, processed=382)
+- **nbk/RER_RUB** — fetch+validate+process: ok (downloaded=382, processed=382)
+- **nbk/RER_EUR** — fetch+validate+process: ok (downloaded=382, processed=382)
+- **nbk/RER_CNY** — fetch+validate+process: ok (downloaded=382, processed=382)
+- **nbk/REER_EX_OIL** — fetch+validate+process: ok (downloaded=382, processed=382)
+- **nbk/NEER_EX_OIL** — fetch+validate+process: ok (downloaded=383, processed=383)
+- **minfin/GOV_REVENUE** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **minfin/GOV_EXPENDITURE** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **minfin/GOV_DEBT** — fetch+validate+process: ok (downloaded=32, processed=32, warnings=2)
+- **minfin/GOV_HEALTH_SPENDING** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **minfin/GOV_EDUCATION_SPENDING** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=1)
+- **minfin/GOV_SOCIAL_SPENDING** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **minfin/TAX_REVENUE** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **minfin/CORPORATE_TAX** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **minfin/VAT_REVENUE** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=2)
+- **minfin/GOV_DEFENSE_SPENDING** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=1)
+- **minfin/GOV_GENERAL_SERVICES_SPENDING** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=2)
+- **minfin/GOV_TRANSPORT_SPENDING** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **minfin/GOV_DEBT_SERVICING** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=1)
+- **minfin/NET_BUDGET_LENDING** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=5)
+- **minfin/BUDGET_DEFICIT** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=3)
+- **minfin/NON_OIL_BUDGET_DEFICIT** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=1)
+- **minfin/EXCISE_TAX_REVENUE** — fetch+validate+process: ok (downloaded=12, processed=12)
+- **minfin/GOV_DEBT_DOMESTIC** — fetch+validate+process: ok (downloaded=32, processed=32, warnings=2)
+- **minfin/GOV_DEBT_EXTERNAL** — fetch+validate+process: ok (downloaded=32, processed=32, warnings=2)
+- **minfin/GG_TAXES** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=1)
+- **minfin/GG_SOCIAL_CONTRIBUTIONS** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=12)
+- **minfin/GG_CASH_SURPLUS_DEFICIT** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=21)
+- **minfin/GG_INTEREST** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=12)
+- **minfin/STATE_TAX_REVENUE_YTD** — fetch+validate+process: ok (downloaded=107, processed=107, warnings=33)
+- **minfin/STATE_CIT_YTD** — fetch+validate+process: ok (downloaded=107, processed=107, warnings=29)
+- **minfin/STATE_PIT_YTD** — fetch+validate+process: ok (downloaded=107, processed=107, warnings=7)
+- **minfin/STATE_SOCIAL_TAX_YTD** — fetch+validate+process: ok (downloaded=107, processed=107, warnings=8)
+- **minfin/STATE_VAT_YTD** — fetch+validate+process: ok (downloaded=107, processed=107, warnings=79)
+- **minfin/STATE_EXCISE_YTD** — fetch+validate+process: ok (downloaded=107, processed=107, warnings=11)
+- **minfin/CUSTOMS_DUTIES** — fetch+validate+process: ok (downloaded=161, processed=161, warnings=38)
+- **minfin/GOV_WAGES_EXPENDITURE** — fetch+validate+process: ok (downloaded=160, processed=160, warnings=18)
+- **minfin/GOV_CAPITAL_EXPENDITURE** — fetch+validate+process: ok (downloaded=160, processed=160, warnings=66)
+- **minfin/GOV_PENSIONS_EXPENDITURE** — fetch+validate+process: ok (downloaded=160, processed=160, warnings=5)
+- **minfin/GOV_SUBSIDIES_EXPENDITURE** — fetch+validate+process: ok (downloaded=146, processed=146, warnings=93)
+- **minfin/SUBVENTIONS_REPUBLICAN** — fetch+validate+process: ok (downloaded=5, processed=5, warnings=1)
+- **minfin/LOCAL_GOV_WAGES_EXPENDITURE** — fetch+validate+process: ok (downloaded=139, processed=139, warnings=26)
+- **minfin/LOCAL_GOV_CAPITAL_EXPENDITURE** — fetch+validate+process: ok (downloaded=139, processed=139, warnings=51)
+- **minfin/LOCAL_GOV_SUBSIDIES_EXPENDITURE** — fetch+validate+process: ok (downloaded=139, processed=139, warnings=37)
+- **minfin/NATIONAL_FUND_STABILIZATION_PORTFOLIO** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **minfin/NATIONAL_FUND_SAVINGS_PORTFOLIO** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **minfin/NATIONAL_FUND_SAVINGS_BONDS** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **minfin/NATIONAL_FUND_EQUITIES** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **minfin/NATIONAL_FUND_GOLD** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **minfin/GOV_ACCOUNTS_PAYABLE** — fetch+validate+process: ok (downloaded=9, processed=9, warnings=4)
+- **minfin/GOV_ACCOUNTS_RECEIVABLE** — fetch+validate+process: ok (downloaded=11, processed=11, warnings=2)
+- **minfin/GOV_FINANCIAL_ASSETS_SOLD** — fetch+validate+process: ok (downloaded=17, processed=17, warnings=14)
+- **minfin/GOV_AUDIT_VIOLATIONS_AMOUNT** — fetch+validate+process: ok (downloaded=14, processed=14, warnings=9)
+- **minfin/TAX_ARREARS_TOTAL** — fetch+validate+process: ok (downloaded=8, processed=8, warnings=1)
+- **minfin/PENSION_CONTRIBUTIONS_RECEIVED** — fetch+validate+process: ok (downloaded=3, processed=3)
+- **minfin/PENSION_CONTRIBUTIONS_ARREARS** — fetch+validate+process: ok (downloaded=3, processed=3, warnings=1)
+- **minfin/GOV_PROCUREMENT_TOTAL_VALUE** — fetch+validate+process: ok (downloaded=2, processed=2)
+- **minfin/INDIVIDUAL_INCOME_TAX** — fetch+validate+process: ok (downloaded=10, processed=10)
+- **minfin/STATE_BUDGET_REVENUE** — fetch+validate+process: ok (downloaded=18, processed=18)
+- **minfin/STATE_BUDGET_EXPENDITURE** — fetch+validate+process: ok (downloaded=18, processed=18)
+- **minfin/STATE_BUDGET_DEFICIT** — fetch+validate+process: ok (downloaded=18, processed=18, warnings=5)
+- **minfin/STATE_BUDGET_REVENUE_PLAN** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **minfin/STATE_BUDGET_TAX_REVENUE_PLAN** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **minfin/STATE_BUDGET_EXPENDITURE_PLAN** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **minfin/STATE_BUDGET_DEFICIT_PLAN** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **minfin/REPUBLICAN_BUDGET_REVENUE_PLAN** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **minfin/REPUBLICAN_BUDGET_TAX_REVENUE_PLAN** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **minfin/REPUBLICAN_BUDGET_EXPENDITURE_PLAN** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **minfin/REPUBLICAN_BUDGET_DEFICIT_PLAN** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **minfin/STATE_BUDGET_REVENUE_YTD** — fetch+validate+process: ok (downloaded=169, processed=169, warnings=33)
+- **minfin/STATE_BUDGET_EXPENDITURE_YTD** — fetch+validate+process: ok (downloaded=169, processed=169, warnings=24)
+- **minfin/STATE_BUDGET_DEFICIT_YTD** — fetch+validate+process: ok (downloaded=169, processed=169, warnings=138)
+- **minfin/STATE_NET_BUDGET_LENDING_YTD** — fetch+validate+process: ok (downloaded=167, processed=167, warnings=131)
+- **minfin/STATE_FINANCIAL_ASSETS_BALANCE_YTD** — fetch+validate+process: ok (downloaded=167, processed=167, warnings=109)
+- **minfin/STATE_TRANSFERS_RECEIVED_YTD** — fetch+validate+process: ok (downloaded=167, processed=167, warnings=70)
+- **minfin/STATE_BUDGET_REVENUE_Q** — fetch+validate+process: ok (downloaded=67, processed=67, warnings=1)
+- **minfin/STATE_BUDGET_EXPENDITURE_Q** — fetch+validate+process: ok (downloaded=67, processed=67, warnings=1)
+- **minfin/STATE_BUDGET_DEFICIT_Q** — fetch+validate+process: ok (downloaded=67, processed=67, warnings=51)
+- **minfin/PROPERTY_TAX** — fetch+validate+process: ok (downloaded=154, processed=154, warnings=119)
+- **minfin/LAND_TAX** — fetch+validate+process: ok (downloaded=154, processed=154, warnings=114)
+- **minfin/STATE_GOV_WAGES_EXPENDITURE** — fetch+validate+process: ok (downloaded=90, processed=90, warnings=20)
+- **minfin/STATE_GOV_CAPITAL_EXPENDITURE** — fetch+validate+process: ok (downloaded=90, processed=90, warnings=34)
+- **minfin/STATE_GOV_SUBSIDIES_EXPENDITURE** — fetch+validate+process: ok (downloaded=69, processed=69, warnings=31)
+- **minfin/STATE_DEBT_TOTAL** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=3)
+- **minfin/GOV_DEBT_EXTERNAL_USD** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=3)
+- **minfin/LOCAL_GOV_DEBT** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=4)
+- **minfin/STATE_GUARANTEED_DEBT** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=3)
+- **minfin/GOV_DEBT_EUROBONDS** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=5)
+- **minfin/CENTRAL_GOV_DEBT** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=3)
+- **minfin/CENTRAL_GOV_DEBT_EXTERNAL** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=3)
+- **minfin/NBK_DEBT** — fetch+validate+process: ok (downloaded=18, processed=18, warnings=7)
+- **minfin/STATE_BUDGET_DEBT_SERVICING** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **minfin/LOCAL_BUDGET_REVENUE** — fetch+validate+process: ok (downloaded=10, processed=10)
+- **minfin/LOCAL_BUDGET_EXPENDITURE** — fetch+validate+process: ok (downloaded=10, processed=10)
+- **minfin/LOCAL_BUDGET_TAX_REVENUE** — fetch+validate+process: ok (downloaded=10, processed=10)
+- **minfin/LOCAL_BUDGET_TRANSFERS** — fetch+validate+process: ok (downloaded=8, processed=8)
+- **minfin/LOCAL_EDUCATION_EXPENDITURE** — fetch+validate+process: ok (downloaded=10, processed=10)
+- **minfin/LOCAL_HOUSING_UTILITIES_EXPENDITURE** — fetch+validate+process: ok (downloaded=10, processed=10, warnings=1)
+- **minfin/BUDGET_FINANCING_TOTAL** — fetch+validate+process: ok (downloaded=15, processed=15, warnings=11)
+- **minfin/BUDGET_FINANCING_DOMESTIC** — fetch+validate+process: ok (downloaded=15, processed=15, warnings=10)
+- **minfin/BUDGET_FINANCING_EXTERNAL** — fetch+validate+process: ok (downloaded=15, processed=15, warnings=12)
+- **minfin/BUDGET_FINANCING_LONG_TERM_BONDS** — fetch+validate+process: ok (downloaded=15, processed=15, warnings=7)
+- **minfin/BUDGET_FINANCING_BANKS** — fetch+validate+process: ok (downloaded=15, processed=15, warnings=9)
+- **minfin/BUDGET_FINANCING_INTL_ORGANIZATIONS** — fetch+validate+process: ok (downloaded=15, processed=15, warnings=10)
+- **minfin/OIL_EXPORT_DUTY** — fetch+validate+process: ok (downloaded=168, processed=168, warnings=42)
+- **minfin/OIL_PRODUCTS_EXPORT_DUTY** — fetch+validate+process: ok (downloaded=164, processed=164, warnings=57)
+- **minfin/NF_OIL_CIT_YTD** — fetch+validate+process: ok (downloaded=253, processed=253, warnings=108)
+- **minfin/NF_EXCESS_PROFIT_TAX_YTD** — fetch+validate+process: ok (downloaded=231, processed=231, warnings=181)
+- **minfin/NF_BONUSES_YTD** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=197)
+- **minfin/NF_MET_YTD** — fetch+validate+process: ok (downloaded=207, processed=207, warnings=187)
+- **minfin/NF_RENT_TAX_EXPORT_YTD** — fetch+validate+process: ok (downloaded=231, processed=231, warnings=201)
+- **minfin/NF_PSA_SHARE_YTD** — fetch+validate+process: ok (downloaded=253, processed=253, warnings=159)
+- **minfin/NF_PSA_ADDITIONAL_PAYMENT_YTD** — fetch+validate+process: ok (downloaded=99, processed=99, warnings=58)
+- **minfin/NF_OIL_DIRECT_TAXES_YTD** — fetch+validate+process: ok (downloaded=99, processed=99, warnings=84)
+- **minfin/NF_OIL_OTHER_RECEIPTS_YTD** — fetch+validate+process: ok (downloaded=99, processed=99, warnings=88)
+- **minfin/NF_OIL_RECEIPTS_YTD** — fetch+validate+process: ok (downloaded=99, processed=99, warnings=84)
+- **minfin/NF_PRIVATIZATION_YTD** — fetch+validate+process: ok (downloaded=99, processed=99, warnings=72)
+- **minfin/NF_INVESTMENT_INCOME_YTD** — fetch+validate+process: ok (downloaded=97, processed=97, warnings=35)
+- **minfin/NF_GUARANTEED_TRANSFER_YTD** — fetch+validate+process: ok (downloaded=99, processed=99, warnings=31)
+- **minfin/NF_TARGETED_TRANSFERS_YTD** — fetch+validate+process: ok (downloaded=99, processed=99, warnings=32)
+- **minfin/NF_TRANSFERS_YTD** — fetch+validate+process: ok (downloaded=99, processed=99, warnings=32)
+- **minfin/NF_OIL_RECEIPTS_ANNUAL** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=14)
+- **minfin/NF_INVESTMENT_RESULT** — fetch+validate+process: ok (downloaded=4, processed=4, warnings=2)
+- **minfin/NF_INVESTMENT_RESULT_MANAGEMENT** — fetch+validate+process: ok (downloaded=4, processed=4, warnings=2)
+- **minfin/NF_INVESTMENT_RESULT_FX** — fetch+validate+process: ok (downloaded=4, processed=4, warnings=3)
+- **minfin/STATE_NON_OIL_DEFICIT** — fetch+validate+process: ok (downloaded=13, processed=13, warnings=1)
+- **minfin/STATE_NON_OIL_DEFICIT_YTD** — fetch+validate+process: ok (downloaded=167, processed=167, warnings=90)
+- **imf/FSI_CAPITAL_ADEQUACY** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
+- **imf/FSI_TIER1_CAPITAL** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=1)
+- **imf/FSI_NPL_RATIO** — fetch+validate+process: ok (downloaded=74, processed=74, warnings=6)
+- **imf/FSI_ROA** — fetch+validate+process: ok (downloaded=70, processed=70, warnings=15)
+- **imf/FSI_ROE** — fetch+validate+process: ok (downloaded=70, processed=70, warnings=20)
+- **imf/FSI_LIQUID_ASSETS** — fetch+validate+process: ok (downloaded=74, processed=74)
+- **imf/FSI_LIQUID_TO_SHORT_TERM_LIABILITIES** — fetch+validate+process: ok (downloaded=74, processed=74)
+- **imf/FSI_FX_LOANS_SHARE** — fetch+validate+process: ok (downloaded=74, processed=74)
+- **imf/IMF_GDP_GROWTH** — fetch+validate+process: ok (downloaded=39, processed=39, warnings=13)
+- **imf/IMF_INFLATION** — fetch+validate+process: ok (downloaded=39, processed=39, warnings=9)
+- **imf/IMF_CURRENT_ACCOUNT** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=30)
+- **imf/IMF_UNEMPLOYMENT** — fetch+validate+process: ok (downloaded=38, processed=38)
+- **imf/IMF_GOV_BALANCE** — fetch+validate+process: ok (downloaded=30, processed=30, warnings=15)
+- **imf/IMF_GOV_DEBT** — fetch+validate+process: ok (downloaded=30, processed=30, warnings=3)
+- **imf/IMF_POPULATION** — fetch+validate+process: ok (downloaded=40, processed=40)
+- **imf/IMF_NOMINAL_GDP** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=3)
+- **imf/IMF_NOMINAL_GDP_USD** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=2)
+- **imf/IMF_GDP_PPP** — fetch+validate+process: ok (downloaded=40, processed=40)
+- **imf/IMF_INVESTMENT_RATIO** — fetch+validate+process: ok (downloaded=40, processed=40)
+- **imf/IMF_SAVINGS_RATIO** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=2)
+- **imf/IMF_GOV_REVENUE_RATIO** — fetch+validate+process: ok (downloaded=38, processed=38)
+- **imf/IMF_GOV_EXPENDITURE_RATIO** — fetch+validate+process: ok (downloaded=30, processed=30)
+- **imf/IMF_EXPORT_VOLUME_GROWTH** — fetch+validate+process: ok (downloaded=39, processed=39, warnings=30)
+- **imf/IMF_IMPORT_VOLUME_GROWTH** — fetch+validate+process: ok (downloaded=39, processed=39, warnings=27)
+- **imf/IMF_CURRENT_ACCOUNT_USD** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=30)
+- **imf/IMF_GDP_PER_CAPITA_PPP** — fetch+validate+process: ok (downloaded=40, processed=40)
+- **imf/IMF_GDP_WORLD_SHARE_PPP** — fetch+validate+process: ok (downloaded=40, processed=40)
+- **imf/IMF_INFLATION_EOP** — fetch+validate+process: ok (downloaded=39, processed=39, warnings=11)
+- **imf/IMF_GOV_NET_DEBT_RATIO** — fetch+validate+process: ok (downloaded=30, processed=30, warnings=10)
+- **imf/IMF_GDP_DEFLATOR_INDEX** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=3)
+- **imf/IMF_REAL_GDP** — fetch+validate+process: ok (downloaded=40, processed=40)
+- **imf/IMF_GOV_EXPENDITURE** — fetch+validate+process: ok (downloaded=30, processed=30, warnings=1)
+- **imf/IMF_GOV_REVENUE** — fetch+validate+process: ok (downloaded=38, processed=38, warnings=3)
+- **imf/IMF_CPI_INDEX** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=3)
+- **imf/IMF_GOV_BALANCE_LEVEL** — fetch+validate+process: ok (downloaded=30, processed=30, warnings=16)
+- **imf/IMF_PPP_EXCHANGE_RATE** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=3)
+- **imf/IMF_STRUCTURAL_BALANCE** — fetch+validate+process: ok (downloaded=30, processed=30, warnings=16)
+- **imf/IMF_CPI_EOP_INDEX** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=3)
+- **imf/IMF_GDP_PER_CAPITA_NATIONAL** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=3)
+- **imf/OIL_PRICE** — fetch+validate+process: ok (downloaded=419, processed=419, warnings=1)
+- **imf/URANIUM_PRICE** — fetch+validate+process: ok (downloaded=419, processed=419)
+- **imf/CHROMIUM_PRICE** — fetch+validate+process: ok (downloaded=174, processed=174)
+- **imf/MANGANESE_PRICE** — fetch+validate+process: ok (downloaded=174, processed=174)
+- **imf/COMMODITY_TERMS_OF_TRADE** — fetch+validate+process: ok (downloaded=415, processed=415)
+- **imf/COMMODITY_TERMS_OF_TRADE_FIXED_WEIGHTS** — fetch+validate+process: ok (downloaded=415, processed=415)
+- **ardfm/BANK_NPL_90_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_NPL_90_AMOUNT** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LOANS_TOTAL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_PROVISIONS_IFRS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_CAPITAL_ADEQUACY_K1** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_CAPITAL_ADEQUACY_K2** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_ROA_MONTHLY** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_ROE_MONTHLY** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_NET_INCOME** — fetch+validate+process: ok (downloaded=7, processed=7, warnings=1)
+- **ardfm/BANK_ASSETS_TOTAL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_ASSETS_GROSS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LIABILITIES_TOTAL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_CLIENT_DEPOSITS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_DEPOSITS_LEGAL_ENTITIES** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_DEPOSITS_INDIVIDUALS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_DEPOSITS_INDIVIDUALS_FX_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LIQUID_ASSETS** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_ASSETS_TO_GDP** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LOANS_TO_GDP** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_DEPOSITS_TO_GDP** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LOANS_CORPORATE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_NPL_90_CORPORATE_SHARE** — fetch+validate+process: ok (downloaded=6, processed=6)
+- **ardfm/BANK_LOANS_RETAIL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_NPL_90_RETAIL_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_LOANS_SME** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_NPL_90_SME_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_SHARE_CAPITAL** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_TOP5_ASSETS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_TOP5_LOANS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **ardfm/BANK_TOP5_DEPOSITS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
+- **wb/OIL_PRICE_BRENT** — fetch+validate+process: ok (downloaded=803, processed=803, warnings=3)
+- **kase/TONIA** — fetch+validate+process: ok (downloaded=6254, processed=6254, warnings=891)
+- **kase/SWAP_1D** — fetch+validate+process: ok (downloaded=2866, processed=2866, warnings=172)
+- **kase/GS_YIELD_3M** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **kase/GS_YIELD_6M** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **kase/GS_YIELD_1Y** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **kase/GS_YIELD_2Y** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **kase/GS_YIELD_5Y** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **kase/GS_YIELD_10Y** — fetch+validate+process: ok (downloaded=86, processed=86)
+- **kase/KZ_EUROBOND_YIELD** — fetch+validate+process: ok (downloaded=125, processed=125, warnings=2)
+- **kase/KZ_EUROBOND_SPREAD** — fetch+validate+process: ok (downloaded=125, processed=125, warnings=3)
+- **cbr/RU_KEY_RATE** — fetch+validate+process: ok (downloaded=66, processed=66, warnings=2)
+- **cbr/RUB_USD** — fetch+validate+process: ok (downloaded=7192, processed=7192, warnings=67)
+- **eec/RU_CPI_MOM** — fetch+validate+process: ok (downloaded=262, processed=262)
+- **eec/RU_CPI_YOY** — fetch+validate+process: ok (downloaded=262, processed=262)
+- **imf/RU_GDP_REAL** — fetch+validate+process: ok (downloaded=50, processed=50)
+- **fred/US_FED_FUNDS** — fetch+validate+process: ok (downloaded=869, processed=869, warnings=15)
+- **fred/US_TREASURY_1Y** — fetch+validate+process: ok (downloaded=884, processed=884, warnings=9)
+- **fred/US_TREASURY_2Y** — fetch+validate+process: ok (downloaded=606, processed=606, warnings=3)
+- **fred/US_TREASURY_10Y** — fetch+validate+process: ok (downloaded=884, processed=884)
+- **fred/US_CPI** — fetch+validate+process: ok (downloaded=958, processed=958, warnings=1)
+- **fred/US_GDP_REAL** — fetch+validate+process: ok (downloaded=319, processed=319)
+- **fred/OIL_PRICE_BRENT_EIA** — fetch+validate+process: ok (downloaded=475, processed=475, warnings=2)
+- **fred/VIX** — fetch+validate+process: ok (downloaded=443, processed=443, warnings=8)
+- **fred/USD_BROAD_INDEX** — fetch+validate+process: ok (downloaded=251, processed=251)
+- **fred/USD_EME_INDEX** — fetch+validate+process: ok (downloaded=251, processed=251)
+- **fred/US_BAA_SPREAD** — fetch+validate+process: ok (downloaded=491, processed=491, warnings=1)
+- **fred/US_NFCI** — fetch+validate+process: ok (downloaded=671, processed=671, warnings=104)
+- **eec/BY_CPI_YOY** — fetch+validate+process: ok (downloaded=262, processed=262)
+- **eec/KG_CPI_YOY** — fetch+validate+process: ok (downloaded=262, processed=262)
+- **imf/CN_CPI_YOY** — fetch+validate+process: ok (downloaded=394, processed=394, warnings=82)
+- **nbs/CN_GDP_REAL_YOY** — fetch+validate+process: ok (downloaded=135, processed=135)
+- **ecb/EA_HICP_YOY** — fetch+validate+process: ok (downloaded=359, processed=359, warnings=29)
+- **ecb/EA_GDP_REAL** — fetch+validate+process: ok (downloaded=127, processed=127)
+- **ecb/EA_DEPOSIT_RATE** — fetch+validate+process: ok (downloaded=70, processed=70, warnings=5)
+- **jodi/OIL_CRUDE_PRODUCTION_JODI** — fetch+validate+process: ok (downloaded=257, processed=257, warnings=3)
+- **jodi/OIL_NGL_PRODUCTION_JODI** — fetch+validate+process: ok (downloaded=129, processed=129, warnings=7)
+- **jodi/OIL_EXPORTS_JODI** — fetch+validate+process: ok (downloaded=227, processed=227, warnings=21)
+- **jodi/REFINED_PRODUCTS_OUTPUT_JODI** — fetch+validate+process: ok (downloaded=257, processed=257, warnings=3)
+- **jodi/GASOLINE_OUTPUT_JODI** — fetch+validate+process: ok (downloaded=257, processed=257, warnings=6)
+- **jodi/DIESEL_OUTPUT_JODI** — fetch+validate+process: ok (downloaded=257, processed=257, warnings=7)
+- **jodi/JET_FUEL_OUTPUT_JODI** — fetch+validate+process: ok (downloaded=152, processed=152, warnings=16)
+- **jodi/FUEL_OIL_OUTPUT_JODI** — fetch+validate+process: ok (downloaded=257, processed=257, warnings=8)
+- **derived/FOREIGN_DEMAND_YOY** — fetch+validate+process: ok (downloaded=46, processed=46)
+- **derived/KZT_USD_RATE_DIFF_ON** — fetch+validate+process: ok (downloaded=303, processed=303, warnings=84)
+- **derived/KZT_USD_RATE_DIFF_1Y** — fetch+validate+process: ok (downloaded=85, processed=85)
+- **derived/KZT_USD_RATE_DIFF_10Y** — fetch+validate+process: ok (downloaded=85, processed=85)
+- **derived/KZT_CARRY_EXCESS_RETURN** — fetch+validate+process: ok (downloaded=302, processed=302, warnings=241)
+- **bns/GVA_NOMINAL_BY_SECTION** — fetch+validate+process: ok (downloaded=465, processed=465, warnings=9)
+- **bns/GVA_VOLUME_INDEX_BY_SECTION** — fetch+validate+process: ok (downloaded=465, processed=465)
+- **bns/GVA_DEFLATOR_BY_SECTION** — fetch+validate+process: ok (downloaded=465, processed=465, warnings=7)
+- **bns/GVA_NOMINAL_INDUSTRY_DIVISIONS** — fetch+validate+process: ok (downloaded=481, processed=481, warnings=20)
+- **bns/GDP_EXPENDITURE_NOMINAL** — fetch+validate+process: ok (downloaded=269, processed=269, warnings=28)
+- **bns/GDP_EXPENDITURE_NOMINAL_1993_2006** — fetch+validate+process: ok (downloaded=196, processed=196, warnings=31)
+- **bns/GDP_EXPENDITURE_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=209, processed=209, warnings=1)
+- **bns/GDP_EXPENDITURE_DEFLATOR** — fetch+validate+process: ok (downloaded=228, processed=228, warnings=1)
+- **bns/INCOME_COMPENSATION_BY_SECTION** — fetch+validate+process: ok (downloaded=384, processed=384, warnings=5)
+- **bns/INCOME_OTHER_TAXES_BY_SECTION** — fetch+validate+process: ok (downloaded=400, processed=400, warnings=31)
+- **bns/INCOME_CFC_BY_SECTION** — fetch+validate+process: ok (downloaded=384, processed=384, warnings=14)
+- **bns/INCOME_PROFIT_BY_SECTION** — fetch+validate+process: ok (downloaded=385, processed=385, warnings=27)
+- **bns/NOE_SHARE_BY_SECTION** — fetch+validate+process: ok (downloaded=299, processed=299, warnings=31)
+- **bns/NOE_ILLEGAL_SHARE_BY_SECTION** — fetch+validate+process: ok (downloaded=299, processed=299, warnings=2)
+- **bns/GVA_STATE_BY_SECTION** — fetch+validate+process: ok (downloaded=321, processed=321, warnings=31)
+- **bns/GVA_PRIVATE_BY_SECTION** — fetch+validate+process: ok (downloaded=322, processed=322, warnings=12)
+- **bns/GVA_FOREIGN_BY_SECTION** — fetch+validate+process: ok (downloaded=307, processed=307, warnings=31)
+- **bns/GVA_NOMINAL_BY_REGION_SECTION** — fetch+validate+process: ok (downloaded=6282, processed=6282, warnings=31)
+- **bns/GVA_VOLUME_INDEX_BY_REGION_SECTION** — fetch+validate+process: ok (downloaded=3820, processed=3820, warnings=31)
+- **bns/GRP_VOLUME_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=461, processed=461)
+- **bns/POPULATION_AVG_BY_REGION** — fetch+validate+process: ok (downloaded=5706, processed=5706, warnings=10)
+- **bns/POPULATION_BOY_BY_REGION** — fetch+validate+process: ok (downloaded=5886, processed=5886, warnings=15)
+- **bns/LABOUR_FORCE_BY_REGION** — fetch+validate+process: ok (downloaded=453, processed=453)
+- **bns/EMPLOYED_BY_REGION** — fetch+validate+process: ok (downloaded=453, processed=453)
+- **bns/UNEMPLOYED_BY_REGION** — fetch+validate+process: ok (downloaded=453, processed=453)
+- **bns/EMPLOYEES_BY_REGION** — fetch+validate+process: ok (downloaded=452, processed=452)
+- **bns/SELF_EMPLOYED_BY_REGION** — fetch+validate+process: ok (downloaded=453, processed=453, warnings=3)
+- **bns/UNEMPLOYMENT_RATE_BY_REGION** — fetch+validate+process: ok (downloaded=449, processed=449)
+- **bns/EMPLOYED_AGRICULTURE_BY_REGION** — fetch+validate+process: ok (downloaded=192, processed=192, warnings=8)
+- **bns/EMPLOYED_INDUSTRY_CONSTRUCTION_BY_REGION** — fetch+validate+process: ok (downloaded=192, processed=192)
+- **bns/EMPLOYED_SERVICES_BY_REGION** — fetch+validate+process: ok (downloaded=192, processed=192)
+- **bns/EMPLOYED_BY_SECTION** — fetch+validate+process: ok (downloaded=336, processed=336)
+- **bns/INVESTMENT_BY_REGION** — fetch+validate+process: ok (downloaded=411, processed=411, warnings=31)
+- **bns/INVESTMENT_VOLUME_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=411, processed=411, warnings=19)
+- **bns/INVESTMENT_BY_SECTION** — fetch+validate+process: ok (downloaded=483, processed=483, warnings=31)
+- **bns/INVESTMENT_VOLUME_INDEX_BY_SECTION** — fetch+validate+process: ok (downloaded=462, processed=462, warnings=31)
+- **bns/PRODUCTION_NATURAL_BY_REGION** — fetch+validate+process: ok (downloaded=10221, processed=10221, warnings=31)
+- **bns/INDUSTRIAL_PRODUCTION_INDEX_BY_ACTIVITY** — fetch+validate+process: ok (downloaded=1839, processed=1839, warnings=31)
+- **bns/AGRICULTURE_VOLUME_INDEX_BY_ACTIVITY** — fetch+validate+process: ok (downloaded=629, processed=629, warnings=31)
+- **bns/GRAIN_HARVEST_BY_REGION** — fetch+validate+process: ok (downloaded=702, processed=702, warnings=31)
+- **bns/GRAIN_SOWN_AREA_BY_REGION** — fetch+validate+process: ok (downloaded=706, processed=706, warnings=31)
+- **bns/GRAIN_YIELD_BY_REGION** — fetch+validate+process: ok (downloaded=701, processed=701, warnings=31)
+- **bns/GVA_NOMINAL_BY_SECTION_QUARTERLY** — fetch+validate+process: ok (downloaded=1848, processed=1848, warnings=31)
+- **bns/GVA_VOLUME_INDEX_BY_SECTION_QUARTERLY** — fetch+validate+process: ok (downloaded=1848, processed=1848, warnings=31)
+- **bns/GVA_DEFLATOR_BY_SECTION_QUARTERLY** — fetch+validate+process: ok (downloaded=1848, processed=1848, warnings=31)
+- **bns/GVA_NOMINAL_INDUSTRY_DIVISIONS_QUARTERLY** — fetch+validate+process: ok (downloaded=1998, processed=1998, warnings=31)
+- **bns/GDP_EXPENDITURE_NOMINAL_QUARTERLY** — fetch+validate+process: ok (downloaded=1095, processed=1095, warnings=31)
+- **bns/GDP_EXPENDITURE_VOLUME_INDEX_QUARTERLY** — fetch+validate+process: ok (downloaded=858, processed=858, warnings=1)
+- **bns/GDP_EXPENDITURE_DEFLATOR_QUARTERLY** — fetch+validate+process: ok (downloaded=936, processed=936, warnings=3)
+- **bns/INCOME_COMPENSATION_BY_SECTION_QUARTERLY** — fetch+validate+process: ok (downloaded=1584, processed=1584, warnings=31)
+- **bns/INCOME_OTHER_TAXES_BY_SECTION_QUARTERLY** — fetch+validate+process: ok (downloaded=1650, processed=1650, warnings=31)
+- **bns/INCOME_CFC_BY_SECTION_QUARTERLY** — fetch+validate+process: ok (downloaded=1584, processed=1584, warnings=31)
+- **bns/INCOME_PROFIT_BY_SECTION_QUARTERLY** — fetch+validate+process: ok (downloaded=1591, processed=1591, warnings=31)
+- **bns/GVA_NOMINAL_BY_REGION_SECTION_QUARTERLY** — fetch+validate+process: ok (downloaded=25739, processed=25739, warnings=31)
+- **bns/GRP_VOLUME_INDEX_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=1120, processed=1120, warnings=16)
+- **bns/EMPLOYED_BY_SECTION_QUARTERLY** — fetch+validate+process: ok (downloaded=1407, processed=1407)
+- **bns/QNA_GVA_BY_SECTION** — fetch+validate+process: ok (downloaded=1716, processed=1716, warnings=31)
+- **bns/QNA_GVA_BY_SECTION_CONSTANT_2010** — fetch+validate+process: ok (downloaded=1716, processed=1716, warnings=31)
+- **bns/QNA_GVA_VOLUME_INDEX_BY_SECTION** — fetch+validate+process: ok (downloaded=1612, processed=1612, warnings=9)
+- **bns/QNA_GVA_VOLUME_INDEX_BY_SECTION_YTD** — fetch+validate+process: ok (downloaded=1612, processed=1612)
+- **bns/QNA_GVA_DEFLATOR_BY_SECTION_YTD** — fetch+validate+process: ok (downloaded=1612, processed=1612, warnings=8)
+- **bns/QNA_GVA_BY_SECTION_SA** — fetch+validate+process: ok (downloaded=1716, processed=1716, warnings=12)
+- **bns/QNA_GVA_BY_SECTION_SA_CONSTANT_2010** — fetch+validate+process: ok (downloaded=1716, processed=1716, warnings=4)
+- **bns/QNA_GDP_EXPENDITURE** — fetch+validate+process: ok (downloaded=1056, processed=1056, warnings=31)
+- **bns/QNA_GDP_EXPENDITURE_CONSTANT_2010** — fetch+validate+process: ok (downloaded=924, processed=924, warnings=31)
+- **bns/QNA_GDP_EXPENDITURE_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=868, processed=868, warnings=5)
+- **bns/QNA_GDP_EXPENDITURE_VOLUME_INDEX_YTD** — fetch+validate+process: ok (downloaded=868, processed=868, warnings=2)
+- **bns/QNA_GDP_EXPENDITURE_DEFLATOR_YTD** — fetch+validate+process: ok (downloaded=868, processed=868, warnings=1)
+- **bns/QNA_GDP_EXPENDITURE_SA** — fetch+validate+process: ok (downloaded=924, processed=924, warnings=21)
+- **bns/QNA_GDP_EXPENDITURE_SA_CONSTANT_2010** — fetch+validate+process: ok (downloaded=858, processed=858, warnings=4)
+- **bns/QNA_GDP_INCOME** — fetch+validate+process: ok (downloaded=264, processed=264, warnings=2)
+- **bns/QNA_INCOME_COMPENSATION_BY_SECTION** — fetch+validate+process: ok (downloaded=1584, processed=1584, warnings=31)
+- **bns/QNA_INCOME_OTHER_NET_TAXES_BY_SECTION** — fetch+validate+process: ok (downloaded=1584, processed=1584, warnings=31)
+- **bns/QNA_INCOME_GROSS_PROFIT_BY_SECTION** — fetch+validate+process: ok (downloaded=1584, processed=1584, warnings=31)
+- **bns/QNA_GVA_BY_REGION_SECTION** — fetch+validate+process: ok (downloaded=14616, processed=14616, warnings=32)
+- **bns/OUTPUT_BY_REGION_SECTION** — fetch+validate+process: ok (downloaded=1785, processed=1785, warnings=31)
+- **bns/PRODUCTION_ACCOUNT_BY_REGION** — fetch+validate+process: ok (downloaded=420, processed=420, warnings=17)
+- **bns/SNA_AGGREGATES** — fetch+validate+process: ok (downloaded=96, processed=96)
+- **bns/LABOUR_PRODUCTIVITY_BY_SECTION_YTD** — fetch+validate+process: ok (downloaded=1518, processed=1518, warnings=31)
+- **bns/LABOUR_PRODUCTIVITY_INDEX_BY_SECTION_YTD** — fetch+validate+process: ok (downloaded=1518, processed=1518, warnings=3)
+- **bns/LABOUR_PRODUCTIVITY_INDEX_BY_SECTION_2022_BASE** — fetch+validate+process: ok (downloaded=414, processed=414)
+- **bns/LABOUR_PRODUCTIVITY_BY_REGION_SECTION_YTD** — fetch+validate+process: ok (downloaded=24001, processed=24001, warnings=31)
+- **bns/LABOUR_PRODUCTIVITY_INDEX_BY_REGION_SECTION_YTD** — fetch+validate+process: ok (downloaded=22657, processed=22657, warnings=31)
+- **bns/LABOUR_PRODUCTIVITY_INDEX_BY_REGION_2022_BASE** — fetch+validate+process: ok (downloaded=360, processed=360)
+- **bns/OIL_GAS_SECTOR_GVA** — fetch+validate+process: ok (downloaded=484, processed=484, warnings=31)
+- **bns/OIL_GAS_SECTOR_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=479, processed=479, warnings=31)
+- **bns/OIL_GAS_SECTOR_GDP_SHARE** — fetch+validate+process: ok (downloaded=477, processed=477, warnings=31)
+- **bns/KEI_MONTHLY** — fetch+validate+process: ok (downloaded=71, processed=71)
+- **bns/KEI_YTD** — fetch+validate+process: ok (downloaded=71, processed=71)
+- **bns/KEI_VOLUME_INDEX_YTD** — fetch+validate+process: ok (downloaded=71, processed=71)
+- **bns/KEI_VOLUME_INDEX_BY_REGION_YTD** — fetch+validate+process: ok (downloaded=1440, processed=1440)
+- **bns/KEI_VOLUME_INDEX_BY_REGION_ACTIVITY_YTD** — fetch+validate+process: ok (downloaded=12600, processed=12600, warnings=31)
+- **bns/GRP_NOMINAL_BY_REGION** — fetch+validate+process: ok (downloaded=594, processed=594, warnings=31)
+- **bns/GRP_NOMINAL_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=1359, processed=1359, warnings=31)
+- **bns/NOE_SHARE_OF_GDP_BY_REGION** — fetch+validate+process: ok (downloaded=241, processed=241, warnings=5)
+- **bns/NOE_SHARE_OF_GRP_BY_REGION** — fetch+validate+process: ok (downloaded=228, processed=228, warnings=3)
+- **bns/NOE_SHARE_OF_GDP_BY_REGION_ACTIVITY** — fetch+validate+process: ok (downloaded=1560, processed=1560, warnings=31)
+- **bns/QUASI_STATE_GVA_BY_REGION_SECTION** — fetch+validate+process: ok (downloaded=3744, processed=3744, warnings=31)
+- **bns/QUASI_STATE_GVA_GDP_SHARE_BY_REGION** — fetch+validate+process: ok (downloaded=156, processed=156, warnings=21)
+- **bns/QUASI_STATE_PRODUCTIVITY_LARGE_BY_SECTION** — fetch+validate+process: ok (downloaded=174, processed=174, warnings=29)
+- **bns/QUASI_STATE_GVA_BY_SECTION_SMALL** — fetch+validate+process: ok (downloaded=192, processed=192, warnings=31)
+- **bns/QUASI_STATE_GVA_BY_SECTION_MEDIUM** — fetch+validate+process: ok (downloaded=192, processed=192, warnings=31)
+- **bns/QUASI_STATE_GVA_BY_SECTION_LARGE** — fetch+validate+process: ok (downloaded=192, processed=192, warnings=25)
+- **bns/GDP_COMPONENTS_BY_SECTOR_OUTPUT** — fetch+validate+process: ok (downloaded=1296, processed=1296, warnings=31)
+- **bns/GDP_COMPONENTS_BY_SECTOR_INTERMEDIATE_CONSUMPTION** — fetch+validate+process: ok (downloaded=1296, processed=1296, warnings=31)
+- **bns/GDP_COMPONENTS_BY_SECTOR_GVA** — fetch+validate+process: ok (downloaded=1345, processed=1345, warnings=31)
+- **bns/GDP_COMPONENTS_BY_SECTOR_COMPENSATION** — fetch+validate+process: ok (downloaded=1296, processed=1296, warnings=31)
+- **bns/GDP_COMPONENTS_BY_SECTOR_OTHER_TAXES** — fetch+validate+process: ok (downloaded=1296, processed=1296, warnings=31)
+- **bns/GDP_COMPONENTS_BY_SECTOR_CFC** — fetch+validate+process: ok (downloaded=1293, processed=1293, warnings=31)
+- **bns/GDP_COMPONENTS_BY_SECTOR_PROFIT** — fetch+validate+process: ok (downloaded=1297, processed=1297, warnings=31)
+- **bns/EXPORTS_VALUE_BY_COMMODITY_GROUP** — fetch+validate+process: ok (downloaded=3385, processed=3385, warnings=31)
+- **bns/EXPORTS_VOLUME_BY_COMMODITY_GROUP** — fetch+validate+process: ok (downloaded=3385, processed=3385, warnings=31)
+- **bns/EXPORTS_VALUE_BY_HS_CHAPTER** — fetch+validate+process: ok (downloaded=13819, processed=13819, warnings=31)
+- **bns/EXPORTS_VOLUME_BY_HS_CHAPTER** — fetch+validate+process: ok (downloaded=13819, processed=13819, warnings=31)
+- **bns/IMPORTS_VALUE_BY_HS_CHAPTER** — fetch+validate+process: ok (downloaded=13819, processed=13819, warnings=31)
+- **bns/IMPORTS_VOLUME_BY_HS_CHAPTER** — fetch+validate+process: ok (downloaded=13819, processed=13819, warnings=31)
+- **bns/EXPORTS_VOLUME_BY_REGION_PRODUCT** — fetch+validate+process: ok (downloaded=53405, processed=53405, warnings=31)
+- **bns/IMPORTS_VOLUME_BY_REGION_PRODUCT** — fetch+validate+process: ok (downloaded=53861, processed=53861, warnings=31)
+- **bns/EXPORTS_VALUE_BY_REGION_HS_SECTION** — fetch+validate+process: ok (downloaded=61412, processed=61412, warnings=31)
+- **bns/EXPORTS_VOLUME_BY_REGION_HS_SECTION** — fetch+validate+process: ok (downloaded=61412, processed=61412, warnings=31)
+- **bns/IMPORTS_VALUE_BY_REGION_HS_SECTION** — fetch+validate+process: ok (downloaded=61940, processed=61940, warnings=31)
+- **bns/IMPORTS_VOLUME_BY_REGION_HS_SECTION** — fetch+validate+process: ok (downloaded=61940, processed=61940, warnings=31)
+- **bns/RESOURCE_USE_MONTHLY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+- **bns/RESOURCE_USE_YTD** — fetch+validate+process: ok (downloaded=178947, processed=178947, warnings=31)
+- **bns/RESOURCE_USE_ANNUAL** — fetch+validate+process: ok (downloaded=9118, processed=9118, warnings=31)
+- **bns/AGRI_BALANCE** — fetch+validate+process: ok (downloaded=998, processed=998, warnings=31)
+- **bns/ENERGY_BALANCE_TJ** — fetch+validate+process: ok (downloaded=5232, processed=5232, warnings=31)
+- **bns/ENERGY_BALANCE_NATURAL** — fetch+validate+process: ok (downloaded=5118, processed=5118, warnings=31)
+- **bns/INDUSTRY_OUTPUT_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=44397, processed=44397, warnings=32)
+- **bns/INDUSTRY_PRODUCTION_PHYSICAL_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=51036, processed=51036, warnings=32)
+- **bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=65851, processed=65851, warnings=32)
+- **bns/REGIONAL_PRODUCT_BALANCE** — fetch+validate+process: ok (downloaded=55965, processed=55965, warnings=31)
+- **wb/WB_COMMODITY_PRICES_ANNUAL** — fetch+validate+process: ok (downloaded=4116, processed=4116, warnings=31)
+- **wb/WB_COMMODITY_INDICES_ANNUAL** — fetch+validate+process: ok (downloaded=1056, processed=1056, warnings=31)
+- **wb/WB_COMMODITY_PRICES_MONTHLY** — fetch+validate+process: ok (downloaded=50587, processed=50587, warnings=31)
+- **wb/WB_COMMODITY_INDICES_MONTHLY** — fetch+validate+process: ok (downloaded=12848, processed=12848, warnings=5)
+- **wb/WB_COMMODITY_PRICE_FORECASTS** — fetch+validate+process: ok (downloaded=138, processed=138)
+- **wb/WB_COMMODITY_INDEX_FORECASTS** — fetch+validate+process: ok (downloaded=48, processed=48)
+- **eia/EIA_STEO_PRICES** — fetch+validate+process: ok (downloaded=144, processed=144)
+- **eia/EIA_STEO_KZ_CRUDE** — fetch+validate+process: ok (downloaded=59, processed=59)
+- **eia/EIA_INTL_KZ_OIL** — fetch+validate+process: ok (downloaded=1220, processed=1220, warnings=9)
+- **bns/OIL_GAS_RESERVES** — fetch+validate+process: ok (downloaded=323, processed=323, warnings=23)
+- **energy_institute/EI_ENERGY** — fetch+validate+process: ok (downloaded=1545, processed=1545, warnings=6)
+- **eia/EIA_STEO_KZ_LIQUIDS** — fetch+validate+process: ok (downloaded=72, processed=72)
+- **bns/KZ_EXPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=1169, processed=1169, warnings=31)
+- **bns/KZ_IMPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=1169, processed=1169, warnings=31)
+- **wits/WITS_KZ_EXPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=3331, processed=3331, warnings=31)
+- **wits/WITS_KZ_IMPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=4621, processed=4621, warnings=31)
+- **wits/KZ_TARIFF_AVERAGES** — fetch+validate+process: ok (downloaded=65, processed=65, warnings=17)
+- **wits/KZ_TARIFF_APPLIED_BY_PARTNER** — fetch+validate+process: ok (downloaded=2758, processed=2758, warnings=31)
+- **wb/WDI_GDP_USD** — fetch+validate+process: ok (downloaded=11764, processed=11764, warnings=32)
+- **wb/WDI_GDP_CONST_USD** — fetch+validate+process: ok (downloaded=11533, processed=11533, warnings=23)
+- **wb/WDI_POPULATION** — fetch+validate+process: ok (downloaded=14292, processed=14292, warnings=1)
+- **bns/GDP_VOLUME_INDEX_AGGREGATES** — fetch+validate+process: ok (downloaded=124, processed=124, warnings=9)
+- **bns/GDP_DEFLATOR_AGGREGATES** — fetch+validate+process: ok (downloaded=124, processed=124, warnings=15)
+- **bns/GDP_PRODUCTION_AGGREGATES** — fetch+validate+process: ok (downloaded=114, processed=114, warnings=26)
+- **wb/WDI_GDP_GROWTH** — fetch+validate+process: ok (downloaded=11408, processed=11408, warnings=32)
+- **wb/WDI_CPI_INFLATION** — fetch+validate+process: ok (downloaded=9151, processed=9151, warnings=32)
+- **wb/WDI_GDP_DEFLATOR_INFLATION** — fetch+validate+process: ok (downloaded=11365, processed=11365, warnings=32)
+- **wb/WDI_GDP_PC_PPP** — fetch+validate+process: ok (downloaded=6977, processed=6977, warnings=14)
+- **wb/WDI_FX_OFFICIAL** — fetch+validate+process: ok (downloaded=12613, processed=12613, warnings=32)
+- **wb/WDI_NET_MIGRATION** — fetch+validate+process: ok (downloaded=14322, processed=14322, warnings=32)
+- **bns/FIXED_ASSETS_GROSS_BY_SECTION** — fetch+validate+process: ok (downloaded=521, processed=521, warnings=31)
+- **bns/FIXED_ASSETS_NET_BY_SECTION** — fetch+validate+process: ok (downloaded=521, processed=521, warnings=31)
+- **bns/FIXED_ASSETS_WEAR_BY_SECTION** — fetch+validate+process: ok (downloaded=481, processed=481, warnings=31)
+- **bns/FIXED_ASSETS_GROSS_BY_ASSET** — fetch+validate+process: ok (downloaded=134, processed=134, warnings=6)
+- **bns/EMPLOYED_BY_SECTION_LONG** — fetch+validate+process: ok (downloaded=407, processed=407, warnings=8)
+- **nbk/CAPACITY_UTILIZATION_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (probed again, still no answer; not requested)
+- **wb/WGI_GE** — fetch+validate+process: ok (downloaded=5373, processed=5373, warnings=32)
+- **wb/WGI_RQ** — fetch+validate+process: ok (downloaded=5374, processed=5374, warnings=32)
+- **wb/WGI_RL** — fetch+validate+process: ok (downloaded=5503, processed=5503, warnings=32)
+- **wb/WGI_CC** — fetch+validate+process: ok (downloaded=5408, processed=5408, warnings=32)
+- **wb/WGI_VA** — fetch+validate+process: ok (downloaded=5488, processed=5488, warnings=32)
+- **wb/WGI_PV** — fetch+validate+process: ok (downloaded=5462, processed=5462, warnings=32)
+- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **bns/INCOME_SHARE_BY_DECILE** — fetch+validate+process: ok (downloaded=150, processed=150)
+- **bns/INCOME_SHARE_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=580, processed=580, warnings=20)
+- **bns/INCOME_MEAN_BY_DECILE** — fetch+validate+process: ok (downloaded=40, processed=40)
+- **bns/INCOME_MEAN_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=160, processed=160)
+- **bns/INCOME_UPPER_BOUND_BY_DECILE** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=2)
+- **bns/INCOME_UPPER_BOUND_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=160, processed=160, warnings=5)
+- **bns/HH_EXPENDITURE_BOTTOM_TOP_DECILE** — fetch+validate+process: ok (downloaded=400, processed=400, warnings=31)
+- **kase/EUROBOND_PRICE_BY_ISSUE** — fetch+validate+process: ok (downloaded=640, processed=640, warnings=2)
+- **kase/EUROBOND_YTM_BY_ISSUE** — fetch+validate+process: ok (downloaded=640, processed=640, warnings=18)
+- **kase/EUROBOND_SPREAD_BY_ISSUE** — fetch+validate+process: ok (downloaded=430, processed=430, warnings=31)
+- **bns/CPI_DETAIL_MOM** — fetch+validate+process: ok (downloaded=92272, processed=92272, warnings=31)
+- **bns/CPI_DETAIL_YTD** — fetch+validate+process: ok (downloaded=92378, processed=92378, warnings=31)
+- **bns/CPI_DETAIL_YOY** — fetch+validate+process: ok (downloaded=92301, processed=92301, warnings=31)
+- **bns/CPI_DETAIL_AVG_YOY** — fetch+validate+process: ok (downloaded=92301, processed=92301, warnings=31)
+- **bns/RETAIL_PRICES_MOM** — fetch+validate+process: ok (downloaded=6861, processed=6861)
+- **bns/RETAIL_PRICES_YTD** — fetch+validate+process: ok (downloaded=6861, processed=6861, warnings=2)
+- **bns/RETAIL_PRICES_YOY** — fetch+validate+process: ok (downloaded=6861, processed=6861, warnings=1)
+- **bns/RETAIL_PRICES_AVG_YOY** — fetch+validate+process: ok (downloaded=6861, processed=6861, warnings=2)
+- **bns/CPI_CONTRIBUTION_MOM** — fetch+validate+process: ok (downloaded=3566, processed=3566, warnings=31)
+- **bns/CPI_CONTRIBUTION_YTD** — fetch+validate+process: ok (downloaded=3566, processed=3566, warnings=31)
+- **imf/IMF_BOP_QUARTERLY** — fetch+validate+process: ok (downloaded=88192, processed=88192, warnings=32)
+- **imf/IMF_BOP_ANNUAL** — fetch+validate+process: ok (downloaded=22443, processed=22443, warnings=32)
+- **imf/IMF_IIP_QUARTERLY** — fetch+validate+process: ok (downloaded=43263, processed=43263, warnings=32)
+- **imf/IMF_IIP_ANNUAL** — fetch+validate+process: ok (downloaded=10711, processed=10711, warnings=32)
+- **imf/IMF_GFS_OPERATIONS_KZT** — fetch+validate+process: ok (downloaded=26178, processed=26178, warnings=32)
+- **imf/IMF_GFS_OPERATIONS_PCT_GDP** — fetch+validate+process: ok (downloaded=26302, processed=26302, warnings=32)
+- **imf/IMF_GFS_COFOG_KZT** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=32)
+- **imf/IMF_GFS_COFOG_PCT_GDP** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=32)
+- **imf/IMF_GFS_BALANCE_SHEET_KZT** — fetch+validate+process: ok (downloaded=5185, processed=5185, warnings=32)
+- **imf/IMF_GFS_BALANCE_SHEET_PCT_GDP** — fetch+validate+process: ok (downloaded=5027, processed=5027, warnings=32)
+- **imf/IMF_QGFS_KZT** — fetch+validate+process: ok (downloaded=3514, processed=3514, warnings=32)
+- **wb/WDI_KAZ** — fetch+validate+process: ok (downloaded=34566, processed=34566, warnings=31)
+- **nbk/LOANS_BY_CREDITOR_TYPE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/NATIONAL_FUND_DOMESTIC_OPERATIONS** — fetch+validate+process: ok (downloaded=306, processed=306, warnings=31)
+- **nbk/NBK_MONETARY_SURVEY** — fetch+validate+process: ok (downloaded=1194, processed=1194, warnings=31)
+- **nbk/NBK_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=8511, processed=8511, warnings=32)
+- **nbk/BANKS_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=9203, processed=9203, warnings=31)
+- **nbk/BANKING_SYSTEM_SURVEY_HISTORY** — fetch+validate+process: ok (downloaded=6781, processed=6781, warnings=31)
+- **nbk/OFC_SURVEY** — fetch+validate+process: ok (downloaded=2068, processed=2068, warnings=31)
+- **nbk/FINANCIAL_SECTOR_SURVEY** — fetch+validate+process: ok (downloaded=893, processed=893, warnings=31)
+- **nbk/BANKS_GOV_HOLDING_BORROWINGS** — fetch+validate+process: ok (downloaded=609, processed=609, warnings=12)
+- **damu/DAMU_SUBSIDISED_LOANS_ANNUAL** — fetch+validate+process: ok (downloaded=6688, processed=6688, warnings=32)
+- **damu/DAMU_SUBSIDISED_LOANS_MONTHLY** — fetch+validate+process: ok (downloaded=3209, processed=3209, warnings=32)
+- **nbk/INFLATION_EXPECTATIONS_SURVEY** — fetch+validate+process: ok (downloaded=22271, processed=22271, warnings=32)
+- **nbk/PROFESSIONAL_FORECASTS_SURVEY** — fetch+validate+process: ok (downloaded=740, processed=740, warnings=32)
+- **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/FINISHED_GOODS_PRICE_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/RAW_MATERIALS_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/DEMAND_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/PRICE_FACTORS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS** — fetch+validate+process: ok (downloaded=1964, processed=1964, warnings=32)
+- **bns/IMPORT_PRICE_INDEX_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1653, processed=1653)
+- **bns/IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1653, processed=1653)
+- **bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1617, processed=1617, warnings=2)
+- **bns/IMPORT_PRICE_INDEX_YOY_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=960, processed=960, warnings=1)
+- **nbk/EXCHANGE_RATES_OFFICIAL_MONTHLY** — fetch+validate+process: ok (downloaded=5322, processed=5322, warnings=12)
+- **comtrade/IMPORTS_BY_PARTNER_COMTRADE** — fetch+validate+process: ok (downloaded=9319, processed=9319, warnings=32)
+- **gfss/SOCIAL_CONTRIBUTIONS_BY_REGION** — fetch+validate+process: ok (downloaded=7280, processed=7280, warnings=32)
+- **nbk/PENSION_FUND_FLOWS_YTD** — fetch+validate+process: ok (downloaded=658, processed=658, warnings=31)
+- **derived/NEER_IMPORT_WEIGHTED** — fetch+validate+process: ok (downloaded=746, processed=746, warnings=1)
+- **derived/NEER_IMPORT_WEIGHTS** — fetch+validate+process: ok (downloaded=1165, processed=1165, warnings=31)
+- **minfin/REGIONAL_BUDGETS_YTD** — fetch+validate+process: ok (downloaded=82978, processed=82978, warnings=84)
+- **minfin/RB_QUASIFISCAL_YTD** — fetch+validate+process: ok (downloaded=8364, processed=8364, warnings=39)
+- **imf/IMF_WEO_WORLD** — fetch+validate+process: ok (downloaded=82757, processed=82757, warnings=32)
+- **bns/CPI_WEIGHTS** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=24)
+- **derived/CPI_WEIGHTS_ESTIMATED** — fetch+validate+process: ok (downloaded=85, processed=85, warnings=5)
+- **derived/GVA_VOLUME_INDEX_BY_SECTION_DISCRETE** — fetch+validate+process: ok (downloaded=1729, processed=1729, warnings=31)
+- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3909, processed=3909, warnings=3)
+- **derived/TARIFF_CHANGE_MONTHS** — fetch+validate+process: ok (downloaded=311, processed=311, warnings=31)
+- **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=2)
+- **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=32)
+- **cisstat/CIS_POPULATION** — fetch+validate+process: ok (downloaded=2818, processed=2818, warnings=13)
+- **cisstat/CIS_MIGRATION** — fetch+validate+process: ok (downloaded=3009, processed=3009, warnings=32)
+- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=4717, processed=4717, warnings=31)
+- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY** — fetch+validate+process: ok (downloaded=6929, processed=6929, warnings=31)
+- **nbk/LOANS_ISSUED_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=552, processed=552, warnings=31)
+- **nbk/LOANS_ISSUED_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **bns/HOUSING_PRICE_INDEX_BY_CITY** — fetch+validate+process: ok (downloaded=18083, processed=18083, warnings=10)
+- **bns/HOUSING_PRICE_M2_BY_CITY** — fetch+validate+process: ok (downloaded=9335, processed=9335, warnings=13)
+- **bns/AGRI_PRODUCER_PRICE_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=17948, processed=17948)
+- **bns/CONSTRUCTION_PRICE_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=21060, processed=21060, warnings=6)
+- **bns/FREIGHT_TARIFF_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=7002, processed=7002, warnings=4)
+- **bns/COMMUNICATION_TARIFF_INDEX** — fetch+validate+process: ok (downloaded=7022, processed=7022)
+- **bns/LEGAL_ENTITIES_BY_REGION** — fetch+validate+process: ok (downloaded=6959, processed=6959, warnings=21)
+- **bns/WAGE_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=798, processed=798)
+- **nbk/LOANS_STOCK_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=1058, processed=1058, warnings=18)
+- **nbk/LOANS_STOCK_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **imf/IMF_FSI_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=195, processed=195, warnings=1)
+- **nbk/LOAN_PORTFOLIO_QUALITY** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE** — fetch+validate+process: ok (downloaded=3045, processed=3045, warnings=31)
+- **mne/GOV_MACRO_FORECAST_VINTAGES** — fetch+validate+process: ok (downloaded=1248, processed=1248, warnings=6)
+- **nbk/NBK_FORECAST_ROUNDS** — fetch+validate+process: ok (downloaded=245, processed=245, warnings=3)
+- **nbk/NBK_FX_INTERVENTIONS** — fetch+validate+process: ok (downloaded=417, processed=417, warnings=31)
+- **nbk/NBK_OPEN_POSITION** — fetch+validate+process: ok (downloaded=1586, processed=1586, warnings=31)
+- **nbk/NBK_DEPOSIT_AUCTIONS** — fetch+validate+process: ok (downloaded=285, processed=285, warnings=5)
+- **nbk/LOAN_RATES_BY_PURPOSE** — fetch+validate+process: ok (downloaded=2204, processed=2204, warnings=31)
+- **nbk/LOAN_RATES_BY_MATURITY** — fetch+validate+process: ok (downloaded=7844, processed=7844, warnings=31)
+- **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS** — fetch+validate+process: ok (downloaded=658, processed=658, warnings=31)
+- **nbk/GOV_SECURITIES_SECONDARY_MARKET** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **bns/VACANCIES_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=1779, processed=1779, warnings=31)
+- **bns/EMPLOYEE_SEPARATIONS_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=798, processed=798, warnings=17)
+- **bns/REGISTERED_UNEMPLOYED_SHARE** — fetch+validate+process: ok (downloaded=119, processed=119, warnings=19)
+- **bns/REGISTERED_UNEMPLOYED** — fetch+validate+process: ok (downloaded=25, processed=25, warnings=2)
+- **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD** — fetch+validate+process: ok (downloaded=14168, processed=14168, warnings=31)
+- **bns/INVESTMENT_BY_SOURCE_BY_REGION** — fetch+validate+process: ok (downloaded=2455, processed=2455, warnings=31)
+- **kase/KASE_INDICES** — fetch+validate+process: ok (downloaded=1788, processed=1788, warnings=31)
+- **kase/KASE_CORPORATE_BOND_VOLUMES** — fetch+validate+process: ok (downloaded=285, processed=285, warnings=32)
+- **kmg/KMG_OIL_PRODUCTION_AND_TRANSPORT** — fetch+validate+process: ok (downloaded=1281, processed=1281, warnings=32)
+- **fao/FAO_FOOD_PRICE_INDEX** — fetch+validate+process: ok (downloaded=2658, processed=2658)
+- **un/UN_WPP_POPULATION** — fetch+validate+process: ok (downloaded=3575, processed=3575, warnings=32)
+- **bns/FREIGHT_BY_MODE_MONTHLY** — fetch+validate+process: ok (downloaded=1528, processed=1528, warnings=31)
+- **bns/FREIGHT_TURNOVER_BY_MODE_MONTHLY** — fetch+validate+process: ok (downloaded=1541, processed=1541, warnings=31)
+- **derived/CORE_INFLATION_MEASURES** — fetch+validate+process: ok (downloaded=3184, processed=3184, warnings=31)
+- **derived/MONETARY_CONDITIONS** — fetch+validate+process: ok (downloaded=1325, processed=1325, warnings=9)
+- **derived/OUTPUT_GAP** — fetch+validate+process: ok (downloaded=428, processed=428)
+- **derived/CREDIT_GAP** — fetch+validate+process: ok (downloaded=288, processed=288)
+- **derived/FISCAL_STANCE** — fetch+validate+process: ok (downloaded=73, processed=73)
+- **derived/OIL_REVENUE_SHARE** — fetch+validate+process: ok (downloaded=78, processed=78, warnings=1)
+- **derived/YIELD_CURVE_SPREADS** — fetch+validate+process: ok (downloaded=564, processed=564, warnings=1)
+- **ratings/SOVEREIGN_RATINGS** — fetch+validate+process: ok (downloaded=2534, processed=2534, warnings=18)
+- **quasi/QUASI_STATE_DEBT_ANNUAL** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=5)
+- **minfin/BUDGET_EXPENDITURE_ECONOMIC_YTD** — fetch+validate+process: ok (downloaded=35001, processed=35001, warnings=31)
+- **minfin/BUDGET_EXPENDITURE_ECONOMIC_2005_2012_YTD** — fetch+validate+process: ok (downloaded=10837, processed=10837, warnings=31)
+- **minfin/RESOURCE_PAYMENTS_YTD** — fetch+validate+process: ok (downloaded=2005, processed=2005, warnings=31)
+- **minfin/BUDGET_RECEIPTS_BY_CODE_YTD** — fetch+validate+process: ok (downloaded=117710, processed=117710, warnings=31)
+- **legal/TAX_RATES** — fetch+validate+process: ok (downloaded=5009, processed=5009, warnings=27)
+- **kgd/NF_RECEIPTS_BY_CODE_KGD_YTD** — fetch+validate+process: ok (downloaded=966, processed=966, warnings=31)
+- **legal/TAX_SCHEDULES** — fetch+validate+process: ok (downloaded=10781, processed=10781, warnings=6)
+- **bns/ENVIRONMENTAL_TAXES_BY_OKED** — fetch+validate+process: ok (downloaded=1050, processed=1050, warnings=31)
+- **vap/TAX_STRUCTURE_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=113, processed=113, warnings=3)
+- **bns/SUBSISTENCE_MINIMUM_BY_REGION** — fetch+validate+process: ok (downloaded=9625, processed=9625)
+- **legal/SOCIAL_STANDARDS** — fetch+validate+process: ok (downloaded=1260, processed=1260, warnings=1)
+- **bns/ENTERPRISE_PROFIT_LOSS_QUARTERLY** — fetch+validate+process: ok (downloaded=23744, processed=23744, warnings=31)
+- **bns/ENTERPRISE_LOSS_MAKING_SHARE_QUARTERLY** — fetch+validate+process: ok (downloaded=1732, processed=1732, warnings=10)
+- **bns/INFORMAL_EMPLOYMENT_SHARE** — fetch+validate+process: ok (downloaded=678, processed=678, warnings=32)
+- **bns/UNPRODUCTIVE_SELF_EMPLOYED_SHARE** — fetch+validate+process: ok (downloaded=304, processed=304, warnings=31)
+- **bns/NET_LENDING_BY_SECTOR** — fetch+validate+process: ok (downloaded=167, processed=167, warnings=8)
+- **bns/LIVESTOCK_STOCK_MONTHLY** — fetch+validate+process: ok (downloaded=14668, processed=14668, warnings=31)
+- **bns/LIVESTOCK_PRODUCTION_MONTHLY** — fetch+validate+process: ok (downloaded=17517, processed=17517, warnings=31)
+- **bns/FUEL_PRICES_BY_CITY** — fetch+validate+process: ok (downloaded=18419, processed=18419, warnings=31)
+- **bns/SECTOR_ACCOUNTS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: 404 Client Error: Not Found for url: https://stat.gov.kz:443/404/
+- **nbk/DEPOSITS_BY_CURRENCY** — fetch+validate+process: ok (downloaded=7308, processed=7308, warnings=31)
+- **bns/SOCIAL_FOOD_PRICES_WEEKLY** — fetch+validate+process: ok (downloaded=1519, processed=1519)
+- **bns/SOCIAL_FOOD_PRICES_WEEKLY_2022_2025** — fetch+validate+process: ok (downloaded=3933, processed=3933, warnings=2)
+- **bns/WAGE_ARREARS_QUARTERLY** — fetch+validate+process: ok (downloaded=1126, processed=1126, warnings=31)
+- **derived/DOLLARIZATION** — fetch+validate+process: ok (downloaded=1567, processed=1567)
+- **derived/MONEY_MULTIPLIER** — fetch+validate+process: ok (downloaded=1580, processed=1580, warnings=3)
+- **derived/MONEY_VELOCITY** — fetch+validate+process: ok (downloaded=252, processed=252)
+- **derived/LABOUR_COST_INDICATORS** — fetch+validate+process: ok (downloaded=358, processed=358)
+- **derived/REAL_SOCIAL_STANDARDS** — fetch+validate+process: ok (downloaded=1521, processed=1521, warnings=1)
+- **bns/GDP_NOMINAL** — derive+validate+process: ok (downloaded=0, processed=67, warnings=5)
+- **bns/GDP_NOMINAL_ANNUAL** — derive+validate+process: ok (downloaded=0, processed=33, warnings=2)
+- **bns/GDP_NOMINAL_Q** — derive+validate+process: ok (downloaded=0, processed=66)
+- **bns/GDP_REAL_SA** — derive+validate+process: ok (downloaded=0, processed=66)
+- **bns/GDP_EX_MINING_REAL_SA** — derive+validate+process: ok (downloaded=0, processed=66)
+- **bns/CONSUMPTION_HH_REAL_SA** — derive+validate+process: ok (downloaded=0, processed=66)
+- **bns/GFCF_REAL_SA** — derive+validate+process: ok (downloaded=0, processed=66)
+- **bns/EXPORTS_GS_REAL_SA** — derive+validate+process: ok (downloaded=0, processed=66)
+- **bns/IMPORTS_GS_REAL_SA** — derive+validate+process: ok (downloaded=0, processed=66)
+- **bns/IND_PROD** — derive+validate+process: ok (downloaded=0, processed=36)
+- **bns/INVESTMENT** — derive+validate+process: ok (downloaded=0, processed=23)
+- **bns/EXPORTS** — derive+validate+process: ok (downloaded=0, processed=142, warnings=2)
+- **bns/POPULATION_BNS** — derive+validate+process: ok (downloaded=0, processed=35)
+- **bns/POPULATION_BOY_BNS** — derive+validate+process: ok (downloaded=0, processed=36)
+- **bns/EMPLOYED_TOTAL** — derive+validate+process: ok (downloaded=0, processed=25)
+- **bns/ELECTRICITY_PRODUCTION** — derive+validate+process: ok (downloaded=0, processed=36)
+- **bns/IND_PROD_MINING** — derive+validate+process: ok (downloaded=0, processed=36)
+- **bns/IND_PROD_MANUFACTURING** — derive+validate+process: ok (downloaded=0, processed=36)
+- **bns/IND_PROD_ELECTRICITY** — derive+validate+process: ok (downloaded=0, processed=36)
+- **bns/OIL_EXPORTS_VOLUME** — derive+validate+process: ok (downloaded=0, processed=141, warnings=4)
+- **bns/OIL_EXPORTS_VALUE** — derive+validate+process: ok (downloaded=0, processed=141, warnings=7)
+- **bns/GVA_OIL_GAS_SECTOR** — derive+validate+process: ok (downloaded=0, processed=16)
+- **bns/GVA_OIL_GAS_SECTOR_GDP_SHARE** — derive+validate+process: ok (downloaded=0, processed=16)
+- **bns/GVA_OIL_GAS_SECTOR_VOLUME_INDEX** — derive+validate+process: ok (downloaded=0, processed=16)
+- **bns/GVA_MINING_OIL** — derive+validate+process: ok (downloaded=0, processed=16)
+- **bns/GVA_MINING_OIL_GDP_SHARE** — derive+validate+process: ok (downloaded=0, processed=16)
+- **bns/GVA_MINING_OIL_VOLUME_INDEX** — derive+validate+process: ok (downloaded=0, processed=16)
+- **bns/GVA_MINING_OIL_06** — derive+validate+process: ok (downloaded=0, processed=13)
+- **nbk/FDI_GROSS_INFLOW_MINING** — derive+validate+process: ok (downloaded=0, processed=86, warnings=33)
+- **nbk/FDI_GROSS_INFLOW_OIL_GAS** — derive+validate+process: ok (downloaded=0, processed=86, warnings=37)
+- **bns/FUEL_PRICE_AI92** — derive+validate+process: ok (downloaded=0, processed=191)
+- **bns/FUEL_PRICE_AI95** — derive+validate+process: ok (downloaded=0, processed=191)
+- **bns/FUEL_PRICE_DIESEL_SUMMER** — derive+validate+process: ok (downloaded=0, processed=155)
+- **bns/FUEL_PRICE_DIESEL_WINTER** — derive+validate+process: ok (downloaded=0, processed=87, warnings=13)
+- **bns/EXPORTS_FUELS_SHARE** — derive+validate+process: ok (downloaded=0, processed=141, warnings=1)
+- **bns/EXPORTS_OIL_SHARE** — derive+validate+process: ok (downloaded=0, processed=141, warnings=1)
+- **bns/EXPORTS_FUELS_SHARE_ANNUAL** — derive+validate+process: ok (downloaded=0, processed=30, warnings=1)
+- **bns/EXPORTS_OIL_SHARE_ANNUAL** — derive+validate+process: ok (downloaded=0, processed=30, warnings=1)
+- **bns/GDP_REAL** — fill_gaps: ok (downloaded=0, processed=9)
+- **bns/GDP_DEFLATOR** — fill_gaps: ok (downloaded=0, processed=9)
+- **bns/GFCF** — fill_gaps: ok (downloaded=0, processed=4)
+- **bns/GFCF_VOLUME_INDEX** — fill_gaps: ok (downloaded=0, processed=4)
+- **bns/NET_EXPORTS** — fill_gaps: ok (downloaded=0, processed=4)
+- **bns/HOUSEHOLD_CONSUMPTION** — fill_gaps: ok (downloaded=0, processed=4)
+- **bns/GDP_INCOME_METHOD** — fill_gaps: ok (downloaded=0, processed=7)
+- **bns/GROSS_ACCUMULATION** — fill_gaps: ok (downloaded=0, processed=4)
+- **bns/IMPORT_VOLUME_INDEX** — fill_gaps: ok (downloaded=0, processed=4)
+- **bns/EXPORT_VOLUME_INDEX** — fill_gaps: ok (downloaded=0, processed=4)
+- **bns/TOTAL_CONSUMPTION_EXPENDITURE** — fill_gaps: ok (downloaded=0, processed=4)
+- **bns/MIGRATION_ARRIVALS** — fill_gaps: ok (downloaded=0, processed=10)
+- **bns/MIGRATION_DEPARTURES** — fill_gaps: ok (downloaded=0, processed=10)

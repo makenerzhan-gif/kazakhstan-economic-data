@@ -43,8 +43,8 @@ From config/source_issues.yaml (audit 2026-09-25). The values are what the offic
 | PENSION_CONTRIBUTIONS_ARREARS | 2025-01-01 | inconsistent | still in the data | Do not use without confirming against the Minfin/ЕНПФ publication. |
 | GDP_NOMINAL | - | caveat | caveat | For discrete quarters use the QNA_* datasets, not GDP_NOMINAL decumulated. |
 | POVERTY_HEADCOUNT | - | caveat | caveat | Check the Taldau definition (index 2928350) before using it as the poverty rate. |
-| EUROBOND_SPREAD_BY_ISSUE | 2022-05-01, 2022-06-01 | caveat | no longer in the data -- source corrected? remove the entry | Do not use the 2044 bond for 2020-11 to 2023. The headline KZ_EUROBOND_SPREAD / KZ_EUROBOND_YIELD leave 2020-11 to 2022-07 missing and switch to the 2045 bond from 2022-08. |
-| EUROBOND_SPREAD_BY_ISSUE | 2023-06-01, 2023-07-01 | caveat | no longer in the data -- source corrected? remove the entry | Do not use the 2024 and 2025 bonds' spreads from 2022-04 on. |
+| EUROBOND_SPREAD_BY_ISSUE | 2022-05-01, 2022-06-01 | caveat | still in the data | Do not use the 2044 bond for 2020-11 to 2023. The headline KZ_EUROBOND_SPREAD / KZ_EUROBOND_YIELD leave 2020-11 to 2022-07 missing and switch to the 2045 bond from 2022-08. |
+| EUROBOND_SPREAD_BY_ISSUE | 2023-06-01, 2023-07-01 | caveat | still in the data | Do not use the 2024 and 2025 bonds' spreads from 2022-04 on. |
 | BANK_LOANS_STB_SHORT_TERM | 2000-08-01 | error | still in the data | Use 99 402 (total less long-term) or treat as missing. |
 | STATE_BUDGET_DEFICIT_YTD | 2021-09-30 | inconsistent | still in the data | For January-September 2021 derive the deficit from its components, or check the Q3 2021 figure against the annual report. |
 | IMPORTS_VALUE_BY_REGION_HS_SECTION | 2022-09-01 | inconsistent | still in the data | For September 2022 prefer the sum of the regions (national TOTAL + 3.8 % for imports, + 1.1 % for exports in USD). |
@@ -95,29 +95,24 @@ From config/source_issues.yaml (audit 2026-09-25). The values are what the offic
 
 Periods missing between a series' first and last observation (auto-generated from data/processed; missing means not published or deliberately left out, never zero). «In source issues» = an entry in the section above names the series; otherwise see the series' note in DATA_DICTIONARY.md.
 
-90 series have gaps.
+91 series have gaps.
 
 | Variable | Freq | Periods missing | Where | In source issues |
 |---|---|---|---|---|
 | OIL_EXPORTS_JODI | monthly | 70 | 2005-04, 2005-11, 2010-01..2014-01, 2014-06..2015-12 |  |
-| FUEL_PRICE_DIESEL_WINTER | monthly | 62 | 2014-05..2014-10, 2016-06..2016-09, 2017-06..2017-10, 2018-05..2018-10, 2019-05..2019-10, 2020-06..2020-10 (+5 more) |  |
-| NF_OIL_CIT_YTD | monthly | 42 | 2003-01..2003-07, 2004-01..2004-07, 2005-01..2006-12, 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_PSA_SHARE_YTD | monthly | 42 | 2003-01..2003-07, 2004-01..2004-07, 2005-01..2006-12, 2018-05, 2018-11, 2026-04..2026-05 |  |
+| FUEL_PRICE_DIESEL_WINTER | monthly | 68 | 2014-05..2014-10, 2016-06..2016-09, 2017-06..2017-10, 2018-05..2018-10, 2019-05..2019-10, 2020-06..2020-10 (+6 more) |  |
+| NF_OIL_CIT_YTD | monthly | 44 | 2003-01..2003-07, 2004-01..2004-07, 2005-01..2006-12, 2018-05, 2018-11, 2026-04..2026-05 (+1 more) |  |
+| NF_PSA_SHARE_YTD | monthly | 44 | 2003-01..2003-07, 2004-01..2004-07, 2005-01..2006-12, 2018-05, 2018-11, 2026-04..2026-05 (+1 more) |  |
+| NF_BONUSES_YTD | monthly | 42 | 2004-01..2006-12, 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
 | DIESEL_OUTPUT_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 |  |
 | FUEL_OIL_OUTPUT_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 |  |
 | GASOLINE_OUTPUT_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 |  |
-| NF_BONUSES_YTD | monthly | 40 | 2004-01..2006-12, 2018-05, 2018-11, 2026-04..2026-05 |  |
 | OIL_CRUDE_PRODUCTION_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 | yes |
 | REFINED_PRODUCTS_OUTPUT_JODI | monthly | 40 | 2005-09..2005-11, 2010-01..2012-12, 2013-11 |  |
 | LOAN_RATE_ISSUED_INDIVIDUAL_KZT | monthly | 23 | 2007-10..2007-11, 2008-08..2008-12, 2009-02..2009-11, 2014-07..2014-12 |  |
 | LOAN_RATE_ISSUED_LEGAL_KZT | monthly | 23 | 2007-10..2007-11, 2008-08..2008-12, 2009-02..2009-11, 2014-07..2014-12 |  |
 | KZ_EUROBOND_SPREAD | monthly | 21 | 2020-11..2022-07 |  |
 | KZ_EUROBOND_YIELD | monthly | 21 | 2020-11..2022-07 |  |
-| TOURISM_EMPLOYMENT | annual | 16 | 2005..2020 | yes |
-| TOURISM_GDP_SHARE | annual | 16 | 2005..2020 |  |
-| TOURISM_INBOUND_CONSUMPTION | annual | 16 | 2005..2020 |  |
-| TOURISM_OUTBOUND_CONSUMPTION | annual | 16 | 2005..2020 |  |
-| TOURISM_VALUE_ADDED | annual | 16 | 2005..2020 |  |
 | LOANS_MICROFINANCE_BUSINESS | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
 | LOANS_MICROFINANCE_INDIVIDUALS | monthly | 12 | 2022-02..2022-03, 2022-05..2022-06, 2022-08..2022-09, 2022-11..2022-12, 2023-02..2023-03, 2023-05..2023-06 |  |
 | STATE_CIT_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
@@ -128,6 +123,12 @@ Periods missing between a series' first and last observation (auto-generated fro
 | STATE_VAT_YTD | monthly | 12 | 2017-01..2017-11, 2026-04 |  |
 | INSURANCE_PREMIUMS_GENERAL | monthly | 11 | 2025-01..2025-11 |  |
 | INSURANCE_PREMIUMS_LIFE | monthly | 11 | 2025-01..2025-11 |  |
+| TOURISM_EMPLOYMENT | annual | 9 | 2005..2010, 2012..2013, 2015 | yes |
+| TOURISM_GDP_SHARE | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
+| TOURISM_INBOUND_CONSUMPTION | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
+| TOURISM_OUTBOUND_CONSUMPTION | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
+| TOURISM_VALUE_ADDED | annual | 9 | 2005..2010, 2012..2013, 2015 |  |
+| NF_INVESTMENT_INCOME_YTD | monthly | 8 | 2018-05, 2018-11, 2024-12, 2025-12, 2026-04..2026-05, 2026-07..2026-08 |  |
 | CASHLESS_PAYMENTS_COUNT | monthly | 7 | 2025-09..2026-03 |  |
 | CASHLESS_PAYMENTS_VALUE | monthly | 7 | 2025-09..2026-03 |  |
 | CASH_WITHDRAWALS_COUNT | monthly | 7 | 2025-09..2026-03 |  |
@@ -137,7 +138,17 @@ Periods missing between a series' first and last observation (auto-generated fro
 | PAYMENT_CARDS_COUNT | monthly | 7 | 2025-09..2026-03 |  |
 | PAYMENT_CARDS_VALUE | monthly | 7 | 2025-09..2026-03 |  |
 | NBK_DEBT | quarterly | 6 | 2020Q2..2020Q4, 2021Q2, 2023Q3, 2025Q2 |  |
-| NF_INVESTMENT_INCOME_YTD | monthly | 6 | 2018-05, 2018-11, 2024-12, 2025-12, 2026-04..2026-05 |  |
+| NF_EXCESS_PROFIT_TAX_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_GUARANTEED_TRANSFER_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_MET_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_OIL_DIRECT_TAXES_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_OIL_OTHER_RECEIPTS_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_OIL_RECEIPTS_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_PRIVATIZATION_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_PSA_ADDITIONAL_PAYMENT_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_RENT_TAX_EXPORT_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_TARGETED_TRANSFERS_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
+| NF_TRANSFERS_YTD | monthly | 6 | 2018-05, 2018-11, 2026-04..2026-05, 2026-07..2026-08 |  |
 | CENTRAL_GOV_DEBT | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
 | CENTRAL_GOV_DEBT_EXTERNAL | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
 | GOV_DEBT_EUROBONDS | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 | yes |
@@ -147,20 +158,10 @@ Periods missing between a series' first and last observation (auto-generated fro
 | STATE_GUARANTEED_DEBT | quarterly | 5 | 2020Q2..2020Q4, 2021Q2, 2023Q3 |  |
 | GINI_COEFFICIENT | quarterly | 4 | 2017Q1..2017Q3, 2021Q2 |  |
 | HOURS_WORKED | annual | 4 | 2013..2016 |  |
-| NF_EXCESS_PROFIT_TAX_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_GUARANTEED_TRANSFER_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_MET_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_OIL_DIRECT_TAXES_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_OIL_OTHER_RECEIPTS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_OIL_RECEIPTS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_PRIVATIZATION_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_PSA_ADDITIONAL_PAYMENT_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_RENT_TAX_EXPORT_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_TARGETED_TRANSFERS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
-| NF_TRANSFERS_YTD | monthly | 4 | 2018-05, 2018-11, 2026-04..2026-05 |  |
 | GOV_DEBT | quarterly | 3 | 2018Q3..2018Q4, 2019Q2 |  |
 | GOV_DEBT_DOMESTIC | quarterly | 3 | 2018Q3..2018Q4, 2019Q2 |  |
 | GOV_DEBT_EXTERNAL | quarterly | 3 | 2018Q3..2018Q4, 2019Q2 |  |
+| TOURISM_EMPLOYMENT_SHARE | annual | 3 | 2012..2013, 2015 |  |
 | GG_CASH_SURPLUS_DEFICIT | quarterly | 2 | 2020Q3..2020Q4 | yes |
 | GG_INTEREST | quarterly | 2 | 2020Q3..2020Q4 | yes |
 | GG_SOCIAL_CONTRIBUTIONS | quarterly | 2 | 2020Q3..2020Q4 | yes |

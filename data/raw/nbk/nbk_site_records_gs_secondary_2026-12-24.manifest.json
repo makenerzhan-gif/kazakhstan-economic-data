@@ -1,0 +1,11 @@
+{
+  "downloaded_at": "2026-12-24T04:04:22.660412",
+  "source_url": "https://nationalbank.kz/ru/secondarygovernment/vtorichnyy-rynok-cennyh-bumag/records",
+  "params": {
+    "beginMount": 1,
+    "beginYear": 1990,
+    "endMount": 12,
+    "endYear": 2026
+  },
+  "read_by": "site fallback while data.nationalbank.kz does not answer"
+}

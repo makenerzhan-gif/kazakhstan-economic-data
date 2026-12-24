@@ -1,0 +1,6 @@
+{"indicator_id": "SNA_AGGREGATES", "period": "2024-12-31 GDP", "old_value": 136693318.29999998, "new_value": 136693318.3, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "SNA_AGGREGATES", "period": "2024-12-31 GNDI", "old_value": 125398371.30000001, "new_value": 125707570.8, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "SNA_AGGREGATES", "period": "2024-12-31 GNI", "old_value": 125627590.30000001, "new_value": 125622225.8, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "SNA_AGGREGATES", "period": "2024-12-31 GROSS_PROFIT_MIXED_INCOME", "old_value": 84420088.70000002, "new_value": 84420088.7, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "SNA_AGGREGATES", "period": "2024-12-31 GROSS_SAVING", "old_value": 37152921.00000001, "new_value": 37462120.5, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "SNA_AGGREGATES", "period": "2024-12-31 GVA", "old_value": 128406828.10000001, "new_value": 128406828.1, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}

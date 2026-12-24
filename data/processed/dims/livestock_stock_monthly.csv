@@ -51,6 +51,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ABY,CAMELS,Верблюды,0.607,level
 2026-08-01,ABY,CAMELS,Верблюды,0.607,level
 2026-09-01,ABY,CAMELS,Верблюды,0.576,level
+2026-10-01,ABY,CAMELS,Верблюды,0.574,level
 2020-01-01,AKM,CAMELS,Верблюды,0.097,level
 2020-02-01,AKM,CAMELS,Верблюды,0.099,level
 2020-03-01,AKM,CAMELS,Верблюды,0.099,level
@@ -132,6 +133,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKM,CAMELS,Верблюды,0.26,level
 2026-08-01,AKM,CAMELS,Верблюды,0.257,level
 2026-09-01,AKM,CAMELS,Верблюды,0.256,level
+2026-10-01,AKM,CAMELS,Верблюды,0.259,level
 2020-01-01,AKT,CAMELS,Верблюды,17.522,level
 2020-02-01,AKT,CAMELS,Верблюды,17.364,level
 2020-03-01,AKT,CAMELS,Верблюды,17.224,level
@@ -213,6 +215,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKT,CAMELS,Верблюды,26.398,level
 2026-08-01,AKT,CAMELS,Верблюды,26.386,level
 2026-09-01,AKT,CAMELS,Верблюды,26.271,level
+2026-10-01,AKT,CAMELS,Верблюды,26.135,level
 2020-01-01,ALM,CAMELS,Верблюды,7.401,level
 2020-02-01,ALM,CAMELS,Верблюды,7.369,level
 2020-03-01,ALM,CAMELS,Верблюды,7.511,level
@@ -294,6 +297,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALM,CAMELS,Верблюды,8.712,level
 2026-08-01,ALM,CAMELS,Верблюды,8.678,level
 2026-09-01,ALM,CAMELS,Верблюды,8.634,level
+2026-10-01,ALM,CAMELS,Верблюды,8.53,level
 2020-08-01,AST,CAMELS,Верблюды,0.008,level
 2020-01-01,ATY,CAMELS,Верблюды,31.935,level
 2020-02-01,ATY,CAMELS,Верблюды,31.681,level
@@ -376,6 +380,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ATY,CAMELS,Верблюды,46.149,level
 2026-08-01,ATY,CAMELS,Верблюды,45.762,level
 2026-09-01,ATY,CAMELS,Верблюды,44.701,level
+2026-10-01,ATY,CAMELS,Верблюды,44.08,level
 2020-01-01,KRG,CAMELS,Верблюды,1.437,level
 2020-02-01,KRG,CAMELS,Верблюды,1.427,level
 2020-03-01,KRG,CAMELS,Верблюды,1.576,level
@@ -457,6 +462,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KRG,CAMELS,Верблюды,0.927,level
 2026-08-01,KRG,CAMELS,Верблюды,0.927,level
 2026-09-01,KRG,CAMELS,Верблюды,0.927,level
+2026-10-01,KRG,CAMELS,Верблюды,0.927,level
 2020-01-01,KST,CAMELS,Верблюды,0.247,level
 2020-02-01,KST,CAMELS,Верблюды,0.247,level
 2020-03-01,KST,CAMELS,Верблюды,0.247,level
@@ -538,6 +544,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KST,CAMELS,Верблюды,0.254,level
 2026-08-01,KST,CAMELS,Верблюды,0.254,level
 2026-09-01,KST,CAMELS,Верблюды,0.254,level
+2026-10-01,KST,CAMELS,Верблюды,0.254,level
 2020-01-01,KZL,CAMELS,Верблюды,47.341,level
 2020-02-01,KZL,CAMELS,Верблюды,48.564,level
 2020-03-01,KZL,CAMELS,Верблюды,50.14,level
@@ -619,6 +626,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KZL,CAMELS,Верблюды,68.592,level
 2026-08-01,KZL,CAMELS,Верблюды,68.487,level
 2026-09-01,KZL,CAMELS,Верблюды,68.23,level
+2026-10-01,KZL,CAMELS,Верблюды,67.647,level
 2020-01-01,MNG,CAMELS,Верблюды,68.536,level
 2020-02-01,MNG,CAMELS,Верблюды,68.062,level
 2020-03-01,MNG,CAMELS,Верблюды,82.968,level
@@ -700,6 +708,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,MNG,CAMELS,Верблюды,98.762,level
 2026-08-01,MNG,CAMELS,Верблюды,98.529,level
 2026-09-01,MNG,CAMELS,Верблюды,101.166,level
+2026-10-01,MNG,CAMELS,Верблюды,100.642,level
 2020-01-01,PVL,CAMELS,Верблюды,0.094,level
 2020-02-01,PVL,CAMELS,Верблюды,0.094,level
 2020-03-01,PVL,CAMELS,Верблюды,0.094,level
@@ -781,6 +790,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,PVL,CAMELS,Верблюды,0.158,level
 2026-08-01,PVL,CAMELS,Верблюды,0.158,level
 2026-09-01,PVL,CAMELS,Верблюды,0.158,level
+2026-10-01,PVL,CAMELS,Верблюды,0.158,level
 2020-01-01,SHM,CAMELS,Верблюды,0.029,level
 2020-02-01,SHM,CAMELS,Верблюды,0.029,level
 2020-03-01,SHM,CAMELS,Верблюды,0.029,level
@@ -895,6 +905,7 @@ date,region,item_code,item_name,value,transformation
 2025-11-01,SKO,CAMELS,Верблюды,0.009,level
 2026-08-01,SKO,CAMELS,Верблюды,0.003,level
 2026-09-01,SKO,CAMELS,Верблюды,0.003,level
+2026-10-01,SKO,CAMELS,Верблюды,0.003,level
 2020-01-01,TRK,CAMELS,Верблюды,29.973,level
 2020-02-01,TRK,CAMELS,Верблюды,30.17,level
 2020-03-01,TRK,CAMELS,Верблюды,32.38,level
@@ -976,6 +987,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,TRK,CAMELS,Верблюды,46.073,level
 2026-08-01,TRK,CAMELS,Верблюды,45.813,level
 2026-09-01,TRK,CAMELS,Верблюды,45.592,level
+2026-10-01,TRK,CAMELS,Верблюды,45.305,level
 2022-06-01,ULT,CAMELS,Верблюды,0.7,level
 2022-07-01,ULT,CAMELS,Верблюды,0.722,level
 2022-08-01,ULT,CAMELS,Верблюды,0.722,level
@@ -1028,6 +1040,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ULT,CAMELS,Верблюды,0.63,level
 2026-08-01,ULT,CAMELS,Верблюды,0.63,level
 2026-09-01,ULT,CAMELS,Верблюды,0.63,level
+2026-10-01,ULT,CAMELS,Верблюды,0.63,level
 2020-01-01,VKO,CAMELS,Верблюды,0.556,level
 2020-02-01,VKO,CAMELS,Верблюды,0.555,level
 2020-03-01,VKO,CAMELS,Верблюды,0.551,level
@@ -1109,6 +1122,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,VKO,CAMELS,Верблюды,0.336,level
 2026-08-01,VKO,CAMELS,Верблюды,0.337,level
 2026-09-01,VKO,CAMELS,Верблюды,0.337,level
+2026-10-01,VKO,CAMELS,Верблюды,0.336,level
 2020-01-01,ZHM,CAMELS,Верблюды,6.733,level
 2020-02-01,ZHM,CAMELS,Верблюды,6.722,level
 2020-03-01,ZHM,CAMELS,Верблюды,7.14,level
@@ -1190,6 +1204,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHM,CAMELS,Верблюды,8.964,level
 2026-08-01,ZHM,CAMELS,Верблюды,8.936,level
 2026-09-01,ZHM,CAMELS,Верблюды,8.735,level
+2026-10-01,ZHM,CAMELS,Верблюды,8.673,level
 2022-06-01,ZHT,CAMELS,Верблюды,1.61,level
 2022-07-01,ZHT,CAMELS,Верблюды,1.61,level
 2022-08-01,ZHT,CAMELS,Верблюды,1.616,level
@@ -1242,6 +1257,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHT,CAMELS,Верблюды,2.684,level
 2026-08-01,ZHT,CAMELS,Верблюды,2.645,level
 2026-09-01,ZHT,CAMELS,Верблюды,2.642,level
+2026-10-01,ZHT,CAMELS,Верблюды,2.587,level
 2020-01-01,ZKO,CAMELS,Верблюды,2.224,level
 2020-02-01,ZKO,CAMELS,Верблюды,2.23,level
 2020-03-01,ZKO,CAMELS,Верблюды,2.309,level
@@ -1323,6 +1339,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZKO,CAMELS,Верблюды,2.531,level
 2026-08-01,ZKO,CAMELS,Верблюды,2.517,level
 2026-09-01,ZKO,CAMELS,Верблюды,2.453,level
+2026-10-01,ZKO,CAMELS,Верблюды,2.425,level
 2020-01-01,national,CAMELS,Верблюды,214.142,level
 2020-02-01,national,CAMELS,Верблюды,214.629,level
 2020-03-01,national,CAMELS,Верблюды,235.31,level
@@ -1404,6 +1421,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,national,CAMELS,Верблюды,312.037,level
 2026-08-01,national,CAMELS,Верблюды,310.926,level
 2026-09-01,national,CAMELS,Верблюды,311.565,level
+2026-10-01,national,CAMELS,Верблюды,309.165,level
 2022-06-01,ABY,CATTLE,Крупный рогатый скот,861.293,level
 2022-07-01,ABY,CATTLE,Крупный рогатый скот,845.042,level
 2022-08-01,ABY,CATTLE,Крупный рогатый скот,830.095,level
@@ -1456,6 +1474,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ABY,CATTLE,Крупный рогатый скот,898.79,level
 2026-08-01,ABY,CATTLE,Крупный рогатый скот,887.968,level
 2026-09-01,ABY,CATTLE,Крупный рогатый скот,868.645,level
+2026-10-01,ABY,CATTLE,Крупный рогатый скот,853.949,level
 2011-01-01,AKM,CATTLE,Крупный рогатый скот,393.184,level
 2011-02-01,AKM,CATTLE,Крупный рогатый скот,412.33,level
 2011-03-01,AKM,CATTLE,Крупный рогатый скот,428.135,level
@@ -1644,6 +1663,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKM,CATTLE,Крупный рогатый скот,413.558,level
 2026-08-01,AKM,CATTLE,Крупный рогатый скот,409.063,level
 2026-09-01,AKM,CATTLE,Крупный рогатый скот,403.112,level
+2026-10-01,AKM,CATTLE,Крупный рогатый скот,397.005,level
 2011-01-01,AKT,CATTLE,Крупный рогатый скот,461.317,level
 2011-02-01,AKT,CATTLE,Крупный рогатый скот,479.682,level
 2011-03-01,AKT,CATTLE,Крупный рогатый скот,510.71,level
@@ -1832,6 +1852,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKT,CATTLE,Крупный рогатый скот,655.027,level
 2026-08-01,AKT,CATTLE,Крупный рогатый скот,642.505,level
 2026-09-01,AKT,CATTLE,Крупный рогатый скот,628.471,level
+2026-10-01,AKT,CATTLE,Крупный рогатый скот,618.708,level
 2011-01-01,ALA,CATTLE,Крупный рогатый скот,0.668,level
 2011-02-01,ALA,CATTLE,Крупный рогатый скот,0.737,level
 2011-03-01,ALA,CATTLE,Крупный рогатый скот,0.705,level
@@ -2020,6 +2041,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALA,CATTLE,Крупный рогатый скот,1.904,level
 2026-08-01,ALA,CATTLE,Крупный рогатый скот,1.949,level
 2026-09-01,ALA,CATTLE,Крупный рогатый скот,1.949,level
+2026-10-01,ALA,CATTLE,Крупный рогатый скот,1.944,level
 2011-01-01,ALM,CATTLE,Крупный рогатый скот,814.532,level
 2011-02-01,ALM,CATTLE,Крупный рогатый скот,866.272,level
 2011-03-01,ALM,CATTLE,Крупный рогатый скот,928.883,level
@@ -2208,6 +2230,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALM,CATTLE,Крупный рогатый скот,636.454,level
 2026-08-01,ALM,CATTLE,Крупный рогатый скот,640.288,level
 2026-09-01,ALM,CATTLE,Крупный рогатый скот,611.407,level
+2026-10-01,ALM,CATTLE,Крупный рогатый скот,617.978,level
 2011-01-01,AST,CATTLE,Крупный рогатый скот,1.193,level
 2011-02-01,AST,CATTLE,Крупный рогатый скот,1.234,level
 2011-03-01,AST,CATTLE,Крупный рогатый скот,1.308,level
@@ -2396,6 +2419,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AST,CATTLE,Крупный рогатый скот,0.189,level
 2026-08-01,AST,CATTLE,Крупный рогатый скот,0.186,level
 2026-09-01,AST,CATTLE,Крупный рогатый скот,0.181,level
+2026-10-01,AST,CATTLE,Крупный рогатый скот,0.176,level
 2011-01-01,ATY,CATTLE,Крупный рогатый скот,180.36,level
 2011-02-01,ATY,CATTLE,Крупный рогатый скот,182.126,level
 2011-03-01,ATY,CATTLE,Крупный рогатый скот,188.402,level
@@ -2584,6 +2608,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ATY,CATTLE,Крупный рогатый скот,259.13,level
 2026-08-01,ATY,CATTLE,Крупный рогатый скот,258.555,level
 2026-09-01,ATY,CATTLE,Крупный рогатый скот,257.046,level
+2026-10-01,ATY,CATTLE,Крупный рогатый скот,254.144,level
 2011-01-01,KRG,CATTLE,Крупный рогатый скот,432.213,level
 2011-02-01,KRG,CATTLE,Крупный рогатый скот,447.834,level
 2011-03-01,KRG,CATTLE,Крупный рогатый скот,490.228,level
@@ -2772,6 +2797,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KRG,CATTLE,Крупный рогатый скот,470.132,level
 2026-08-01,KRG,CATTLE,Крупный рогатый скот,459.691,level
 2026-09-01,KRG,CATTLE,Крупный рогатый скот,440.655,level
+2026-10-01,KRG,CATTLE,Крупный рогатый скот,431.707,level
 2011-01-01,KST,CATTLE,Крупный рогатый скот,578.35,level
 2011-02-01,KST,CATTLE,Крупный рогатый скот,590.274,level
 2011-03-01,KST,CATTLE,Крупный рогатый скот,604.007,level
@@ -2960,6 +2986,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KST,CATTLE,Крупный рогатый скот,411.903,level
 2026-08-01,KST,CATTLE,Крупный рогатый скот,405.201,level
 2026-09-01,KST,CATTLE,Крупный рогатый скот,397.83,level
+2026-10-01,KST,CATTLE,Крупный рогатый скот,399.896,level
 2011-01-01,KZL,CATTLE,Крупный рогатый скот,247.451,level
 2011-02-01,KZL,CATTLE,Крупный рогатый скот,248.784,level
 2011-03-01,KZL,CATTLE,Крупный рогатый скот,255.08,level
@@ -3148,6 +3175,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KZL,CATTLE,Крупный рогатый скот,425.622,level
 2026-08-01,KZL,CATTLE,Крупный рогатый скот,426.386,level
 2026-09-01,KZL,CATTLE,Крупный рогатый скот,422.097,level
+2026-10-01,KZL,CATTLE,Крупный рогатый скот,417.81,level
 2011-01-01,MNG,CATTLE,Крупный рогатый скот,12.643,level
 2011-02-01,MNG,CATTLE,Крупный рогатый скот,12.456,level
 2011-03-01,MNG,CATTLE,Крупный рогатый скот,13.245,level
@@ -3336,6 +3364,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,MNG,CATTLE,Крупный рогатый скот,22.175,level
 2026-08-01,MNG,CATTLE,Крупный рогатый скот,21.877,level
 2026-09-01,MNG,CATTLE,Крупный рогатый скот,23.591,level
+2026-10-01,MNG,CATTLE,Крупный рогатый скот,23.014,level
 2011-01-01,PVL,CATTLE,Крупный рогатый скот,379.839,level
 2011-02-01,PVL,CATTLE,Крупный рогатый скот,398.17,level
 2011-03-01,PVL,CATTLE,Крупный рогатый скот,433.936,level
@@ -3524,6 +3553,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,PVL,CATTLE,Крупный рогатый скот,512.639,level
 2026-08-01,PVL,CATTLE,Крупный рогатый скот,504.486,level
 2026-09-01,PVL,CATTLE,Крупный рогатый скот,495.077,level
+2026-10-01,PVL,CATTLE,Крупный рогатый скот,479.328,level
 2018-06-01,SHM,CATTLE,Крупный рогатый скот,80.886,level
 2018-07-01,SHM,CATTLE,Крупный рогатый скот,76.131,level
 2018-08-01,SHM,CATTLE,Крупный рогатый скот,75.339,level
@@ -3624,6 +3654,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SHM,CATTLE,Крупный рогатый скот,95.332,level
 2026-08-01,SHM,CATTLE,Крупный рогатый скот,93.082,level
 2026-09-01,SHM,CATTLE,Крупный рогатый скот,91.459,level
+2026-10-01,SHM,CATTLE,Крупный рогатый скот,88.904,level
 2011-01-01,SKO,CATTLE,Крупный рогатый скот,377.566,level
 2011-02-01,SKO,CATTLE,Крупный рогатый скот,439.879,level
 2011-03-01,SKO,CATTLE,Крупный рогатый скот,482.944,level
@@ -3812,6 +3843,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SKO,CATTLE,Крупный рогатый скот,301.295,level
 2026-08-01,SKO,CATTLE,Крупный рогатый скот,293.684,level
 2026-09-01,SKO,CATTLE,Крупный рогатый скот,278.771,level
+2026-10-01,SKO,CATTLE,Крупный рогатый скот,272.582,level
 2018-06-01,TRK,CATTLE,Крупный рогатый скот,1163.656,level
 2018-07-01,TRK,CATTLE,Крупный рогатый скот,1020.139,level
 2018-08-01,TRK,CATTLE,Крупный рогатый скот,998.103,level
@@ -3912,6 +3944,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,TRK,CATTLE,Крупный рогатый скот,1209.783,level
 2026-08-01,TRK,CATTLE,Крупный рогатый скот,1191.0,level
 2026-09-01,TRK,CATTLE,Крупный рогатый скот,1165.848,level
+2026-10-01,TRK,CATTLE,Крупный рогатый скот,1148.815,level
 2022-06-01,ULT,CATTLE,Крупный рогатый скот,223.293,level
 2022-07-01,ULT,CATTLE,Крупный рогатый скот,171.314,level
 2022-08-01,ULT,CATTLE,Крупный рогатый скот,167.663,level
@@ -3964,6 +3997,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ULT,CATTLE,Крупный рогатый скот,162.024,level
 2026-08-01,ULT,CATTLE,Крупный рогатый скот,159.913,level
 2026-09-01,ULT,CATTLE,Крупный рогатый скот,157.278,level
+2026-10-01,ULT,CATTLE,Крупный рогатый скот,155.504,level
 2011-01-01,VKO,CATTLE,Крупный рогатый скот,767.403,level
 2011-02-01,VKO,CATTLE,Крупный рогатый скот,806.894,level
 2011-03-01,VKO,CATTLE,Крупный рогатый скот,876.266,level
@@ -4152,6 +4186,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,VKO,CATTLE,Крупный рогатый скот,426.456,level
 2026-08-01,VKO,CATTLE,Крупный рогатый скот,421.402,level
 2026-09-01,VKO,CATTLE,Крупный рогатый скот,407.495,level
+2026-10-01,VKO,CATTLE,Крупный рогатый скот,396.522,level
 2011-01-01,YKO,CATTLE,Крупный рогатый скот,833.343,level
 2011-02-01,YKO,CATTLE,Крупный рогатый скот,875.106,level
 2011-03-01,YKO,CATTLE,Крупный рогатый скот,938.917,level
@@ -4428,6 +4463,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHM,CATTLE,Крупный рогатый скот,511.408,level
 2026-08-01,ZHM,CATTLE,Крупный рогатый скот,497.261,level
 2026-09-01,ZHM,CATTLE,Крупный рогатый скот,484.941,level
+2026-10-01,ZHM,CATTLE,Крупный рогатый скот,476.023,level
 2022-06-01,ZHT,CATTLE,Крупный рогатый скот,601.255,level
 2022-07-01,ZHT,CATTLE,Крупный рогатый скот,599.985,level
 2022-08-01,ZHT,CATTLE,Крупный рогатый скот,591.016,level
@@ -4480,6 +4516,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHT,CATTLE,Крупный рогатый скот,580.268,level
 2026-08-01,ZHT,CATTLE,Крупный рогатый скот,572.538,level
 2026-09-01,ZHT,CATTLE,Крупный рогатый скот,550.657,level
+2026-10-01,ZHT,CATTLE,Крупный рогатый скот,530.568,level
 2011-01-01,ZKO,CATTLE,Крупный рогатый скот,419.291,level
 2011-02-01,ZKO,CATTLE,Крупный рогатый скот,428.759,level
 2011-03-01,ZKO,CATTLE,Крупный рогатый скот,444.016,level
@@ -4668,6 +4705,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZKO,CATTLE,Крупный рогатый скот,1121.038,level
 2026-08-01,ZKO,CATTLE,Крупный рогатый скот,1109.938,level
 2026-09-01,ZKO,CATTLE,Крупный рогатый скот,1091.971,level
+2026-10-01,ZKO,CATTLE,Крупный рогатый скот,1081.597,level
 2011-01-01,national,CATTLE,Крупный рогатый скот,6225.21,level
 2011-02-01,national,CATTLE,Крупный рогатый скот,6525.702,level
 2011-03-01,national,CATTLE,Крупный рогатый скот,6959.147,level
@@ -4856,6 +4894,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,national,CATTLE,Крупный рогатый скот,9115.127,level
 2026-08-01,national,CATTLE,Крупный рогатый скот,8996.973,level
 2026-09-01,national,CATTLE,Крупный рогатый скот,8778.481,level
+2026-10-01,national,CATTLE,Крупный рогатый скот,8646.174,level
 2022-06-01,ABY,HORSES,Лошади,361.519,level
 2022-07-01,ABY,HORSES,Лошади,354.338,level
 2022-08-01,ABY,HORSES,Лошади,344.109,level
@@ -4908,6 +4947,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ABY,HORSES,Лошади,482.463,level
 2026-08-01,ABY,HORSES,Лошади,463.907,level
 2026-09-01,ABY,HORSES,Лошади,445.058,level
+2026-10-01,ABY,HORSES,Лошади,436.048,level
 2020-01-01,AKM,HORSES,Лошади,198.128,level
 2020-02-01,AKM,HORSES,Лошади,196.962,level
 2020-03-01,AKM,HORSES,Лошади,201.554,level
@@ -4989,6 +5029,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKM,HORSES,Лошади,292.018,level
 2026-08-01,AKM,HORSES,Лошади,290.275,level
 2026-09-01,AKM,HORSES,Лошади,286.682,level
+2026-10-01,AKM,HORSES,Лошади,283.401,level
 2020-01-01,AKT,HORSES,Лошади,140.323,level
 2020-02-01,AKT,HORSES,Лошади,138.702,level
 2020-03-01,AKT,HORSES,Лошади,141.87,level
@@ -5070,6 +5111,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKT,HORSES,Лошади,426.202,level
 2026-08-01,AKT,HORSES,Лошади,423.694,level
 2026-09-01,AKT,HORSES,Лошади,417.692,level
+2026-10-01,AKT,HORSES,Лошади,410.47,level
 2020-01-01,ALA,HORSES,Лошади,0.801,level
 2020-02-01,ALA,HORSES,Лошади,0.787,level
 2020-03-01,ALA,HORSES,Лошади,0.788,level
@@ -5151,6 +5193,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALA,HORSES,Лошади,1.749,level
 2026-08-01,ALA,HORSES,Лошади,1.546,level
 2026-09-01,ALA,HORSES,Лошади,1.557,level
+2026-10-01,ALA,HORSES,Лошади,1.602,level
 2020-01-01,ALM,HORSES,Лошади,322.058,level
 2020-02-01,ALM,HORSES,Лошади,324.34,level
 2020-03-01,ALM,HORSES,Лошади,338.242,level
@@ -5232,6 +5275,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALM,HORSES,Лошади,265.414,level
 2026-08-01,ALM,HORSES,Лошади,260.01,level
 2026-09-01,ALM,HORSES,Лошади,253.236,level
+2026-10-01,ALM,HORSES,Лошади,261.053,level
 2020-01-01,AST,HORSES,Лошади,0.336,level
 2020-02-01,AST,HORSES,Лошади,0.332,level
 2020-03-01,AST,HORSES,Лошади,0.348,level
@@ -5313,6 +5357,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AST,HORSES,Лошади,0.4,level
 2026-08-01,AST,HORSES,Лошади,0.394,level
 2026-09-01,AST,HORSES,Лошади,0.389,level
+2026-10-01,AST,HORSES,Лошади,0.384,level
 2020-01-01,ATY,HORSES,Лошади,82.182,level
 2020-02-01,ATY,HORSES,Лошади,80.519,level
 2020-03-01,ATY,HORSES,Лошади,82.728,level
@@ -5394,6 +5439,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ATY,HORSES,Лошади,164.218,level
 2026-08-01,ATY,HORSES,Лошади,163.237,level
 2026-09-01,ATY,HORSES,Лошади,160.93,level
+2026-10-01,ATY,HORSES,Лошади,159.761,level
 2020-01-01,KRG,HORSES,Лошади,328.27,level
 2020-02-01,KRG,HORSES,Лошади,325.14,level
 2020-03-01,KRG,HORSES,Лошади,355.21,level
@@ -5475,6 +5521,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KRG,HORSES,Лошади,420.962,level
 2026-08-01,KRG,HORSES,Лошади,416.481,level
 2026-09-01,KRG,HORSES,Лошади,407.304,level
+2026-10-01,KRG,HORSES,Лошади,403.683,level
 2020-01-01,KST,HORSES,Лошади,122.576,level
 2020-02-01,KST,HORSES,Лошади,122.581,level
 2020-03-01,KST,HORSES,Лошади,122.523,level
@@ -5556,6 +5603,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KST,HORSES,Лошади,186.933,level
 2026-08-01,KST,HORSES,Лошади,186.557,level
 2026-09-01,KST,HORSES,Лошади,185.136,level
+2026-10-01,KST,HORSES,Лошади,184.272,level
 2020-01-01,KZL,HORSES,Лошади,146.651,level
 2020-02-01,KZL,HORSES,Лошади,147.536,level
 2020-03-01,KZL,HORSES,Лошади,151.541,level
@@ -5637,6 +5685,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KZL,HORSES,Лошади,280.03,level
 2026-08-01,KZL,HORSES,Лошади,277.288,level
 2026-09-01,KZL,HORSES,Лошади,284.498,level
+2026-10-01,KZL,HORSES,Лошади,280.643,level
 2020-01-01,MNG,HORSES,Лошади,86.291,level
 2020-02-01,MNG,HORSES,Лошади,86.021,level
 2020-03-01,MNG,HORSES,Лошади,117.833,level
@@ -5718,6 +5767,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,MNG,HORSES,Лошади,147.936,level
 2026-08-01,MNG,HORSES,Лошади,147.727,level
 2026-09-01,MNG,HORSES,Лошади,153.454,level
+2026-10-01,MNG,HORSES,Лошади,152.706,level
 2020-01-01,PVL,HORSES,Лошади,179.282,level
 2020-02-01,PVL,HORSES,Лошади,175.96,level
 2020-03-01,PVL,HORSES,Лошади,180.092,level
@@ -5799,6 +5849,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,PVL,HORSES,Лошади,325.712,level
 2026-08-01,PVL,HORSES,Лошади,321.778,level
 2026-09-01,PVL,HORSES,Лошади,315.762,level
+2026-10-01,PVL,HORSES,Лошади,309.542,level
 2020-01-01,SHM,HORSES,Лошади,13.689,level
 2020-02-01,SHM,HORSES,Лошади,13.53,level
 2020-03-01,SHM,HORSES,Лошади,13.798,level
@@ -5880,6 +5931,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SHM,HORSES,Лошади,20.823,level
 2026-08-01,SHM,HORSES,Лошади,20.568,level
 2026-09-01,SHM,HORSES,Лошади,20.476,level
+2026-10-01,SHM,HORSES,Лошади,20.39,level
 2020-01-01,SKO,HORSES,Лошади,128.349,level
 2020-02-01,SKO,HORSES,Лошади,127.42,level
 2020-03-01,SKO,HORSES,Лошади,126.393,level
@@ -5961,6 +6013,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SKO,HORSES,Лошади,155.344,level
 2026-08-01,SKO,HORSES,Лошади,147.898,level
 2026-09-01,SKO,HORSES,Лошади,140.928,level
+2026-10-01,SKO,HORSES,Лошади,139.042,level
 2020-01-01,TRK,HORSES,Лошади,342.519,level
 2020-02-01,TRK,HORSES,Лошади,340.001,level
 2020-03-01,TRK,HORSES,Лошади,351.839,level
@@ -6042,6 +6095,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,TRK,HORSES,Лошади,544.225,level
 2026-08-01,TRK,HORSES,Лошади,539.308,level
 2026-09-01,TRK,HORSES,Лошади,531.121,level
+2026-10-01,TRK,HORSES,Лошади,522.291,level
 2022-06-01,ULT,HORSES,Лошади,194.543,level
 2022-07-01,ULT,HORSES,Лошади,172.027,level
 2022-08-01,ULT,HORSES,Лошади,169.571,level
@@ -6094,6 +6148,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ULT,HORSES,Лошади,200.566,level
 2026-08-01,ULT,HORSES,Лошади,197.202,level
 2026-09-01,ULT,HORSES,Лошади,191.695,level
+2026-10-01,ULT,HORSES,Лошади,189.979,level
 2020-01-01,VKO,HORSES,Лошади,390.448,level
 2020-02-01,VKO,HORSES,Лошади,387.835,level
 2020-03-01,VKO,HORSES,Лошади,397.295,level
@@ -6175,6 +6230,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,VKO,HORSES,Лошади,249.391,level
 2026-08-01,VKO,HORSES,Лошади,245.384,level
 2026-09-01,VKO,HORSES,Лошади,239.557,level
+2026-10-01,VKO,HORSES,Лошади,233.89,level
 2020-01-01,ZHM,HORSES,Лошади,132.358,level
 2020-02-01,ZHM,HORSES,Лошади,130.466,level
 2020-03-01,ZHM,HORSES,Лошади,135.622,level
@@ -6256,6 +6312,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHM,HORSES,Лошади,216.23,level
 2026-08-01,ZHM,HORSES,Лошади,210.647,level
 2026-09-01,ZHM,HORSES,Лошади,204.246,level
+2026-10-01,ZHM,HORSES,Лошади,200.332,level
 2022-06-01,ZHT,HORSES,Лошади,194.699,level
 2022-07-01,ZHT,HORSES,Лошади,194.232,level
 2022-08-01,ZHT,HORSES,Лошади,190.069,level
@@ -6308,6 +6365,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHT,HORSES,Лошади,239.485,level
 2026-08-01,ZHT,HORSES,Лошади,234.936,level
 2026-09-01,ZHT,HORSES,Лошади,229.571,level
+2026-10-01,ZHT,HORSES,Лошади,226.379,level
 2020-01-01,ZKO,HORSES,Лошади,191.406,level
 2020-02-01,ZKO,HORSES,Лошади,190.941,level
 2020-03-01,ZKO,HORSES,Лошади,194.898,level
@@ -6389,6 +6447,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZKO,HORSES,Лошади,323.648,level
 2026-08-01,ZKO,HORSES,Лошади,322.017,level
 2026-09-01,ZKO,HORSES,Лошади,317.771,level
+2026-10-01,ZKO,HORSES,Лошади,315.625,level
 2020-01-01,national,HORSES,Лошади,2805.667,level
 2020-02-01,national,HORSES,Лошади,2789.073,level
 2020-03-01,national,HORSES,Лошади,2912.574,level
@@ -6470,6 +6529,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,national,HORSES,Лошади,4943.749,level
 2026-08-01,national,HORSES,Лошади,4870.854,level
 2026-09-01,national,HORSES,Лошади,4787.063,level
+2026-10-01,national,HORSES,Лошади,4731.493,level
 2022-06-01,ABY,PIGS,Свиньи,11.559,level
 2022-07-01,ABY,PIGS,Свиньи,11.294,level
 2022-08-01,ABY,PIGS,Свиньи,11.212,level
@@ -6522,6 +6582,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ABY,PIGS,Свиньи,5.189,level
 2026-08-01,ABY,PIGS,Свиньи,5.129,level
 2026-09-01,ABY,PIGS,Свиньи,5.044,level
+2026-10-01,ABY,PIGS,Свиньи,4.998,level
 2020-01-01,AKM,PIGS,Свиньи,105.334,level
 2020-02-01,AKM,PIGS,Свиньи,111.892,level
 2020-03-01,AKM,PIGS,Свиньи,124.986,level
@@ -6603,6 +6664,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKM,PIGS,Свиньи,39.122,level
 2026-08-01,AKM,PIGS,Свиньи,36.134,level
 2026-09-01,AKM,PIGS,Свиньи,33.684,level
+2026-10-01,AKM,PIGS,Свиньи,31.96,level
 2020-01-01,AKT,PIGS,Свиньи,59.978,level
 2020-02-01,AKT,PIGS,Свиньи,61.729,level
 2020-03-01,AKT,PIGS,Свиньи,60.942,level
@@ -6684,6 +6746,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKT,PIGS,Свиньи,2.676,level
 2026-08-01,AKT,PIGS,Свиньи,2.616,level
 2026-09-01,AKT,PIGS,Свиньи,2.217,level
+2026-10-01,AKT,PIGS,Свиньи,1.641,level
 2020-01-01,ALA,PIGS,Свиньи,0.277,level
 2020-02-01,ALA,PIGS,Свиньи,0.277,level
 2020-03-01,ALA,PIGS,Свиньи,0.277,level
@@ -6765,6 +6828,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALA,PIGS,Свиньи,0.13,level
 2026-08-01,ALA,PIGS,Свиньи,0.123,level
 2026-09-01,ALA,PIGS,Свиньи,0.123,level
+2026-10-01,ALA,PIGS,Свиньи,0.123,level
 2020-01-01,ALM,PIGS,Свиньи,54.655,level
 2020-02-01,ALM,PIGS,Свиньи,56.807,level
 2020-03-01,ALM,PIGS,Свиньи,62.988,level
@@ -6846,6 +6910,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALM,PIGS,Свиньи,13.521,level
 2026-08-01,ALM,PIGS,Свиньи,12.957,level
 2026-09-01,ALM,PIGS,Свиньи,9.2,level
+2026-10-01,ALM,PIGS,Свиньи,9.118,level
 2020-01-01,AST,PIGS,Свиньи,0.01,level
 2020-02-01,AST,PIGS,Свиньи,0.01,level
 2020-03-01,AST,PIGS,Свиньи,0.01,level
@@ -6927,6 +6992,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AST,PIGS,Свиньи,0.004,level
 2026-08-01,AST,PIGS,Свиньи,0.004,level
 2026-09-01,AST,PIGS,Свиньи,0.003,level
+2026-10-01,AST,PIGS,Свиньи,0.003,level
 2020-01-01,ATY,PIGS,Свиньи,0.441,level
 2020-02-01,ATY,PIGS,Свиньи,0.172,level
 2020-03-01,ATY,PIGS,Свиньи,0.183,level
@@ -7008,6 +7074,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ATY,PIGS,Свиньи,0.479,level
 2026-08-01,ATY,PIGS,Свиньи,0.479,level
 2026-09-01,ATY,PIGS,Свиньи,0.479,level
+2026-10-01,ATY,PIGS,Свиньи,0.479,level
 2020-01-01,KRG,PIGS,Свиньи,75.391,level
 2020-02-01,KRG,PIGS,Свиньи,78.491,level
 2020-03-01,KRG,PIGS,Свиньи,80.221,level
@@ -7089,6 +7156,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KRG,PIGS,Свиньи,62.94,level
 2026-08-01,KRG,PIGS,Свиньи,63.717,level
 2026-09-01,KRG,PIGS,Свиньи,63.477,level
+2026-10-01,KRG,PIGS,Свиньи,64.02,level
 2020-01-01,KST,PIGS,Свиньи,163.21,level
 2020-02-01,KST,PIGS,Свиньи,150.203,level
 2020-03-01,KST,PIGS,Свиньи,158.962,level
@@ -7170,6 +7238,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KST,PIGS,Свиньи,71.331,level
 2026-08-01,KST,PIGS,Свиньи,70.254,level
 2026-09-01,KST,PIGS,Свиньи,71.455,level
+2026-10-01,KST,PIGS,Свиньи,70.939,level
 2020-01-01,KZL,PIGS,Свиньи,2.465,level
 2020-02-01,KZL,PIGS,Свиньи,2.457,level
 2020-03-01,KZL,PIGS,Свиньи,2.92,level
@@ -7251,6 +7320,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KZL,PIGS,Свиньи,0.718,level
 2026-08-01,KZL,PIGS,Свиньи,0.711,level
 2026-09-01,KZL,PIGS,Свиньи,0.683,level
+2026-10-01,KZL,PIGS,Свиньи,0.566,level
 2020-01-01,MNG,PIGS,Свиньи,0.04,level
 2020-02-01,MNG,PIGS,Свиньи,0.04,level
 2020-03-01,MNG,PIGS,Свиньи,0.04,level
@@ -7296,6 +7366,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,MNG,PIGS,Свиньи,0.019,level
 2026-08-01,MNG,PIGS,Свиньи,0.019,level
 2026-09-01,MNG,PIGS,Свиньи,0.045,level
+2026-10-01,MNG,PIGS,Свиньи,0.045,level
 2020-01-01,PVL,PIGS,Свиньи,75.25,level
 2020-02-01,PVL,PIGS,Свиньи,75.252,level
 2020-03-01,PVL,PIGS,Свиньи,81.993,level
@@ -7377,6 +7448,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,PVL,PIGS,Свиньи,103.406,level
 2026-08-01,PVL,PIGS,Свиньи,101.674,level
 2026-09-01,PVL,PIGS,Свиньи,100.857,level
+2026-10-01,PVL,PIGS,Свиньи,100.202,level
 2020-01-01,SHM,PIGS,Свиньи,3.572,level
 2020-02-01,SHM,PIGS,Свиньи,3.811,level
 2020-03-01,SHM,PIGS,Свиньи,3.967,level
@@ -7458,6 +7530,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SHM,PIGS,Свиньи,1.263,level
 2026-08-01,SHM,PIGS,Свиньи,1.27,level
 2026-09-01,SHM,PIGS,Свиньи,1.26,level
+2026-10-01,SHM,PIGS,Свиньи,1.256,level
 2020-01-01,SKO,PIGS,Свиньи,183.854,level
 2020-02-01,SKO,PIGS,Свиньи,183.753,level
 2020-03-01,SKO,PIGS,Свиньи,194.103,level
@@ -7539,6 +7612,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SKO,PIGS,Свиньи,171.517,level
 2026-08-01,SKO,PIGS,Свиньи,179.083,level
 2026-09-01,SKO,PIGS,Свиньи,194.878,level
+2026-10-01,SKO,PIGS,Свиньи,197.181,level
 2020-01-01,TRK,PIGS,Свиньи,6.738,level
 2020-02-01,TRK,PIGS,Свиньи,7.675,level
 2020-03-01,TRK,PIGS,Свиньи,8.006,level
@@ -7620,6 +7694,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,TRK,PIGS,Свиньи,0.025,level
 2026-08-01,TRK,PIGS,Свиньи,0.038,level
 2026-09-01,TRK,PIGS,Свиньи,0.036,level
+2026-10-01,TRK,PIGS,Свиньи,0.035,level
 2022-06-01,ULT,PIGS,Свиньи,1.498,level
 2022-07-01,ULT,PIGS,Свиньи,0.793,level
 2022-08-01,ULT,PIGS,Свиньи,0.912,level
@@ -7672,6 +7747,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ULT,PIGS,Свиньи,0.451,level
 2026-08-01,ULT,PIGS,Свиньи,0.447,level
 2026-09-01,ULT,PIGS,Свиньи,0.432,level
+2026-10-01,ULT,PIGS,Свиньи,0.432,level
 2020-01-01,VKO,PIGS,Свиньи,67.818,level
 2020-02-01,VKO,PIGS,Свиньи,70.455,level
 2020-03-01,VKO,PIGS,Свиньи,73.627,level
@@ -7753,6 +7829,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,VKO,PIGS,Свиньи,24.382,level
 2026-08-01,VKO,PIGS,Свиньи,23.503,level
 2026-09-01,VKO,PIGS,Свиньи,22.653,level
+2026-10-01,VKO,PIGS,Свиньи,22.076,level
 2020-01-01,ZHM,PIGS,Свиньи,21.918,level
 2020-02-01,ZHM,PIGS,Свиньи,22.664,level
 2020-03-01,ZHM,PIGS,Свиньи,23.704,level
@@ -7834,6 +7911,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHM,PIGS,Свиньи,4.603,level
 2026-08-01,ZHM,PIGS,Свиньи,4.501,level
 2026-09-01,ZHM,PIGS,Свиньи,4.149,level
+2026-10-01,ZHM,PIGS,Свиньи,3.927,level
 2022-06-01,ZHT,PIGS,Свиньи,23.268,level
 2022-07-01,ZHT,PIGS,Свиньи,22.975,level
 2022-08-01,ZHT,PIGS,Свиньи,22.228,level
@@ -7886,6 +7964,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHT,PIGS,Свиньи,16.416,level
 2026-08-01,ZHT,PIGS,Свиньи,15.454,level
 2026-09-01,ZHT,PIGS,Свиньи,14.943,level
+2026-10-01,ZHT,PIGS,Свиньи,14.956,level
 2020-01-01,ZKO,PIGS,Свиньи,17.034,level
 2020-02-01,ZKO,PIGS,Свиньи,16.662,level
 2020-03-01,ZKO,PIGS,Свиньи,17.223,level
@@ -7967,6 +8046,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZKO,PIGS,Свиньи,9.852,level
 2026-08-01,ZKO,PIGS,Свиньи,9.586,level
 2026-09-01,ZKO,PIGS,Свиньи,9.176,level
+2026-10-01,ZKO,PIGS,Свиньи,8.969,level
 2020-01-01,national,PIGS,Свиньи,837.985,level
 2020-02-01,national,PIGS,Свиньи,842.35,level
 2020-03-01,national,PIGS,Свиньи,894.152,level
@@ -8048,6 +8128,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,national,PIGS,Свиньи,528.044,level
 2026-08-01,national,PIGS,Свиньи,527.699,level
 2026-09-01,national,PIGS,Свиньи,534.794,level
+2026-10-01,national,PIGS,Свиньи,532.926,level
 2022-06-01,ABY,POULTRY,Птица,1710.615,level
 2022-07-01,ABY,POULTRY,Птица,1846.981,level
 2022-08-01,ABY,POULTRY,Птица,1709.917,level
@@ -8100,6 +8181,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ABY,POULTRY,Птица,1791.124,level
 2026-08-01,ABY,POULTRY,Птица,1685.521,level
 2026-09-01,ABY,POULTRY,Птица,1743.209,level
+2026-10-01,ABY,POULTRY,Птица,1789.37,level
 2011-01-01,AKM,POULTRY,Птица,3161.441,level
 2011-02-01,AKM,POULTRY,Птица,3010.941,level
 2011-03-01,AKM,POULTRY,Птица,3058.123,level
@@ -8288,6 +8370,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKM,POULTRY,Птица,9816.012,level
 2026-08-01,AKM,POULTRY,Птица,10053.526,level
 2026-09-01,AKM,POULTRY,Птица,10556.539,level
+2026-10-01,AKM,POULTRY,Птица,10459.13,level
 2011-01-01,AKT,POULTRY,Птица,1412.208,level
 2011-02-01,AKT,POULTRY,Птица,1416.773,level
 2011-03-01,AKT,POULTRY,Птица,1350.605,level
@@ -8476,6 +8559,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKT,POULTRY,Птица,1229.991,level
 2026-08-01,AKT,POULTRY,Птица,1214.335,level
 2026-09-01,AKT,POULTRY,Птица,1208.075,level
+2026-10-01,AKT,POULTRY,Птица,1358.887,level
 2011-01-01,ALA,POULTRY,Птица,38.569,level
 2011-02-01,ALA,POULTRY,Птица,37.982,level
 2011-03-01,ALA,POULTRY,Птица,37.385,level
@@ -8664,6 +8748,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALA,POULTRY,Птица,6.265,level
 2026-08-01,ALA,POULTRY,Птица,6.2,level
 2026-09-01,ALA,POULTRY,Птица,6.135,level
+2026-10-01,ALA,POULTRY,Птица,6.071,level
 2011-01-01,ALM,POULTRY,Птица,8873.791,level
 2011-02-01,ALM,POULTRY,Птица,8994.785,level
 2011-03-01,ALM,POULTRY,Птица,9121.44,level
@@ -8852,6 +8937,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALM,POULTRY,Птица,9031.195,level
 2026-08-01,ALM,POULTRY,Птица,8257.157,level
 2026-09-01,ALM,POULTRY,Птица,9153.486,level
+2026-10-01,ALM,POULTRY,Птица,9023.886,level
 2011-01-01,AST,POULTRY,Птица,3.833,level
 2011-02-01,AST,POULTRY,Птица,3.52,level
 2011-03-01,AST,POULTRY,Птица,3.412,level
@@ -9040,6 +9126,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AST,POULTRY,Птица,5.468,level
 2026-08-01,AST,POULTRY,Птица,5.438,level
 2026-09-01,AST,POULTRY,Птица,5.383,level
+2026-10-01,AST,POULTRY,Птица,5.328,level
 2011-01-01,ATY,POULTRY,Птица,55.523,level
 2011-02-01,ATY,POULTRY,Птица,55.396,level
 2011-03-01,ATY,POULTRY,Птица,56.919,level
@@ -9228,6 +9315,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ATY,POULTRY,Птица,268.728,level
 2026-08-01,ATY,POULTRY,Птица,312.827,level
 2026-09-01,ATY,POULTRY,Птица,253.267,level
+2026-10-01,ATY,POULTRY,Птица,320.177,level
 2011-01-01,KRG,POULTRY,Птица,2256.659,level
 2011-02-01,KRG,POULTRY,Птица,2187.358,level
 2011-03-01,KRG,POULTRY,Птица,2302.294,level
@@ -9416,6 +9504,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KRG,POULTRY,Птица,3454.651,level
 2026-08-01,KRG,POULTRY,Птица,3656.554,level
 2026-09-01,KRG,POULTRY,Птица,3488.163,level
+2026-10-01,KRG,POULTRY,Птица,3484.087,level
 2011-01-01,KST,POULTRY,Птица,4815.524,level
 2011-02-01,KST,POULTRY,Птица,4823.223,level
 2011-03-01,KST,POULTRY,Птица,4801.118,level
@@ -9604,6 +9693,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KST,POULTRY,Птица,2951.937,level
 2026-08-01,KST,POULTRY,Птица,2953.713,level
 2026-09-01,KST,POULTRY,Птица,2957.715,level
+2026-10-01,KST,POULTRY,Птица,2964.224,level
 2011-01-01,KZL,POULTRY,Птица,225.421,level
 2011-02-01,KZL,POULTRY,Птица,216.402,level
 2011-03-01,KZL,POULTRY,Птица,211.949,level
@@ -9792,6 +9882,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KZL,POULTRY,Птица,125.396,level
 2026-08-01,KZL,POULTRY,Птица,127.978,level
 2026-09-01,KZL,POULTRY,Птица,128.198,level
+2026-10-01,KZL,POULTRY,Птица,127.686,level
 2011-01-01,MNG,POULTRY,Птица,11.288,level
 2011-02-01,MNG,POULTRY,Птица,11.054,level
 2011-03-01,MNG,POULTRY,Птица,10.844,level
@@ -9980,6 +10071,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,MNG,POULTRY,Птица,1007.967,level
 2026-08-01,MNG,POULTRY,Птица,772.143,level
 2026-09-01,MNG,POULTRY,Птица,467.1,level
+2026-10-01,MNG,POULTRY,Птица,335.97,level
 2011-01-01,PVL,POULTRY,Птица,1096.156,level
 2011-02-01,PVL,POULTRY,Птица,1083.926,level
 2011-03-01,PVL,POULTRY,Птица,1197.477,level
@@ -10168,6 +10260,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,PVL,POULTRY,Птица,1889.229,level
 2026-08-01,PVL,POULTRY,Птица,2008.67,level
 2026-09-01,PVL,POULTRY,Птица,1977.8,level
+2026-10-01,PVL,POULTRY,Птица,1999.272,level
 2018-06-01,SHM,POULTRY,Птица,925.099,level
 2018-07-01,SHM,POULTRY,Птица,928.821,level
 2018-08-01,SHM,POULTRY,Птица,920.576,level
@@ -10268,6 +10361,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SHM,POULTRY,Птица,1159.249,level
 2026-08-01,SHM,POULTRY,Птица,1153.365,level
 2026-09-01,SHM,POULTRY,Птица,1147.594,level
+2026-10-01,SHM,POULTRY,Птица,1256.864,level
 2011-01-01,SKO,POULTRY,Птица,2997.803,level
 2011-02-01,SKO,POULTRY,Птица,2901.606,level
 2011-03-01,SKO,POULTRY,Птица,2900.367,level
@@ -10456,6 +10550,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SKO,POULTRY,Птица,3847.202,level
 2026-08-01,SKO,POULTRY,Птица,3781.782,level
 2026-09-01,SKO,POULTRY,Птица,3994.651,level
+2026-10-01,SKO,POULTRY,Птица,4001.368,level
 2018-06-01,TRK,POULTRY,Птица,1904.739,level
 2018-07-01,TRK,POULTRY,Птица,1869.861,level
 2018-08-01,TRK,POULTRY,Птица,1979.777,level
@@ -10556,6 +10651,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,TRK,POULTRY,Птица,2599.498,level
 2026-08-01,TRK,POULTRY,Птица,2660.787,level
 2026-09-01,TRK,POULTRY,Птица,2654.834,level
+2026-10-01,TRK,POULTRY,Птица,2642.83,level
 2022-06-01,ULT,POULTRY,Птица,129.979,level
 2022-07-01,ULT,POULTRY,Птица,114.062,level
 2022-08-01,ULT,POULTRY,Птица,112.919,level
@@ -10608,6 +10704,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ULT,POULTRY,Птица,206.903,level
 2026-08-01,ULT,POULTRY,Птица,186.085,level
 2026-09-01,ULT,POULTRY,Птица,178.441,level
+2026-10-01,ULT,POULTRY,Птица,174.967,level
 2011-01-01,VKO,POULTRY,Птица,3235.321,level
 2011-02-01,VKO,POULTRY,Птица,3147.833,level
 2011-03-01,VKO,POULTRY,Птица,3284.939,level
@@ -10796,6 +10893,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,VKO,POULTRY,Птица,3677.084,level
 2026-08-01,VKO,POULTRY,Птица,3703.91,level
 2026-09-01,VKO,POULTRY,Птица,3882.218,level
+2026-10-01,VKO,POULTRY,Птица,3514.457,level
 2011-01-01,YKO,POULTRY,Птица,2243.768,level
 2011-02-01,YKO,POULTRY,Птица,2348.597,level
 2011-03-01,YKO,POULTRY,Птица,2470.827,level
@@ -11072,6 +11170,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHM,POULTRY,Птица,2132.211,level
 2026-08-01,ZHM,POULTRY,Птица,2210.168,level
 2026-09-01,ZHM,POULTRY,Птица,2342.716,level
+2026-10-01,ZHM,POULTRY,Птица,2462.191,level
 2022-06-01,ZHT,POULTRY,Птица,2383.944,level
 2022-07-01,ZHT,POULTRY,Птица,2352.363,level
 2022-08-01,ZHT,POULTRY,Птица,2324.261,level
@@ -11124,6 +11223,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHT,POULTRY,Птица,1884.675,level
 2026-08-01,ZHT,POULTRY,Птица,1863.987,level
 2026-09-01,ZHT,POULTRY,Птица,1851.872,level
+2026-10-01,ZHT,POULTRY,Птица,1955.844,level
 2011-01-01,ZKO,POULTRY,Птица,921.327,level
 2011-02-01,ZKO,POULTRY,Птица,952.882,level
 2011-03-01,ZKO,POULTRY,Птица,942.619,level
@@ -11312,6 +11412,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZKO,POULTRY,Птица,1150.285,level
 2026-08-01,ZKO,POULTRY,Птица,1179.99,level
 2026-09-01,ZKO,POULTRY,Птица,1249.697,level
+2026-10-01,ZKO,POULTRY,Птица,1231.759,level
 2011-01-01,national,POULTRY,Птица,32806.329,level
 2011-02-01,national,POULTRY,Птица,32586.404,level
 2011-03-01,national,POULTRY,Птица,33134.675,level
@@ -11500,6 +11601,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,national,POULTRY,Птица,48235.07,level
 2026-08-01,national,POULTRY,Птица,47794.136,level
 2026-09-01,national,POULTRY,Птица,49247.093,level
+2026-10-01,national,POULTRY,Птица,49114.368,level
 2022-06-01,ABY,SHEEP_GOATS,Овцы и козы,1444.152,level
 2022-07-01,ABY,SHEEP_GOATS,Овцы и козы,1400.25,level
 2022-08-01,ABY,SHEEP_GOATS,Овцы и козы,1349.271,level
@@ -11552,6 +11654,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ABY,SHEEP_GOATS,Овцы и козы,1505.844,level
 2026-08-01,ABY,SHEEP_GOATS,Овцы и козы,1451.239,level
 2026-09-01,ABY,SHEEP_GOATS,Овцы и козы,1410.973,level
+2026-10-01,ABY,SHEEP_GOATS,Овцы и козы,1372.382,level
 2013-01-01,AKM,SHEEP_GOATS,Овцы и козы,435.54,level
 2013-02-01,AKM,SHEEP_GOATS,Овцы и козы,454.824,level
 2013-03-01,AKM,SHEEP_GOATS,Овцы и козы,487.879,level
@@ -11716,6 +11819,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKM,SHEEP_GOATS,Овцы и козы,633.181,level
 2026-08-01,AKM,SHEEP_GOATS,Овцы и козы,621.467,level
 2026-09-01,AKM,SHEEP_GOATS,Овцы и козы,605.434,level
+2026-10-01,AKM,SHEEP_GOATS,Овцы и козы,589.273,level
 2013-01-01,AKT,SHEEP_GOATS,Овцы и козы,938.479,level
 2013-02-01,AKT,SHEEP_GOATS,Овцы и козы,938.94,level
 2013-03-01,AKT,SHEEP_GOATS,Овцы и козы,1038.699,level
@@ -11880,6 +11984,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AKT,SHEEP_GOATS,Овцы и козы,1301.41,level
 2026-08-01,AKT,SHEEP_GOATS,Овцы и козы,1269.44,level
 2026-09-01,AKT,SHEEP_GOATS,Овцы и козы,1228.413,level
+2026-10-01,AKT,SHEEP_GOATS,Овцы и козы,1185.994,level
 2013-01-01,ALA,SHEEP_GOATS,Овцы и козы,0.354,level
 2013-02-01,ALA,SHEEP_GOATS,Овцы и козы,0.354,level
 2013-03-01,ALA,SHEEP_GOATS,Овцы и козы,0.364,level
@@ -12044,6 +12149,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALA,SHEEP_GOATS,Овцы и козы,1.582,level
 2026-08-01,ALA,SHEEP_GOATS,Овцы и козы,1.684,level
 2026-09-01,ALA,SHEEP_GOATS,Овцы и козы,1.747,level
+2026-10-01,ALA,SHEEP_GOATS,Овцы и козы,1.672,level
 2013-01-01,ALM,SHEEP_GOATS,Овцы и козы,3118.781,level
 2013-02-01,ALM,SHEEP_GOATS,Овцы и козы,3287.667,level
 2013-03-01,ALM,SHEEP_GOATS,Овцы и козы,3904.655,level
@@ -12208,6 +12314,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ALM,SHEEP_GOATS,Овцы и козы,2855.484,level
 2026-08-01,ALM,SHEEP_GOATS,Овцы и козы,2812.019,level
 2026-09-01,ALM,SHEEP_GOATS,Овцы и козы,2690.082,level
+2026-10-01,ALM,SHEEP_GOATS,Овцы и козы,2751.371,level
 2013-01-01,AST,SHEEP_GOATS,Овцы и козы,0.844,level
 2013-02-01,AST,SHEEP_GOATS,Овцы и козы,0.887,level
 2013-03-01,AST,SHEEP_GOATS,Овцы и козы,0.927,level
@@ -12372,6 +12479,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,AST,SHEEP_GOATS,Овцы и козы,2.171,level
 2026-08-01,AST,SHEEP_GOATS,Овцы и козы,2.102,level
 2026-09-01,AST,SHEEP_GOATS,Овцы и козы,2.042,level
+2026-10-01,AST,SHEEP_GOATS,Овцы и козы,1.981,level
 2013-01-01,ATY,SHEEP_GOATS,Овцы и козы,530.52,level
 2013-02-01,ATY,SHEEP_GOATS,Овцы и козы,525.109,level
 2013-03-01,ATY,SHEEP_GOATS,Овцы и козы,535.585,level
@@ -12536,6 +12644,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ATY,SHEEP_GOATS,Овцы и козы,633.163,level
 2026-08-01,ATY,SHEEP_GOATS,Овцы и козы,619.132,level
 2026-09-01,ATY,SHEEP_GOATS,Овцы и козы,602.693,level
+2026-10-01,ATY,SHEEP_GOATS,Овцы и козы,599.392,level
 2013-01-01,KRG,SHEEP_GOATS,Овцы и козы,1038.476,level
 2013-02-01,KRG,SHEEP_GOATS,Овцы и козы,1082.896,level
 2013-03-01,KRG,SHEEP_GOATS,Овцы и козы,1199.878,level
@@ -12700,6 +12809,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KRG,SHEEP_GOATS,Овцы и козы,764.131,level
 2026-08-01,KRG,SHEEP_GOATS,Овцы и козы,741.089,level
 2026-09-01,KRG,SHEEP_GOATS,Овцы и козы,680.396,level
+2026-10-01,KRG,SHEEP_GOATS,Овцы и козы,667.813,level
 2013-01-01,KST,SHEEP_GOATS,Овцы и козы,362.293,level
 2013-02-01,KST,SHEEP_GOATS,Овцы и козы,372.756,level
 2013-03-01,KST,SHEEP_GOATS,Овцы и козы,388.216,level
@@ -12864,6 +12974,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KST,SHEEP_GOATS,Овцы и козы,472.158,level
 2026-08-01,KST,SHEEP_GOATS,Овцы и козы,468.724,level
 2026-09-01,KST,SHEEP_GOATS,Овцы и козы,464.869,level
+2026-10-01,KST,SHEEP_GOATS,Овцы и козы,460.129,level
 2013-01-01,KZL,SHEEP_GOATS,Овцы и козы,609.917,level
 2013-02-01,KZL,SHEEP_GOATS,Овцы и козы,615.39,level
 2013-03-01,KZL,SHEEP_GOATS,Овцы и козы,704.627,level
@@ -13028,6 +13139,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,KZL,SHEEP_GOATS,Овцы и козы,785.834,level
 2026-08-01,KZL,SHEEP_GOATS,Овцы и козы,764.395,level
 2026-09-01,KZL,SHEEP_GOATS,Овцы и козы,773.49,level
+2026-10-01,KZL,SHEEP_GOATS,Овцы и козы,762.933,level
 2013-01-01,MNG,SHEEP_GOATS,Овцы и козы,448.982,level
 2013-02-01,MNG,SHEEP_GOATS,Овцы и козы,440.395,level
 2013-03-01,MNG,SHEEP_GOATS,Овцы и козы,518.841,level
@@ -13192,6 +13304,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,MNG,SHEEP_GOATS,Овцы и козы,302.599,level
 2026-08-01,MNG,SHEEP_GOATS,Овцы и козы,298.422,level
 2026-09-01,MNG,SHEEP_GOATS,Овцы и козы,302.853,level
+2026-10-01,MNG,SHEEP_GOATS,Овцы и козы,299.713,level
 2013-01-01,PVL,SHEEP_GOATS,Овцы и козы,555.281,level
 2013-02-01,PVL,SHEEP_GOATS,Овцы и козы,597.662,level
 2013-03-01,PVL,SHEEP_GOATS,Овцы и козы,677.69,level
@@ -13356,6 +13469,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,PVL,SHEEP_GOATS,Овцы и козы,692.755,level
 2026-08-01,PVL,SHEEP_GOATS,Овцы и козы,671.002,level
 2026-09-01,PVL,SHEEP_GOATS,Овцы и козы,644.391,level
+2026-10-01,PVL,SHEEP_GOATS,Овцы и козы,627.053,level
 2018-06-01,SHM,SHEEP_GOATS,Овцы и козы,118.134,level
 2018-07-01,SHM,SHEEP_GOATS,Овцы и козы,115.213,level
 2018-08-01,SHM,SHEEP_GOATS,Овцы и козы,112.087,level
@@ -13456,6 +13570,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SHM,SHEEP_GOATS,Овцы и козы,115.986,level
 2026-08-01,SHM,SHEEP_GOATS,Овцы и козы,120.928,level
 2026-09-01,SHM,SHEEP_GOATS,Овцы и козы,119.569,level
+2026-10-01,SHM,SHEEP_GOATS,Овцы и козы,118.285,level
 2013-01-01,SKO,SHEEP_GOATS,Овцы и козы,307.11,level
 2013-02-01,SKO,SHEEP_GOATS,Овцы и козы,306.135,level
 2013-03-01,SKO,SHEEP_GOATS,Овцы и козы,304.946,level
@@ -13620,6 +13735,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,SKO,SHEEP_GOATS,Овцы и козы,443.233,level
 2026-08-01,SKO,SHEEP_GOATS,Овцы и козы,405.968,level
 2026-09-01,SKO,SHEEP_GOATS,Овцы и козы,387.235,level
+2026-10-01,SKO,SHEEP_GOATS,Овцы и козы,383.816,level
 2018-06-01,TRK,SHEEP_GOATS,Овцы и козы,5200.701,level
 2018-07-01,TRK,SHEEP_GOATS,Овцы и козы,4587.567,level
 2018-08-01,TRK,SHEEP_GOATS,Овцы и козы,4459.359,level
@@ -13720,6 +13836,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,TRK,SHEEP_GOATS,Овцы и козы,5150.723,level
 2026-08-01,TRK,SHEEP_GOATS,Овцы и козы,5083.505,level
 2026-09-01,TRK,SHEEP_GOATS,Овцы и козы,4981.227,level
+2026-10-01,TRK,SHEEP_GOATS,Овцы и козы,4916.818,level
 2022-06-01,ULT,SHEEP_GOATS,Овцы и козы,449.194,level
 2022-07-01,ULT,SHEEP_GOATS,Овцы и козы,352.549,level
 2022-08-01,ULT,SHEEP_GOATS,Овцы и козы,342.214,level
@@ -13772,6 +13889,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ULT,SHEEP_GOATS,Овцы и козы,291.196,level
 2026-08-01,ULT,SHEEP_GOATS,Овцы и козы,277.784,level
 2026-09-01,ULT,SHEEP_GOATS,Овцы и козы,248.764,level
+2026-10-01,ULT,SHEEP_GOATS,Овцы и козы,233.732,level
 2013-01-01,VKO,SHEEP_GOATS,Овцы и козы,2211.714,level
 2013-02-01,VKO,SHEEP_GOATS,Овцы и козы,2344.475,level
 2013-03-01,VKO,SHEEP_GOATS,Овцы и козы,2570.786,level
@@ -13936,6 +14054,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,VKO,SHEEP_GOATS,Овцы и козы,628.323,level
 2026-08-01,VKO,SHEEP_GOATS,Овцы и козы,610.043,level
 2026-09-01,VKO,SHEEP_GOATS,Овцы и козы,569.221,level
+2026-10-01,VKO,SHEEP_GOATS,Овцы и козы,546.157,level
 2013-01-01,YKO,SHEEP_GOATS,Овцы и козы,3800.131,level
 2013-02-01,YKO,SHEEP_GOATS,Овцы и козы,3971.374,level
 2013-03-01,YKO,SHEEP_GOATS,Овцы и козы,4440.892,level
@@ -14164,6 +14283,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHM,SHEEP_GOATS,Овцы и козы,3701.18,level
 2026-08-01,ZHM,SHEEP_GOATS,Овцы и козы,3645.333,level
 2026-09-01,ZHM,SHEEP_GOATS,Овцы и козы,3571.958,level
+2026-10-01,ZHM,SHEEP_GOATS,Овцы и козы,3478.692,level
 2022-06-01,ZHT,SHEEP_GOATS,Овцы и козы,2121.858,level
 2022-07-01,ZHT,SHEEP_GOATS,Овцы и козы,2097.447,level
 2022-08-01,ZHT,SHEEP_GOATS,Овцы и козы,2048.237,level
@@ -14216,6 +14336,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZHT,SHEEP_GOATS,Овцы и козы,2052.053,level
 2026-08-01,ZHT,SHEEP_GOATS,Овцы и козы,2011.259,level
 2026-09-01,ZHT,SHEEP_GOATS,Овцы и козы,1934.798,level
+2026-10-01,ZHT,SHEEP_GOATS,Овцы и козы,1852.937,level
 2013-01-01,ZKO,SHEEP_GOATS,Овцы и козы,894.864,level
 2013-02-01,ZKO,SHEEP_GOATS,Овцы и козы,951.319,level
 2013-03-01,ZKO,SHEEP_GOATS,Овцы и козы,1037.519,level
@@ -14380,6 +14501,7 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,ZKO,SHEEP_GOATS,Овцы и козы,1472.507,level
 2026-08-01,ZKO,SHEEP_GOATS,Овцы и козы,1427.808,level
 2026-09-01,ZKO,SHEEP_GOATS,Овцы и козы,1389.405,level
+2026-10-01,ZKO,SHEEP_GOATS,Овцы и козы,1348.225,level
 2013-01-01,national,SHEEP_GOATS,Овцы и козы,17614.429,level
 2013-02-01,national,SHEEP_GOATS,Овцы и козы,18356.227,level
 2013-03-01,national,SHEEP_GOATS,Овцы и козы,20611.943,level
@@ -14544,3 +14666,4 @@ date,region,item_code,item_name,value,transformation
 2026-07-01,national,SHEEP_GOATS,Овцы и козы,23805.513,level
 2026-08-01,national,SHEEP_GOATS,Овцы и козы,23303.343,level
 2026-09-01,national,SHEEP_GOATS,Овцы и козы,22609.56,level
+2026-10-01,national,SHEEP_GOATS,Овцы и козы,22198.368,level

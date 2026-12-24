@@ -13,7 +13,8 @@ date,region,item_code,item_name,value,transformation
 2021-12-31,national,GDP,Валовой внутренний продукт,83951587.89999998,level
 2022-12-31,national,GDP,Валовой внутренний продукт,103765518.2,level
 2023-12-31,national,GDP,Валовой внутренний продукт,119442289.70000002,level
-2024-12-31,national,GDP,Валовой внутренний продукт,136693318.29999998,level
+2024-12-31,national,GDP,Валовой внутренний продукт,136693318.3,level
+2025-12-31,national,GDP,Валовой внутренний продукт,159608552.9,level
 2010-12-31,national,GNDI,Валовой располагаемый доход,18889111.0,level
 2011-12-31,national,GNDI,Валовой располагаемый доход,24139088.8,level
 2012-12-31,national,GNDI,Валовой располагаемый доход,26668924.200000003,level
@@ -28,7 +29,8 @@ date,region,item_code,item_name,value,transformation
 2021-12-31,national,GNDI,Валовой располагаемый доход,73295142.50000001,level
 2022-12-31,national,GNDI,Валовой располагаемый доход,91300066.89999998,level
 2023-12-31,national,GNDI,Валовой располагаемый доход,106858235.60000001,level
-2024-12-31,national,GNDI,Валовой располагаемый доход,125398371.30000001,level
+2024-12-31,national,GNDI,Валовой располагаемый доход,125707570.8,level
+2025-12-31,national,GNDI,Валовой располагаемый доход,147815397.2,level
 2010-12-31,national,GNI,Валовой национальный доход,18961122.9,level
 2011-12-31,national,GNI,Валовой национальный доход,24178160.900000002,level
 2012-12-31,national,GNI,Валовой национальный доход,26824522.600000005,level
@@ -43,7 +45,8 @@ date,region,item_code,item_name,value,transformation
 2021-12-31,national,GNI,Валовой национальный доход,73565488.5,level
 2022-12-31,national,GNI,Валовой национальный доход,91782795.29999998,level
 2023-12-31,national,GNI,Валовой национальный доход,107330902.10000001,level
-2024-12-31,national,GNI,Валовой национальный доход,125627590.30000001,level
+2024-12-31,national,GNI,Валовой национальный доход,125622225.8,level
+2025-12-31,national,GNI,Валовой национальный доход,147903376.4,level
 2010-12-31,national,GROSS_PROFIT_MIXED_INCOME,Валовая прибыль и валовой смешанный доход,12871558.500000002,level
 2011-12-31,national,GROSS_PROFIT_MIXED_INCOME,Валовая прибыль и валовой смешанный доход,16229763.4,level
 2012-12-31,national,GROSS_PROFIT_MIXED_INCOME,Валовая прибыль и валовой смешанный доход,18067149.3,level
@@ -58,7 +61,8 @@ date,region,item_code,item_name,value,transformation
 2021-12-31,national,GROSS_PROFIT_MIXED_INCOME,Валовая прибыль и валовой смешанный доход,51645119.9,level
 2022-12-31,national,GROSS_PROFIT_MIXED_INCOME,Валовая прибыль и валовой смешанный доход,63306234.79999998,level
 2023-12-31,national,GROSS_PROFIT_MIXED_INCOME,Валовая прибыль и валовой смешанный доход,72605056.80000001,level
-2024-12-31,national,GROSS_PROFIT_MIXED_INCOME,Валовая прибыль и валовой смешанный доход,84420088.70000002,level
+2024-12-31,national,GROSS_PROFIT_MIXED_INCOME,Валовая прибыль и валовой смешанный доход,84420088.7,level
+2025-12-31,national,GROSS_PROFIT_MIXED_INCOME,Валовая прибыль и валовой смешанный доход,98909960.1,level
 2010-12-31,national,GROSS_SAVING,Валовое сбережение,6630355.3,level
 2011-12-31,national,GROSS_SAVING,Валовое сбережение,9264302.0,level
 2012-12-31,national,GROSS_SAVING,Валовое сбережение,9158260.300000004,level
@@ -73,7 +77,8 @@ date,region,item_code,item_name,value,transformation
 2021-12-31,national,GROSS_SAVING,Валовое сбережение,20480669.600000005,level
 2022-12-31,national,GROSS_SAVING,Валовое сбережение,29106750.99999997,level
 2023-12-31,national,GROSS_SAVING,Валовое сбережение,31703368.299999997,level
-2024-12-31,national,GROSS_SAVING,Валовое сбережение,37152921.00000001,level
+2024-12-31,national,GROSS_SAVING,Валовое сбережение,37462120.5,level
+2025-12-31,national,GROSS_SAVING,Валовое сбережение,41788381.2,level
 2010-12-31,national,GVA,Валовая добавленная стоимость,20649031.6,level
 2011-12-31,national,GVA,Валовая добавленная стоимость,25741874.8,level
 2012-12-31,national,GVA,Валовая добавленная стоимость,28528090.100000005,level
@@ -88,4 +93,5 @@ date,region,item_code,item_name,value,transformation
 2021-12-31,national,GVA,Валовая добавленная стоимость,79096070.3,level
 2022-12-31,national,GVA,Валовая добавленная стоимость,96367515.49999999,level
 2023-12-31,national,GVA,Валовая добавленная стоимость,110601119.0,level
-2024-12-31,national,GVA,Валовая добавленная стоимость,128406828.10000001,level
+2024-12-31,national,GVA,Валовая добавленная стоимость,128406828.1,level
+2025-12-31,national,GVA,Валовая добавленная стоимость,150278676.6,level

@@ -1,0 +1,4 @@
+{"indicator_id": "EXPORTS_OIL_SHARE", "period": "2026-06-01", "old_value": 52.06, "new_value": 52.04, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS_OIL_SHARE", "period": "2026-07-01", "old_value": 55.18, "new_value": 54.38, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS_OIL_SHARE", "period": "2026-08-01", "old_value": 59.02, "new_value": 59.03, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "EXPORTS_OIL_SHARE", "period": "2026-09-01", "old_value": 45.48, "new_value": 45.87, "detected_date": "2026-12-24", "source": "bns", "reason": "not stated by source"}
