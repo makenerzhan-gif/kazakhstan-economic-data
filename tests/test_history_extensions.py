@@ -165,10 +165,14 @@ def test_budget_series_now_cover_december_and_2019_2021():
     tr_budget, tr_nf = _series("minfin", "STATE_TRANSFERS_RECEIVED_YTD"), _series("minfin", "NF_TRANSFERS_YTD")
     nf = {k[:7]: v for k, v in tr_nf.items()}
     common = [k for k in tr_budget if k[:7] in nf]
-    # «на 1 октября 2026» (doc 1115950, posted 2026-12-21): 2 770 000 guaranteed + 264 378.274 targeted
-    # (mln tenge), while the Statistical Bulletin's transfers received stay at 2 770 000 to 1 November
-    # -- the targeted transfer of 2026 Q3 is not in that row. The sources disagree; not a parsing error.
-    differ = {"2026-09": 264378.274}
+    # 2026: the budget law (No 239-VIII) has a guaranteed transfer only (2 770 000 mln) and no targeted one,
+    # yet the NF report «на 1 октября 2026» (doc 1115950) shows 264 378.274 targeted on top, in line with NBK's
+    # NF outflows (3 035 bn by end-Sep). The Statistical Bulletin's transfers received equal the guaranteed
+    # transfer alone at every 2026 date, so the NF's 2026 targeted transfers are not in that row. The sources
+    # disagree; not a parsing error.
+    targeted = {k[:7]: v for k, v in _series("minfin", "NF_TARGETED_TRANSFERS_YTD").items()}
+    differ = {m: v for m, v in targeted.items() if m >= "2026"}
+    assert differ.get("2026-09") == 264378.274
     assert len(common) > 90 and all(abs(nf[k[:7]] - tr_budget[k] - differ.get(k[:7], 0.0)) < 1.0 for k in common)
     d, tr, duty = (_series("minfin", i) for i in ("STATE_BUDGET_DEFICIT_YTD", "NF_TRANSFERS_YTD", "OIL_EXPORT_DUTY"))
     tr = {k[:7]: v for k, v in tr.items()}
