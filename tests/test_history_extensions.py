@@ -173,7 +173,9 @@ def test_budget_series_now_cover_december_and_2019_2021():
     d, tr, duty = (_series("minfin", i) for i in ("STATE_BUDGET_DEFICIT_YTD", "NF_TRANSFERS_YTD", "OIL_EXPORT_DUTY"))
     tr = {k[:7]: v for k, v in tr.items()}
     printed = [k for k in nod if k >= "2022-04" and k[5:7] != "12" and k in duty and k[:7] in tr]
-    assert len(printed) > 40 and all(abs(nod[k] - (d[k] - tr[k[:7]] - duty[k])) < 1.0 for k in printed)
+    # Minfin's printed non-oil deficit takes the budget's transfers (-3 099 021.4 - 2 770 000 - 1 586 906.7
+    # = -7 455 928.0 for Jan-Sep 2026), so the same difference is netted out here
+    assert len(printed) > 40 and all(abs(nod[k] - (d[k] - tr[k[:7]] + differ.get(k[:7], 0.0) - duty[k])) < 1.0 for k in printed)
     annual = _series("minfin", "STATE_NON_OIL_DEFICIT")
     assert all(v < 0 for v in annual.values())                                   # 2019-2021 were +financing
     for sid in ("GOV_WAGES_EXPENDITURE", "GOV_SUBSIDIES_EXPENDITURE", "CUSTOMS_DUTIES", "LOCAL_GOV_SUBSIDIES_EXPENDITURE"):
