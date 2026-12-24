@@ -903,3 +903,9 @@ budget execution report.
 to 2026-11-25. `taldau_dims.fetch_regional` now asks an answer without the national node twice more (10 s apart);
 if every miss is an empty tree it raises an ordinary error (an outage, previous data kept), and only a tree that
 answers without the node is a structural change. Tests: `tests/test_taldau_empty_answers.py`.
+
+**Follow-up (run 134, 2026-12-24).** The same test failed one assertion further: Minfin's printed non-oil deficit
+for Jan–Sep 2026 is −3 099 021.4 − 2 770 000 − 1 586 906.7 = −7 455 928.0, i.e. it takes the budget's transfers,
+without the 264 378.3 targeted transfer. The identity check now nets out the same documented difference. Tested with
+NF_TRANSFERS_YTD 2026-09 = 3 034 378.274 written in. All other datasets updated except NBK (54, not requested) and
+SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
