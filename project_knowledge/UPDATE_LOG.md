@@ -909,3 +909,13 @@ for Jan–Sep 2026 is −3 099 021.4 − 2 770 000 − 1 586 906.7 = −7 455 92
 without the 264 378.3 targeted transfer. The identity check now nets out the same documented difference. Tested with
 NF_TRANSFERS_YTD 2026-09 = 3 034 378.274 written in. All other datasets updated except NBK (54, not requested) and
 SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
+
+## 2026-12-24 — National Fund transfers of 2026: reconciliation
+
+- **Run 135.** Green; data committed in 1f7156755. NF_TRANSFERS_YTD 2026-09-01 = 3 034 378.274 mln (2 770 000 guaranteed plus 264 378.274 targeted).
+- **Reconciliation.**
+  - In 2022–2025, STATE_TRANSFERS_RECEIVED_YTD (Statistical Bulletin) and NF_TRANSFERS_YTD (NF report, guaranteed plus targeted) agree to the tenge.
+  - The 2026 budget law (No 239-VIII) sets a guaranteed transfer of 2 770 000 mln and no targeted transfer. No 2026 decree on a targeted transfer has been published; decree No 1545 of 2026-11-02 covers 2027–2029.
+  - At every 2026 date the bulletin row equals the guaranteed transfer alone: 230 000, 460 000, 800 000, 1 860 000, 2 770 000.
+  - NBK monthly NF outflows (NATIONAL_FUND_TRANSFERS) sum to 3 035 bn for Jan–Sep, which matches the NF report, and to 3 682 bn for Jan–Nov. That is about 911 bn above the guaranteed transfer, and none of it shows in the budget bulletin. Press: informburo.kz, 2026-12-17; no official explanation.
+- **Test change.** The divergence exception in tests/test_history_extensions.py is no longer the single 2026-09 value. It now nets out NF_TARGETED_TRANSFERS_YTD for every 2026 date, so the NF reports «на 1 ноября» and later will not fail the run. Tested by appending a simulated 2026-10-01 point.
