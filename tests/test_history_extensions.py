@@ -165,7 +165,11 @@ def test_budget_series_now_cover_december_and_2019_2021():
     tr_budget, tr_nf = _series("minfin", "STATE_TRANSFERS_RECEIVED_YTD"), _series("minfin", "NF_TRANSFERS_YTD")
     nf = {k[:7]: v for k, v in tr_nf.items()}
     common = [k for k in tr_budget if k[:7] in nf]
-    assert len(common) > 90 and all(abs(tr_budget[k] - nf[k[:7]]) < 1.0 for k in common)
+    # «на 1 октября 2026» (doc 1115950, posted 2026-12-21): 2 770 000 guaranteed + 264 378.274 targeted
+    # (mln tenge), while the Statistical Bulletin's transfers received stay at 2 770 000 to 1 November
+    # -- the targeted transfer of 2026 Q3 is not in that row. The sources disagree; not a parsing error.
+    differ = {"2026-09": 264378.274}
+    assert len(common) > 90 and all(abs(nf[k[:7]] - tr_budget[k] - differ.get(k[:7], 0.0)) < 1.0 for k in common)
     d, tr, duty = (_series("minfin", i) for i in ("STATE_BUDGET_DEFICIT_YTD", "NF_TRANSFERS_YTD", "OIL_EXPORT_DUTY"))
     tr = {k[:7]: v for k, v in tr.items()}
     printed = [k for k in nod if k >= "2022-04" and k[5:7] != "12" and k in duty and k[:7] in tr]

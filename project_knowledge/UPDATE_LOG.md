@@ -886,3 +886,20 @@ until now only `error` did, which is why the 2026-12-19 report did not show the 
 
 **Not fixed.** SECTOR_ACCOUNTS: element 358455 («Национальные счета Республики Казахстан (2010-2024гг.)») is gone
 (404); the next edition is not yet listed among stat.gov.kz collections (name=17236), so the previous data stay.
+
+## 2026-12-23 — run 133: National Fund targeted transfer, Taldau empty answers (user: «Да»)
+
+**Why the run failed.** One test, `test_budget_series_now_cover_december_and_2019_2021`: NF_TRANSFERS_YTD has
+equalled STATE_TRANSFERS_RECEIVED_YTD in every common month since 2018 (97 months). Minfin's «Отчёт о поступлениях
+и использовании Национального фонда на 1 октября 2026» (doc 1115950, posted 2026-12-21, the first edition after
+«на 1 июля») gives 2 770 000 guaranteed + 264 378.274 targeted = 3 034 378.274 mln tenge for Jan–Sep 2026; the
+Statistical Bulletin's transfers received are 2 770 000 to 1 October and to 1 November. The targeted transfer of
+2026 Q3 is not in that row. The two sources disagree; the test now carries 2026-09 as a documented difference and
+still checks every other month; the note is in the indicator's observation_evidence. To check against the annual
+budget execution report.
+
+**Taldau empty answers.** Seven regional indexes (701159, 701827, 702972, 703003, 703008, 703025) stopped as
+«no national node» while Taldau timed out on other calls; an hour later the same calls answered with bytes identical
+to 2026-11-25. `taldau_dims.fetch_regional` now asks an answer without the national node twice more (10 s apart);
+if every miss is an empty tree it raises an ordinary error (an outage, previous data kept), and only a tree that
+answers without the node is a structural change. Tests: `tests/test_taldau_empty_answers.py`.
