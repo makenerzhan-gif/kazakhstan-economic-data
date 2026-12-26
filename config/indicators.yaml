@@ -7515,3 +7515,32 @@ indicators:
     source_status: confirmed
     observation_type: period_average
     observation_evidence: "(TONIA−FF) за месяц − 1200·ln(S_m/S_m−1), официальный курс НБ РК на конец месяца"
+
+  # Household-sector check (2026-12-26): BNS's sector accounts put households' net borrowing at 10.3 trn KZT in 2024
+  # and 18.6 trn in 2025 (saving rate -9.6 % / -19.4 %), but bank deposits and loans move by 1-2 trn a year. The two
+  # series below put the banks' figure next to it; the gap is what the sector accounts' household B9 carries beyond it.
+  - id: HH_NET_FLOW_BANKS
+    name_ru: "Чистый финансовый поток домашних хозяйств через банки: прирост депозитов физлиц (валютные — без переоценки) минус прирост банковских кредитов физлицам, за год"
+    name_en: "Households' net financial flow through banks: change in household deposits (FX revalued) minus change in bank loans to individuals, annual"
+    agency: derived
+    frequency: annual
+    unit: "million KZT"
+    category: monetary
+    country: KZ
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "разность остатков НБ РК на 1 января (конец предыдущего года): ΔKZT.HOUSEHOLDS + (FX_t − FX_t−1·S_t/S_t−1) − ΔBANK_LOANS_STB_INDIVIDUALS; S — последний официальный курс USD/KZT года; валютные депозиты считаются долларовыми; МФО (LOANS_MICROFINANCE_INDIVIDUALS, с 2022 г., +0,1–0,4 трлн в год), наличные и пенсионные активы не входят. 2024 −1 620 млрд, 2025 −1 150 млрд"
+    derived_from: {dataset: DEPOSITS_BY_CURRENCY, kind: hh_bank_flow, item: TOTAL.HOUSEHOLDS, region: national}
+
+  - id: HH_NET_LENDING_GAP
+    name_ru: "Разрыв сверки сектора домашних хозяйств: чистое кредитование (B9, счета секторов БНС) минус чистый поток через банки (НБ РК), за год"
+    name_en: "Household-sector reconciliation gap: net lending (B9, BNS sector accounts) minus net flow through banks (NBK), annual"
+    agency: derived
+    frequency: annual
+    unit: "million KZT"
+    category: national_accounts
+    country: KZ
+    source_status: confirmed
+    observation_type: period_total
+    observation_evidence: "SECTOR_ACCOUNTS B9.S14 − HH_NET_FLOW_BANKS. Отрицательный разрыв — заимствование, которого не видно в балансах банков: недоучёт доходов или переоценка потребления в счетах БНС, наличные, МФО, пенсионные изъятия. Издание 2010–2024: 2015 +1 190, 2016 −2 870, 2020 −5 100, 2022 −6 890, 2024 −8 710 млрд; ≈ −17 трлн в 2025 г. по изданию 2010–2025"
+    derived_from: {dataset: SECTOR_ACCOUNTS, kind: hh_net_lending_gap, item: B9.S14, region: national}

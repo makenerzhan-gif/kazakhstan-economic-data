@@ -953,3 +953,22 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   general government -3 967 987. HH_SAVING_RATE -19.4 % (2024 -9.6 %).
 - **Revisions.** 31 points, all 2024: household B6g +0.61 %, B8g -6 778 304 → -6 398 548, economy B9
   -3 891 934 → -3 683 597, HH_SAVING_RATE -10.2 → -9.6 %.
+
+## 2026-12-26 — household-sector reconciliation: HH_NET_FLOW_BANKS, HH_NET_LENDING_GAP (user: «Разбери падение нормы сбережения домохозяйств до −19,4 %», «Сделай сверку»)
+
+- **Why.** The 2010-2025 sector accounts put households' saving rate at -19.4 % in 2025 (-9.6 % in 2024). About
+  2/3 of the fall is consumption growing faster than disposable income (P3 +21.9 %, B6g +16.1 %), and about 1/3
+  is the pension adjustment D8 (4.57 → 2.48 trn). Households' net borrowing was 18.6 trn, but bank deposits rose
+  3.6 trn and bank loans to individuals 4.9 trn.
+- **New derived annual series** (`derived_from.kind`, scripts/update_derived.py `hh_bank_flow` /
+  `derive_household_check`), million KZT, dated 31 December:
+  - `HH_NET_FLOW_BANKS`: Δ household deposits (KZT + FX revalued at the year-end USD rate) − Δ BANK_LOANS_STB_INDIVIDUALS,
+    from NBK stocks dated 1 January.
+  - `HH_NET_LENDING_GAP`: SECTOR_ACCOUNTS B9.S14 − HH_NET_FLOW_BANKS, from 2010.
+- **Values (2010-2024 edition).** Bank flow: 2024 -1 620 bn, 2025 -1 150 bn. Gap: 2015 +1 190, 2016 -2 870,
+  2020 -5 100, 2022 -6 890, 2024 -8 710 bn; 2025 about -17 trn once the run loads the 2010-2025 edition. The gap
+  turns negative in 2016 and widens every year: households' B9 in the sector accounts behaves as a residual and is
+  not usable as a behavioural saving measure.
+- **Not in the bank flow:** MFO loans (from 2022, +0.1-0.4 trn a year), cash, pension assets (D8), securities.
+- **Tests.** tests/test_derived.py: FX revaluation and the gap arithmetic; 1165 passed. No data committed: the
+  next run writes data/processed/derived/hh_*.csv.
