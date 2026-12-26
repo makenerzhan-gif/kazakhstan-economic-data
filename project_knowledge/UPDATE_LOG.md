@@ -972,3 +972,18 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
 - **Not in the bank flow:** MFO loans (from 2022, +0.1-0.4 trn a year), cash, pension assets (D8), securities.
 - **Tests.** tests/test_derived.py: FX revaluation and the gap arithmetic; 1165 passed. No data committed: the
   next run writes data/processed/derived/hh_*.csv.
+
+## 2026-12-26 — run 136 (manual, the scheduled Saturday run never started)
+
+- **Run.** Green; data commit 989e0de02. It took 2 h 55 min, the longest so far: Taldau timeouts and 502s.
+- **Failures.** 62 datasets failed and kept their previous data. 54 are NBK sources, not requested because
+  data.nationalbank.kz is still down. The other 8 are Taldau: FIXED_ASSETS_GROSS_BY_SECTION, four import price
+  indices by HS section, AGRI_PRODUCER_PRICE_INDEX_BY_REGION, VACANCIES_BY_REGION_QUARTERLY and
+  INVESTMENT_BY_SOURCE_BY_REGION_YTD (timeouts, 502, empty trees).
+- **SECTOR_ACCOUNTS.** Loaded from element 358456: 2025 present (HH_SAVING_RATE -19.359), 31 revisions of 2024.
+  The interim stale_ok is removed.
+- **New series.** HH_NET_FLOW_BANKS and HH_NET_LENDING_GAP were written. Gap: 2024 -8 332 bn, 2025 -17 456 bn.
+- **Revisions.** 1 699 in 20 series. Most are RESOURCE_USE_MONTHLY (1 592, mostly 2025 months, median 2.2 %),
+  back after the connection reset of run 135.
+- **National Fund.** No new Minfin report on the NF («на 1 ноября») yet. The test rule of PR #92 was not exercised
+  by a new point; tests passed.
