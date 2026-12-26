@@ -5677,8 +5677,6 @@ datasets:
     unit: "million KZT (HH_SAVING_RATE: %)"
     category: national_accounts
     note: "BNS bulletin «Национальные счета Республики Казахстан (2010-2025)», element 358456 (posted 2026-12-22, listed on /ru/industries/economy/national-accounts/spreadsheets/; the 2010-2024 edition, element 358455 of 2025-12-22, now returns 404. Each new edition is a new element and the old one disappears, so the element_id must be changed every December). One sheet per year, integrated economic accounts; each item is <SNA code>.<sector> (S11 non-financial corporations, S12 financial corporations, S13 general government, S14 households, S15 NPISH, S1 total economy, S2 rest of the world). 2025: household gross disposable income 72 240 677, household final consumption 89 180 395, household gross saving -14 464 077, household net lending -18 603 636, economy net lending -7 113 383 million KZT; HH_SAVING_RATE (SNA definition, B8g / (B6g + D8)) -19.4 % in 2025, -9.6 % in 2024 (revised from -10.2 % in the 2010-2024 edition), +7.0 % in 2015. B9 equals NET_LENDING_BY_SECTOR (Taldau 701002, from 1993)."
-    stale_ok: "The 2010-2025 edition (element 358456, posted 2026-12-22) was found on 2026-12-26 and parses (2025 present); the committed data end in 2024 until the next scheduled run loads it. If 2025 is still missing after the end date, the run failed to load element 358456."
-    stale_ok_until: "2027-01-15"
 
   # ---------------------------------------------------------------- new sources of 2026-11-13
   - id: DEPOSITS_BY_CURRENCY
