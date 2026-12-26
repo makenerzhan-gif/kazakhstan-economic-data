@@ -938,3 +938,18 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   the session sandbox, so the consolidated budget report «на 1 декабря» (doc 1112089) was not read.
 - **Change.** Note added to NF_TRANSFERS_YTD observation_evidence; no code or data change. The test rule of PR #92
   already nets out every 2026 targeted transfer.
+
+## 2026-12-26 — SECTOR_ACCOUNTS: the 2010-2025 edition (user: «Проверь SECTOR_ACCOUNTS»)
+
+- **Cause of the 404.** BNS removed element 358455 (2010-2024 edition) when it posted «Национальные счета Республики
+  Казахстан (2010-2025)» on 2026-12-22 as element 358456 (xlsx, 385.5 KB, listed on
+  /ru/industries/economy/national-accounts/spreadsheets/; not in the collections page name=17236). Same layout,
+  one more sheet (2025).
+- **Change.** element_id 358455 → 358456; note updated; stale_ok rewritten (until 2027-01-15) to cover the gap until the run loads 2025. No code change: a local
+  `update_dims.py --only SECTOR_ACCOUNTS` parsed the new file without errors (data not committed; the next run
+  loads it).
+- **New year, million KZT.** 2025: household gross disposable income 72 240 677, final consumption 89 180 395, gross
+  saving -14 464 077, net lending -18 603 636; economy net lending -7 113 383 (rest of the world +7 113 383);
+  general government -3 967 987. HH_SAVING_RATE -19.4 % (2024 -9.6 %).
+- **Revisions.** 31 points, all 2024: household B6g +0.61 %, B8g -6 778 304 → -6 398 548, economy B9
+  -3 891 934 → -3 683 597, HH_SAVING_RATE -10.2 → -9.6 %.
