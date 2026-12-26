@@ -919,3 +919,22 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   - At every 2026 date the bulletin row equals the guaranteed transfer alone: 230 000, 460 000, 800 000, 1 860 000, 2 770 000.
   - NBK monthly NF outflows (NATIONAL_FUND_TRANSFERS) sum to 3 035 bn for Jan–Sep, which matches the NF report, and to 3 682 bn for Jan–Nov. That is about 911 bn above the guaranteed transfer, and none of it shows in the budget bulletin. Press: informburo.kz, 2026-12-17; no official explanation.
 - **Test change.** The divergence exception in tests/test_history_extensions.py is no longer the single 2026-09 value. It now nets out NF_TARGETED_TRANSFERS_YTD for every 2026 date, so the NF reports «на 1 ноября» and later will not fail the run. Tested by appending a simulated 2026-10-01 point.
+
+## 2026-12-25 — the ~911 bn of 2026 NF transfers traced to the Infrastructure Development Fund (user: «Сверь 911 млрд», «Да, сделай PR»)
+
+- **Monthly gap.** Cumulative NATIONAL_FUND_TRANSFERS (NBK) minus STATE_TRANSFERS_RECEIVED_YTD (bulletin), bn tenge:
+  0 through July, 108 at end-August, 265 at end-September (equal to the NF report's targeted transfer of 264.4),
+  498 at end-October, about 911 at end-November. The guaranteed 2 770 bn was used up by September.
+- **Where it most likely went.** The Infrastructure Development Fund (ФИР):
+  - a control cash account in the Treasury, created by point 4 of Government resolution No 676 ДСП of 2026-07-30
+    (text not public);
+  - rules: Minfin order No 543 of 2026-08-11;
+  - funded by transfers from the NF under КБК 206301 (subclass 2063, Minfin order No 520 of 2026-08-03), outside
+    the republican-budget transfer line that the bulletin row reads.
+  - The gap opens in August, right after the fund was created. Approved projects at end-September: 133 for 900 bn
+    (Kursiv, 2026-09-28).
+- **Not established.** No official figure for the NF → ФИР transfers. Confirm with the NF report «на 1 января 2027»
+  (targeted transfers of about 911 bn expected) and the annual budget execution report. gov.kz answers 403 from
+  the session sandbox, so the consolidated budget report «на 1 декабря» (doc 1112089) was not read.
+- **Change.** Note added to NF_TRANSFERS_YTD observation_evidence; no code or data change. The test rule of PR #92
+  already nets out every 2026 targeted transfer.
