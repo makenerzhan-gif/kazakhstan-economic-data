@@ -1,6 +1,6 @@
 {
   "source_url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/9.0.0/G001.POILAPSP.USD.M",
-  "downloaded_at": "2026-12-26T11:45:30.784897",
+  "downloaded_at": "2026-12-26T16:29:04.350286",
   "dataflow": "PCPS",
   "version": "9.0.0",
   "series_key": "G001.POILAPSP.USD.M"

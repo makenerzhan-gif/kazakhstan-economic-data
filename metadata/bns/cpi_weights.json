@@ -1,7 +1,7 @@
 {
   "source": "bns",
-  "source_url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/CPI/+/KAZ.CPI.*.WGT_PT.M?dimensionAtObservation=TIME_PERIOD&attributes=none&measures=all",
-  "dataset_id": "IMF.STA/CPI KAZ WGT_PT + data/reference/bns_cpi_weights.csv",
+  "source_url": "",
+  "dataset_id": "",
   "indicator_id": "CPI_WEIGHTS",
   "indicator_name": "CPI weights by COICOP division (official: BNS via the IMF 2005-2019, the BNS 2022 scheme, food/non-food/services shares)",
   "description": "Веса ИПЦ по разделам КООЛИЦ (официальные: БНС через МВФ 2005-2019, схема БНС 2022, доли продовольственных/непродовольственных товаров и услуг)",

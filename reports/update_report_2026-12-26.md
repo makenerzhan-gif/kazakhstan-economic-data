@@ -1,12 +1,40 @@
 # Update report — 2026-12-26
 
-Run timestamp: 2026-12-26T11:43:52.395757
+Run timestamp: 2026-12-26T16:27:20.074416
 Unified dataset updated: True
 Tests passed: True
 Cross-source checks failed: 0
 
 ## Failed this run — previous data kept
 
+- **bns/GDP_REAL**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/CPI**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GDP_PER_CAPITA**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GDP_DEFLATOR**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GFCF**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GFCF_VOLUME_INDEX**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/NET_EXPORTS**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/HOUSEHOLD_CONSUMPTION**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/COMPENSATION_EMPLOYEES**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/AVG_WAGE**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GDP_INCOME_METHOD**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GROSS_OUTPUT**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GROSS_ACCUMULATION**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/IMPORT_VOLUME_INDEX**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/EXPORT_VOLUME_INDEX**: 502 Server Error: Bad Gateway for url: https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData
+- **bns/TOTAL_CONSUMPTION_EXPENDITURE**: STRUCTURAL CHANGE DETECTED in bns/TOTAL_CONSUMPTION_EXPENDITURE
+- **bns/CAPITAL_CONSUMPTION**: STRUCTURAL CHANGE DETECTED in bns/CAPITAL_CONSUMPTION
+- **bns/RETAIL_TRADE**: STRUCTURAL CHANGE DETECTED in bns/RETAIL_TRADE
+- **bns/CONSTRUCTION**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/REAL_WAGE_INDEX**: STRUCTURAL CHANGE DETECTED in bns/REAL_WAGE_INDEX
+- **bns/BIRTHS_TOTAL**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/DEATHS_TOTAL**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/HOUSING_COMMISSIONED**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/PPI**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/WHOLESALE_TRADE**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/HOUSING_INVESTMENT**: STRUCTURAL CHANGE DETECTED in bns/HOUSING_INVESTMENT
+- **bns/GRADUATES_HIRED**: STRUCTURAL CHANGE DETECTED in bns/GRADUATES_HIRED
+- **bns/INVESTMENT_OIL_GAS**: STRUCTURAL CHANGE DETECTED in bns/INVESTMENT_OIL_GAS
 - **nbk/REMITTANCES_RECEIVED**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NON_CASH_PAYMENTS_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/CAPITAL_ADEQUACY_RATIO**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -48,7 +76,6 @@ Cross-source checks failed: 0
 - **nbk/REMITTANCES_RECEIVED_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INFLATION_TARGET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **bns/FIXED_ASSETS_GROSS_BY_SECTION**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=60)
 - **nbk/CAPACITY_UTILIZATION_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (probed again, still no answer; not requested)
 - **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_BY_CREDITOR_TYPE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -58,18 +85,10 @@ Cross-source checks failed: 0
 - **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/DEMAND_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRICE_FACTORS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS**: kase_ifrs: no balance sheet read for ['FPKR', 'KZAG']
-- **bns/IMPORT_PRICE_INDEX_BY_HS_SECTION**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=60)
-- **bns/IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=60)
-- **bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=60)
-- **bns/IMPORT_PRICE_INDEX_YOY_BY_HS_SECTION**: 502 Server Error: Bad Gateway for url: https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData
 - **nbk/LOANS_ISSUED_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **bns/AGRI_PRODUCER_PRICE_INDEX_BY_REGION**: taldau.stat.gov.kz answered with an empty tree for ['TOTAL.MOM', 'TOTAL.YOY', 'CROPS.MOM', 'CROPS.YOY', 'LIVESTOCK.MOM', 'LIVESTOCK.YOY'] (also after 2 retries) -- an outage, not a change of the index
 - **nbk/LOANS_STOCK_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_PORTFOLIO_QUALITY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOV_SECURITIES_SECONDARY_MARKET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **bns/VACANCIES_BY_REGION_QUARTERLY**: taldau.stat.gov.kz answered with an empty tree for ['VACANCIES', 'HIRED'] (also after 2 retries) -- an outage, not a change of the index
-- **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD**: taldau.stat.gov.kz answered with an empty tree for ['TOTAL', 'OWN', 'REP_BUDGET'] (also after 2 retries) -- an outage, not a change of the index
 
 ## Stopped series with a known reason
 
@@ -136,12 +155,14 @@ Cross-source checks failed: 0
 
 ## Revisions of stored history
 
-20 series changed values that were already stored (1699 observations; metadata/revisions/).
+22 series changed values that were already stored (1707 observations; metadata/revisions/).
 
-### Seldom revised (fewer than 5 earlier dates): 2
+### Seldom revised (fewer than 5 earlier dates): 4
 
 - **RESOURCE_USE_MONTHLY**: 1592 observations, 2025-10-01..2026-09-01, largest change 2.67e+05%; revised on 2 earlier dates
 - **SECTOR_ACCOUNTS**: 31 observations, 2024-12-31..2024-12-31, largest change 27.5%; revised on 0 earlier dates
+- **OIL_PRODUCTION**: 5 observations, 2025-07-01..2025-11-01, largest change 0.341%; revised on 1 earlier dates
+- **OIL_PRODUCTION_ANNUAL**: 3 observations, 2000-12-31..2002-12-31, largest change 0.000998%; revised on 0 earlier dates
 
 ### Revised routinely: 18
 
@@ -149,190 +170,178 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 
 ## Warnings
 
-12602 in all: jump 11216, gap 1107, not listed 173, other 77, not re-downloaded 29. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
+12715 in all: jump 11263, gap 1146, not listed 177, other 69, not re-downloaded 60. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
 
-### New this run: 167 in 15 datasets
+### New this run: 123 in 6 datasets
 
-- **nbk/HOUSEHOLD_DEPOSITS_SAVING_FX**
-  - Unexpected jump of 310.6% in value between 2026-11-01 (27225.0) and 2026-12-01 (111775.0).
-- **bns/RESOURCE_USE_MONTHLY**
-  - [akkumulyatory_elektricheskie_nikelkadmievye_nikelgidridnye_litievoionnye_litievopol_76e093.DOM] Unexpected jump of 54.7% in value between 2026-09-01 (57932.0) and 2026-10-01 (89624.0).
-  - [akkumulyatory_elektricheskie_nikelkadmievye_nikelgidridnye_litievoionnye_litievopol_76e093.EXP] Unexpected jump of 57.9% in value between 2026-09-01 (104093.0) and 2026-10-01 (43835.0).
-  - [akkumulyatory_elektricheskie_svintsovokislotnye_krome_akkumulyatorov_svintsovokislo_49b361.EXP] Unexpected jump of 98.0% in value between 2026-09-01 (1812.0) and 2026-10-01 (36.0).
-  - [aminosmoly_prochie_smoly_fenolnye_i_poliuretany_v_pervichnykh_formakh_tonn.EXP] Unexpected jump of 154.7% in value between 2026-09-01 (93.39) and 2026-10-01 (237.899).
-  - [antibiotiki_kg.EXP] Unexpected jump of 100.0% in value between 2026-09-01 (32.73) and 2026-10-01 (0.0).
-  - [antibiotiki_kg.PROD] Unexpected jump of 100.0% in value between 2026-09-01 (63.0) and 2026-10-01 (0.0).
-  - [asbest_tonn.EST] Unexpected jump of 370.9% in value between 2026-09-01 (1313.25) and 2026-10-01 (6183.5).
-  - [asbest_tonn.IMP] Unexpected jump of 100.0% in value between 2026-09-01 (2145.0) and 2026-10-01 (0.0).
-  - [avtomobili_dlya_perevozki_desyati_ili_bolee_chelovek_shtuk.DOM] Unexpected jump of 82.6% in value between 2026-09-01 (178.0) and 2026-10-01 (325.0).
-  - [avtomobili_dlya_perevozki_desyati_ili_bolee_chelovek_shtuk.PROD] Unexpected jump of 107.0% in value between 2026-09-01 (143.0) and 2026-10-01 (296.0).
-  - [avtomobili_dlya_perevozki_desyati_ili_bolee_chelovek_shtuk.RES] Unexpected jump of 82.1% in value between 2026-09-01 (179.0) and 2026-10-01 (326.0).
-  - [avtomobili_dlya_perevozki_desyati_ili_bolee_chelovek_shtuk.USE] Unexpected jump of 82.1% in value between 2026-09-01 (179.0) and 2026-10-01 (326.0).
-  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.DOM] Unexpected jump of 558.4% in value between 2026-09-01 (257.0) and 2026-10-01 (1692.0).
-  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.EXP] Unexpected jump of 516.7% in value between 2026-09-01 (6.0) and 2026-10-01 (37.0).
-  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.IMP] Unexpected jump of 652.9% in value between 2026-09-01 (223.0) and 2026-10-01 (1679.0).
-  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.RES] Unexpected jump of 557.4% in value between 2026-09-01 (263.0) and 2026-10-01 (1729.0).
-  - [avtomobili_spetsialnye_i_spetsializirovannye_shtuk.USE] Unexpected jump of 557.4% in value between 2026-09-01 (263.0) and 2026-10-01 (1729.0).
-  - [avtomobilisamosvaly_dlya_ispolzovaniya_v_usloviyakh_bezdorozhya_shtuk.EXP] Unexpected jump of 100.0% in value between 2026-09-01 (3.0) and 2026-10-01 (6.0).
-  - [banki_dlya_konservirovaniya_probki_kryshki_i_izdeliya_analogichnye_iz_stekla_tys_shtuk.DOM] Unexpected jump of 52.7% in value between 2026-09-01 (3960.885) and 2026-10-01 (6049.195).
-  - [banki_dlya_konservirovaniya_probki_kryshki_i_izdeliya_analogichnye_iz_stekla_tys_shtuk.EXP] Unexpected jump of 85.1% in value between 2026-09-01 (194.084) and 2026-10-01 (28.997).
+- **bns/FIXED_ASSETS_GROSS_BY_SECTION**
+  - [L] Unexpected jump of 70.6% in value between 2024-12-31 (3293.645859) and 2025-12-31 (5618.090012).
+  - [F] Unexpected jump of 71.1% in value between 2022-12-31 (2447.342537) and 2023-12-31 (4186.382414).
+  - [S] Unexpected jump of 83.5% in value between 2019-12-31 (329.693543) and 2020-12-31 (604.899929).
+  - [D] Unexpected jump of 190.0% in value between 2018-12-31 (4844.333011) and 2019-12-31 (14046.185625).
+  - [G] Unexpected jump of 89.9% in value between 2018-12-31 (13843.776196) and 2019-12-31 (26294.942354).
+  - [G] Unexpected jump of 62.8% in value between 2017-12-31 (8503.373128) and 2018-12-31 (13843.776196).
+  - [I] Unexpected jump of 66.6% in value between 2017-12-31 (398.311318) and 2018-12-31 (663.426694).
+  - [M] Unexpected jump of 54.8% in value between 2017-12-31 (5959.870881) and 2018-12-31 (2693.492112).
+  - [M] Unexpected jump of 130.5% in value between 2016-12-31 (2585.099263) and 2017-12-31 (5959.870881).
+  - [M] Unexpected jump of 50.1% in value between 2015-12-31 (5181.189405) and 2016-12-31 (2585.099263).
+  - [N] Unexpected jump of 61.7% in value between 2015-12-31 (551.31179) and 2016-12-31 (891.234034).
+  - [G] Unexpected jump of 517.9% in value between 2014-12-31 (1012.1874) and 2015-12-31 (6254.076552).
+  - [Q] Unexpected jump of 53.5% in value between 2014-12-31 (1130.0231) and 2015-12-31 (1734.980695).
+  - [S] Unexpected jump of 202.3% in value between 2014-12-31 (60.9139) and 2015-12-31 (184.156669).
+  - [J] Unexpected jump of 59.2% in value between 2013-12-31 (1125.2828) and 2014-12-31 (1791.9944).
+  - [M] Unexpected jump of 151.9% in value between 2013-12-31 (2878.7936) and 2014-12-31 (7250.3605).
+  - [S] Unexpected jump of 54.8% in value between 2013-12-31 (134.8638) and 2014-12-31 (60.9139).
+  - [M] Unexpected jump of 189.1% in value between 2012-12-31 (995.893) and 2013-12-31 (2878.7936).
+  - [N] Unexpected jump of 97.4% in value between 2011-12-31 (285.7173) and 2012-12-31 (563.9553).
+  - [I] Unexpected jump of 52.1% in value between 2009-12-31 (120.8372) and 2010-12-31 (183.7345).
   - ... and 10 more
-- **bns/INDUSTRY_PRODUCTION_PHYSICAL_BY_REGION_MONTHLY**
-  - [ALCOHOL_DRINKS@ATY] Unexpected jump of 164.9% in value between 2026-10-01 (3.7) and 2026-11-01 (9.8).
-  - [ALCOHOL_DRINKS@PVL] Unexpected jump of 1307.0% in value between 2026-10-01 (31.5) and 2026-11-01 (443.2).
-  - [ALUMINIUM@SHM] Unexpected jump of 104.6% in value between 2026-10-01 (456.0) and 2026-11-01 (933.0).
-  - [BEER@ATY] Unexpected jump of 164.9% in value between 2026-10-01 (3.7) and 2026-11-01 (9.8).
-  - [BEER@PVL] Unexpected jump of 1307.0% in value between 2026-10-01 (31.5) and 2026-11-01 (443.2).
-  - [BEER@SKO] Unexpected jump of 378.6% in value between 2026-10-01 (17.3) and 2026-11-01 (82.8).
-  - [BEER@TRK] Unexpected jump of 69.5% in value between 2026-10-01 (179.3) and 2026-11-01 (303.9).
-  - [BUTTER@AST] Gap of 700 days between 2024-12-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
-  - [BUTTER@AST] Unexpected jump of 100.0% in value between 2024-12-01 (1.0) and 2026-11-01 (0.0).
-  - [BUTTER@SHM] Unexpected jump of 69.8% in value between 2026-10-01 (463.0) and 2026-11-01 (140.0).
-  - [CANNED_FRUIT@AST] Unexpected jump of 83.9% in value between 2026-10-01 (31.0) and 2026-11-01 (5.0).
-  - [CANNED_MEAT@ZHM] Unexpected jump of 72.7% in value between 2026-10-01 (11.0) and 2026-11-01 (19.0).
-  - [CANNED_MEAT@ZKO] Gap of 153 days between 2026-06-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
-  - [CANNED_MEAT_VEG@ABY] Gap of 123 days between 2026-07-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
-  - [CANNED_MEAT_VEG@VKO] Unexpected jump of 266.7% in value between 2026-10-01 (3.0) and 2026-11-01 (11.0).
-  - [CANNED_TOMATO@ALM] Unexpected jump of 107.7% in value between 2026-10-01 (13.0) and 2026-11-01 (27.0).
-  - [CANNED_TOMATO@TRK] Unexpected jump of 57.9% in value between 2026-10-01 (19.0) and 2026-11-01 (8.0).
-  - [CANNED_VEG@ALA] Unexpected jump of 123.3% in value between 2026-10-01 (90.0) and 2026-11-01 (201.0).
-  - [CANNED_VEG@SHM] Unexpected jump of 8166.7% in value between 2026-10-01 (3.0) and 2026-11-01 (248.0).
-  - [CANNED_VEG@TRK] Unexpected jump of 550.8% in value between 2026-10-01 (118.0) and 2026-11-01 (768.0).
-  - ... and 11 more
-- **bns/REGIONAL_PRODUCT_BALANCE**
-  - [ALUMINIUM.PROD@SHM] Unexpected jump of 104.6% in value between 2026-10-01 (456.0) and 2026-11-01 (933.0).
-  - [CEMENT.PROD@AKM] Gap of 335 days between 2025-12-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
-  - [CEMENT.PROD@AKM] Unexpected jump of 46900.0% in value between 2025-12-01 (100.0) and 2026-11-01 (47000.0).
-  - [CEMENT.PROD@TRK] Unexpected jump of 123.6% in value between 2026-10-01 (5500.0) and 2026-11-01 (12300.0).
-  - [COPPER_ORE.PROD@ZHM] Unexpected jump of 53.9% in value between 2026-10-01 (77200.0) and 2026-11-01 (118800.0).
-  - [COPPER_REFINED.PROD@MNG] Unexpected jump of 75.0% in value between 2026-10-01 (88.0) and 2026-11-01 (22.0).
-  - [FERROALLOYS.PROD@SHM] Unexpected jump of 89.9% in value between 2026-10-01 (997.0) and 2026-11-01 (101.0).
-  - [FERTILIZERS.PROD@AKM] Unexpected jump of 99.9% in value between 2026-10-01 (2075.0) and 2026-11-01 (2.0).
-  - [FERTILIZERS.PROD@ALM] Gap of 214 days between 2026-04-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
-  - [FERTILIZERS.PROD@ALM] Unexpected jump of 97.1% in value between 2026-04-01 (629.0) and 2026-11-01 (18.0).
-  - [FERTILIZERS.PROD@SHM] Unexpected jump of 58.9% in value between 2026-10-01 (350.0) and 2026-11-01 (144.0).
-  - [FERTILIZERS.PROD@VKO] Unexpected jump of 100.0% in value between 2026-10-01 (568.0) and 2026-11-01 (0.0).
-  - [FERTILIZERS.PROD@ZKO] Unexpected jump of 58.7% in value between 2026-10-01 (482.0) and 2026-11-01 (199.0).
-  - [FLOUR.PROD@ULT] Unexpected jump of 57.4% in value between 2026-10-01 (1070.0) and 2026-11-01 (456.0).
-  - [FLOUR.PROD@ZKO] Unexpected jump of 51.5% in value between 2026-10-01 (6333.0) and 2026-11-01 (9592.0).
-  - [IRON_ORE.PROD@VKO] Gap of 123 days between 2026-07-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
-  - [IRON_ORE.PROD@VKO] Unexpected jump of 90.6% in value between 2026-07-01 (22400.0) and 2026-11-01 (2100.0).
-  - [LEAD.PROD@KRG] Unexpected jump of 60.9% in value between 2026-10-01 (258.0) and 2026-11-01 (415.0).
-  - [LEAD.PROD@PVL] Unexpected jump of 125.0% in value between 2026-10-01 (24.0) and 2026-11-01 (54.0).
-  - [LEAD.PROD@SKO] Unexpected jump of 459.0% in value between 2026-10-01 (39.0) and 2026-11-01 (218.0).
-  - ... and 9 more
-- **nbk/BANKS_GOV_HOLDING_BORROWINGS**
-  - workbooks read: 2025 https://nationalbank.kz/file/download/115563, 2026 https://nationalbank.kz/file/download/140547; 180 earlier dates carried forward from the processed file
-- **gfss/SOCIAL_CONTRIBUTIONS_BY_REGION**
-  - months without a monthly 5-СО file: ['2016-06-01', '2016-12-01', '2022-01-01', '2022-02-01', '2022-03-01', '2022-04-01', '2022-05-01']
-- **krem/TARIFF_DECISIONS**
-  - records by source: {'documents': 3617, 'news': 90, 'electricity caps': 20, 'gas caps': 202}
-  - documents skipped by reason: {'estimate_only': 4, 'kazakh': 73, 'no_date': 167, 'no_service': 14, 'not_a_decision': 724, 'out_of_scope': 59}
-- **cisstat/CIS_MIGRATION**
-  - DEPARTURES.CIS @TJK 2016-12-31: partner countries sum to 2751, the CIS total is 2753
-  - DEPARTURES @TJK 2016-12-31: CIS + non-CIS = 2759, the international total is 2757
-- **nbk/LOANS_ISSUED_BY_INDUSTRY**
-  - [COMMUNICATION] Unexpected jump of 161.8% in value between 2026-10-01 (19678.745767000008) and 2026-11-01 (51511.58307722).
-  - [CONSTRUCTION] Unexpected jump of 71.7% in value between 2026-10-01 (286451.3380289998) and 2026-11-01 (491945.66941455).
-  - [INDUSTRY] Unexpected jump of 160.9% in value between 2026-10-01 (447192.947369) and 2026-11-01 (1166852.23855795).
-  - [INDUSTRY.MANUFACTURING] Unexpected jump of 76.1% in value between 2026-10-01 (339412.6240589998) and 2026-11-01 (597677.771666686).
-  - [INDUSTRY.MINING] Unexpected jump of 625.5% in value between 2026-10-01 (62620.95593099996) and 2026-11-01 (454307.581483).
-  - [INDUSTRY.OTHER_INDUSTRY] Unexpected jump of 154.4% in value between 2026-10-01 (45159.367378999974) and 2026-11-01 (114866.88540826).
-  - [OTHER] Unexpected jump of 110.2% in value between 2026-10-01 (254206.78688400003) and 2026-11-01 (534410.4494773372).
-- **nbk/NBK_OPEN_POSITION**
-  - [DEPOSIT_AUCTION.EOM] Unexpected jump of 53.3% in value between 2026-11-01 (-4827.47) and 2026-12-01 (-7400.14).
-  - [REVERSE_REPO.AVG] Unexpected jump of 86.0% in value between 2026-11-01 (0.9771) and 2026-12-01 (1.8171).
-- **nbk/LOAN_RATES_BY_PURPOSE**
-  - [FX.HH] Unexpected jump of 100.3% in value between 2026-10-01 (3.7550737313072453) and 2026-11-01 (7.52198110222327).
-  - [FX.HH.CONSUMER] Unexpected jump of 76.8% in value between 2026-10-01 (4.253947355988628) and 2026-11-01 (7.52198110222327).
-  - [FX.HH.CONSUMER.LT] Unexpected jump of 76.8% in value between 2026-10-01 (4.253947355988628) and 2026-11-01 (7.52198110222327).
-  - [KZT.HH.MORTGAGE.ST] Unexpected jump of 76.8% in value between 2026-10-01 (19.934137262675602) and 2026-11-01 (4.6340739208245).
-- **nbk/LOAN_RATES_BY_MATURITY**
-  - [FX.HH.Y1_5] Unexpected jump of 220.5% in value between 2026-10-01 (3.068075) and 2026-11-01 (9.833746).
-- **bns/SECTOR_ACCOUNTS**
-  - [D5.S12] Unexpected jump of 54.1% in value between 2024-12-31 (472237.6) and 2025-12-31 (727704.9).
-  - [P51g.S12] Unexpected jump of 265.8% in value between 2024-12-31 (216498.8) and 2025-12-31 (791932.3).
-  - [P51g.S15] Unexpected jump of 516.7% in value between 2024-12-31 (19681.7) and 2025-12-31 (121368.9).
-  - [P51g.S15] Unexpected jump of 58.7% in value between 2023-12-31 (47653.9) and 2024-12-31 (19681.7).
-  - [B1g.S14] Unexpected jump of 59.0% in value between 2022-12-31 (11928952.3) and 2023-12-31 (18966308.7).
-  - [B6g.S12] Unexpected jump of 51.4% in value between 2022-12-31 (4056382.6) and 2023-12-31 (6142437.7).
-  - [B7g.S12] Unexpected jump of 51.4% in value between 2022-12-31 (4056382.6) and 2023-12-31 (6142437.7).
-  - [D8_RECEIVED.S1] Unexpected jump of 120.0% in value between 2022-12-31 (1426319.8) and 2023-12-31 (3137315.6).
-  - [D8_RECEIVED.S14] Unexpected jump of 120.0% in value between 2022-12-31 (1426319.8) and 2023-12-31 (3137315.6).
-  - [P51g.S13] Unexpected jump of 59.4% in value between 2022-12-31 (2615533.6) and 2023-12-31 (4168899.8).
-  - [B1g.S15] Unexpected jump of 63.3% in value between 2021-12-31 (286618.5) and 2022-12-31 (105325.7).
-  - [B5g.S12] Unexpected jump of 139.7% in value between 2021-12-31 (1429491.3) and 2022-12-31 (3426447.4).
-  - [B6g.S12] Unexpected jump of 16989.7% in value between 2021-12-31 (23735.8) and 2022-12-31 (4056382.6).
-  - [B6g.S13] Unexpected jump of 62.8% in value between 2021-12-31 (9822939.7) and 2022-12-31 (15988662.3).
-  - [B6g.S15] Unexpected jump of 50.8% in value between 2021-12-31 (59912.2) and 2022-12-31 (29483.9).
-  - [B7g.S12] Unexpected jump of 16989.7% in value between 2021-12-31 (23735.8) and 2022-12-31 (4056382.6).
-  - [B7g.S13] Unexpected jump of 121.8% in value between 2021-12-31 (4693315.4) and 2022-12-31 (10411624.0).
-  - [B7g.S15] Unexpected jump of 63.6% in value between 2021-12-31 (-873629.5) and 2022-12-31 (-317692.6).
-  - [D1_RECEIVED.S2] Unexpected jump of 57.1% in value between 2021-12-31 (486976.2) and 2022-12-31 (764934.6).
-  - [D5.S1] Unexpected jump of 56.8% in value between 2021-12-31 (5066721.7) and 2022-12-31 (7943768.6).
+- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS**
+  - [AGKK.BORROWINGS] Unexpected jump of 156.6% in value between 2026-06-30 (87.509025) and 2026-09-30 (224.549057).
+  - [BRKZ.DEBT_SECURITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.EQUITY] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.FIN_LEASE] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.GOV_SUBSIDIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.LOANS_BANKS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.LOANS_CUSTOMERS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.PARENT_LOANS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.TOTAL_ASSETS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BRKZ.TOTAL_LIABILITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.CUSTOMER_FUNDS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.DEBT_SECURITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.EQUITY] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.FIN_LEASE] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.GOV_LOANS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.GOV_SUBSIDIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.LOANS_BANKS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.LOANS_CUSTOMERS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.TOTAL_ASSETS] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
+  - [BTRK.TOTAL_LIABILITIES] Gap of 183 days between 2026-03-31 and 2026-09-30 is outside expected range for frequency=quarterly (80-100d).
   - ... and 10 more
-- **derived/HH_NET_FLOW_BANKS**
-  - Unexpected jump of 96.8% in value between 2023-12-31 (-821844.4) and 2024-12-31 (-1617326.8).
-  - Unexpected jump of 58.8% in value between 2021-12-31 (-847803.7) and 2022-12-31 (-1346610.7).
-  - Unexpected jump of 333.2% in value between 2020-12-31 (363510.6) and 2021-12-31 (-847803.7).
-  - Unexpected jump of 144.7% in value between 2019-12-31 (-812335.9) and 2020-12-31 (363510.6).
-  - Unexpected jump of 398.1% in value between 2017-12-31 (-181074.7) and 2018-12-31 (-901913.7).
-  - Unexpected jump of 114.4% in value between 2016-12-31 (1258549.2) and 2017-12-31 (-181074.7).
-  - Unexpected jump of 515.4% in value between 2015-12-31 (-302945.2) and 2016-12-31 (1258549.2).
-  - Unexpected jump of 322.3% in value between 2012-12-31 (118027.8) and 2013-12-31 (-262406.5).
-  - Unexpected jump of 60.0% in value between 2011-12-31 (294884.4) and 2012-12-31 (118027.8).
-  - Unexpected jump of 145.4% in value between 2007-12-31 (-611661.1) and 2008-12-31 (277743.5).
-  - Unexpected jump of 87.0% in value between 2005-12-31 (-224278.6) and 2006-12-31 (-419452.3).
-  - Unexpected jump of 300.5% in value between 2004-12-31 (-56005.2) and 2005-12-31 (-224278.6).
-  - Unexpected jump of 260.4% in value between 2003-12-31 (34911.5) and 2004-12-31 (-56005.2).
-  - Unexpected jump of 57.6% in value between 2001-12-31 (78230.0) and 2002-12-31 (33166.1).
-  - Unexpected jump of 182.4% in value between 2000-12-31 (27701.1) and 2001-12-31 (78230.0).
-  - Unexpected jump of 98.3% in value between 1999-12-31 (13968.3) and 2000-12-31 (27701.1).
-  - Unexpected jump of 2959.2% in value between 1998-12-31 (456.6) and 1999-12-31 (13968.3).
-- **derived/HH_NET_LENDING_GAP**
-  - Unexpected jump of 109.5% in value between 2024-12-31 (-8331926.9) and 2025-12-31 (-17456057.3).
-  - Unexpected jump of 75.5% in value between 2019-12-31 (-2906512.5) and 2020-12-31 (-5101884.7).
-  - Unexpected jump of 144.6% in value between 2017-12-31 (-1001238.7) and 2018-12-31 (-2448899.4).
-  - Unexpected jump of 65.2% in value between 2016-12-31 (-2873899.5) and 2017-12-31 (-1001238.7).
-  - Unexpected jump of 340.6% in value between 2015-12-31 (1194291.9) and 2016-12-31 (-2873899.5).
-  - Unexpected jump of 340.9% in value between 2013-12-31 (-490410.5) and 2014-12-31 (1181283.5).
-  - Unexpected jump of 151.2% in value between 2012-12-31 (958142.8) and 2013-12-31 (-490410.5).
-  - Unexpected jump of 57.6% in value between 2011-12-31 (607808.5) and 2012-12-31 (958142.8).
-  - Unexpected jump of 170.8% in value between 2010-12-31 (-858389.4) and 2011-12-31 (607808.5).
+- **bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION**
+  - [XIV] Gap of 1127 days between 2022-12-01 and 2026-01-01 is outside expected range for frequency=monthly (25-40d).
+  - [III] Unexpected jump of 52.0% in value between 2022-06-01 (99.1) and 2022-07-01 (150.6).
+- **bns/IMPORT_PRICE_INDEX_YOY_BY_HS_SECTION**
+  - [XIV] Unexpected jump of 50.1% in value between 2016-10-01 (134.4) and 2016-11-01 (201.7).
+- **bns/VACANCIES_BY_REGION_QUARTERLY**
+  - [VACANCIES@SHM] Unexpected jump of 53.5% in value between 2026-01-01 (2173.0) and 2026-04-01 (1011.0).
+  - [VACANCIES@ABY] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@AKM] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@AKT] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@ALA] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@ALM] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@AST] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@ATY] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@KRG] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@KST] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@KZL] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@MNG] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@PVL] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@SHM] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@SKO] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@TRK] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@TRK] Unexpected jump of 59.8% in value between 2025-07-01 (569.0) and 2026-01-01 (909.0).
+  - [VACANCIES@ULT] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@VKO] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@ZHM] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - ... and 10 more
+- **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD**
+  - [BANK_LOANS@AKM] Unexpected jump of 2201.2% in own-period contribution between 2026-08-01 (148.63500000000022) and 2026-09-01 (3420.3309999999997).
+  - [BANK_LOANS@AKT] Unexpected jump of 822708.0% in own-period contribution between 2026-08-01 (2.438999999999851) and 2026-09-01 (20068.286999999997).
+  - [BANK_LOANS@ALM] Unexpected jump of 705.5% in own-period contribution between 2026-08-01 (2338.797999999995) and 2026-09-01 (18837.853000000003).
+  - [BANK_LOANS@AST] Unexpected jump of 517.3% in own-period contribution between 2026-08-01 (6238.445000000007) and 2026-09-01 (38509.435).
+  - [BANK_LOANS@PVL] Unexpected jump of 3587.9% in own-period contribution between 2026-08-01 (142.1110000000008) and 2026-09-01 (5240.975999999999).
+  - [BANK_LOANS@SHM] Unexpected jump of 93.8% in own-period contribution between 2026-08-01 (13027.024999999998) and 2026-09-01 (807.7960000000021).
+  - [BANK_LOANS@SKO] Unexpected jump of 70.0% in own-period contribution between 2026-08-01 (3223.763999999999) and 2026-09-01 (966.2019999999993).
+  - [BANK_LOANS@ULT] Unexpected jump of 71.7% in own-period contribution between 2026-08-01 (12843.552000000003) and 2026-09-01 (3635.6149999999907).
+  - [BANK_LOANS@VKO] Unexpected jump of 98.1% in own-period contribution between 2026-08-01 (4945.807) and 2026-09-01 (92.77499999999964).
+  - [BANK_LOANS@ZHM] Unexpected jump of 58.7% in own-period contribution between 2026-08-01 (599.8609999999999) and 2026-09-01 (247.78200000000015).
+  - [BANK_LOANS@ZHT] Unexpected jump of 318.5% in own-period contribution between 2026-08-01 (236.01599999999962) and 2026-09-01 (987.8139999999985).
+  - [BANK_LOANS@ZKO] Unexpected jump of 6051.6% in own-period contribution between 2026-08-01 (27.347000000000207) and 2026-09-01 (1682.2870000000003).
+  - [BANK_LOANS_FOREIGN@SHM] Unexpected jump of 100.0% in own-period contribution between 2026-08-01 (9876.13) and 2026-09-01 (0.0).
+  - [BANK_LOANS_FOREIGN] Unexpected jump of 80.7% in own-period contribution between 2026-08-01 (12411.745) and 2026-09-01 (22429.482999999997).
+  - [LOCAL_BUDGET@ABY] Unexpected jump of 88.0% in own-period contribution between 2026-08-01 (3795.0250000000015) and 2026-09-01 (7134.546999999999).
+  - [LOCAL_BUDGET@ALA] Unexpected jump of 58.1% in own-period contribution between 2026-08-01 (30901.070000000007) and 2026-09-01 (48839.438000000024).
+  - [LOCAL_BUDGET@ALM] Unexpected jump of 67.2% in own-period contribution between 2026-08-01 (13543.558000000005) and 2026-09-01 (22644.19799999999).
+  - [LOCAL_BUDGET@AST] Unexpected jump of 101.7% in own-period contribution between 2026-08-01 (20644.20000000001) and 2026-09-01 (41636.927999999985).
+  - [LOCAL_BUDGET@KRG] Unexpected jump of 55.5% in own-period contribution between 2026-08-01 (8629.944000000003) and 2026-09-01 (13418.521999999997).
+  - [LOCAL_BUDGET@PVL] Unexpected jump of 163.2% in own-period contribution between 2026-08-01 (3917.9799999999996) and 2026-09-01 (10314.010000000002).
+  - ... and 10 more
 
 ## Per-dataset results
 
-- **bns/GDP_REAL** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/CPI** — fetch+validate+process: ok (downloaded=431, processed=431, warnings=3)
+- **bns/GDP_REAL** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/CPI** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
 - **bns/UNEMPLOYMENT** — fetch+validate+process: ok (downloaded=103, processed=103)
 - **bns/IMPORTS** — fetch+validate+process: ok (downloaded=142, processed=142)
-- **bns/GDP_PER_CAPITA** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/GDP_DEFLATOR** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/GFCF** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=3)
-- **bns/GFCF_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=1)
-- **bns/NET_EXPORTS** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=14)
-- **bns/HOUSEHOLD_CONSUMPTION** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=2)
-- **bns/COMPENSATION_EMPLOYEES** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/AVG_WAGE** — fetch+validate+process: ok (downloaded=14, processed=14)
-- **bns/GDP_INCOME_METHOD** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/GROSS_OUTPUT** — fetch+validate+process: ok (downloaded=26, processed=26)
+- **bns/GDP_PER_CAPITA** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GDP_DEFLATOR** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GFCF** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GFCF_VOLUME_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/NET_EXPORTS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/HOUSEHOLD_CONSUMPTION** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/COMPENSATION_EMPLOYEES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/AVG_WAGE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GDP_INCOME_METHOD** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/GROSS_OUTPUT** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
 - **bns/TAXES_ON_PRODUCTS** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=3)
 - **bns/NET_TAXES_ON_PRODUCTS** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=2)
 - **bns/SUBSIDIES** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=6)
 - **bns/INTERMEDIATE_CONSUMPTION** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/GROSS_ACCUMULATION** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=4)
-- **bns/IMPORT_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=1)
-- **bns/EXPORT_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=1)
-- **bns/TOTAL_CONSUMPTION_EXPENDITURE** — fetch+validate+process: ok (downloaded=22, processed=22, warnings=2)
-- **bns/CAPITAL_CONSUMPTION** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/RETAIL_TRADE** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/CONSTRUCTION** — fetch+validate+process: ok (downloaded=10, processed=10)
-- **bns/REAL_WAGE_INDEX** — fetch+validate+process: ok (downloaded=12, processed=12, warnings=1)
-- **bns/BIRTHS_TOTAL** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/DEATHS_TOTAL** — fetch+validate+process: ok (downloaded=26, processed=26)
-- **bns/HOUSING_COMMISSIONED** — fetch+validate+process: ok (downloaded=12, processed=12)
-- **bns/PPI** — fetch+validate+process: ok (downloaded=15, processed=15)
-- **bns/WHOLESALE_TRADE** — fetch+validate+process: ok (downloaded=26, processed=26, warnings=1)
+- **bns/GROSS_ACCUMULATION** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/IMPORT_VOLUME_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/EXPORT_VOLUME_INDEX** — fetch: error (downloaded=0, processed=0)
+  - ERROR: 502 Server Error: Bad Gateway for url: https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData
+- **bns/TOTAL_CONSUMPTION_EXPENDITURE** — fetch: structural_change (downloaded=0, processed=0)
+  - ERROR: STRUCTURAL CHANGE DETECTED in bns/TOTAL_CONSUMPTION_EXPENDITURE
+WHAT CHANGED: no tree node with id='741880' in the response
+EXPECTED: the national root node
+ACTUAL: []
+ACTION REQUIRED: inspect https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData (index_id=700965) and update scripts/fetchers/bns.py
+- **bns/CAPITAL_CONSUMPTION** — fetch: structural_change (downloaded=0, processed=0)
+  - ERROR: STRUCTURAL CHANGE DETECTED in bns/CAPITAL_CONSUMPTION
+WHAT CHANGED: no tree node with id='741880' in the response
+EXPECTED: the national root node
+ACTUAL: []
+ACTION REQUIRED: inspect https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData (index_id=700944) and update scripts/fetchers/bns.py
+- **bns/RETAIL_TRADE** — fetch: structural_change (downloaded=0, processed=0)
+  - ERROR: STRUCTURAL CHANGE DETECTED in bns/RETAIL_TRADE
+WHAT CHANGED: no tree node with id='741880' in the response
+EXPECTED: the national root node
+ACTUAL: []
+ACTION REQUIRED: inspect https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData (index_id=702038) and update scripts/fetchers/bns.py
+- **bns/CONSTRUCTION** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/REAL_WAGE_INDEX** — fetch: structural_change (downloaded=0, processed=0)
+  - ERROR: STRUCTURAL CHANGE DETECTED in bns/REAL_WAGE_INDEX
+WHAT CHANGED: no tree node with id='741880' in the response
+EXPECTED: the national root node
+ACTUAL: []
+ACTION REQUIRED: inspect https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData (index_id=702976) and update scripts/fetchers/bns.py
+- **bns/BIRTHS_TOTAL** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/DEATHS_TOTAL** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/HOUSING_COMMISSIONED** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/PPI** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
+- **bns/WHOLESALE_TRADE** — fetch: error (downloaded=0, processed=0)
+  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=30)
 - **bns/RETAIL_TRADE_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=8, processed=8)
 - **bns/EMISSIONS** — fetch+validate+process: ok (downloaded=13, processed=13)
 - **bns/FREIGHT_TURNOVER** — fetch+validate+process: ok (downloaded=9, processed=9)
@@ -383,9 +392,19 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **bns/MEDIUM_BUSINESS_GDP_SHARE** — fetch+validate+process: ok (downloaded=21, processed=21, warnings=1)
 - **bns/SMALL_BUSINESS_VALUE_ADDED** — fetch+validate+process: ok (downloaded=21, processed=21, warnings=1)
 - **bns/MEDIUM_BUSINESS_VALUE_ADDED** — fetch+validate+process: ok (downloaded=21, processed=21, warnings=2)
-- **bns/HOUSING_INVESTMENT** — fetch+validate+process: ok (downloaded=13, processed=13)
+- **bns/HOUSING_INVESTMENT** — fetch: structural_change (downloaded=0, processed=0)
+  - ERROR: STRUCTURAL CHANGE DETECTED in bns/HOUSING_INVESTMENT
+WHAT CHANGED: no tree node with id='741880' in the response
+EXPECTED: the national root node
+ACTUAL: []
+ACTION REQUIRED: inspect https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData (index_id=701834) and update scripts/fetchers/bns.py
 - **bns/ICT_SPECIALISTS** — fetch+validate+process: ok (downloaded=10, processed=10)
-- **bns/GRADUATES_HIRED** — fetch+validate+process: ok (downloaded=25, processed=25, warnings=2)
+- **bns/GRADUATES_HIRED** — fetch: structural_change (downloaded=0, processed=0)
+  - ERROR: STRUCTURAL CHANGE DETECTED in bns/GRADUATES_HIRED
+WHAT CHANGED: no tree node with id='741880' in the response
+EXPECTED: the national root node
+ACTUAL: []
+ACTION REQUIRED: inspect https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData (index_id=703000) and update scripts/fetchers/bns.py
 - **bns/OIL_PRODUCTION** — fetch+validate+process: ok (downloaded=167, processed=167)
 - **bns/OIL_PRODUCTION_ANNUAL** — fetch+validate+process: ok (downloaded=35, processed=35)
 - **bns/OIL_PRODUCTION_EI** — fetch+validate+process: ok (downloaded=41, processed=41)
@@ -395,7 +414,10 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **bns/JET_FUEL_OUTPUT** — fetch+validate+process: ok (downloaded=95, processed=95, warnings=6)
 - **bns/FUEL_OIL_OUTPUT** — fetch+validate+process: ok (downloaded=155, processed=155, warnings=1)
 - **bns/REFINING_RATIO** — fetch+validate+process: ok (downloaded=155, processed=155, warnings=2)
-- **bns/INVESTMENT_OIL_GAS** — fetch+validate+process: ok (downloaded=23, processed=23, warnings=2)
+- **bns/INVESTMENT_OIL_GAS** — fetch: structural_change (downloaded=0, processed=0)
+  - ERROR: STRUCTURAL CHANGE DETECTED in bns/INVESTMENT_OIL_GAS
+WHAT CHANGED: Taldau returned no value for ОКЭД 06
+ACTION REQUIRED: inspect the index and update scripts/fetchers/bns_oil_sector.py
 - **bns/INVESTMENT_OIL_GAS_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=20, processed=20, warnings=4)
 - **bns/EMPLOYEES_OIL_GAS** — fetch+validate+process: ok (downloaded=8, processed=8)
 - **bns/EMPLOYEES_OIL_GAS_QUARTERLY** — fetch+validate+process: ok (downloaded=46, processed=46)
@@ -1065,9 +1087,9 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **bns/AGRI_BALANCE** — fetch+validate+process: ok (downloaded=998, processed=998, warnings=31)
 - **bns/ENERGY_BALANCE_TJ** — fetch+validate+process: ok (downloaded=5232, processed=5232, warnings=31)
 - **bns/ENERGY_BALANCE_NATURAL** — fetch+validate+process: ok (downloaded=5118, processed=5118, warnings=31)
-- **bns/INDUSTRY_OUTPUT_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=44397, processed=44397, warnings=31)
+- **bns/INDUSTRY_OUTPUT_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=44397, processed=44397, warnings=32)
 - **bns/INDUSTRY_PRODUCTION_PHYSICAL_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=51688, processed=51688, warnings=32)
-- **bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=65851, processed=65851, warnings=31)
+- **bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY** — fetch+validate+process: ok (downloaded=65851, processed=65851, warnings=32)
 - **bns/REGIONAL_PRODUCT_BALANCE** — fetch+validate+process: ok (downloaded=56108, processed=56108, warnings=31)
 - **wb/WB_COMMODITY_PRICES_ANNUAL** — fetch+validate+process: ok (downloaded=4116, processed=4116, warnings=31)
 - **wb/WB_COMMODITY_INDICES_ANNUAL** — fetch+validate+process: ok (downloaded=1056, processed=1056, warnings=31)
@@ -1099,8 +1121,7 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **wb/WDI_GDP_PC_PPP** — fetch+validate+process: ok (downloaded=6977, processed=6977, warnings=14)
 - **wb/WDI_FX_OFFICIAL** — fetch+validate+process: ok (downloaded=12613, processed=12613, warnings=32)
 - **wb/WDI_NET_MIGRATION** — fetch+validate+process: ok (downloaded=14322, processed=14322, warnings=32)
-- **bns/FIXED_ASSETS_GROSS_BY_SECTION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=60)
+- **bns/FIXED_ASSETS_GROSS_BY_SECTION** — fetch+validate+process: ok (downloaded=521, processed=521, warnings=31)
 - **bns/FIXED_ASSETS_NET_BY_SECTION** — fetch+validate+process: ok (downloaded=521, processed=521, warnings=31)
 - **bns/FIXED_ASSETS_WEAR_BY_SECTION** — fetch+validate+process: ok (downloaded=481, processed=481, warnings=31)
 - **bns/FIXED_ASSETS_GROSS_BY_ASSET** — fetch+validate+process: ok (downloaded=134, processed=134, warnings=6)
@@ -1135,17 +1156,17 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **bns/RETAIL_PRICES_AVG_YOY** — fetch+validate+process: ok (downloaded=6861, processed=6861, warnings=2)
 - **bns/CPI_CONTRIBUTION_MOM** — fetch+validate+process: ok (downloaded=3566, processed=3566, warnings=31)
 - **bns/CPI_CONTRIBUTION_YTD** — fetch+validate+process: ok (downloaded=3566, processed=3566, warnings=31)
-- **imf/IMF_BOP_QUARTERLY** — fetch+validate+process: ok (downloaded=88192, processed=88192, warnings=31)
-- **imf/IMF_BOP_ANNUAL** — fetch+validate+process: ok (downloaded=22443, processed=22443, warnings=31)
-- **imf/IMF_IIP_QUARTERLY** — fetch+validate+process: ok (downloaded=43263, processed=43263, warnings=31)
-- **imf/IMF_IIP_ANNUAL** — fetch+validate+process: ok (downloaded=10711, processed=10711, warnings=31)
-- **imf/IMF_GFS_OPERATIONS_KZT** — fetch+validate+process: ok (downloaded=26178, processed=26178, warnings=31)
-- **imf/IMF_GFS_OPERATIONS_PCT_GDP** — fetch+validate+process: ok (downloaded=26302, processed=26302, warnings=31)
-- **imf/IMF_GFS_COFOG_KZT** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=31)
-- **imf/IMF_GFS_COFOG_PCT_GDP** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=31)
-- **imf/IMF_GFS_BALANCE_SHEET_KZT** — fetch+validate+process: ok (downloaded=5185, processed=5185, warnings=31)
-- **imf/IMF_GFS_BALANCE_SHEET_PCT_GDP** — fetch+validate+process: ok (downloaded=5027, processed=5027, warnings=31)
-- **imf/IMF_QGFS_KZT** — fetch+validate+process: ok (downloaded=3514, processed=3514, warnings=31)
+- **imf/IMF_BOP_QUARTERLY** — fetch+validate+process: ok (downloaded=88192, processed=88192, warnings=32)
+- **imf/IMF_BOP_ANNUAL** — fetch+validate+process: ok (downloaded=22443, processed=22443, warnings=32)
+- **imf/IMF_IIP_QUARTERLY** — fetch+validate+process: ok (downloaded=43263, processed=43263, warnings=32)
+- **imf/IMF_IIP_ANNUAL** — fetch+validate+process: ok (downloaded=10711, processed=10711, warnings=32)
+- **imf/IMF_GFS_OPERATIONS_KZT** — fetch+validate+process: ok (downloaded=26178, processed=26178, warnings=32)
+- **imf/IMF_GFS_OPERATIONS_PCT_GDP** — fetch+validate+process: ok (downloaded=26302, processed=26302, warnings=32)
+- **imf/IMF_GFS_COFOG_KZT** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=32)
+- **imf/IMF_GFS_COFOG_PCT_GDP** — fetch+validate+process: ok (downloaded=8423, processed=8423, warnings=32)
+- **imf/IMF_GFS_BALANCE_SHEET_KZT** — fetch+validate+process: ok (downloaded=5185, processed=5185, warnings=32)
+- **imf/IMF_GFS_BALANCE_SHEET_PCT_GDP** — fetch+validate+process: ok (downloaded=5027, processed=5027, warnings=32)
+- **imf/IMF_QGFS_KZT** — fetch+validate+process: ok (downloaded=3514, processed=3514, warnings=32)
 - **wb/WDI_KAZ** — fetch+validate+process: ok (downloaded=34566, processed=34566, warnings=32)
 - **nbk/LOANS_BY_CREDITOR_TYPE** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -1157,10 +1178,10 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **nbk/OFC_SURVEY** — fetch+validate+process: ok (downloaded=2068, processed=2068, warnings=31)
 - **nbk/FINANCIAL_SECTOR_SURVEY** — fetch+validate+process: ok (downloaded=893, processed=893, warnings=31)
 - **nbk/BANKS_GOV_HOLDING_BORROWINGS** — fetch+validate+process: ok (downloaded=609, processed=609, warnings=12)
-- **damu/DAMU_SUBSIDISED_LOANS_ANNUAL** — fetch+validate+process: ok (downloaded=6688, processed=6688, warnings=31)
-- **damu/DAMU_SUBSIDISED_LOANS_MONTHLY** — fetch+validate+process: ok (downloaded=3209, processed=3209, warnings=31)
-- **nbk/INFLATION_EXPECTATIONS_SURVEY** — fetch+validate+process: ok (downloaded=22271, processed=22271, warnings=31)
-- **nbk/PROFESSIONAL_FORECASTS_SURVEY** — fetch+validate+process: ok (downloaded=740, processed=740, warnings=31)
+- **damu/DAMU_SUBSIDISED_LOANS_ANNUAL** — fetch+validate+process: ok (downloaded=6688, processed=6688, warnings=32)
+- **damu/DAMU_SUBSIDISED_LOANS_MONTHLY** — fetch+validate+process: ok (downloaded=3209, processed=3209, warnings=32)
+- **nbk/INFLATION_EXPECTATIONS_SURVEY** — fetch+validate+process: ok (downloaded=22271, processed=22271, warnings=32)
+- **nbk/PROFESSIONAL_FORECASTS_SURVEY** — fetch+validate+process: ok (downloaded=740, processed=740, warnings=32)
 - **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINISHED_GOODS_PRICE_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
@@ -1173,16 +1194,11 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRICE_FACTORS_BY_SECTOR** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: kase_ifrs: no balance sheet read for ['FPKR', 'KZAG']
-- **bns/IMPORT_PRICE_INDEX_BY_HS_SECTION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=60)
-- **bns/IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=60)
-- **bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=60)
-- **bns/IMPORT_PRICE_INDEX_YOY_BY_HS_SECTION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: 502 Server Error: Bad Gateway for url: https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData
+- **kase/DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS** — fetch+validate+process: ok (downloaded=1964, processed=1964, warnings=32)
+- **bns/IMPORT_PRICE_INDEX_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1653, processed=1653)
+- **bns/IMPORT_PRICE_INDEX_EAEU_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1653, processed=1653)
+- **bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1617, processed=1617, warnings=2)
+- **bns/IMPORT_PRICE_INDEX_YOY_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=960, processed=960, warnings=1)
 - **nbk/EXCHANGE_RATES_OFFICIAL_MONTHLY** — fetch+validate+process: ok (downloaded=5322, processed=5322, warnings=12)
 - **comtrade/IMPORTS_BY_PARTNER_COMTRADE** — fetch+validate+process: ok (downloaded=9319, processed=9319, warnings=32)
 - **gfss/SOCIAL_CONTRIBUTIONS_BY_REGION** — fetch+validate+process: ok (downloaded=7280, processed=7280, warnings=32)
@@ -1191,16 +1207,16 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **derived/NEER_IMPORT_WEIGHTS** — fetch+validate+process: ok (downloaded=1165, processed=1165, warnings=31)
 - **minfin/REGIONAL_BUDGETS_YTD** — fetch+validate+process: ok (downloaded=82978, processed=82978, warnings=84)
 - **minfin/RB_QUASIFISCAL_YTD** — fetch+validate+process: ok (downloaded=8364, processed=8364, warnings=39)
-- **imf/IMF_WEO_WORLD** — fetch+validate+process: ok (downloaded=82757, processed=82757, warnings=31)
-- **bns/CPI_WEIGHTS** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=23)
+- **imf/IMF_WEO_WORLD** — fetch+validate+process: ok (downloaded=82757, processed=82757, warnings=32)
+- **bns/CPI_WEIGHTS** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=24)
 - **derived/CPI_WEIGHTS_ESTIMATED** — fetch+validate+process: ok (downloaded=85, processed=85, warnings=5)
 - **derived/GVA_VOLUME_INDEX_BY_SECTION_DISCRETE** — fetch+validate+process: ok (downloaded=1729, processed=1729, warnings=31)
-- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3929, processed=3929, warnings=3)
+- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3929, processed=3929, warnings=1)
 - **derived/TARIFF_CHANGE_MONTHS** — fetch+validate+process: ok (downloaded=311, processed=311, warnings=31)
-- **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=1)
-- **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=31)
-- **cisstat/CIS_POPULATION** — fetch+validate+process: ok (downloaded=2818, processed=2818, warnings=12)
-- **cisstat/CIS_MIGRATION** — fetch+validate+process: ok (downloaded=3009, processed=3009, warnings=33)
+- **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=2)
+- **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=32)
+- **cisstat/CIS_POPULATION** — fetch+validate+process: ok (downloaded=2818, processed=2818, warnings=13)
+- **cisstat/CIS_MIGRATION** — fetch+validate+process: ok (downloaded=3009, processed=3009, warnings=32)
 - **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=4717, processed=4717, warnings=31)
 - **nbk/FDI_GROSS_INFLOW_BY_COUNTRY** — fetch+validate+process: ok (downloaded=6929, processed=6929, warnings=31)
 - **nbk/LOANS_ISSUED_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=564, processed=564, warnings=31)
@@ -1208,8 +1224,7 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **bns/HOUSING_PRICE_INDEX_BY_CITY** — fetch+validate+process: ok (downloaded=18083, processed=18083, warnings=10)
 - **bns/HOUSING_PRICE_M2_BY_CITY** — fetch+validate+process: ok (downloaded=9335, processed=9335, warnings=13)
-- **bns/AGRI_PRODUCER_PRICE_INDEX_BY_REGION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: taldau.stat.gov.kz answered with an empty tree for ['TOTAL.MOM', 'TOTAL.YOY', 'CROPS.MOM', 'CROPS.YOY', 'LIVESTOCK.MOM', 'LIVESTOCK.YOY'] (also after 2 retries) -- an outage, not a change of the index
+- **bns/AGRI_PRODUCER_PRICE_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=17948, processed=17948)
 - **bns/CONSTRUCTION_PRICE_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=21060, processed=21060, warnings=6)
 - **bns/FREIGHT_TARIFF_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=7002, processed=7002, warnings=4)
 - **bns/COMMUNICATION_TARIFF_INDEX** — fetch+validate+process: ok (downloaded=7022, processed=7022)
@@ -1218,7 +1233,7 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **nbk/LOANS_STOCK_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=1078, processed=1078, warnings=18)
 - **nbk/LOANS_STOCK_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **imf/IMF_FSI_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=195, processed=195)
+- **imf/IMF_FSI_HOUSEHOLDS** — fetch+validate+process: ok (downloaded=195, processed=195, warnings=1)
 - **nbk/LOAN_PORTFOLIO_QUALITY** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOV_SECURITIES_OUTSTANDING_BY_TYPE** — fetch+validate+process: ok (downloaded=3045, processed=3045, warnings=31)
@@ -1232,17 +1247,15 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS** — fetch+validate+process: ok (downloaded=658, processed=658, warnings=31)
 - **nbk/GOV_SECURITIES_SECONDARY_MARKET** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **bns/VACANCIES_BY_REGION_QUARTERLY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: taldau.stat.gov.kz answered with an empty tree for ['VACANCIES', 'HIRED'] (also after 2 retries) -- an outage, not a change of the index
+- **bns/VACANCIES_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=1779, processed=1779, warnings=31)
 - **bns/EMPLOYEE_SEPARATIONS_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=798, processed=798, warnings=17)
 - **bns/REGISTERED_UNEMPLOYED_SHARE** — fetch+validate+process: ok (downloaded=119, processed=119, warnings=19)
 - **bns/REGISTERED_UNEMPLOYED** — fetch+validate+process: ok (downloaded=25, processed=25, warnings=2)
-- **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD** — fetch: error (downloaded=0, processed=0)
-  - ERROR: taldau.stat.gov.kz answered with an empty tree for ['TOTAL', 'OWN', 'REP_BUDGET'] (also after 2 retries) -- an outage, not a change of the index
+- **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD** — fetch+validate+process: ok (downloaded=14168, processed=14168, warnings=31)
 - **bns/INVESTMENT_BY_SOURCE_BY_REGION** — fetch+validate+process: ok (downloaded=2455, processed=2455, warnings=31)
 - **kase/KASE_INDICES** — fetch+validate+process: ok (downloaded=1788, processed=1788, warnings=31)
-- **kase/KASE_CORPORATE_BOND_VOLUMES** — fetch+validate+process: ok (downloaded=285, processed=285, warnings=31)
-- **kmg/KMG_OIL_PRODUCTION_AND_TRANSPORT** — fetch+validate+process: ok (downloaded=1281, processed=1281, warnings=31)
+- **kase/KASE_CORPORATE_BOND_VOLUMES** — fetch+validate+process: ok (downloaded=285, processed=285, warnings=32)
+- **kmg/KMG_OIL_PRODUCTION_AND_TRANSPORT** — fetch+validate+process: ok (downloaded=1281, processed=1281, warnings=32)
 - **fao/FAO_FOOD_PRICE_INDEX** — fetch+validate+process: ok (downloaded=2658, processed=2658)
 - **un/UN_WPP_POPULATION** — fetch+validate+process: ok (downloaded=3575, processed=3575, warnings=32)
 - **bns/FREIGHT_BY_MODE_MONTHLY** — fetch+validate+process: ok (downloaded=1528, processed=1528, warnings=31)
@@ -1325,16 +1338,16 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **bns/EXPORTS_OIL_SHARE_ANNUAL** — derive+validate+process: ok (downloaded=0, processed=30, warnings=1)
 - **derived/HH_NET_FLOW_BANKS** — derive+validate+process: ok (downloaded=0, processed=28, warnings=17)
 - **derived/HH_NET_LENDING_GAP** — derive+validate+process: ok (downloaded=0, processed=16, warnings=9)
-- **bns/GDP_REAL** — fill_gaps: ok (downloaded=0, processed=9)
-- **bns/GDP_DEFLATOR** — fill_gaps: ok (downloaded=0, processed=9)
-- **bns/GFCF** — fill_gaps: ok (downloaded=0, processed=4)
-- **bns/GFCF_VOLUME_INDEX** — fill_gaps: ok (downloaded=0, processed=4)
-- **bns/NET_EXPORTS** — fill_gaps: ok (downloaded=0, processed=4)
-- **bns/HOUSEHOLD_CONSUMPTION** — fill_gaps: ok (downloaded=0, processed=4)
-- **bns/GDP_INCOME_METHOD** — fill_gaps: ok (downloaded=0, processed=7)
-- **bns/GROSS_ACCUMULATION** — fill_gaps: ok (downloaded=0, processed=4)
-- **bns/IMPORT_VOLUME_INDEX** — fill_gaps: ok (downloaded=0, processed=4)
-- **bns/EXPORT_VOLUME_INDEX** — fill_gaps: ok (downloaded=0, processed=4)
-- **bns/TOTAL_CONSUMPTION_EXPENDITURE** — fill_gaps: ok (downloaded=0, processed=4)
+- **bns/GDP_REAL** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/GDP_DEFLATOR** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/GFCF** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/GFCF_VOLUME_INDEX** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/NET_EXPORTS** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/HOUSEHOLD_CONSUMPTION** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/GDP_INCOME_METHOD** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/GROSS_ACCUMULATION** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/IMPORT_VOLUME_INDEX** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/EXPORT_VOLUME_INDEX** — fill_gaps: ok (downloaded=0, processed=0)
+- **bns/TOTAL_CONSUMPTION_EXPENDITURE** — fill_gaps: ok (downloaded=0, processed=0)
 - **bns/MIGRATION_ARRIVALS** — fill_gaps: ok (downloaded=0, processed=10)
 - **bns/MIGRATION_DEPARTURES** — fill_gaps: ok (downloaded=0, processed=10)

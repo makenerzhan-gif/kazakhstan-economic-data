@@ -1,0 +1,3 @@
+{"indicator_id": "OIL_PRODUCTION_ANNUAL", "period": "2000-12-31", "old_value": 35316.8, "new_value": 35317.0, "detected_date": "2026-12-26", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_PRODUCTION_ANNUAL", "period": "2001-12-31", "old_value": 40090.6, "new_value": 40091.0, "detected_date": "2026-12-26", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_PRODUCTION_ANNUAL", "period": "2002-12-31", "old_value": 47270.7, "new_value": 47271.0, "detected_date": "2026-12-26", "source": "bns", "reason": "not stated by source"}

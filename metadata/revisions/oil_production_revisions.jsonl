@@ -4,3 +4,8 @@
 {"indicator_id": "OIL_PRODUCTION", "period": "2025-08-01", "old_value": 8879.5, "new_value": 8864.4, "detected_date": "2026-12-03", "source": "bns", "reason": "not stated by source"}
 {"indicator_id": "OIL_PRODUCTION", "period": "2025-09-01", "old_value": 8354.2, "new_value": 8341.8, "detected_date": "2026-12-03", "source": "bns", "reason": "not stated by source"}
 {"indicator_id": "OIL_PRODUCTION", "period": "2025-10-01", "old_value": 8034.7, "new_value": 8007.4, "detected_date": "2026-12-03", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_PRODUCTION", "period": "2025-07-01", "old_value": 8607.1, "new_value": 8631.5, "detected_date": "2026-12-26", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_PRODUCTION", "period": "2025-08-01", "old_value": 8864.4, "new_value": 8879.5, "detected_date": "2026-12-26", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_PRODUCTION", "period": "2025-09-01", "old_value": 8341.8, "new_value": 8354.2, "detected_date": "2026-12-26", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_PRODUCTION", "period": "2025-10-01", "old_value": 8007.4, "new_value": 8034.7, "detected_date": "2026-12-26", "source": "bns", "reason": "not stated by source"}
+{"indicator_id": "OIL_PRODUCTION", "period": "2025-11-01", "old_value": 8096.7, "new_value": 8122.9, "detected_date": "2026-12-26", "source": "bns", "reason": "not stated by source"}

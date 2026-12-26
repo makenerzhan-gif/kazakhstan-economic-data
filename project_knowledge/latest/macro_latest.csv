@@ -468,7 +468,7 @@ OIL_NGL_PRODUCTION_JODI,"Добыча газового конденсата, NGL
 OIL_PRICE,"Цена нефти (APSP, МВФ)",imf,monthly,USD per barrel,1992-01-01,419,2026-11-01,91.41428571428567,2026-10-01,106.175606060606,62.6975
 OIL_PRICE_BRENT,"Цена нефти Brent (Всемирный банк, Pink Sheet)",wb,monthly,USD per barrel,1960-01-01,803,2026-11-01,95.3,2026-10-01,125.0,63.6
 OIL_PRICE_BRENT_EIA,"Цена нефти Brent, спот (EIA), среднее за месяц",fred,monthly,USD per barrel,1987-05-01,475,2026-11-01,95.6624,2026-10-01,123.9273,63.797
-OIL_PRODUCTION,"Добыча нефти, включая газовый конденсат",bns,monthly,thousand tonnes,2013-01-01,167,2026-11-01,8239.0,2026-10-01,8556.7,8096.7
+OIL_PRODUCTION,"Добыча нефти, включая газовый конденсат",bns,monthly,thousand tonnes,2013-01-01,167,2026-11-01,8239.0,2026-10-01,8556.7,8122.9
 OIL_PRODUCTION_ANNUAL,"Добыча нефти, включая газовый конденсат, годовая с 1991 г.",bns,annual,thousand tonnes,1991-12-31,35,2025-12-31,99556.6,2024-12-31,87746.0,87746.0
 OIL_PRODUCTION_EI,"Добыча нефти по Energy Institute, годовая с 1985 г.",bns,annual,thousand tonnes,1985-12-31,41,2025-12-31,99375.6,2024-12-31,87746.0,87746.0
 OIL_PRODUCTS_EXPORT_DUTY,Вывозная пошлина на товары из нефти,minfin,irregular,"million KZT, year-to-date cumulative",2013-01-31,164,2026-10-31,15450.5605737,2026-09-30,13688.0252447,20334.84856546
