@@ -1,0 +1,18 @@
+{
+  "downloaded_at": "2026-12-26T14:40:25.033766",
+  "n_documents_listed": 33,
+  "n_parsed": 31,
+  "skipped_document_ids": [
+    163800
+  ],
+  "skipped_documents": [
+    {
+      "id": 163800,
+      "title": "State and State Guaranteed Debt, State Guarantees Debt (Subsidiary Liabilities)",
+      "created_date": "2021-04-28T00:00:00.000+00:00",
+      "file": "/uploads/2021/5/5/c8907d043602bf1f49a3f02c79123a54_original.89088.xls",
+      "reason": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.gov.kz/uploads/2021/5/5/c8907d043602bf1f49a3f02c79123a54_original.89088.xls"
+    }
+  ],
+  "source_url": "https://www.gov.kz/api/v1/public/content-manager/documents?directions=261&activities=14610"
+}

@@ -1,0 +1,7 @@
+{
+  "downloaded_at": "2026-12-26T16:03:59.885074",
+  "raw_file": "cisstat_cis_population_44177_2026-12-19.json.gz",
+  "source_url": "https://new.cisstat.org/consstat/service/fact/data/44177/freq/44?locale=ru",
+  "fact": 44177,
+  "role": "avg"
+}

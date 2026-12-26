@@ -36,3 +36,4 @@
 {"indicator_id": "GS_YIELD_10Y", "period": "2026-12-01", "old_value": 12.4655, "new_value": 12.4682, "detected_date": "2026-12-11", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "GS_YIELD_10Y", "period": "2026-12-01", "old_value": 12.4682, "new_value": 12.4642, "detected_date": "2026-12-19", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "GS_YIELD_10Y", "period": "2026-12-01", "old_value": 12.4642, "new_value": 12.459, "detected_date": "2026-12-24", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "GS_YIELD_10Y", "period": "2026-12-01", "old_value": 12.459, "new_value": 12.453, "detected_date": "2026-12-26", "source": "kase", "reason": "not stated by source"}

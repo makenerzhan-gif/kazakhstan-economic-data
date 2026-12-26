@@ -1,0 +1,21 @@
+{
+  "source": "derived",
+  "source_url": "",
+  "dataset_id": "DEPOSITS_BY_CURRENCY[TOTAL.HOUSEHOLDS]",
+  "indicator_id": "HH_NET_FLOW_BANKS",
+  "indicator_name": "Households' net financial flow through banks: change in household deposits (FX revalued) minus change in bank loans to individuals, annual",
+  "description": "Чистый финансовый поток домашних хозяйств через банки: прирост депозитов физлиц (валютные — без переоценки) минус прирост банковских кредитов физлицам, за год",
+  "frequency": "annual",
+  "unit": "million KZT",
+  "currency": "KZT",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Derived from the item-level dataset DEPOSITS_BY_CURRENCY, item TOTAL.HOUSEHOLDS.",
+  "publication_date": null,
+  "last_update_date": "2026-12-26",
+  "download_date": "2026-12-26",
+  "period_start": "1998-12-31",
+  "period_end": "2025-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

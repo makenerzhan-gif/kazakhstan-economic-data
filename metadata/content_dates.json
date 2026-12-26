@@ -100,40 +100,40 @@
   "sha": "bdb9b12654d0e6c0"
  },
  "BANK_LOANS_STB_BUSINESS": {
-  "changed": "2026-12-04",
-  "sha": "37b68bae14dc92fc"
+  "changed": "2026-12-26",
+  "sha": "7a70cb80d165e5b9"
  },
  "BANK_LOANS_STB_FX": {
-  "changed": "2026-12-04",
-  "sha": "7714feed61dbee9f"
+  "changed": "2026-12-26",
+  "sha": "324b56ff1113e7b0"
  },
  "BANK_LOANS_STB_HOUSEHOLDS": {
-  "changed": "2026-12-04",
-  "sha": "ff264b1624245b4d"
+  "changed": "2026-12-26",
+  "sha": "79709fed76e41b39"
  },
  "BANK_LOANS_STB_INDIVIDUALS": {
-  "changed": "2026-12-04",
-  "sha": "b14e93b462732b8b"
+  "changed": "2026-12-26",
+  "sha": "ffd384d45c7b0b10"
  },
  "BANK_LOANS_STB_KZT": {
-  "changed": "2026-12-04",
-  "sha": "19fa5504e65f77f1"
+  "changed": "2026-12-26",
+  "sha": "63a3aa35dc7e49c4"
  },
  "BANK_LOANS_STB_LEGAL_ENTITIES": {
-  "changed": "2026-12-04",
-  "sha": "e061b684e6672ae9"
+  "changed": "2026-12-26",
+  "sha": "979623c43f4cfb93"
  },
  "BANK_LOANS_STB_LONG_TERM": {
-  "changed": "2026-12-04",
-  "sha": "5c01708f81bd2bac"
+  "changed": "2026-12-26",
+  "sha": "d5d4d72ff61b14b8"
  },
  "BANK_LOANS_STB_SHORT_TERM": {
-  "changed": "2026-12-04",
-  "sha": "cc141d202cffe9a8"
+  "changed": "2026-12-26",
+  "sha": "2160a0a392abf7f6"
  },
  "BANK_LOANS_STB_TOTAL": {
-  "changed": "2026-12-04",
-  "sha": "24e3812956fa8885"
+  "changed": "2026-12-26",
+  "sha": "46e65a2cc3ec408d"
  },
  "BANK_LOANS_TOTAL": {
   "changed": "2026-12-04",
@@ -272,8 +272,8 @@
   "sha": "e676fb99c5c09347"
  },
  "BY_CPI_YOY": {
-  "changed": "2026-12-04",
-  "sha": "8f003ee0b55cadb4"
+  "changed": "2026-12-26",
+  "sha": "8eeb92d85ba4db0f"
  },
  "CAPACITY_UTILIZATION": {
   "changed": "2026-11-30",
@@ -472,8 +472,8 @@
   "sha": "87e0704482468d50"
  },
  "DEPOSIT_RATE": {
-  "changed": "2026-12-04",
-  "sha": "832d7bce5bdcbd94"
+  "changed": "2026-12-26",
+  "sha": "2f8a4839223da94f"
  },
  "DIESEL_OUTPUT": {
   "changed": "2026-12-24",
@@ -548,32 +548,32 @@
   "sha": "1a1e7a2bac5a9a51"
  },
  "EXCHANGE_RATE": {
-  "changed": "2026-12-24",
-  "sha": "86745afbd77cd10c"
+  "changed": "2026-12-26",
+  "sha": "23d3b89d84c2ff34"
  },
  "EXCHANGE_RATE_AVG": {
   "changed": "2026-12-04",
   "sha": "9fda20e06bd1f2d3"
  },
  "EXCHANGE_RATE_CNY": {
-  "changed": "2026-12-24",
-  "sha": "ae00e1c4cb7cf9a3"
+  "changed": "2026-12-26",
+  "sha": "271b793f9dc9e125"
  },
  "EXCHANGE_RATE_CNY_KASE": {
   "changed": "2026-11-30",
   "sha": "19978e072caa6dfb"
  },
  "EXCHANGE_RATE_EUR": {
-  "changed": "2026-12-24",
-  "sha": "0f60d9e9ccd6fa0e"
+  "changed": "2026-12-26",
+  "sha": "4e2b4d484192251a"
  },
  "EXCHANGE_RATE_EUR_OTC": {
   "changed": "2026-12-11",
   "sha": "4fe0eef33847007f"
  },
  "EXCHANGE_RATE_RUB": {
-  "changed": "2026-12-24",
-  "sha": "19e54876ec30984a"
+  "changed": "2026-12-26",
+  "sha": "ed9df399a8fd0b8f"
  },
  "EXCHANGE_RATE_RUB_OTC": {
   "changed": "2026-12-11",
@@ -1068,28 +1068,28 @@
   "sha": "48e0c6d2db2678ea"
  },
  "GS_YIELD_10Y": {
-  "changed": "2026-12-24",
-  "sha": "28bf9e51f00e8ae6"
+  "changed": "2026-12-26",
+  "sha": "e177f564659a12e9"
  },
  "GS_YIELD_1Y": {
-  "changed": "2026-12-24",
-  "sha": "caf85a7a01f5b00d"
+  "changed": "2026-12-26",
+  "sha": "1dab4249316a9384"
  },
  "GS_YIELD_2Y": {
-  "changed": "2026-12-24",
-  "sha": "7a2b49fb802e4463"
+  "changed": "2026-12-26",
+  "sha": "8a561773c7309b1a"
  },
  "GS_YIELD_3M": {
-  "changed": "2026-12-24",
-  "sha": "0e65c16b8857d10c"
+  "changed": "2026-12-26",
+  "sha": "f6ecbc6e6461b531"
  },
  "GS_YIELD_5Y": {
-  "changed": "2026-12-24",
-  "sha": "21d883edc4205a52"
+  "changed": "2026-12-26",
+  "sha": "da78ab0346f39036"
  },
  "GS_YIELD_6M": {
-  "changed": "2026-12-24",
-  "sha": "52560f17d78c34e4"
+  "changed": "2026-12-26",
+  "sha": "c17cd8ee5c250ea8"
  },
  "GVA_MINING_OIL": {
   "changed": "2026-12-04",
@@ -1119,6 +1119,14 @@
   "changed": "2026-12-04",
   "sha": "fa77e088a31d0096"
  },
+ "HH_NET_FLOW_BANKS": {
+  "changed": "2026-12-26",
+  "sha": "bf5628eb5b8f4f53"
+ },
+ "HH_NET_LENDING_GAP": {
+  "changed": "2026-12-26",
+  "sha": "2555be94e4c21ab5"
+ },
  "HOSPITAL_BEDS": {
   "changed": "2026-12-04",
   "sha": "b708409e631d8ec6"
@@ -1144,28 +1152,28 @@
   "sha": "58670d805f8c36a4"
  },
  "HOUSEHOLD_DEPOSITS_DEMAND_FX": {
-  "changed": "2026-12-11",
-  "sha": "21b77492b11a64e7"
+  "changed": "2026-12-26",
+  "sha": "4f4506387d5ff58a"
  },
  "HOUSEHOLD_DEPOSITS_DEMAND_KZT": {
-  "changed": "2026-12-11",
-  "sha": "e28467cae1d1359b"
+  "changed": "2026-12-26",
+  "sha": "e58fce1fc7d2154c"
  },
  "HOUSEHOLD_DEPOSITS_FIXED_TERM_FX": {
-  "changed": "2026-12-11",
-  "sha": "b2294626106f068b"
+  "changed": "2026-12-26",
+  "sha": "a8789c7b3bb9723a"
  },
  "HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT": {
-  "changed": "2026-12-11",
-  "sha": "03aa6c784c120f11"
+  "changed": "2026-12-26",
+  "sha": "447c52c87a9f6412"
  },
  "HOUSEHOLD_DEPOSITS_SAVING_FX": {
-  "changed": "2026-12-11",
-  "sha": "19d654354b8133d7"
+  "changed": "2026-12-26",
+  "sha": "fdae3bd982cfad58"
  },
  "HOUSEHOLD_DEPOSITS_SAVING_KZT": {
-  "changed": "2026-12-11",
-  "sha": "2a3094106080c34f"
+  "changed": "2026-12-26",
+  "sha": "6d2f54c328db7fce"
  },
  "HOUSING_COMMISSIONED": {
   "changed": "2026-12-04",
@@ -1468,8 +1476,8 @@
   "sha": "2daa69e04fbc0dc5"
  },
  "KG_CPI_YOY": {
-  "changed": "2026-12-04",
-  "sha": "9790834bcac2dfe9"
+  "changed": "2026-12-26",
+  "sha": "108e36de8a2fd06b"
  },
  "KZT_CARRY_EXCESS_RETURN": {
   "changed": "2026-12-04",
@@ -1488,12 +1496,12 @@
   "sha": "4a5098d734844ae6"
  },
  "KZ_EUROBOND_SPREAD": {
-  "changed": "2026-12-24",
-  "sha": "159223088d9c3c6e"
+  "changed": "2026-12-26",
+  "sha": "ad8bcdb3e970eb92"
  },
  "KZ_EUROBOND_YIELD": {
-  "changed": "2026-12-24",
-  "sha": "729431306ee7a398"
+  "changed": "2026-12-26",
+  "sha": "48c3ebc833f6130a"
  },
  "LABOR_FORCE": {
   "changed": "2026-12-04",
@@ -1512,28 +1520,28 @@
   "sha": "fedddc136b41c386"
  },
  "LENDING_RATE": {
-  "changed": "2026-11-30",
-  "sha": "158abec089874107"
+  "changed": "2026-12-26",
+  "sha": "f6c1ee287138d50f"
  },
  "LIFE_EXPECTANCY": {
   "changed": "2026-12-19",
   "sha": "20f2bbae45c9df07"
  },
  "LOANS_BUSINESS_FX": {
-  "changed": "2026-12-11",
-  "sha": "fb806b7f96878f93"
+  "changed": "2026-12-26",
+  "sha": "1dd48c11497a5c71"
  },
  "LOANS_BUSINESS_KZT": {
-  "changed": "2026-12-11",
-  "sha": "3d2bc95205c9f268"
+  "changed": "2026-12-26",
+  "sha": "db15d37ded9116b3"
  },
  "LOANS_INDIVIDUALS_FX": {
-  "changed": "2026-12-11",
-  "sha": "600d4ec8dc5f0f84"
+  "changed": "2026-12-26",
+  "sha": "89161bf56b2daaf7"
  },
  "LOANS_INDIVIDUALS_KZT": {
-  "changed": "2026-12-11",
-  "sha": "e5f41e9bc027feef"
+  "changed": "2026-12-26",
+  "sha": "89dfe235a3d946b9"
  },
  "LOANS_MICROFINANCE_BUSINESS": {
   "changed": "2026-11-30",
@@ -1556,12 +1564,12 @@
   "sha": "9a7fed49a72ec19e"
  },
  "LOAN_RATE_ISSUED_INDIVIDUAL_KZT": {
-  "changed": "2026-11-30",
-  "sha": "80cd3414962fcc69"
+  "changed": "2026-12-26",
+  "sha": "1f54c6bc193e84b3"
  },
  "LOAN_RATE_ISSUED_LEGAL_KZT": {
-  "changed": "2026-11-30",
-  "sha": "b0332dfdde1b1e52"
+  "changed": "2026-12-26",
+  "sha": "3e037a4b200996cd"
  },
  "LOAN_TERM_ACCEPTABLE_FX": {
   "changed": "2026-11-30",
@@ -2204,16 +2212,16 @@
   "sha": "b2990c66d857d71e"
  },
  "RUB_USD": {
-  "changed": "2026-12-24",
-  "sha": "07d54311c4a2d9ec"
+  "changed": "2026-12-26",
+  "sha": "3f1201e44e8baefc"
  },
  "RU_CPI_MOM": {
-  "changed": "2026-12-04",
-  "sha": "dfcf1e652a11a728"
+  "changed": "2026-12-26",
+  "sha": "eebcfe980d5db9bf"
  },
  "RU_CPI_YOY": {
-  "changed": "2026-12-04",
-  "sha": "f2e205e17e1f8f54"
+  "changed": "2026-12-26",
+  "sha": "92982a8ce99f41b7"
  },
  "RU_GDP_REAL": {
   "changed": "2026-12-04",
@@ -2368,8 +2376,8 @@
   "sha": "c01bc0b935e107d1"
  },
  "SWAP_1D": {
-  "changed": "2026-12-24",
-  "sha": "1746ffbe2bb5a53b"
+  "changed": "2026-12-26",
+  "sha": "f33afeade4ceced2"
  },
  "TAXES_ON_PRODUCTS": {
   "changed": "2026-12-04",
@@ -2388,8 +2396,8 @@
   "sha": "fef95622595c1982"
  },
  "TONIA": {
-  "changed": "2026-12-24",
-  "sha": "1bf8456d940bd014"
+  "changed": "2026-12-26",
+  "sha": "f111e11c7fed6f86"
  },
  "TOTAL_CONSUMPTION_EXPENDITURE": {
   "changed": "2026-12-19",

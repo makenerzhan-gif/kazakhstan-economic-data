@@ -551,3 +551,15 @@ date,region,item_code,item_name,value,transformation
 2026-08-01,national,TRANSPORT,Транспорт,59154.95846500003,level
 2026-09-01,national,TRANSPORT,Транспорт,178121.64750399988,level
 2026-10-01,national,TRANSPORT,Транспорт,99083.71147000002,level
+2026-11-01,national,AGRICULTURE,Сельское хозяйство,53758.65811577,level
+2026-11-01,national,COMMUNICATION,Связь,51511.58307722,level
+2026-11-01,national,CONSTRUCTION,Строительство,491945.66941455,level
+2026-11-01,national,HOUSEHOLDS,Физические лица (отрасль не определяется),1698339.64163942,level
+2026-11-01,national,INDUSTRY,Промышленность,1166852.23855795,level
+2026-11-01,national,INDUSTRY.MANUFACTURING,Промышленность | Обрабатывающая промышленность,597677.771666686,level
+2026-11-01,national,INDUSTRY.MINING,Промышленность | Горнодобывающая промышленность,454307.581483,level
+2026-11-01,national,INDUSTRY.OTHER_INDUSTRY,"Промышленность | Прочая промышленность (энергетика, водоснабжение)",114866.88540826,level
+2026-11-01,national,OTHER,Прочие отрасли,534410.4494773372,level
+2026-11-01,national,TOTAL,"Кредиты экономике, выдано за месяц, всего",5060769.85183156,level
+2026-11-01,national,TRADE,Торговля,983911.337881843,level
+2026-11-01,national,TRANSPORT,Транспорт,80040.27366747,level
