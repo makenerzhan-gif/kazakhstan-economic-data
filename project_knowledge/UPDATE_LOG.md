@@ -945,7 +945,7 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   Казахстан (2010-2025)» on 2026-12-22 as element 358456 (xlsx, 385.5 KB, listed on
   /ru/industries/economy/national-accounts/spreadsheets/; not in the collections page name=17236). Same layout,
   one more sheet (2025).
-- **Change.** element_id 358455 → 358456; note updated; stale_ok and stale_ok_until dropped. No code change: a local
+- **Change.** element_id 358455 → 358456; note updated; stale_ok rewritten (until 2027-01-15) to cover the gap until the run loads 2025. No code change: a local
   `update_dims.py --only SECTOR_ACCOUNTS` parsed the new file without errors (data not committed; the next run
   loads it).
 - **New year, million KZT.** 2025: household gross disposable income 72 240 677, final consumption 89 180 395, gross
