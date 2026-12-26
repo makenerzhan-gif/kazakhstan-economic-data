@@ -1,0 +1,21 @@
+{
+  "source": "derived",
+  "source_url": "",
+  "dataset_id": "SECTOR_ACCOUNTS[B9.S14]",
+  "indicator_id": "HH_NET_LENDING_GAP",
+  "indicator_name": "Household-sector reconciliation gap: net lending (B9, BNS sector accounts) minus net flow through banks (NBK), annual",
+  "description": "Разрыв сверки сектора домашних хозяйств: чистое кредитование (B9, счета секторов БНС) минус чистый поток через банки (НБ РК), за год",
+  "frequency": "annual",
+  "unit": "million KZT",
+  "currency": "KZT",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Derived from the item-level dataset SECTOR_ACCOUNTS, item B9.S14.",
+  "publication_date": null,
+  "last_update_date": "2026-12-26",
+  "download_date": "2026-12-26",
+  "period_start": "2010-12-31",
+  "period_end": "2025-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

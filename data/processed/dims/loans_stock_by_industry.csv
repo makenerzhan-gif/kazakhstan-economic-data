@@ -1057,3 +1057,23 @@ date,region,item_code,item_name,value,transformation
 2026-09-01,national,TRANSPORT.OVERDUE,Транспорт | просроченный долг,21668.341931,level
 2026-10-01,national,TRANSPORT.OVERDUE,Транспорт | просроченный долг,21795.22400800002,level
 2026-11-01,national,TRANSPORT.OVERDUE,Транспорт | просроченный долг,24264.629788999995,level
+2026-12-01,national,AGRICULTURE,Сельское хозяйство,679858.82741298,level
+2026-12-01,national,AGRICULTURE.OVERDUE,Сельское хозяйство | просроченный долг,17034.18118349,level
+2026-12-01,national,COMMUNICATION,Связь,470217.16931482,level
+2026-12-01,national,COMMUNICATION.OVERDUE,Связь | просроченный долг,1968.36085686,level
+2026-12-01,national,CONSTRUCTION,Строительство,1952745.96338986,level
+2026-12-01,national,CONSTRUCTION.OVERDUE,Строительство | просроченный долг,31945.70254922,level
+2026-12-01,national,HOUSEHOLDS,Физические лица (отрасль не определяется),27129602.207718577,level
+2026-12-01,national,HOUSEHOLDS.OVERDUE,Физические лица (отрасль не определяется) | просроченный долг,1123546.12975261,level
+2026-12-01,national,INDUSTRY,Промышленность,8157038.58362698,level
+2026-12-01,national,INDUSTRY.MANUFACTURING,Промышленность | Обрабатывающая промышленность,5052671.7914982,level
+2026-12-01,national,INDUSTRY.MINING,Промышленность | Горнодобывающая промышленность,1536076.56436184,level
+2026-12-01,national,INDUSTRY.OTHER_INDUSTRY,"Промышленность | Прочая промышленность (энергетика, водоснабжение)",1568290.22776694,level
+2026-12-01,national,INDUSTRY.OVERDUE,Промышленность | просроченный долг,116056.67171287,level
+2026-12-01,national,OTHER,Прочие отрасли,4382991.31547279,level
+2026-12-01,national,OTHER.OVERDUE,Прочие отрасли | просроченный долг,162247.13155385997,level
+2026-12-01,national,OVERDUE,просроченный долг,1740101.59706239,level
+2026-12-01,national,TRADE,Торговля,4511165.86894801,level
+2026-12-01,national,TRADE.OVERDUE,Торговля | просроченный долг,263883.60077983,level
+2026-12-01,national,TRANSPORT,Транспорт,1256060.08005986,level
+2026-12-01,national,TRANSPORT.OVERDUE,Транспорт | просроченный долг,23419.81867365,level
