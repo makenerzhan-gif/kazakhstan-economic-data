@@ -73,9 +73,68 @@ def derive_share(ind: dict, dims_records: list[dict]) -> list[dict]:
     return out
 
 
+def _processed_scalar(agency: str, indicator_id: str) -> dict[str, Decimal]:
+    path = REPO_ROOT / "data" / "processed" / agency / f"{indicator_id.lower()}.csv"
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8") as f:
+        return {r["date"]: Decimal(str(r["value"])) for r in csv.DictReader(f) if r.get("value") not in (None, "")}
+
+
+def hh_bank_flow(deposit_rows: list[dict], loans: dict[str, Decimal], usdkzt: dict[str, Decimal]) -> dict[int, Decimal]:
+    """Households' net financial flow through the banks in year Y, million KZT: the change in household deposits
+    (DEPOSITS_BY_CURRENCY, KZT.HOUSEHOLDS + FX.HOUSEHOLDS) minus the change in bank loans to individuals
+    (BANK_LOANS_STB_INDIVIDUALS). Both are NBK end-of-month stocks dated the first day of the next month, so
+    year Y runs from the stock dated Y-01-01 to the one dated (Y+1)-01-01. The FX deposits are revalued to the
+    end-of-Y rate before differencing (FX_t - FX_t-1 * S_t / S_t-1, S = the last NBK USD rate of the year: the
+    deposits are treated as dollar deposits), so a devaluation does not count as saving. Loans are not revalued:
+    FX loans to individuals are negligible since 2016."""
+    stock: dict[str, dict[str, Decimal]] = {}
+    for r in deposit_rows:
+        if r["item_code"] in ("KZT.HOUSEHOLDS", "FX.HOUSEHOLDS") and (r.get("region") or dims.NATIONAL) == dims.NATIONAL \
+                and r["date"].endswith("-01-01") and r.get("value") not in (None, ""):
+            stock.setdefault(r["date"], {})[r["item_code"]] = Decimal(str(r["value"]))
+    rate: dict[int, Decimal] = {}
+    for d in sorted(usdkzt):
+        rate[int(d[:4])] = usdkzt[d]          # the last fixing of each year wins
+    out = {}
+    for d in sorted(stock):
+        y = int(d[:4])
+        prev, cur = f"{y}-01-01", f"{y + 1}-01-01"
+        a, b = stock.get(prev, {}), stock.get(cur, {})
+        if len(a) < 2 or len(b) < 2 or prev not in loans or cur not in loans or y - 1 not in rate or y not in rate:
+            continue
+        fx_flow = b["FX.HOUSEHOLDS"] - a["FX.HOUSEHOLDS"] * rate[y] / rate[y - 1]
+        out[y] = (b["KZT.HOUSEHOLDS"] - a["KZT.HOUSEHOLDS"]) + fx_flow - (loans[cur] - loans[prev])
+    return out
+
+
+def derive_household_check(ind: dict, dims_records: list[dict]) -> list[dict]:
+    """`kind: hh_bank_flow` -- hh_bank_flow() from DEPOSITS_BY_CURRENCY (the dataset) and the processed NBK loans
+    and exchange rate; `kind: hh_net_lending_gap` -- SECTOR_ACCOUNTS B9.S14 (households' net lending in BNS's
+    sector accounts, the dataset) minus that flow, the part of households' net lending that the banks' balance
+    sheets do not show. Annual, dated 31 December, million KZT."""
+    spec = ind["derived_from"]
+    loans = _processed_scalar("nbk", "BANK_LOANS_STB_INDIVIDUALS")
+    usdkzt = _processed_scalar("nbk", "EXCHANGE_RATE")
+    if spec["kind"] == "hh_bank_flow":
+        flow = hh_bank_flow(dims_records, loans, usdkzt)
+        return [{"date": f"{y}-12-31", "value": float(round(v, 1)), "transformation": "level"} for y, v in sorted(flow.items())]
+    if spec["kind"] == "hh_net_lending_gap":
+        flow = hh_bank_flow(dims.load_processed("DEPOSITS_BY_CURRENCY"), loans, usdkzt)
+        b9 = {int(r["date"][:4]): Decimal(str(r["value"])) for r in dims_records
+              if r["item_code"] == spec["item"] and (r.get("region") or dims.NATIONAL) == dims.NATIONAL
+              and r.get("value") not in (None, "")}
+        return [{"date": f"{y}-12-31", "value": float(round(b9[y] - flow[y], 1)), "transformation": "level"}
+                for y in sorted(set(b9) & set(flow))]
+    raise ValueError(f"{ind['id']}: unknown derived_from kind {spec['kind']!r}")
+
+
 def derive(ind: dict, dims_records: list[dict]) -> list[dict]:
     """The scalar records for one indicator from its dataset's processed rows."""
     spec = ind["derived_from"]
+    if spec.get("kind"):
+        return derive_household_check(ind, dims_records)
     if spec.get("over"):
         return derive_share(ind, dims_records)
     region = spec.get("region", dims.NATIONAL)

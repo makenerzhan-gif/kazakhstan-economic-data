@@ -2,6 +2,7 @@
 mechanisms that came with them: one download per process, one raw copy per day."""
 import sys
 from datetime import date
+from decimal import Decimal
 from pathlib import Path
 
 import pytest
@@ -52,7 +53,8 @@ def test_every_derived_indicator_points_at_a_real_dataset_and_has_no_fetcher_of_
                                           "GVA_MINING_OIL", "GVA_MINING_OIL_GDP_SHARE", "GVA_MINING_OIL_VOLUME_INDEX", "GVA_MINING_OIL_06",
                                           "FDI_GROSS_INFLOW_MINING", "FDI_GROSS_INFLOW_OIL_GAS", "FUEL_PRICE_AI92", "FUEL_PRICE_AI95",
                                           "FUEL_PRICE_DIESEL_SUMMER", "FUEL_PRICE_DIESEL_WINTER",
-                                          "EXPORTS_FUELS_SHARE", "EXPORTS_OIL_SHARE", "EXPORTS_FUELS_SHARE_ANNUAL", "EXPORTS_OIL_SHARE_ANNUAL"}
+                                          "EXPORTS_FUELS_SHARE", "EXPORTS_OIL_SHARE", "EXPORTS_FUELS_SHARE_ANNUAL", "EXPORTS_OIL_SHARE_ANNUAL",
+                                          "HH_NET_FLOW_BANKS", "HH_NET_LENDING_GAP"}
     for i in derived:
         spec = i["derived_from"]
         assert spec["dataset"] in dims_ids, i["id"]
@@ -140,3 +142,29 @@ def test_earlier_from_prepends_only_dates_before_the_main_dataset(monkeypatch):
     first = rows[0]["date"]
     rows = [r for r in update_derived.derive(ind, early) if r["date"] < first] + rows
     assert [(r["date"], r["value"]) for r in rows] == [("2006-12-31", 6.0), ("2007-12-31", 7.0)]
+
+
+def test_household_bank_flow_revalues_fx_deposits_and_nets_out_loans():
+    rows = [{"date": d, "region": "national", "item_code": c, "value": v} for d, c, v in [
+        ("2024-01-01", "KZT.HOUSEHOLDS", 100), ("2024-01-01", "FX.HOUSEHOLDS", 50),
+        ("2025-01-01", "KZT.HOUSEHOLDS", 130), ("2025-01-01", "FX.HOUSEHOLDS", 60),
+        ("2025-01-01", "TOTAL.HOUSEHOLDS", 190)]]
+    loans = {"2024-01-01": Decimal(40), "2025-01-01": Decimal(55)}
+    rate = {"2023-12-29": Decimal(400), "2024-06-30": Decimal(450), "2024-12-31": Decimal(500)}
+    # FX: 60 - 50 * 500/400 = -2.5 (the 10-unit rise is all devaluation and less); KZT +30; loans +15
+    assert update_derived.hh_bank_flow(rows, loans, rate) == {2024: Decimal("12.5")}
+
+
+def test_household_gap_is_sector_b9_minus_the_bank_flow(monkeypatch):
+    deposits = [{"date": d, "region": "national", "item_code": c, "value": v} for d, c, v in [
+        ("2024-01-01", "KZT.HOUSEHOLDS", 100), ("2024-01-01", "FX.HOUSEHOLDS", 0),
+        ("2025-01-01", "KZT.HOUSEHOLDS", 110), ("2025-01-01", "FX.HOUSEHOLDS", 0)]]
+    monkeypatch.setattr(update_derived.dims, "load_processed", lambda ds: deposits)
+    scalars = {"BANK_LOANS_STB_INDIVIDUALS": {"2024-01-01": Decimal(0), "2025-01-01": Decimal(30)},
+               "EXCHANGE_RATE": {"2023-12-29": Decimal(1), "2024-12-31": Decimal(1)}}
+    monkeypatch.setattr(update_derived, "_processed_scalar", lambda agency, i: scalars[i])
+    sa = [{"date": "2024-12-31", "region": "national", "item_code": "B9.S14", "value": -100},
+          {"date": "2024-12-31", "region": "national", "item_code": "B9.S13", "value": 7}]
+    ind = {"id": "HH_NET_LENDING_GAP", "derived_from": {"dataset": "SECTOR_ACCOUNTS", "kind": "hh_net_lending_gap", "item": "B9.S14"}}
+    # bank flow 10 - 30 = -20; gap -100 - (-20) = -80
+    assert update_derived.derive(ind, sa) == [{"date": "2024-12-31", "value": -80.0, "transformation": "level"}]
