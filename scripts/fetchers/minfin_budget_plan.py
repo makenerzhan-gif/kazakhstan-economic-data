@@ -33,8 +33,9 @@ edition are dropped.
 Checks, per edition:
   * hard: in each budget's block the plan, the execution and the percentage follow one another,
     and execution / plan * 100 equals the printed percentage on both «I. ДОХОДЫ» and «II. ЗАТРАТЫ»
-    (0.11 points). This is what tells the plan column from its neighbours whatever the layout. An
-    edition that fails is skipped with a note in archive mode; the regular run stops;
+    (0.11 points). This is what tells the plan column from its neighbours whatever the layout. A
+    budget that fails is left out of its edition with a note in archive mode (the state budget of
+    the 2014-10 edition: 76.3 % computed, 78.0 % printed on «II. ЗАТРАТЫ»); the regular run stops;
   * warning: the republican execution of «I. ДОХОДЫ» equals «ДОХОДЫ» of «табл 8 (дох)», the state
     one «ДОХОДЫ» of «табл 4», in the same edition (1 mln);
   * warning: a line of the sheet no pattern knows; a plan column headed with another year than
@@ -68,7 +69,7 @@ LINES = [                   # (item, pattern on the normalised Russian label, na
     ("CIT", r"^корпоративный подоходный налог", "корпоративный подоходный налог"),
     ("PIT", r"^индивидуальный подоходный налог", "индивидуальный подоходный налог"),
     ("SOCIAL_TAX", r"^социальный налог", "социальный налог"),
-    ("VAT", r"^налог на добавленную стоимость", "налог на добавленную стоимость"),
+    ("VAT", r"^[нh]алог на добавленную стоимость", "налог на добавленную стоимость"),     # «hалог» in the 2025-12 and 2026-01 editions
     ("EXCISE", r"^акцизы", "акцизы"),
     ("NONTAX", r"^неналоговые поступления", "неналоговые поступления"),
     ("CAPITAL_SALES", r"^поступлени[ея] от продажи основного капитала", "поступления от продажи основного капитала"),
@@ -201,9 +202,11 @@ def _total(rows: list[list] | None, label: str = "доходы") -> float | None
 
 # ---------------------------------------------------------------- one edition
 
-def edition_records(sheets: dict[str, list[list]]) -> tuple[str | None, list[dict], list[str]]:
+def edition_records(sheets: dict[str, list[list]], strict: bool = True) -> tuple[str | None, list[dict], list[str]]:
     """(date, records, notes) of one edition; (None, [], []) when it has no «табл 2». Raises
-    StructuralChangeError when the plan column cannot be told by the percentages."""
+    StructuralChangeError when the plan column of a budget cannot be told by the percentages;
+    with strict=False (archive mode) only when that is so for both budgets -- one failing budget
+    is left out with a note."""
     name = next((n for n in sheets if minfin._sheet_key(n) == TABLE2), None)
     if name is None:
         return None, [], []
@@ -233,10 +236,13 @@ def edition_records(sheets: dict[str, list[list]]) -> tuple[str | None, list[dic
     missing = [b for b in BUDGETS if cols.get(b) is None]
     if missing:
         numbers = [round(v, 1) if (v := qf.num(c)) is not None else None for c in lines["REVENUE"][:end]]
-        raise validation.StructuralChangeError(
-            f"minfin_budget_plan: {d} edition: plan, execution and percentage not found for {missing} "
-            f"(blocks {blocks or 'not named'}); «I. ДОХОДЫ»: {numbers}; «II. ЗАТРАТЫ»: "
-            f"{[round(v, 1) if (v := qf.num(c)) is not None else None for c in lines['EXPENDITURE'][:end]]}")
+        problem = (f"{d} edition: plan, execution and percentage not found for {missing} "
+                   f"(blocks {blocks or 'not named'}); «I. ДОХОДЫ»: {numbers}; «II. ЗАТРАТЫ»: "
+                   f"{[round(v, 1) if (v := qf.num(c)) is not None else None for c in lines['EXPENDITURE'][:end]]}")
+        if strict or len(missing) == len(BUDGETS):
+            raise validation.StructuralChangeError(f"minfin_budget_plan: {problem}")
+        notes.append(f"{missing[0]} left out: {problem}")
+        cols = {b: c for b, c in cols.items() if c is not None}
 
     records: list[dict] = []
     for b, col in cols.items():
@@ -252,6 +258,8 @@ def edition_records(sheets: dict[str, list[list]]) -> tuple[str | None, list[dic
                 records.append({"date": d, "region": dims.NATIONAL, "item_code": f"{b}.{code}",
                                 "item_name": ITEM_NAMES[f"{b}.{code}"], "value": v})
     for b, key, table in (("REP", TABLE8_REVENUE, "табл 8 (дох)"), ("STATE", TABLE4, "табл 4")):
+        if b not in cols:
+            continue
         other = _total(next((r for n, r in sheets.items() if minfin._sheet_key(n) == key), None))
         done = qf.num(lines["REVENUE"][cols[b] + 1])
         if other is not None and done is not None and abs(other - done) > CHECK_TOLERANCE:
@@ -278,7 +286,7 @@ def fetch(ds: dict) -> tuple[list[dict], dict]:
             continue
         sheets = {n: list(minfin._iter_rows(kind, wb, n)) for n in wanted}
         try:
-            d, records, notes = edition_records(sheets)
+            d, records, notes = edition_records(sheets, strict=not minfin.BULLETIN_ARCHIVE)
         except validation.StructuralChangeError as exc:
             if not minfin.BULLETIN_ARCHIVE:
                 raise
@@ -291,6 +299,8 @@ def fetch(ds: dict) -> tuple[list[dict], dict]:
         raise validation.StructuralChangeError("minfin_budget_plan: no «табл 2» read from any bulletin")
     stored = [{**r, "value": float(r["value"])} for r in dims.load_processed(ds.get("id", DATASET_ID)) if r["date"] not in got]
     records = qf.drop_zero_series([r for recs in got.values() for r in recs] + stored)
+    from fetchers import minfin_classification      # its EDITION_NOTES is what the backfill report prints in full
+    minfin_classification.EDITION_NOTES[ds.get("id", DATASET_ID)] = warnings
     return sorted(records, key=lambda r: (r["item_code"], r["date"])), {
         "frequency": "monthly", "source_url": minfin.LISTING_URL, "dataset_id": "Statistical Bulletin table 2",
         "note": ds.get("note", ""), "warnings": warnings}

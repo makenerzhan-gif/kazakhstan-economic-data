@@ -104,6 +104,15 @@ def test_without_a_header_naming_the_budgets_the_blocks_come_from_the_percentage
 def test_an_edition_whose_percentages_do_not_fit_is_refused():
     with pytest.raises(validation.StructuralChangeError, match="not found for \\['STATE'\\]"):
         bp.edition_records(edition(table2(wrong_pct=True)))
+    d, records, notes = bp.edition_records(edition(table2(wrong_pct=True)), strict=False)       # archive mode: the other budget stays
+    assert {r["item_code"].split(".")[0] for r in records} == {"REP"}
+    assert any(n.startswith("STATE left out: 2026-05-01 edition") for n in notes)
+    bad = table2(wrong_pct=True)
+    for r in bad:
+        if r[-1] == "II. ЗАТРАТЫ":
+            r[7] += 5.0                                                                       # the republican percentage too
+    with pytest.raises(validation.StructuralChangeError, match="not found for \\['STATE', 'REP'\\]"):
+        bp.edition_records(edition(bad), strict=False)
     with pytest.raises(validation.StructuralChangeError, match="no «I. ДОХОДЫ» / «II. ЗАТРАТЫ» line"):
         bp.edition_records(edition(table2(rows=[r for r in ROWS if not r[0].startswith("II.")])))
 
@@ -143,8 +152,9 @@ def test_fetch_keeps_stored_editions_and_skips_a_bad_one_only_in_archive_mode(mo
     monkeypatch.setattr(minfin, "BULLETIN_ARCHIVE", True)
     records, manifest = bp.fetch({"id": "BUDGET_PLAN_BY_EDITION"})
     rev = {r["date"]: r["value"] for r in records if r["item_code"] == "REP.REVENUE"}
-    assert rev == {"2025-12-01": 21000.0, "2026-05-01": 22000.0}          # the stored edition kept, the re-read one replaced
-    assert any(w.startswith("2: skipped: minfin_budget_plan: 2026-04-01 edition") for w in manifest["warnings"])
+    assert rev == {"2025-12-01": 21000.0, "2026-04-01": 22000.0, "2026-05-01": 22000.0}      # stored kept, re-read replaced
+    assert not any(r["item_code"].startswith("STATE.") and r["date"] == "2026-04-01" for r in records)
+    assert any(w.startswith("2: STATE left out: 2026-04-01 edition") for w in manifest["warnings"])
     monkeypatch.setattr(minfin, "BULLETIN_ARCHIVE", False)
     with pytest.raises(validation.StructuralChangeError):
         bp.fetch({"id": "BUDGET_PLAN_BY_EDITION"})
