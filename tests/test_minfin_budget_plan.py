@@ -1,0 +1,182 @@
+"""BUDGET_PLAN_BY_EDITION (fetchers/minfin_budget_plan.py): the annual plan of the state and republican
+budgets from «табл 2» of the Statistical Bulletin. Parser tests on built sheets laid out as the
+bulletin (Kazakh label, state block, republican block, Russian label); a test on a bulletin kept in
+data/raw; data tests on the processed file when it exists."""
+import csv
+import sys
+from pathlib import Path
+
+import pytest
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+from fetchers import minfin, minfin_budget_plan as bp  # noqa: E402
+from lib import validation  # noqa: E402
+
+PROCESSED = REPO_ROOT / "data" / "processed" / "dims" / "budget_plan_by_edition.csv"
+RAW_EDITION = REPO_ROOT / "data" / "raw" / "minfin" / "minfin_customs_duties_2026-05-31_2026-08-30.xlsx"
+
+# (label, state plan, state execution, republican plan, republican execution)
+ROWS = [
+    ("I. ДОХОДЫ", 32000.0, 12800.0, 22000.0, 9240.0),
+    ("  Налоговые поступления,\n в том числе:", 28000.0, 10900.0, 18000.0, 7200.0),
+    ("  корпоративный подоходный налог", 7000.0, 2800.0, 5000.0, 1990.0),
+    ("  Поступление трансфертов", 2700.0, 1400.0, 3600.0, 1870.0),
+    ("II. ЗАТРАТЫ", 36000.0, 13900.0, 26000.0, 10700.0),
+    ("   4. Образование", 6900.0, 2770.0, 800.0, 366.0),
+    ("   15. Трансферты", None, None, 5100.0, 2240.0),
+    ("III. ЧИСТОЕ БЮДЖЕТНОЕ КРЕДИТОВАНИЕ", 1075.0, 73.0, 858.0, 63.0),
+    ("  Бюджетные кредиты", 1344.0, 218.0, 1104.5, 195.5),
+    ("  Погашение бюджетных кредитов", 269.0, 145.0, 246.5, 132.5),
+    ("IV. САЛЬДО ПО ОПЕРАЦИЯМ С ФИНАНСОВЫМИ АКТИВАМИ", 600.0, 368.0, 396.8, 215.3),
+    ("  Приобретение финансовых активов", 601.0, 369.0, 396.8, 215.3),
+    ("V. ДЕФИЦИТ (ПРОФИЦИТ) БЮДЖЕТА", -5200.0, -1520.0, -4595.0, -1689.0),
+    ("VI. НЕНЕФТЯНОЙ ДЕФИЦИТ (ПРОФИЦИТ) БЮДЖЕТА", -9670.0, -3547.0, -9060.0, -3715.0),
+]
+
+
+def _block(plan, done, extra=()):
+    if plan is None:
+        return [*extra, None, None, None, None]
+    return [*extra, plan, done, done / plan * 100, 105.0]
+
+
+def table2(rows=ROWS, header=True, extra_state=(), wrong_pct=False):
+    """«табл 2»: column 0 the Kazakh label, then the state and republican blocks (plan, execution,
+    per cent of the plan, growth), then the Russian label. `extra_state` puts columns before the
+    state plan (an older layout)."""
+    w = 4 + len(extra_state)
+    out = [["2-кесте"] + [None] * (w + 4) + ["Таблица - 2"]]
+    if header:
+        out += [["Атауы", "Мемлекеттік бюджет / Государственный бюджет"] + [None] * (w - 1)
+                + ["Республикалық бюджет / Республиканский бюджет", None, None, None, "Наименование"],
+                [None] + [None] * len(extra_state) + ["2026 жылға / на 2026 год с учётом корректировки", "исполнение", "%", "%",
+                                                      "2026 жылға / на 2026 год с учётом корректировки", "исполнение", "%", "%", None]]
+    out.append([str(i) for i in range(1, w + 7)])
+    for label, sp, sd, rp, rd in rows:
+        r = ["қаз"] + _block(sp, sd, extra_state) + _block(rp, rd) + [label]
+        if wrong_pct and label.startswith("II."):
+            r[1 + len(extra_state) + 2] += 3.0
+        out.append(r)
+    return out
+
+
+def edition(t2=None, period="январь-май отчет 2026 г.", rep_revenue=9240.0, state_revenue=12800.0):
+    return {"табл 2 ": t2 if t2 is not None else table2(),
+            "табл 4": [[None, None, None, None, "КІРІСТЕР", state_revenue, "ДОХОДЫ"]],
+            "табл 7": [["Атауы", "2025 г. отчет", period, "Наименование"]],
+            "табл 8 (дох)": [[None, None, None, None, None, "КІРІСТЕР", rep_revenue, "ДОХОДЫ"]]}
+
+
+def _values(records):
+    return {r["item_code"]: r["value"] for r in records}
+
+
+def test_plan_columns_of_both_budgets_and_the_edition_date():
+    d, records, notes = bp.edition_records(edition())
+    v = _values(records)
+    assert d == "2026-05-01" and notes == []
+    assert v["STATE.REVENUE"] == 32000.0 and v["REP.REVENUE"] == 22000.0
+    assert v["REP.TRANSFERS"] == 3600.0 and v["REP.TAX"] == 18000.0 and v["REP.CIT"] == 5000.0
+    assert v["REP.LOANS"] == 1104.5 and v["REP.LOAN_REPAYMENT"] == 246.5 and v["REP.NET_LENDING"] == 858.0
+    assert v["REP.FIN_ACQUISITION"] == 396.8 and v["REP.FIN_BALANCE"] == 396.8
+    assert v["REP.DEFICIT"] == -4595.0 and v["REP.NON_OIL_DEFICIT"] == -9060.0
+    assert v["REP.EXP.04"] == 800.0 and v["REP.EXP.15"] == 5100.0 and "STATE.EXP.15" not in v     # not printed for the state budget
+    assert all(r["region"] == "national" and r["item_name"] == bp.ITEM_NAMES[r["item_code"]] for r in records)
+
+
+def test_the_plan_is_found_by_the_percentage_when_a_column_stands_before_it():
+    """An older layout with, say, the approved plan before the adjusted one: the plan is the column the
+    printed percentage refers to, and the edition says so."""
+    d, records, notes = bp.edition_records(edition(table2(extra_state=(31000.0,))))
+    v = _values(records)
+    assert v["STATE.REVENUE"] == 32000.0 and v["REP.REVENUE"] == 22000.0
+    assert any("STATE: the plan is column 2, not the block's first (1)" in n for n in notes)
+
+
+def test_without_a_header_naming_the_budgets_the_blocks_come_from_the_percentages():
+    d, records, notes = bp.edition_records(edition(table2(header=False)))
+    v = _values(records)
+    assert v["STATE.REVENUE"] == 32000.0 and v["REP.REVENUE"] == 22000.0 and v["REP.LOANS"] == 1104.5
+    assert any("no header naming the two budgets" in n for n in notes)
+
+
+def test_an_edition_whose_percentages_do_not_fit_is_refused():
+    with pytest.raises(validation.StructuralChangeError, match="not found for \\['STATE'\\]"):
+        bp.edition_records(edition(table2(wrong_pct=True)))
+    with pytest.raises(validation.StructuralChangeError, match="no «I. ДОХОДЫ» / «II. ЗАТРАТЫ» line"):
+        bp.edition_records(edition(table2(rows=[r for r in ROWS if not r[0].startswith("II.")])))
+
+
+def test_notes_on_a_revenue_mismatch_an_unknown_line_and_another_year():
+    rows = ROWS + [("VII. ФИНАНСИРОВАНИЕ ДЕФИЦИТА", 5200.0, 1520.0, 4595.0, 1689.0)]
+    d, records, notes = bp.edition_records(edition(table2(rows=rows), rep_revenue=9000.0))
+    assert any("REP: execution of «I. ДОХОДЫ» 9240.0 in «табл 2», «ДОХОДЫ» 9000.0 in «табл 8 (дох)»" in n for n in notes)
+    assert any("line not recognised: VII. ФИНАНСИРОВАНИЕ ДЕФИЦИТА" in n for n in notes)
+    assert not any("STATE: execution" in n for n in notes)
+    d, _, notes = bp.edition_records(edition(period="январь-февраль отчет 2027 г."))
+    assert d == "2027-02-01" and any("headed 2026, the edition is of 2027" in n for n in notes)
+
+
+def test_no_table_2_and_no_period():
+    assert bp.edition_records({"табл 7": [["январь-май отчет 2026 г."]]}) == (None, [], [])
+    with pytest.raises(validation.StructuralChangeError, match="no January-to-month header"):
+        bp.edition_records({"табл 2": table2()})
+
+
+def test_fetch_keeps_stored_editions_and_skips_a_bad_one_only_in_archive_mode(monkeypatch):
+    good, bad = edition(), edition(table2(wrong_pct=True), period="январь-апрель отчет 2026 г.")
+    books = {"a.xlsx": good, "b.xlsx": bad}
+
+    class Book:
+        def __init__(self, sheets):
+            self.sheets, self.sheetnames = sheets, list(sheets)
+
+    monkeypatch.setattr(bp.qf, "_documents", lambda: [{"id": 1, "full_text": [{"document": "a.xlsx"}]},
+                                                       {"id": 2, "full_text": [{"document": "b.xlsx"}]}])
+    monkeypatch.setattr(minfin, "_download", lambda path: path.encode())
+    monkeypatch.setattr(minfin, "_open_workbook", lambda content, hint: ("sheets", Book(books[content.decode()])))
+    monkeypatch.setattr(minfin, "_iter_rows", lambda kind, wb, name=None: iter(wb.sheets[name]))
+    monkeypatch.setattr(bp.dims, "load_processed", lambda ds_id: [
+        {"date": "2025-12-01", "region": "national", "item_code": "REP.REVENUE", "item_name": "x", "value": "21000.0"},
+        {"date": "2026-05-01", "region": "national", "item_code": "REP.REVENUE", "item_name": "x", "value": "1.0"}])
+    monkeypatch.setattr(minfin, "BULLETIN_ARCHIVE", True)
+    records, manifest = bp.fetch({"id": "BUDGET_PLAN_BY_EDITION"})
+    rev = {r["date"]: r["value"] for r in records if r["item_code"] == "REP.REVENUE"}
+    assert rev == {"2025-12-01": 21000.0, "2026-05-01": 22000.0}          # the stored edition kept, the re-read one replaced
+    assert any(w.startswith("2: skipped: minfin_budget_plan: 2026-04-01 edition") for w in manifest["warnings"])
+    monkeypatch.setattr(minfin, "BULLETIN_ARCHIVE", False)
+    with pytest.raises(validation.StructuralChangeError):
+        bp.fetch({"id": "BUDGET_PLAN_BY_EDITION"})
+
+
+@pytest.mark.skipif(not RAW_EDITION.exists(), reason="the January-May 2026 bulletin is not in data/raw")
+def test_the_january_may_2026_bulletin():
+    import openpyxl
+    wb = openpyxl.load_workbook(RAW_EDITION, read_only=True, data_only=True)
+    sheets = {n: [list(r) for r in wb[n].iter_rows(values_only=True)] for n in wb.sheetnames if minfin._sheet_key(n) in bp.WANTED}
+    wb.close()
+    d, records, notes = bp.edition_records(sheets)
+    v = _values(records)
+    assert d == "2026-05-01" and notes == []
+    assert v["STATE.REVENUE"] == pytest.approx(32595213.944) and v["REP.REVENUE"] == pytest.approx(22889278.204)
+    assert v["REP.TRANSFERS"] == pytest.approx(3649947.069)
+    assert v["REP.LOANS"] == pytest.approx(1104500.0) and v["REP.FIN_ACQUISITION"] == pytest.approx(396775.845)
+    assert len([k for k in v if k.startswith("REP.EXP.")]) == 15 and len([k for k in v if k.startswith("STATE.EXP.")]) == 14
+
+
+@pytest.mark.skipif(not PROCESSED.exists(), reason="BUDGET_PLAN_BY_EDITION not loaded yet")
+def test_processed_plan_agrees_with_the_scalar_plan_series():
+    """REP.REVENUE and STATE.REVENUE equal the scalar *_PLAN series (the same sheet read by a fixed
+    column) on every common month."""
+    with PROCESSED.open(encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh))
+    assert rows and {r["region"] for r in rows} == {"national"}
+    for item, scalar in (("REP.REVENUE", "republican_budget_revenue_plan"), ("STATE.REVENUE", "state_budget_revenue_plan")):
+        plan = {r["date"][:7]: float(r["value"]) for r in rows if r["item_code"] == item}
+        path = REPO_ROOT / "data" / "processed" / "minfin" / f"{scalar}.csv"
+        with path.open(encoding="utf-8") as fh:
+            old = {r["date"][:7]: float(r["value"]) for r in csv.DictReader(fh)}
+        common = sorted(set(plan) & set(old))
+        assert len(common) >= 10
+        assert [m for m in common if abs(plan[m] - old[m]) > 0.01] == []
