@@ -31,6 +31,10 @@
   "changed": "2026-12-03",
   "sha": "12583a30ced0838a"
  },
+ "BUDGET_PLAN_BY_EDITION": {
+  "changed": "2026-12-27",
+  "sha": "9388c0c320f6cd11"
+ },
  "BUDGET_RECEIPTS_BY_CODE_YTD": {
   "changed": "2026-12-03",
   "sha": "fdf0301274b3837f"
