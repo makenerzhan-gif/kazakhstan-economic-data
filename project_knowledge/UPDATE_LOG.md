@@ -987,3 +987,47 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   back after the connection reset of run 135.
 - **National Fund.** No new Minfin report on the NF («на 1 ноября») yet. The test rule of PR #92 was not exercised
   by a new point; tests passed.
+
+## 2026-12-27 — annual budget plan from every bulletin edition (BUDGET_PLAN_BY_EDITION) (user: «согласен сбор рядов в открытом репозитории данных», «Создать ветку»)
+
+- **Why.** The annual plan of republican-budget revenue existed only from 2025-03: the four scalar
+  `REPUBLICAN_BUDGET_*_PLAN` series (and the four `STATE_BUDGET_*_PLAN`) read «табл 2» of the Statistical Bulletin
+  from the editions the regular run sees. The plans of budget loans and of the acquisition of financial assets were
+  not read at all. Errors of past plans need the history.
+- **What.** Item-level dataset `BUDGET_PLAN_BY_EDITION` (`scripts/fetchers/minfin_budget_plan.py`, fetcher
+  `minfin_budget_plan`): the column «на год с учётом корректировки» of «табл 2», every line, for the state budget
+  (`STATE.*`) and the republican budget (`REP.*`) — REVENUE, TAX, CIT, PIT, SOCIAL_TAX, VAT, EXCISE, NONTAX,
+  CAPITAL_SALES, SPECIAL, TRANSFERS, EXPENDITURE, EXP.01 … EXP.15, NET_LENDING, LOANS, LOAN_REPAYMENT, FIN_BALANCE,
+  FIN_ACQUISITION, FIN_SALES, DEFICIT, NON_OIL_DEFICIT; 68 items, million KZT. A value is the plan for the WHOLE
+  YEAR as printed in the edition for January-<month>, dated the first day of that month. Not a flow.
+- **How the plan column is told.** By the printed percentage: execution / plan * 100 on «I. ДОХОДЫ» and
+  «II. ЗАТРАТЫ» inside each budget's block (0.11 points). In all 164 editions it is the first column of the block
+  named in the header; no edition needed the fallback.
+- **Backfill.** Workflow `backfill-bulletins.yml`, started by hand on the branch with
+  `datasets=BUDGET_PLAN_BY_EDITION yearly=2013-2018` (runs 52149944763 and 52151283751): 164 editions for the
+  republican budget, 2013-01 … 2026-10; 163 for the state budget; 10 407 rows. Absent: 2020-04 and 2026-04 (no such
+  edition; they are absent from BUDGET_RECEIPTS_BY_CODE_YTD too) and the state budget of 2014-10 (the printed 78.0 %
+  on «II. ЗАТРАТЫ» does not follow from 6 229 043.9 / 8 168 988.4 = 76.3 %; left out, the republican budget of
+  that edition is read).
+- **Checks.** REP.REVENUE and STATE.REVENUE equal the scalar `*_PLAN` series on every common month (test).
+  Republican revenue, outturn of the year (BUDGET_RECEIPTS_BY_CODE_YTD, REP.REVENUE, December) over the plan of
+  the January edition: 2013 0.97, 2014 1.04, 2015 0.91, 2016 1.12, 2017 1.23, 2018 1.04, 2019 1.10, 2020 1.06,
+  2021 1.11, 2022 1.24, 2023 1.09, 2024 0.97, 2025 0.99; over the plan of the December edition it is 0.97-1.06
+  in every year. The plan is revised 2-4 times a year in 2013-2023 and not at all in 2024, 2025 and 2026 (to
+  October). Budget loans and acquisition of financial assets: the December plan equals the outturn of
+  RB_QUASIFISCAL_YTD (LOAN, EQUITY) to 0.01 trn in 2013-2023; loans in 2024 and 2025 fell short of it (0.44 trn
+  against 0.59 and 0.51).
+- **Notes of the editions (all 8).** 2021-01 … 2021-03: «ДОХОДЫ» of «табл 8 (дох)» is printed as 0 (known, see
+  BUDGET_RECEIPTS_BY_CODE_YTD), «табл 2» has the figure. 2022-03 and 2021-10: four lines carry only the Kazakh
+  label («жеке табыс салығы», «әлеуметтік салық», «Мемлекеттің қаржы активтерін сатудан түсетін түсімдер»,
+  «Қаржылық активтерді сатып алу») and are not read in those editions. «hалог на добавленную стоимость» (Latin h,
+  the 2025-12 and 2026-01 editions) is read as VAT.
+- **Not in the bulletin.** The initially approved plan (the January edition is the closest); the plan by recipient
+  of loans and equity; the plan of the next year before its January edition.
+- **Not in this branch.** `data/unified/macro_dims_long.csv.gz`, `metadata/dims_content_dates.json` and
+  `reports/backfill_minfin_bulletins.md` are left as on main, so that the branch does not conflict with the
+  automated data commits; the next regular run puts the dataset into the unified file. The scalar `*_PLAN` series
+  are unchanged.
+- **Tests.** tests/test_minfin_budget_plan.py, 9 passed. Whole suite on Windows: the same 9 tests fail with and
+  without the change (X13 binary, fork).
+
