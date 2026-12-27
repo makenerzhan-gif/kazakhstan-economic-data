@@ -268,3 +268,8 @@ GitHub Actions keeps `project_knowledge/` current automatically. Getting that
 into the Claude Project "Экономика Казахстана" still requires a human to click
 **Sync now** in the Project UI — there is no write API for Project Knowledge.
 See `project_knowledge/README.md`.
+
+## Licence
+
+Code — MIT (`LICENSE`). Compiled datasets — CC BY 4.0 (`LICENSE-DATA.md`). Files in `data/raw/` are unmodified
+copies of official publications and stay under the terms of use of their sources.
