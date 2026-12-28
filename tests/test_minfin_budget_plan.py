@@ -316,3 +316,25 @@ def test_processed_plan_satisfies_the_identities():
     assert plans[("2025-12-01", "STATE")]["NET_LENDING"] == pytest.approx(349337.4897)       # printed on «15. Трансферты»
     assert "EXP.15" not in plans[("2025-12-01", "STATE")]
     assert plans[("2022-03-01", "STATE")]["PIT"] == pytest.approx(1165738.3002)              # Kazakh label only
+
+
+def test_the_may_2020_document_is_read_from_its_kazakh_attachment(monkeypatch):
+    """Document 37703 («на 1 мая 2020 года») attaches the January-March workbook in Russian and English."""
+    wrong = "/uploads/2025/8/18/94b1564fd8b012f2b831f167d21927e8_original.456105.xlsx"
+    listing = [{"id": 37703, "title": "Statistical Bulletin as of May 1, 2020", "created_date": "2020-05-29",
+                "full_text": [{"document": wrong, "name": "x"}]},
+               {"id": 31137, "title": "Statistical Bulletin as of April 1, 2020", "created_date": "2020-05-05",
+                "full_text": [{"document": wrong, "name": "y"}]}]
+    monkeypatch.setattr(minfin, "_list_documents", lambda **p: listing)
+    monkeypatch.setattr(minfin, "BULLETIN_ARCHIVE", False)
+    docs = {d["id"]: d["full_text"][0] for d in minfin._bulletin_documents()}
+    assert docs[37703] == {"document": minfin.CORRECT_ATTACHMENTS["37703"], "name": "x"}
+    assert docs[31137]["document"] == wrong and listing[0]["full_text"][0]["document"] == wrong      # the listing itself is not edited
+
+
+@pytest.mark.skipif(not PROCESSED.exists(), reason="BUDGET_PLAN_BY_EDITION not loaded yet")
+def test_january_april_2020_is_in_the_processed_plan():
+    with PROCESSED.open(encoding="utf-8") as f:
+        v = {r["item_code"]: float(r["value"]) for r in csv.DictReader(f) if r["date"] == "2020-04-01"}
+    assert v["REP.REVENUE"] == pytest.approx(11721910.617) and v["REP.EXPENDITURE"] == pytest.approx(13827744.872)
+    assert v["STATE.EXPENDITURE"] == pytest.approx(16913603.8321)

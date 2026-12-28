@@ -167,6 +167,77 @@ def install_cache(cache: Path) -> None:
     minfin._iter_rows = cached_rows
 
 
+PROBE_WINDOWS = (("2020-05-01", "2020-07-31"), ("2026-05-01", "2026-07-31"))
+PROBE_DOCS = ("31137", "37703", "47379", "1007094", "1037609")
+
+
+def probe_missing_editions() -> None:
+    """What gov.kz holds around the two editions the listing lacks (January-April 2020: the document
+    «as of May 1, 2020» carries the January-March file; January-April 2026: nothing was posted in
+    June 2026). Asks the listing in each language, by direction, by title and by document id, and
+    writes every document created in PROBE_WINDOWS with all its attachments."""
+    import requests
+    out = [f"# Probe of the missing bulletin editions -- {datetime.now():%Y-%m-%d %H:%M}", ""]
+
+    def get(url, lang, **params):
+        try:
+            r = requests.get(url, headers={**minfin.HEADERS, "Accept-Language": lang}, params=params, timeout=40)
+            return r.status_code, (r.json() if "json" in r.headers.get("content-type", "") else r.text[:200])
+        except Exception as exc:  # noqa: BLE001 -- a probe reports what it meets
+            return 0, f"{type(exc).__name__}: {exc}"
+
+    def show(d):
+        files = [f"{k}={str(v)[:90]}" for ft in (d.get("full_text") or []) for k, v in ft.items() if v not in (None, "", [])]
+        return f"{d.get('id')} | {str(d.get('created_date'))[:10]} | {str(d.get('title'))[:90]} | {' ; '.join(files)}"
+
+    def window(d):
+        c = str(d.get("created_date"))[:10]
+        return any(a <= c <= b for a, b in PROBE_WINDOWS)
+
+    for lang in ("ru", "kk", "en"):
+        out += [f"## Accept-Language: {lang}", ""]
+        for doc_id in PROBE_DOCS:
+            code, body = get(f"{minfin.LISTING_URL}/{doc_id}", lang)
+            if isinstance(body, dict):
+                out.append(f"- by id {doc_id}: {code} keys={sorted(body)[:40]}")
+                out.append(f"    {show(body)}")
+                for k in ("attachments", "files", "documents", "translations", "content"):
+                    if body.get(k):
+                        out.append(f"    {k}: {str(body[k])[:600]}")
+            else:
+                out.append(f"- by id {doc_id}: {code} {str(body)[:160]}")
+        seen = {}
+        for page in range(1, 31):
+            code, body = get(minfin.LISTING_URL, lang, **{"sort-by": "created_date:DESC", "page": str(page), "size": "100",
+                                                          "directions": minfin.BUDGET_DIRECTION_ID})
+            if not isinstance(body, list) or not body:
+                out.append(f"- direction listing page {page}: {code} {str(body)[:120] if not isinstance(body, list) else 'empty'}")
+                break
+            for d in body:
+                seen[d.get("id")] = d
+            if str(body[-1].get("created_date"))[:10] < "2020-04-01" or len(body) < 100:
+                break
+        out.append(f"- direction {minfin.BUDGET_DIRECTION_ID}: {len(seen)} documents down to {min((str(d.get('created_date'))[:10] for d in seen.values()), default='-')}")
+        for title in ("Статистический бюллетень", "Statistical bulletin", "Статистикалық бюллетень", "бюллетень", "Статбюллетень"):
+            n = 0
+            for page in range(1, 9):
+                code, body = get(minfin.LISTING_URL, lang, **{"sort-by": "created_date:DESC", "page": str(page), "size": "100",
+                                                              "title": title, "projects": "minfin"})
+                if not isinstance(body, list) or not body:
+                    break
+                n += len(body)
+                for d in body:
+                    seen.setdefault(d.get("id"), d)
+                if len(body) < 100:
+                    break
+            out.append(f"- title «{title}»: {n} documents")
+        hits = sorted((d for d in seen.values() if window(d)), key=lambda d: str(d.get("created_date")))
+        out += ["", f"### {len(hits)} documents created in {PROBE_WINDOWS}", ""] + [f"- {show(d)}" for d in hits] + [""]
+    report = Path("reports") / "backfill_minfin_bulletins.md"
+    report.write_text("\n".join(out), encoding="utf-8")
+    print("\n".join(out)[:60000])
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--cache", type=Path, default=Path(tempfile.gettempdir()) / "minfin_bulletins")
@@ -175,8 +246,13 @@ def main() -> None:
     ap.add_argument("--offline", action="store_true", help="only the yearly archives already unpacked in the cache")
     ap.add_argument("--dims", nargs="*", help="item-level datasets read from the bulletins (config/dims.yaml), e.g. REGIONAL_BUDGETS_YTD; "
                     "only these are run")
+    ap.add_argument("--probe", action="store_true", help="only list what gov.kz holds around the editions missing from "
+                    "the listing (January-April 2020 and 2026) into reports/backfill_minfin_bulletins.md")
     args = ap.parse_args()
     args.cache.mkdir(parents=True, exist_ok=True)
+    if args.probe:
+        probe_missing_editions()
+        return
 
     minfin.BULLETIN_ARCHIVE = True
     if args.offline and not args.yearly:

@@ -1119,3 +1119,34 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   only leaves the series un-updated (no second source takes over), so it was left as is.
 - **Tests.** tests/test_oil_gas.py: three new (empty 2020-onward segment with and without stored history; a
   product that starts later; an empty annual segment).
+
+## 2026-12-28 — January-April 2020 of the bulletin found in the Kazakh attachment; January-April 2026 was never posted (user: «Дальше»)
+
+- **Why.** BUDGET_PLAN_BY_EDITION (and every other bulletin dataset) lacked 2020-04 and 2026-04.
+- **Probe.** `scripts/backfill_minfin_bulletins.py --probe` (new; run 52361248733 through `backfill-bulletins.yml`
+  with `datasets=--probe`) asked gov.kz in Russian, Kazakh and English: each document by id, the budget direction's
+  listing down to 2019-12 (1 200 documents) and five title searches, and listed every document created in
+  2020-05 … 2020-07 and 2026-05 … 2026-07 with its attachments.
+- **2020-04: found.** Document 37703, «Статистический бюллетень на 1 мая 2020 года» (posted 2020-05-29), attaches
+  in Russian and English the workbook of document 31137 (January-March; the same file path). Its Kazakh version
+  attaches another workbook, `/uploads/2020/5/29/f0af14ac…581596.xlsx`: tables 3, 7, 8, 10 are headed
+  January-April 2020, «табл 2» gives 62 plan values and both budgets satisfy the identities.
+  `minfin.CORRECT_ATTACHMENTS` points the document at that file for every bulletin reader. Plan, trn KZT, March ->
+  April -> May 2020: republican revenue 11.206 -> 11.722 -> 11.722, republican expenditure 12.472 -> 13.828 ->
+  13.803, republican deficit -1.598 -> -2.439 -> -2.439; state expenditure 14.905 -> 16.914 -> 16.933. The April
+  2020 revision of the budget is in the April edition, not the May one.
+- **2026-04: not published.** Postings of 2026: 2026-05-05 «на 1 апреля» (January-March; its Russian and Kazakh
+  attachments differ in name but both are January-March) and 2026-07-03 «на 1 июня» (January-May). No bulletin
+  document was created in June 2026 in any language, in the direction's listing or by title. The plan moved
+  between the two (republican expenditure 26.276 -> 26.229 trn), so nothing is carried over.
+- **Data.** Backfill run 52362211767, `datasets=BUDGET_PLAN_BY_EDITION yearly=2013-2018`: 10 505 rows (10 443
+  before), 62 added, all of 2020-04-01; none removed or changed. 330 edition-budgets, the identities fail in the
+  same five as before.
+- **Other bulletin datasets.** BUDGET_RECEIPTS_BY_CODE_YTD, BUDGET_EXPENDITURE_ECONOMIC_YTD, RESOURCE_PAYMENTS_YTD,
+  RB_QUASIFISCAL_YTD, REGIONAL_BUDGETS_YTD and the scalar bulletin series still lack 2020-04: the regular run reads
+  only the latest editions, so they get it at their next backfill. Not run here: their year-to-date flows of May
+  2020 change meaning when April appears, which needs its own check.
+- **Not in this branch.** `data/unified/macro_dims_long.csv.gz`, `metadata/dims_content_dates.json` and
+  `reports/backfill_minfin_bulletins.md` are as on main; the next regular run rebuilds the unified file.
+- **Tests.** tests/test_minfin_budget_plan.py: two new (the document is read from its Kazakh attachment and the
+  listing is not edited; 2020-04 is in the processed plan).

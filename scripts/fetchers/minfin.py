@@ -942,13 +942,32 @@ BULLETIN_TITLE_RE = re.compile(r"statistical bulletin|статистически
 _ANNUAL_VOLUME_RE = re.compile(r"за\s+\d{4}\s+год|\d{4}\s*ж\.", re.IGNORECASE)
 
 
+# Documents whose Russian and English versions attach the wrong workbook. 37703, «Статистический
+# бюллетень на 1 мая 2020 года» (posted 2020-05-29): they attach the file of 31137, the January-March
+# edition, so January-April 2020 was missing from every bulletin dataset; the Kazakh version of the
+# same document attaches the right workbook (found by scripts/backfill_minfin_bulletins.py --probe,
+# 2026-12-28; its tables 3, 7, 8, 10 are headed January-April 2020 and the plan of «табл 2» satisfies
+# the identities). The January-April 2026 edition was not posted in any language.
+CORRECT_ATTACHMENTS = {"37703": "/uploads/2020/5/29/f0af14acbd74a3b3497de58c4ec2cba0_original.581596.xlsx"}
+
+
+def _with_correct_attachments(docs: list[dict]) -> list[dict]:
+    out = []
+    for d in docs:
+        path = CORRECT_ATTACHMENTS.get(str(d.get("id")))
+        if path and d.get("full_text"):
+            d = {**d, "full_text": [{**d["full_text"][0], "document": path}, *d["full_text"][1:]]}
+        out.append(d)
+    return out
+
+
 def _bulletin_documents() -> list[dict]:
     """The monthly bulletins, newest first: the budget direction's listing, and in archive mode
     every bulletin a title search finds as well."""
     docs = [d for d in _list_documents(directions=BUDGET_DIRECTION_ID)
             if _is_bulletin(d)]
     if not BULLETIN_ARCHIVE:
-        return docs
+        return _with_correct_attachments(docs)
     found = {d.get("id"): d for d in docs}
     for title in ("Статистический бюллетень", "Statistical bulletin", "Статистикалық бюллетень"):
         for page in range(1, 8):
@@ -960,7 +979,7 @@ def _bulletin_documents() -> list[dict]:
     keep = [d for d in found.values()
             if (BULLETIN_TITLE_RE.search(d.get("title") or "") or _is_bulletin(d)) and not _ANNUAL_VOLUME_RE.search(d.get("title") or "")
             and d.get("full_text") and str(d["full_text"][0].get("document", "")).lower().endswith((".xlsx", ".xls"))]
-    return sorted(keep, key=lambda d: d.get("created_date") or "", reverse=True)
+    return _with_correct_attachments(sorted(keep, key=lambda d: d.get("created_date") or "", reverse=True))
 
 
 def _processed_history(indicator_id: str) -> dict[str, float]:
