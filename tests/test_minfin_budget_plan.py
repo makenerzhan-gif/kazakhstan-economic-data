@@ -117,6 +117,59 @@ def test_an_edition_whose_percentages_do_not_fit_is_refused():
         bp.edition_records(edition(table2(rows=[r for r in ROWS if not r[0].startswith("II.")])))
 
 
+def _with_groups(n=12, state_total=36000.0):
+    """ROWS with the functional groups 1..n of the state budget adding up to `state_total`."""
+    names = list(bp.EXP_GROUPS.values())
+    share = state_total / n
+    groups = [(f"   {g}. {names[g - 1].capitalize()}", share, share * 0.4, 100.0, 40.0) for g in range(1, n + 1)]
+    return [r for r in ROWS if not r[0].strip()[0].isdigit()][:5] + groups + [r for r in ROWS if r[0].startswith(("III.", "IV.", "V.", "VI."))]
+
+
+def test_a_misprinted_percentage_is_accepted_only_when_the_groups_add_up_to_the_plan():
+    """The state budget of the 2014-10 edition: the percentage of «II. ЗАТРАТЫ» is misprinted."""
+    d, records, notes = bp.edition_records(edition(table2(rows=_with_groups(), wrong_pct=True)))        # strict mode too
+    v = _values(records)
+    assert v["STATE.EXPENDITURE"] == 36000.0 and v["STATE.REVENUE"] == 32000.0 and v["STATE.EXP.04"] == 3000.0
+    note = next(n for n in notes if n.startswith("2026-05-01 STATE: the printed percentage of «II. ЗАТРАТЫ»"))
+    assert "12 functional groups add up to it" in note and "= 38.6" in note
+    with pytest.raises(validation.StructuralChangeError, match=r"not found for \['STATE'\]"):         # groups do not add up
+        bp.edition_records(edition(table2(rows=_with_groups(state_total=35000.0), wrong_pct=True)))
+    with pytest.raises(validation.StructuralChangeError, match=r"not found for \['STATE'\]"):         # too few groups to tell
+        bp.edition_records(edition(table2(rows=_with_groups(n=9), wrong_pct=True)))
+    bad = table2(rows=_with_groups(), wrong_pct=True)
+    for r in bad:
+        if r[-1] == "I. ДОХОДЫ":
+            r[3] += 3.0                                                                                # revenue does not fit either
+    with pytest.raises(validation.StructuralChangeError, match=r"not found for \['STATE'\]"):
+        bp.edition_records(edition(bad))
+
+
+def test_lines_with_only_the_kazakh_label_are_read():
+    """The 2021-10 and 2022-03 editions: the Russian cell of four lines is empty."""
+    kazakh = {"индивидуальный подоходный налог": "жеке табыс салығы", "социальный налог": "әлеуметтік салық",
+              "Приобретение финансовых активов": "Қаржылық активтерді сатып алу",
+              "Поступления от продажи финансовых активов государства": "Мемлекеттің қаржы активтерін сатудан түсетін түсімдер"}
+    rows = ROWS[:3] + [("  индивидуальный подоходный налог", 3000.0, 1200.0, None, None),
+                       ("  социальный налог", 1500.0, 600.0, None, None)] + ROWS[3:12] + [
+        ("  Поступления от продажи финансовых активов государства", 1.0, 0.5, None, None)] + ROWS[12:]
+    t2 = table2(rows=rows)
+    for r in t2:
+        if isinstance(r[-1], str) and r[-1].strip() in kazakh:
+            r[0], r[-1] = kazakh[r[-1].strip()], None
+    d, records, notes = bp.edition_records(edition(t2))
+    v = _values(records)
+    assert (v["STATE.PIT"], v["STATE.SOCIAL_TAX"], v["STATE.FIN_ACQUISITION"], v["REP.FIN_ACQUISITION"], v["STATE.FIN_SALES"]) == (
+        3000.0, 1500.0, 601.0, 396.8, 1.0)
+    assert not any("not recognised" in n for n in notes)
+
+
+def test_a_second_line_of_an_item_is_reported_not_read():
+    rows = ROWS[:12] + [("  Приобретение финансовых активов", 7.0, 3.0, 7.0, 3.0)] + ROWS[12:]
+    d, records, notes = bp.edition_records(edition(table2(rows=rows)))
+    assert _values(records)["STATE.FIN_ACQUISITION"] == 601.0
+    assert any("a second line of FIN_ACQUISITION, not read" in n for n in notes)
+
+
 def test_notes_on_a_revenue_mismatch_an_unknown_line_and_another_year():
     rows = ROWS + [("VII. ФИНАНСИРОВАНИЕ ДЕФИЦИТА", 5200.0, 1520.0, 4595.0, 1689.0)]
     d, records, notes = bp.edition_records(edition(table2(rows=rows), rep_revenue=9000.0))

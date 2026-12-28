@@ -31,11 +31,15 @@ An item is absent in an edition that does not print its line; items that are zer
 edition are dropped.
 
 Checks, per edition:
-  * hard: in each budget's block the plan, the execution and the percentage follow one another,
+  * hard (see the exception below): in each budget's block the plan, the execution and the percentage follow one another,
     and execution / plan * 100 equals the printed percentage on both «I. ДОХОДЫ» and «II. ЗАТРАТЫ»
     (0.11 points). This is what tells the plan column from its neighbours whatever the layout. A
     budget that fails is left out of its edition with a note in archive mode (the state budget of
     the 2014-10 edition: 76.3 % computed, 78.0 % printed on «II. ЗАТРАТЫ»); the regular run stops;
+  * the exception: a block whose header names the budget, where the percentage fits on
+    «I. ДОХОДЫ» but not on «II. ЗАТРАТЫ», is read all the same when the plans of the functional
+    groups add up to the plan of «II. ЗАТРАТЫ» (1 mln, at least 10 groups) -- the sheet confirms the
+    plan, the misprint is in the percentage. Noted per edition;
   * warning: the republican execution of «I. ДОХОДЫ» equals «ДОХОДЫ» of «табл 8 (дох)», the state
     one «ДОХОДЫ» of «табл 4», in the same edition (1 mln);
   * warning: a line of the sheet no pattern knows; a plan column headed with another year than
@@ -61,14 +65,18 @@ BUDGETS = {"STATE": ("государственный бюджет", "Госуд�
            "REP": ("республиканский бюджет", "Республиканский бюджет")}
 PCT_TOLERANCE = 0.11        # percentage points
 CHECK_TOLERANCE = 1.0       # million KZT
+MIN_GROUPS = 10             # functional groups needed to confirm a plan of «II. ЗАТРАТЫ» by their sum
 
 _SEC = r"^[ivxіх]+\.?\s*"   # «I.», «II.» … in Latin or Cyrillic letters
-LINES = [                   # (item, pattern on the normalised Russian label, name); the first match wins
+# Four lines carry only their Kazakh label in the 2021-10 and 2022-03 editions (the Russian cell is
+# empty), so those labels are patterns too. Kazakh letters are matched with their look-alikes
+# (і/i, қ/к, ә/ə/а): the bulletins mix them.
+LINES = [                   # (item, pattern on the normalised label, name); the first match wins
     ("REVENUE", _SEC + r"доходы", "доходы"),
     ("TAX", r"^налоговые поступления", "налоговые поступления"),
     ("CIT", r"^корпоративный подоходный налог", "корпоративный подоходный налог"),
-    ("PIT", r"^индивидуальный подоходный налог", "индивидуальный подоходный налог"),
-    ("SOCIAL_TAX", r"^социальный налог", "социальный налог"),
+    ("PIT", r"^(индивидуальный подоходный налог|жеке табыс салы[ғг]ы)", "индивидуальный подоходный налог"),
+    ("SOCIAL_TAX", r"^(социальный налог|[әəа]леуметт[іi]к салы[қк])", "социальный налог"),
     ("VAT", r"^[нh]алог на добавленную стоимость", "налог на добавленную стоимость"),     # «hалог» in the 2025-12 and 2026-01 editions
     ("EXCISE", r"^акцизы", "акцизы"),
     ("NONTAX", r"^неналоговые поступления", "неналоговые поступления"),
@@ -80,8 +88,8 @@ LINES = [                   # (item, pattern on the normalised Russian label, na
     ("LOANS", r"^бюджетные кредиты", "бюджетные кредиты"),
     ("LOAN_REPAYMENT", r"^погашение бюджетных кредитов", "погашение бюджетных кредитов"),
     ("FIN_BALANCE", _SEC + r"сальдо по операциям с финансовыми активами", "сальдо по операциям с финансовыми активами"),
-    ("FIN_ACQUISITION", r"^приобретение финансовых активов", "приобретение финансовых активов"),
-    ("FIN_SALES", r"^поступлени[ея] от продажи финансовых активов", "поступления от продажи финансовых активов государства"),
+    ("FIN_ACQUISITION", r"^(приобретение финансовых активов|[қк]аржылы[қк] активтерд[іi] сатып алу)", "приобретение финансовых активов"),
+    ("FIN_SALES", r"^(поступлени[ея] от продажи финансовых активов|мемлекетт[іi][ңн] [қк]аржы активтер[іi]н сатудан т[үу]сет[іi]н т[үу]с[іi]мдер)", "поступления от продажи финансовых активов государства"),
     ("NON_OIL_DEFICIT", _SEC + r"ненефтяной дефицит", "ненефтяной дефицит (профицит)"),
     ("DEFICIT", _SEC + r"дефицит", "дефицит (профицит)"),
 ]
@@ -134,7 +142,7 @@ def table_lines(rows: list[list]) -> tuple[dict[str, list], list[str]]:
             continue
         label = minfin._row_label(r)
         n = qf.norm(label)
-        if not re.search(r"[а-я]", n):
+        if not re.search(r"[а-яіқңғүұһәө]", n):
             continue                                         # the row of column numbers
         code = next((c for c, rx, _ in LINES if re.match(rx, n)), None)
         if code is None and in_expenditure and (m := _GROUP_RE.match(n)) and int(m.group(1)) in EXP_GROUPS:
@@ -145,7 +153,11 @@ def table_lines(rows: list[list]) -> tuple[dict[str, list], list[str]]:
             continue
         if code in SECTIONS:
             in_expenditure = code == "EXPENDITURE"
-        out.setdefault(code, r)
+        if code in out:                                      # the first line wins; a second one with other numbers is reported
+            if [qf.num(c) for c in r] != [qf.num(c) for c in out[code]]:
+                unknown.append(f"{' '.join(label.split())[:60]} (a second line of {code}, not read)")
+            continue
+        out[code] = r
     return out, unknown
 
 
@@ -180,6 +192,27 @@ def plan_column(lines: dict[str, list], start: int, end: int) -> int | None:
     if rev is None or exp is None:
         return None
     return next((c for c in range(start, end) if _pct_ok(rev, c) and _pct_ok(exp, c)), None)
+
+
+def misprinted_percentage(lines: dict[str, list], c: int) -> str | None:
+    """A note when column c is the plan although the printed percentage of «II. ЗАТРАТЫ» does not
+    follow from it, else None. It is the plan when the percentage fits on «I. ДОХОДЫ» and the plans
+    of the functional groups in the same column add up to the plan of «II. ЗАТРАТЫ» (1 mln): then
+    the plan is confirmed by the sheet itself and the misprint is in the percentage (the state
+    budget of the 2014-10 edition: 78.0 % printed, 76.3 % computed)."""
+    rev, exp = lines["REVENUE"], lines["EXPENDITURE"]
+    if not _pct_ok(rev, c) or c + 2 >= len(exp):
+        return None
+    plan, done, pct = (qf.num(exp[c + k]) for k in range(3))
+    groups = [v for code, row in lines.items() if code.startswith("EXP.") and c < len(row) and (v := qf.num(row[c])) is not None]
+    if plan is None or done is None or pct is None or plan <= 0 or len(groups) < MIN_GROUPS:
+        return None
+    if abs(sum(groups) - plan) > CHECK_TOLERANCE:
+        return None
+    shown = pct if pct > 1.5 else pct * 100
+    return (f"the printed percentage of «II. ЗАТРАТЫ» {shown:.1f} does not follow from execution {done:.1f} / plan {plan:.1f} = "
+            f"{done / plan * 100:.1f}; the plan is taken: the percentage fits on «I. ДОХОДЫ» and the plans of the "
+            f"{len(groups)} functional groups add up to it")
 
 
 def _label_col(row: list) -> int:
@@ -229,6 +262,10 @@ def edition_records(sheets: dict[str, list[list]], strict: bool = True) -> tuple
         order = sorted(blocks, key=blocks.get)
         bounds = {order[0]: (blocks[order[0]], blocks[order[1]]), order[1]: (blocks[order[1]], end)}
         cols = {b: plan_column(lines, *bounds[b]) for b in BUDGETS}
+        for b in BUDGETS:
+            if cols[b] is None and (why := misprinted_percentage(lines, blocks[b])):
+                cols[b] = blocks[b]
+                notes.append(f"{d} {b}: {why}")
     else:
         notes.append(f"{d}: no header naming the two budgets; columns taken by the percentages, the first block as the state budget")
         cols["STATE"] = plan_column(lines, 0, end)
