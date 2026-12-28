@@ -230,6 +230,8 @@ def probe_missing_editions() -> None:
                 n += len(body)
                 for d in body:
                     seen.setdefault(d.get("id"), d)
+                    if "2026" in title:                  # the searches for one edition: every hit, whenever it was created
+                        out.append(f"    «{title}»: {show(d)}")
                 if len(body) < 100:
                     break
             out.append(f"- title «{title}»: {n} documents")
