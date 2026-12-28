@@ -28,16 +28,16 @@
   "sha": "60e506c9d03fdb57"
  },
  "BUDGET_EXPENDITURE_ECONOMIC_YTD": {
-  "changed": "2026-12-03",
-  "sha": "12583a30ced0838a"
+  "changed": "2026-12-28",
+  "sha": "4207a6b622df9cc2"
  },
  "BUDGET_PLAN_BY_EDITION": {
   "changed": "2026-12-28",
-  "sha": "5ea98d496dc5e76d"
+  "sha": "cc1fc3676376b2be"
  },
  "BUDGET_RECEIPTS_BY_CODE_YTD": {
-  "changed": "2026-12-03",
-  "sha": "fdf0301274b3837f"
+  "changed": "2026-12-28",
+  "sha": "b5dae04e8a00b862"
  },
  "CAPACITY_UTILIZATION_BY_SECTOR": {
   "changed": "2026-12-03",
@@ -1068,16 +1068,16 @@
   "sha": "e5c50ac584917188"
  },
  "RB_QUASIFISCAL_YTD": {
-  "changed": "2026-12-03",
-  "sha": "61b683c95fd8a4ef"
+  "changed": "2026-12-28",
+  "sha": "5f793c69b32d8e0d"
  },
  "REAL_SOCIAL_STANDARDS": {
   "changed": "2026-12-11",
   "sha": "f78e55bed361d4f9"
  },
  "REGIONAL_BUDGETS_YTD": {
-  "changed": "2026-12-03",
-  "sha": "6d0949ec9d9c0bd4"
+  "changed": "2026-12-28",
+  "sha": "cd3238d598f0ef78"
  },
  "REGIONAL_PRODUCT_BALANCE": {
   "changed": "2026-12-26",
@@ -1092,8 +1092,8 @@
   "sha": "06f3e7ff50df3c82"
  },
  "RESOURCE_PAYMENTS_YTD": {
-  "changed": "2026-12-24",
-  "sha": "31c3af5faac75161"
+  "changed": "2026-12-28",
+  "sha": "08cc451633b46cae"
  },
  "RESOURCE_USE_ANNUAL": {
   "changed": "2026-12-03",
