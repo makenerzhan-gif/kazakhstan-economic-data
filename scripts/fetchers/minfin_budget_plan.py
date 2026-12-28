@@ -108,6 +108,11 @@ _GROUP_RE = re.compile(r"^(\d{1,2})\.\s*[а-я]")
 _YEAR_RE = re.compile(r"\b(20\d{2})\b")
 
 
+def _num(cell) -> float | None:
+    """qf.num, with a cell of blanks only read as empty (qf.num raises on it)."""
+    return None if isinstance(cell, str) and not cell.strip() else qf.num(cell)
+
+
 def item_names() -> dict[str, str]:
     out = {}
     for b, (_, title) in BUDGETS.items():
@@ -148,13 +153,13 @@ def table_lines(rows: list[list]) -> tuple[dict[str, list], list[str]]:
         if code is None and in_expenditure and (m := _GROUP_RE.match(n)) and int(m.group(1)) in EXP_GROUPS:
             code = f"EXP.{int(m.group(1)):02d}"
         if code is None:
-            if any(qf.num(c) is not None for c in r):
+            if any(_num(c) is not None for c in r):
                 unknown.append(" ".join(label.split())[:80])
             continue
         if code in SECTIONS:
             in_expenditure = code == "EXPENDITURE"
         if code in out:                                      # the first line wins; a second one with other numbers is reported
-            if [qf.num(c) for c in r] != [qf.num(c) for c in out[code]]:
+            if [_num(c) for c in r] != [_num(c) for c in out[code]]:
                 unknown.append(f"{' '.join(label.split())[:60]} (a second line of {code}, not read)")
             continue
         out[code] = r
@@ -179,7 +184,7 @@ def _pct_ok(row: list, c: int) -> bool:
     """Plan, execution and the percentage of the plan in columns c, c+1, c+2 of `row`."""
     if c < 0 or c + 2 >= len(row):
         return False
-    plan, done, pct = (qf.num(row[c + k]) for k in range(3))
+    plan, done, pct = (_num(row[c + k]) for k in range(3))
     if plan is None or done is None or pct is None or plan <= 0:
         return False
     return abs(done / plan * 100 - pct) <= PCT_TOLERANCE or abs(done / plan - pct) <= PCT_TOLERANCE / 100
@@ -203,8 +208,8 @@ def misprinted_percentage(lines: dict[str, list], c: int) -> str | None:
     rev, exp = lines["REVENUE"], lines["EXPENDITURE"]
     if not _pct_ok(rev, c) or c + 2 >= len(exp):
         return None
-    plan, done, pct = (qf.num(exp[c + k]) for k in range(3))
-    groups = [v for code, row in lines.items() if code.startswith("EXP.") and c < len(row) and (v := qf.num(row[c])) is not None]
+    plan, done, pct = (_num(exp[c + k]) for k in range(3))
+    groups = [v for code, row in lines.items() if code.startswith("EXP.") and c < len(row) and (v := _num(row[c])) is not None]
     if plan is None or done is None or pct is None or plan <= 0 or len(groups) < MIN_GROUPS:
         return None
     if abs(sum(groups) - plan) > CHECK_TOLERANCE:
@@ -246,7 +251,7 @@ def _total(rows: list[list] | None, label: str = "доходы") -> float | None
     """The last number of the row labelled exactly `label` («ДОХОДЫ» of the receipts tables)."""
     for r in rows or []:
         if r and qf.norm(minfin._row_label(r)) == label:
-            vals = [v for c in r if (v := qf.num(c)) is not None]
+            vals = [v for c in r if (v := _num(c)) is not None]
             return vals[-1] if vals else None
     return None
 
@@ -290,10 +295,10 @@ def edition_records(sheets: dict[str, list[list]], strict: bool = True) -> tuple
         cols["REP"] = plan_column(lines, cols["STATE"] + 3, end) if cols["STATE"] is not None else None
     missing = [b for b in BUDGETS if cols.get(b) is None]
     if missing:
-        numbers = [round(v, 1) if (v := qf.num(c)) is not None else None for c in lines["REVENUE"][:end]]
+        numbers = [round(v, 1) if (v := _num(c)) is not None else None for c in lines["REVENUE"][:end]]
         problem = (f"{d} edition: plan, execution and percentage not found for {missing} "
                    f"(blocks {blocks or 'not named'}); «I. ДОХОДЫ»: {numbers}; «II. ЗАТРАТЫ»: "
-                   f"{[round(v, 1) if (v := qf.num(c)) is not None else None for c in lines['EXPENDITURE'][:end]]}")
+                   f"{[round(v, 1) if (v := _num(c)) is not None else None for c in lines['EXPENDITURE'][:end]]}")
         if strict or len(missing) == len(BUDGETS):
             raise validation.StructuralChangeError(f"minfin_budget_plan: {problem}")
         notes.append(f"{missing[0]} left out: {problem}")
@@ -308,7 +313,7 @@ def edition_records(sheets: dict[str, list[list]], strict: bool = True) -> tuple
         if headed and str(year) not in headed:
             notes.append(f"{d} {b}: the plan column is headed {', '.join(sorted(set(headed)))}, the edition is of {year}")
         for code, row in lines.items():
-            v = qf.num(row[col]) if col < len(row) else None
+            v = _num(row[col]) if col < len(row) else None
             if v is not None:
                 records.append({"date": d, "region": dims.NATIONAL, "item_code": f"{b}.{code}",
                                 "item_name": ITEM_NAMES[f"{b}.{code}"], "value": v})
@@ -320,14 +325,14 @@ def edition_records(sheets: dict[str, list[list]], strict: bool = True) -> tuple
             for r in rows:
                 n = qf.norm(minfin._row_label(r)) if r else ""
                 seen = seen or bool(re.match(_SEC + r"затраты", n))
-                if seen and r and any(qf.num(c) is not None for c in r):
-                    tail.append(f"{' '.join(minfin._row_label(r).split())[:28]}={[qf.num(c) for c in r[col:col + 2]]}")
+                if seen and r and any(_num(c) is not None for c in r):
+                    tail.append(f"{' '.join(minfin._row_label(r).split())[:28]}={[_num(c) for c in r[col:col + 2]]}")
             notes.append(f"{d} {b}: IDENTITY {'; '.join(broken)} ROWS {' | '.join(tail)}")
     for b, key, table in (("REP", TABLE8_REVENUE, "табл 8 (дох)"), ("STATE", TABLE4, "табл 4")):
         if b not in cols:
             continue
         other = _total(next((r for n, r in sheets.items() if minfin._sheet_key(n) == key), None))
-        done = qf.num(lines["REVENUE"][cols[b] + 1])
+        done = _num(lines["REVENUE"][cols[b] + 1])
         if other is not None and done is not None and abs(other - done) > CHECK_TOLERANCE:
             notes.append(f"{d} {b}: execution of «I. ДОХОДЫ» {done:.1f} in «табл 2», «ДОХОДЫ» {other:.1f} in «{table}»")
     notes += [f"{d}: line not recognised: {u}" for u in unknown]
