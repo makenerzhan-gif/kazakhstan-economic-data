@@ -28,9 +28,9 @@ ROWS = [
     ("III. ЧИСТОЕ БЮДЖЕТНОЕ КРЕДИТОВАНИЕ", 1075.0, 73.0, 858.0, 63.0),
     ("  Бюджетные кредиты", 1344.0, 218.0, 1104.5, 195.5),
     ("  Погашение бюджетных кредитов", 269.0, 145.0, 246.5, 132.5),
-    ("IV. САЛЬДО ПО ОПЕРАЦИЯМ С ФИНАНСОВЫМИ АКТИВАМИ", 600.0, 368.0, 396.8, 215.3),
+    ("IV. САЛЬДО ПО ОПЕРАЦИЯМ С ФИНАНСОВЫМИ АКТИВАМИ", 601.0, 369.0, 396.8, 215.3),
     ("  Приобретение финансовых активов", 601.0, 369.0, 396.8, 215.3),
-    ("V. ДЕФИЦИТ (ПРОФИЦИТ) БЮДЖЕТА", -5200.0, -1520.0, -4595.0, -1689.0),
+    ("V. ДЕФИЦИТ (ПРОФИЦИТ) БЮДЖЕТА", -5676.0, -1542.0, -5254.8, -1738.3),
     ("VI. НЕНЕФТЯНОЙ ДЕФИЦИТ (ПРОФИЦИТ) БЮДЖЕТА", -9670.0, -3547.0, -9060.0, -3715.0),
 ]
 
@@ -80,7 +80,7 @@ def test_plan_columns_of_both_budgets_and_the_edition_date():
     assert v["REP.TRANSFERS"] == 3600.0 and v["REP.TAX"] == 18000.0 and v["REP.CIT"] == 5000.0
     assert v["REP.LOANS"] == 1104.5 and v["REP.LOAN_REPAYMENT"] == 246.5 and v["REP.NET_LENDING"] == 858.0
     assert v["REP.FIN_ACQUISITION"] == 396.8 and v["REP.FIN_BALANCE"] == 396.8
-    assert v["REP.DEFICIT"] == -4595.0 and v["REP.NON_OIL_DEFICIT"] == -9060.0
+    assert v["REP.DEFICIT"] == -5254.8 and v["REP.NON_OIL_DEFICIT"] == -9060.0
     assert v["REP.EXP.04"] == 800.0 and v["REP.EXP.15"] == 5100.0 and "STATE.EXP.15" not in v     # not printed for the state budget
     assert all(r["region"] == "national" and r["item_name"] == bp.ITEM_NAMES[r["item_code"]] for r in records)
 
@@ -115,6 +115,114 @@ def test_an_edition_whose_percentages_do_not_fit_is_refused():
         bp.edition_records(edition(bad), strict=False)
     with pytest.raises(validation.StructuralChangeError, match="no «I. ДОХОДЫ» / «II. ЗАТРАТЫ» line"):
         bp.edition_records(edition(table2(rows=[r for r in ROWS if not r[0].startswith("II.")])))
+
+
+def _with_groups(n=12, state_total=36000.0):
+    """ROWS with the functional groups 1..n of the state budget adding up to `state_total`."""
+    names = list(bp.EXP_GROUPS.values())
+    share = state_total / n
+    groups = [(f"   {g}. {names[g - 1].capitalize()}", share, share * 0.4, 100.0, 40.0) for g in range(1, n + 1)]
+    return [r for r in ROWS if not r[0].strip()[0].isdigit()][:5] + groups + [r for r in ROWS if r[0].startswith(("III.", "IV.", "V.", "VI."))]
+
+
+def test_a_misprinted_percentage_is_accepted_only_when_the_groups_add_up_to_the_plan():
+    """The state budget of the 2014-10 edition: the percentage of «II. ЗАТРАТЫ» is misprinted."""
+    d, records, notes = bp.edition_records(edition(table2(rows=_with_groups(), wrong_pct=True)))        # strict mode too
+    v = _values(records)
+    assert v["STATE.EXPENDITURE"] == 36000.0 and v["STATE.REVENUE"] == 32000.0 and v["STATE.EXP.04"] == 3000.0
+    note = next(n for n in notes if n.startswith("2026-05-01 STATE: the printed percentage of «II. ЗАТРАТЫ»"))
+    assert "12 functional groups add up to it" in note and "= 38.6" in note
+    with pytest.raises(validation.StructuralChangeError, match=r"not found for \['STATE'\]"):         # groups do not add up
+        bp.edition_records(edition(table2(rows=_with_groups(state_total=35000.0), wrong_pct=True)))
+    with pytest.raises(validation.StructuralChangeError, match=r"not found for \['STATE'\]"):         # too few groups to tell
+        bp.edition_records(edition(table2(rows=_with_groups(n=9), wrong_pct=True)))
+    bad = table2(rows=_with_groups(), wrong_pct=True)
+    for r in bad:
+        if r[-1] == "I. ДОХОДЫ":
+            r[3] += 3.0                                                                                # revenue does not fit either
+    with pytest.raises(validation.StructuralChangeError, match=r"not found for \['STATE'\]"):
+        bp.edition_records(edition(bad))
+
+
+def test_lines_with_only_the_kazakh_label_are_read():
+    """The 2021-10 and 2022-03 editions: the Russian cell of four lines is empty."""
+    kazakh = {"индивидуальный подоходный налог": "жеке табыс салығы", "социальный налог": "әлеуметтік салық",
+              "Приобретение финансовых активов": "Қаржылық активтерді сатып алу",
+              "Поступления от продажи финансовых активов государства": "Мемлекеттің қаржы активтерін сатудан түсетін түсімдер"}
+    rows = ROWS[:3] + [("  индивидуальный подоходный налог", 3000.0, 1200.0, None, None),
+                       ("  социальный налог", 1500.0, 600.0, None, None)] + ROWS[3:12] + [
+        ("  Поступления от продажи финансовых активов государства", 1.0, 0.5, None, None)] + ROWS[12:]
+    t2 = table2(rows=rows)
+    for r in t2:
+        if isinstance(r[-1], str) and r[-1].strip() in kazakh:
+            r[0], r[-1] = kazakh[r[-1].strip()], None
+    d, records, notes = bp.edition_records(edition(t2))
+    v = _values(records)
+    assert (v["STATE.PIT"], v["STATE.SOCIAL_TAX"], v["STATE.FIN_ACQUISITION"], v["REP.FIN_ACQUISITION"], v["STATE.FIN_SALES"]) == (
+        3000.0, 1500.0, 601.0, 396.8, 1.0)
+    assert not any("not recognised" in n for n in notes)
+
+
+def test_a_second_line_of_an_item_is_reported_not_read():
+    rows = ROWS[:9] + [("  Бюджетные кредиты", 7.0, 3.0, 7.0, 3.0)] + ROWS[9:]
+    d, records, notes = bp.edition_records(edition(table2(rows=rows)))
+    assert _values(records)["STATE.LOANS"] == 1344.0
+    assert any("a second line of LOANS, not read" in n for n in notes)
+
+
+def test_a_second_acquisition_line_is_the_sales_line():
+    """The 2021-10 edition: the Kazakh label of the acquisition, then «Приобретение финансовых
+    активов» on the line of the sales; the republican acquisition is printed on that second line."""
+    rows = ROWS[:10] + [("IV. САЛЬДО ПО ОПЕРАЦИЯМ С ФИНАНСОВЫМИ АКТИВАМИ", 601.0, 369.0, 396.8, 215.3),
+                        ("  Қаржылық активтерді сатып алу", 611.0, 370.0, None, None),
+                        ("  Приобретение финансовых активов", 10.0, 1.0, 396.8, 215.3)] + ROWS[12:]
+    d, records, notes = bp.edition_records(edition(table2(rows=rows)))
+    v = _values(records)
+    assert (v["STATE.FIN_ACQUISITION"], v["STATE.FIN_SALES"], v["REP.FIN_ACQUISITION"]) == (611.0, 10.0, 396.8)
+    assert "REP.FIN_SALES" not in v
+    assert any("read as FIN_SALES" in n for n in notes)
+    assert any(n.startswith("2026-05-01 REP: the numbers printed on FIN_SALES … FIN_SALES stand one row below") for n in notes)
+
+
+PLAN = {"REVENUE": 32000.0, "EXPENDITURE": 36000.0, "NET_LENDING": 1075.0, "LOANS": 1344.0, "LOAN_REPAYMENT": 269.0,
+        "FIN_BALANCE": 590.0, "FIN_ACQUISITION": 601.0, "FIN_SALES": 11.0, "DEFICIT": -5665.0, "NON_OIL_DEFICIT": -9670.0}
+
+
+def _shifted(first, last, step, plan=PLAN):
+    """PLAN with the numbers of TAIL[first..last] moved `step` rows (as the bulletin misprints them)."""
+    vals = [plan.get(c) for c in bp.TAIL]
+    new = list(vals)
+    new[first:last + 1] = [None] * (last - first + 1)
+    for k in range(first, last + 1):
+        new[k + step] = vals[k]
+    return {**{c: x for c, x in plan.items() if c not in bp.TAIL}, **{c: x for c, x in zip(bp.TAIL, new) if x is not None}}
+
+
+def test_numbers_one_row_off_their_labels_are_put_back_by_the_identities():
+    assert bp.identities(PLAN) == [] and bp.realigned(PLAN) == (PLAN, None)
+    up = _shifted(1, 8, -1)                  # 2023-01 state budget: «15. Трансферты» carries the net lending … VI is empty
+    assert up["EXP.15"] == 1075.0 and "NON_OIL_DEFICIT" not in up and bp.identities(up)
+    fixed, how = bp.realigned(up)
+    assert fixed == PLAN and "stand one row above their labels" in how and "EXP.15 … DEFICIT" in how
+    part = _shifted(1, 3, -1)                # 2025-11: only the lending lines
+    assert bp.realigned(part)[0] == PLAN
+    rep = {**PLAN, "EXP.15": 5000.0, "EXPENDITURE": 36000.0}
+    rep = {k: v for k, v in rep.items() if k != "FIN_SALES"} | {"FIN_BALANCE": 601.0, "DEFICIT": -5676.0}
+    down = _shifted(0, 5, 1, rep)            # 2023-07 republican budget: the numbers stand one row below
+    assert "EXP.15" not in down and down["NET_LENDING"] == 5000.0
+    fixed, how = bp.realigned(down)
+    assert fixed == rep and "stand one row below their labels" in how
+
+
+def test_a_plan_no_shift_explains_is_left_as_printed_with_a_note():
+    blank = {k: v for k, v in PLAN.items() if k != "FIN_ACQUISITION"}        # 2022-02: the acquisition is not printed
+    fixed, how = bp.realigned(blank)
+    assert fixed == blank and "FIN_BALANCE 590.0 != -11.0" in how and "left as printed" in how
+    wrong = {**PLAN, "DEFICIT": -1.0}
+    assert bp.realigned(wrong)[0] == wrong
+    groups = {f"EXP.{g:02d}": 3000.0 for g in range(1, 13)}
+    assert bp.identities({**PLAN, **groups}) == []
+    assert bp.identities({**PLAN, **groups, "EXP.13": 5.0}) == ["EXPENDITURE 36000.0 != the sum of its groups 36005.0"]
 
 
 def test_notes_on_a_revenue_mismatch_an_unknown_line_and_another_year():
@@ -190,3 +298,21 @@ def test_processed_plan_agrees_with_the_scalar_plan_series():
         common = sorted(set(plan) & set(old))
         assert len(common) >= 10
         assert [m for m in common if abs(plan[m] - old[m]) > 0.01] == []
+
+
+# Editions whose printed plan does not satisfy the identities and that no shift explains.
+AS_PRINTED = {("2021-07-01", "REP"), ("2022-02-01", "STATE"), ("2022-02-01", "REP"), ("2022-03-01", "STATE"), ("2022-03-01", "REP")}
+
+
+@pytest.mark.skipif(not PROCESSED.exists(), reason="BUDGET_PLAN_BY_EDITION not loaded yet")
+def test_processed_plan_satisfies_the_identities():
+    plans: dict[tuple[str, str], dict[str, float]] = {}
+    with PROCESSED.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            budget, code = r["item_code"].split(".", 1)
+            plans.setdefault((r["date"], budget), {})[code] = float(r["value"])
+    assert len(plans) >= 328 and ("2014-10-01", "STATE") in plans
+    assert {k for k, v in plans.items() if bp.identities(v)} == AS_PRINTED
+    assert plans[("2025-12-01", "STATE")]["NET_LENDING"] == pytest.approx(349337.4897)       # printed on «15. Трансферты»
+    assert "EXP.15" not in plans[("2025-12-01", "STATE")]
+    assert plans[("2022-03-01", "STATE")]["PIT"] == pytest.approx(1165738.3002)              # Kazakh label only

@@ -31,11 +31,22 @@ An item is absent in an edition that does not print its line; items that are zer
 edition are dropped.
 
 Checks, per edition:
-  * hard: in each budget's block the plan, the execution and the percentage follow one another,
+  * hard (see the exception below): in each budget's block the plan, the execution and the percentage follow one another,
     and execution / plan * 100 equals the printed percentage on both «I. ДОХОДЫ» and «II. ЗАТРАТЫ»
     (0.11 points). This is what tells the plan column from its neighbours whatever the layout. A
-    budget that fails is left out of its edition with a note in archive mode (the state budget of
-    the 2014-10 edition: 76.3 % computed, 78.0 % printed on «II. ЗАТРАТЫ»); the regular run stops;
+    budget that fails is left out of its edition with a note in archive mode; the regular run stops;
+  * the exception: a block whose header names the budget, where the percentage fits on
+    «I. ДОХОДЫ» but not on «II. ЗАТРАТЫ», is read all the same when the plans of the functional
+    groups add up to the plan of «II. ЗАТРАТЫ» (1 mln, at least 10 groups) -- the sheet confirms the
+    plan, the misprint is in the percentage (the state budget of the 2014-10 edition: 78.0 %
+    printed, 76.3 % computed). Noted per edition;
+  * the identities of each budget's plan (identities()): expenditure = the sum of its functional
+    groups, net lending = loans - repayments, balance on financial assets = acquisition - sales,
+    deficit = revenue - expenditure - net lending - that balance (1 mln). In a dozen editions the
+    numbers of the lines from «15. Трансферты» down stand one row off their labels in one budget's
+    columns; realigned() puts them back when exactly one shift satisfies all the identities, and
+    notes it. A plan no shift explains stays as printed with a note (2022-02 and 2022-03: the
+    acquisition of financial assets is not printed; 2021-07: no republican deficit);
   * warning: the republican execution of «I. ДОХОДЫ» equals «ДОХОДЫ» of «табл 8 (дох)», the state
     one «ДОХОДЫ» of «табл 4», in the same edition (1 mln);
   * warning: a line of the sheet no pattern knows; a plan column headed with another year than
@@ -61,14 +72,18 @@ BUDGETS = {"STATE": ("государственный бюджет", "Госуд�
            "REP": ("республиканский бюджет", "Республиканский бюджет")}
 PCT_TOLERANCE = 0.11        # percentage points
 CHECK_TOLERANCE = 1.0       # million KZT
+MIN_GROUPS = 10             # functional groups needed to confirm a plan of «II. ЗАТРАТЫ» by their sum
 
 _SEC = r"^[ivxіх]+\.?\s*"   # «I.», «II.» … in Latin or Cyrillic letters
-LINES = [                   # (item, pattern on the normalised Russian label, name); the first match wins
+# Four lines carry only their Kazakh label in the 2021-10 and 2022-03 editions (the Russian cell is
+# empty), so those labels are patterns too. Kazakh letters are matched with their look-alikes
+# (і/i, қ/к, ә/ə/а): the bulletins mix them.
+LINES = [                   # (item, pattern on the normalised label, name); the first match wins
     ("REVENUE", _SEC + r"доходы", "доходы"),
     ("TAX", r"^налоговые поступления", "налоговые поступления"),
     ("CIT", r"^корпоративный подоходный налог", "корпоративный подоходный налог"),
-    ("PIT", r"^индивидуальный подоходный налог", "индивидуальный подоходный налог"),
-    ("SOCIAL_TAX", r"^социальный налог", "социальный налог"),
+    ("PIT", r"^(индивидуальный подоходный налог|жеке табыс салы[ғг]ы)", "индивидуальный подоходный налог"),
+    ("SOCIAL_TAX", r"^(социальный налог|[әəа]леуметт[іi]к салы[қк])", "социальный налог"),
     ("VAT", r"^[нh]алог на добавленную стоимость", "налог на добавленную стоимость"),     # «hалог» in the 2025-12 and 2026-01 editions
     ("EXCISE", r"^акцизы", "акцизы"),
     ("NONTAX", r"^неналоговые поступления", "неналоговые поступления"),
@@ -80,11 +95,12 @@ LINES = [                   # (item, pattern on the normalised Russian label, na
     ("LOANS", r"^бюджетные кредиты", "бюджетные кредиты"),
     ("LOAN_REPAYMENT", r"^погашение бюджетных кредитов", "погашение бюджетных кредитов"),
     ("FIN_BALANCE", _SEC + r"сальдо по операциям с финансовыми активами", "сальдо по операциям с финансовыми активами"),
-    ("FIN_ACQUISITION", r"^приобретение финансовых активов", "приобретение финансовых активов"),
-    ("FIN_SALES", r"^поступлени[ея] от продажи финансовых активов", "поступления от продажи финансовых активов государства"),
+    ("FIN_ACQUISITION", r"^(приобретение финансовых активов|[қк]аржылы[қк] активтерд[іi] сатып алу)", "приобретение финансовых активов"),
+    ("FIN_SALES", r"^(поступлени[ея] от продажи финансовых активов|мемлекетт[іi][ңн] [қк]аржы активтер[іi]н сатудан т[үу]сет[іi]н т[үу]с[іi]мдер)", "поступления от продажи финансовых активов государства"),
     ("NON_OIL_DEFICIT", _SEC + r"ненефтяной дефицит", "ненефтяной дефицит (профицит)"),
     ("DEFICIT", _SEC + r"дефицит", "дефицит (профицит)"),
 ]
+TAIL = ["EXP.15", "NET_LENDING", "LOANS", "LOAN_REPAYMENT", "FIN_BALANCE", "FIN_ACQUISITION", "FIN_SALES", "DEFICIT", "NON_OIL_DEFICIT"]   # the order of the sheet
 SECTIONS = {"REVENUE", "EXPENDITURE", "NET_LENDING", "FIN_BALANCE", "DEFICIT", "NON_OIL_DEFICIT"}
 EXP_GROUPS = {
     1: "государственные услуги общего характера", 2: "оборона",
@@ -98,6 +114,11 @@ EXP_GROUPS = {
 }
 _GROUP_RE = re.compile(r"^(\d{1,2})\.\s*[а-я]")
 _YEAR_RE = re.compile(r"\b(20\d{2})\b")
+
+
+def _num(cell) -> float | None:
+    """qf.num, with a cell of blanks only read as empty (qf.num raises on it)."""
+    return None if isinstance(cell, str) and not cell.strip() else qf.num(cell)
 
 
 def item_names() -> dict[str, str]:
@@ -134,18 +155,27 @@ def table_lines(rows: list[list]) -> tuple[dict[str, list], list[str]]:
             continue
         label = minfin._row_label(r)
         n = qf.norm(label)
-        if not re.search(r"[а-я]", n):
+        if not re.search(r"[а-яіқңғүұһәө]", n):
             continue                                         # the row of column numbers
         code = next((c for c, rx, _ in LINES if re.match(rx, n)), None)
         if code is None and in_expenditure and (m := _GROUP_RE.match(n)) and int(m.group(1)) in EXP_GROUPS:
             code = f"EXP.{int(m.group(1)):02d}"
         if code is None:
-            if any(qf.num(c) is not None for c in r):
+            if any(_num(c) is not None for c in r):
                 unknown.append(" ".join(label.split())[:80])
             continue
         if code in SECTIONS:
             in_expenditure = code == "EXPENDITURE"
-        out.setdefault(code, r)
+        if code == "FIN_ACQUISITION" and code in out and "FIN_SALES" not in out:
+            # the 2021-10 edition: «Қаржылық активтерді сатып алу», then «Приобретение финансовых
+            # активов» on the line of the sales -- the second label is the misprint
+            unknown.append(f"{' '.join(label.split())[:60]} (a second line of FIN_ACQUISITION, read as FIN_SALES)")
+            code = "FIN_SALES"
+        if code in out:                                      # the first line wins; a second one with other numbers is reported
+            if [_num(c) for c in r] != [_num(c) for c in out[code]]:
+                unknown.append(f"{' '.join(label.split())[:60]} (a second line of {code}, not read)")
+            continue
+        out[code] = r
     return out, unknown
 
 
@@ -167,7 +197,7 @@ def _pct_ok(row: list, c: int) -> bool:
     """Plan, execution and the percentage of the plan in columns c, c+1, c+2 of `row`."""
     if c < 0 or c + 2 >= len(row):
         return False
-    plan, done, pct = (qf.num(row[c + k]) for k in range(3))
+    plan, done, pct = (_num(row[c + k]) for k in range(3))
     if plan is None or done is None or pct is None or plan <= 0:
         return False
     return abs(done / plan * 100 - pct) <= PCT_TOLERANCE or abs(done / plan - pct) <= PCT_TOLERANCE / 100
@@ -180,6 +210,85 @@ def plan_column(lines: dict[str, list], start: int, end: int) -> int | None:
     if rev is None or exp is None:
         return None
     return next((c for c in range(start, end) if _pct_ok(rev, c) and _pct_ok(exp, c)), None)
+
+
+def misprinted_percentage(lines: dict[str, list], c: int) -> str | None:
+    """A note when column c is the plan although the printed percentage of «II. ЗАТРАТЫ» does not
+    follow from it, else None. It is the plan when the percentage fits on «I. ДОХОДЫ» and the plans
+    of the functional groups in the same column add up to the plan of «II. ЗАТРАТЫ» (1 mln): then
+    the plan is confirmed by the sheet itself and the misprint is in the percentage (the state
+    budget of the 2014-10 edition: 78.0 % printed, 76.3 % computed)."""
+    rev, exp = lines["REVENUE"], lines["EXPENDITURE"]
+    if not _pct_ok(rev, c) or c + 2 >= len(exp):
+        return None
+    plan, done, pct = (_num(exp[c + k]) for k in range(3))
+    groups = [v for code, row in lines.items() if code.startswith("EXP.") and c < len(row) and (v := _num(row[c])) is not None]
+    if plan is None or done is None or pct is None or plan <= 0 or len(groups) < MIN_GROUPS:
+        return None
+    if abs(sum(groups) - plan) > CHECK_TOLERANCE:
+        return None
+    shown = pct if pct > 1.5 else pct * 100
+    return (f"the printed percentage of «II. ЗАТРАТЫ» {shown:.1f} does not follow from execution {done:.1f} / plan {plan:.1f} = "
+            f"{done / plan * 100:.1f}; the plan is taken: the percentage fits on «I. ДОХОДЫ» and the plans of the "
+            f"{len(groups)} functional groups add up to it")
+
+
+def identities(v: dict[str, float]) -> list[str]:
+    """The accounting identities of one budget's plan that do not hold (1 mln): expenditure = the
+    sum of its functional groups (when at least 10 are printed); net lending = loans - repayments;
+    balance on financial assets = acquisition - sales; deficit = revenue - expenditure - net
+    lending - balance on financial assets. A total that is absent while its terms are printed fails."""
+    out = []
+    groups = [x for code, x in v.items() if code.startswith("EXP.")]
+    if "EXPENDITURE" in v and len(groups) >= MIN_GROUPS and abs(sum(groups) - v["EXPENDITURE"]) > CHECK_TOLERANCE:
+        out.append(f"EXPENDITURE {v['EXPENDITURE']:.1f} != the sum of its groups {sum(groups):.1f}")
+    for total, plus, minus in (("NET_LENDING", ("LOANS",), ("LOAN_REPAYMENT",)),
+                               ("FIN_BALANCE", ("FIN_ACQUISITION",), ("FIN_SALES",)),
+                               ("DEFICIT", ("REVENUE",), ("EXPENDITURE", "NET_LENDING", "FIN_BALANCE"))):
+        if total not in v:
+            if total == "DEFICIT" or any(k in v for k in plus + minus):
+                out.append(f"{total} absent")
+            continue
+        got = sum(v.get(k, 0.0) for k in plus) - sum(v.get(k, 0.0) for k in minus)
+        if abs(got - v[total]) > CHECK_TOLERANCE:
+            out.append(f"{total} {v[total]:.1f} != {got:.1f}")
+    return out
+
+
+def realigned(v: dict[str, float]) -> tuple[dict[str, float], str | None]:
+    """(values, note). In a dozen editions (the state budget of 2021-07 … 2021-09, 2023-01 … 2023-06,
+    2024-02, 2025-11, 2025-12; the republican one of 2023-07) the numbers of some lines from
+    «15. Трансферты» down stand one row above or below their labels: a cell was left out of, or put
+    into, one budget's columns. The identities show it and tell where. When they do not hold, every
+    shift of a run of consecutive lines of TAIL by one row into an empty neighbour is tried; if
+    exactly one result satisfies all the identities, it is taken and noted. Otherwise the values
+    stay as printed and the failing identities are noted."""
+    broken = identities(v)
+    if not broken:
+        return v, None
+    vals = [v.get(code) for code in TAIL]
+    found: dict[tuple, tuple[int, int, int]] = {}
+    for a in range(len(TAIL)):
+        for b in range(a, len(TAIL)):
+            if any(x is None for x in vals[a:b + 1]):
+                continue
+            for step in (1, -1):                         # +1: the numbers stand one row above their labels
+                empty = b + 1 if step == 1 else a - 1
+                if not 0 <= empty < len(TAIL) or vals[empty] is not None:
+                    continue
+                new = list(vals)
+                new[a:b + 1] = [None] * (b - a + 1)
+                for k in range(a, b + 1):
+                    new[k + step] = vals[k]
+                cand = {**{c: x for c, x in v.items() if c not in TAIL}, **{c: x for c, x in zip(TAIL, new) if x is not None}}
+                if not identities(cand):
+                    found.setdefault(tuple(new), (a, b, step))
+    if len(found) != 1:
+        return v, f"the plan as printed breaks the identities ({'; '.join(broken)}); {len(found)} re-alignments fit, left as printed"
+    new, (a, b, step) = next(iter(found.items()))
+    out = {**{c: x for c, x in v.items() if c not in TAIL}, **{c: x for c, x in zip(TAIL, new) if x is not None}}
+    return out, (f"the numbers printed on {TAIL[a]} … {TAIL[b]} stand one row {'above' if step == 1 else 'below'} their labels "
+                 f"and are read as {TAIL[a + step]} … {TAIL[b + step]}: only so the identities hold (as printed: {'; '.join(broken)})")
 
 
 def _label_col(row: list) -> int:
@@ -195,7 +304,7 @@ def _total(rows: list[list] | None, label: str = "доходы") -> float | None
     """The last number of the row labelled exactly `label` («ДОХОДЫ» of the receipts tables)."""
     for r in rows or []:
         if r and qf.norm(minfin._row_label(r)) == label:
-            vals = [v for c in r if (v := qf.num(c)) is not None]
+            vals = [v for c in r if (v := _num(c)) is not None]
             return vals[-1] if vals else None
     return None
 
@@ -229,16 +338,20 @@ def edition_records(sheets: dict[str, list[list]], strict: bool = True) -> tuple
         order = sorted(blocks, key=blocks.get)
         bounds = {order[0]: (blocks[order[0]], blocks[order[1]]), order[1]: (blocks[order[1]], end)}
         cols = {b: plan_column(lines, *bounds[b]) for b in BUDGETS}
+        for b in BUDGETS:
+            if cols[b] is None and (why := misprinted_percentage(lines, blocks[b])):
+                cols[b] = blocks[b]
+                notes.append(f"{d} {b}: {why}")
     else:
         notes.append(f"{d}: no header naming the two budgets; columns taken by the percentages, the first block as the state budget")
         cols["STATE"] = plan_column(lines, 0, end)
         cols["REP"] = plan_column(lines, cols["STATE"] + 3, end) if cols["STATE"] is not None else None
     missing = [b for b in BUDGETS if cols.get(b) is None]
     if missing:
-        numbers = [round(v, 1) if (v := qf.num(c)) is not None else None for c in lines["REVENUE"][:end]]
+        numbers = [round(v, 1) if (v := _num(c)) is not None else None for c in lines["REVENUE"][:end]]
         problem = (f"{d} edition: plan, execution and percentage not found for {missing} "
                    f"(blocks {blocks or 'not named'}); «I. ДОХОДЫ»: {numbers}; «II. ЗАТРАТЫ»: "
-                   f"{[round(v, 1) if (v := qf.num(c)) is not None else None for c in lines['EXPENDITURE'][:end]]}")
+                   f"{[round(v, 1) if (v := _num(c)) is not None else None for c in lines['EXPENDITURE'][:end]]}")
         if strict or len(missing) == len(BUDGETS):
             raise validation.StructuralChangeError(f"minfin_budget_plan: {problem}")
         notes.append(f"{missing[0]} left out: {problem}")
@@ -252,16 +365,17 @@ def edition_records(sheets: dict[str, list[list]], strict: bool = True) -> tuple
         headed = _YEAR_RE.findall(_header(rows, col))
         if headed and str(year) not in headed:
             notes.append(f"{d} {b}: the plan column is headed {', '.join(sorted(set(headed)))}, the edition is of {year}")
-        for code, row in lines.items():
-            v = qf.num(row[col]) if col < len(row) else None
-            if v is not None:
-                records.append({"date": d, "region": dims.NATIONAL, "item_code": f"{b}.{code}",
-                                "item_name": ITEM_NAMES[f"{b}.{code}"], "value": v})
+        v = {code: x for code, row in lines.items() if col < len(row) and (x := _num(row[col])) is not None}
+        v, how = realigned(v)
+        if how:
+            notes.append(f"{d} {b}: {how}")
+        records += [{"date": d, "region": dims.NATIONAL, "item_code": f"{b}.{code}",
+                     "item_name": ITEM_NAMES[f"{b}.{code}"], "value": x} for code, x in v.items()]
     for b, key, table in (("REP", TABLE8_REVENUE, "табл 8 (дох)"), ("STATE", TABLE4, "табл 4")):
         if b not in cols:
             continue
         other = _total(next((r for n, r in sheets.items() if minfin._sheet_key(n) == key), None))
-        done = qf.num(lines["REVENUE"][cols[b] + 1])
+        done = _num(lines["REVENUE"][cols[b] + 1])
         if other is not None and done is not None and abs(other - done) > CHECK_TOLERANCE:
             notes.append(f"{d} {b}: execution of «I. ДОХОДЫ» {done:.1f} in «табл 2», «ДОХОДЫ» {other:.1f} in «{table}»")
     notes += [f"{d}: line not recognised: {u}" for u in unknown]

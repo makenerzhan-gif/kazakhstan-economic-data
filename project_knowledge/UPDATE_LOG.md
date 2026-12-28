@@ -1031,3 +1031,46 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
 - **Tests.** tests/test_minfin_budget_plan.py, 9 passed. Whole suite on Windows: the same 9 tests fail with and
   without the change (X13 binary, fork).
 
+
+
+## 2026-12-28 — BUDGET_PLAN_BY_EDITION: numbers one row off their labels, Kazakh-only labels, the 2014-10 state budget (user: «Как исправить недостатки плана бюджета?», «Да, сделай PR»)
+
+- **Why.** Asked to close the gaps of the dataset (four lines with a Kazakh label only; the state budget of 2014-10
+  left out). Checking the accounting identities of each edition's plan while doing so showed a larger fault: in 11
+  edition-budgets the numbers of the lines from «15. Трансферты» down stand one row above or below their labels in
+  one budget's columns, so the plan was stored on the wrong items (net lending as transfers, loans as net lending,
+  the deficit as sales of financial assets). 58 stored values were wrong, 11 items were present that the edition
+  does not print.
+- **What.** `scripts/fetchers/minfin_budget_plan.py`:
+  - `identities()`: expenditure = the sum of its functional groups (when at least 10 are printed); net lending =
+    loans - repayments; balance on financial assets = acquisition - sales; deficit = revenue - expenditure - net
+    lending - that balance; 1 mln.
+  - `realigned()`: when the identities fail, every one-row shift of a run of consecutive lines of «15. Трансферты» …
+    «VI. Ненефтяной дефицит» into an empty neighbour is tried; if exactly one result satisfies all the identities it
+    is taken and noted, otherwise the plan stays as printed with a note. Re-aligned: the state budget of 2021-07,
+    2021-08, 2021-09, 2023-01, 2023-02, 2023-04, 2023-06, 2024-02, 2025-11, 2025-12 (numbers one row above their
+    labels) and the republican budget of 2023-07 (one row below).
+  - Kazakh labels of individual income tax, social tax, acquisition and sale of financial assets are patterns
+    (2022-03: STATE.PIT, STATE.SOCIAL_TAX, STATE.FIN_SALES now read).
+  - 2021-10: «Қаржылық активтерді сатып алу», then a second line labelled «Приобретение финансовых активов» on the
+    line of the sales. The second is read as FIN_SALES (state: 176 511.7 - 880.6 = the balance 175 631.1); the
+    republican acquisition, printed on that second line, is put back by the identity.
+  - 2014-10, state budget: 78.0 % printed on «II. ЗАТРАТЫ», 76.3 % from 6 229 043.9 / 8 168 988.4. A block named in
+    the header is read when the percentage fits on «I. ДОХОДЫ» and the plans of the functional groups add up to the
+    plan of «II. ЗАТРАТЫ» (14 groups do): the misprint is in the percentage. Any other mismatch is refused as before.
+  - A cell of blanks is read as empty (`qf.num` raises on it).
+- **Data.** `backfill-bulletins.yml` on the branch, `datasets=BUDGET_PLAN_BY_EDITION yearly=2013-2018` (run
+  52215283741): 10 443 rows (10 407 before); against main 47 values added, 11 removed, 58 changed, all in the
+  editions named above; `metadata/revisions/budget_plan_by_edition_revisions.jsonl` lists the 58. The state budget
+  now has 164 editions.
+- **Still as printed, identities not holding (5 of 328 edition-budgets).** 2022-02 and 2022-03, both budgets: the
+  acquisition of financial assets is not printed (the balance and the sales are); 2021-07, republican budget: the
+  deficit is not printed. Not derived from the identities: a stored value is a printed one.
+- **Not done.** 2020-04 and 2026-04 (no edition; the plan changed between March and May, so not carried over) and
+  the initially approved plan need other sources (the monthly execution report on gov.kz, the budget laws); neither
+  was checked from the pipeline.
+- **Not in this branch.** `data/unified/macro_dims_long.csv.gz`, `metadata/dims_content_dates.json` and
+  `reports/backfill_minfin_bulletins.md` are as on main; the next regular run rebuilds the unified file.
+- **Tests.** tests/test_minfin_budget_plan.py: 16 passed (parser: Kazakh labels, the confirmed misprint and its three
+  refusals, the second acquisition line, shifts up, down and partial, a plan no shift explains; data: the identities
+  hold in every edition but the five). Whole suite: 1181 passed.
