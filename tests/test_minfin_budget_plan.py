@@ -298,3 +298,21 @@ def test_processed_plan_agrees_with_the_scalar_plan_series():
         common = sorted(set(plan) & set(old))
         assert len(common) >= 10
         assert [m for m in common if abs(plan[m] - old[m]) > 0.01] == []
+
+
+# Editions whose printed plan does not satisfy the identities and that no shift explains.
+AS_PRINTED = {("2021-07-01", "REP"), ("2022-02-01", "STATE"), ("2022-02-01", "REP"), ("2022-03-01", "STATE"), ("2022-03-01", "REP")}
+
+
+@pytest.mark.skipif(not PROCESSED.exists(), reason="BUDGET_PLAN_BY_EDITION not loaded yet")
+def test_processed_plan_satisfies_the_identities():
+    plans: dict[tuple[str, str], dict[str, float]] = {}
+    with PROCESSED.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            budget, code = r["item_code"].split(".", 1)
+            plans.setdefault((r["date"], budget), {})[code] = float(r["value"])
+    assert len(plans) >= 328 and ("2014-10-01", "STATE") in plans
+    assert {k for k, v in plans.items() if bp.identities(v)} == AS_PRINTED
+    assert plans[("2025-12-01", "STATE")]["NET_LENDING"] == pytest.approx(349337.4897)       # printed on «15. Трансферты»
+    assert "EXP.15" not in plans[("2025-12-01", "STATE")]
+    assert plans[("2022-03-01", "STATE")]["PIT"] == pytest.approx(1165738.3002)              # Kazakh label only
