@@ -272,6 +272,17 @@ def fetch_regional(ds: dict) -> tuple[list[dict], dict]:
     if unknown:
         where = "the dataset's region_terms" if region_terms else "dictionaries/regions.csv"
         _structural(ds, f"region nodes matching no entry of {where}: {sorted(unknown)}")
+    # An item with stored history that comes back with nothing at all is never a quiet warning: on
+    # 2026-12-28 Taldau answered TOTAL of INVESTMENT_BY_SOURCE_BY_REGION with an empty tree, one item
+    # of eight was under the 20 % threshold below, and the dataset was written without its 462 TOTAL
+    # observations. (A code missing in one segment but read from another still has records.)
+    got = {k[2] for k in out}
+    lost = sorted({c for c in missing if c not in got} & {r["item_code"] for r in dims.load_processed(ds["id"])})
+    if lost:
+        if all(c in empty for c in lost):
+            raise RuntimeError(f"taldau.stat.gov.kz answered with an empty tree for {lost}, which have stored history "
+                               f"(also after {EMPTY_ANSWER_RETRIES} retries) -- an outage, not a change of the index")
+        _structural(ds, f"no national node for {lost}, which have stored history")
     if len(missing) > len(ds["items"]) * len(variants) * len(segments) * 0.2:
         if empty and len(empty) == len(missing):
             # every miss was an empty tree, not a tree without the node: Taldau did not answer

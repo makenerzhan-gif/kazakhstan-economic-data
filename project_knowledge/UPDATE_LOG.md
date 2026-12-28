@@ -1074,3 +1074,22 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
 - **Tests.** tests/test_minfin_budget_plan.py: 16 passed (parser: Kazakh labels, the confirmed misprint and its three
   refusals, the second acquisition line, shifts up, down and partial, a plan no shift explains; data: the identities
   hold in every edition but the five). Whole suite: 1181 passed.
+
+## 2026-12-28 — run 141 dropped TOTAL of INVESTMENT_BY_SOURCE_BY_REGION; the loader now refuses that (user: «Да»)
+
+- **What happened.** Run 141 (52208989377, manual, success, data commit 3d259088a, 1 h 23 min; 63 datasets failed,
+  NBK host down and Taldau outages). Taldau answered the item TOTAL of index 701827 with an empty tree, also after
+  the two retries. `taldau_dims.fetch_regional` treats missing items as an outage or a structural change only above
+  20 % of the items; one of eight is 12.5 %, so the dataset was written "ok" with a warning and without its 462
+  TOTAL observations (2000-12-31 … 2025-12-31, the country and 21 regions). The history guard reported it in issue
+  #99 after the fact. No other dataset lost stored observations in that run.
+- **Data.** `data/processed/dims/investment_by_source_by_region.csv` restored from d9290cde2 (the commit before the
+  run): the run changed nothing else in the file. The unified file is rebuilt by the next regular run.
+- **Loader.** An item that has stored history and comes back with no record at all now fails the dataset whatever
+  the share: RuntimeError (outage, previous data kept) when its tree was empty, StructuralChangeError when the tree
+  had no national node. An item with no stored history stays a warning, and a code missing in one segment but read
+  from another is not lost.
+- **Tests.** tests/test_taldau_empty_answers.py: 7 passed (one item of eight: a warning without history, an outage
+  with it, a structural change when the node is gone; the TOTAL is in the processed file).
+- **Also in run 141, not acted on.** OIL_PRODUCTION 2025-07 … 2025-11 went back to the values held before
+  2026-12-26 (8 034.7 -> 8 007.4 for 2025-10): Taldau has served two versions of these months within two days.
