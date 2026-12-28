@@ -548,32 +548,32 @@
   "sha": "1a1e7a2bac5a9a51"
  },
  "EXCHANGE_RATE": {
-  "changed": "2026-12-26",
-  "sha": "23d3b89d84c2ff34"
+  "changed": "2026-12-28",
+  "sha": "07126b5f911b66cf"
  },
  "EXCHANGE_RATE_AVG": {
   "changed": "2026-12-04",
   "sha": "9fda20e06bd1f2d3"
  },
  "EXCHANGE_RATE_CNY": {
-  "changed": "2026-12-26",
-  "sha": "271b793f9dc9e125"
+  "changed": "2026-12-28",
+  "sha": "205007692ae30324"
  },
  "EXCHANGE_RATE_CNY_KASE": {
   "changed": "2026-11-30",
   "sha": "19978e072caa6dfb"
  },
  "EXCHANGE_RATE_EUR": {
-  "changed": "2026-12-26",
-  "sha": "4e2b4d484192251a"
+  "changed": "2026-12-28",
+  "sha": "040f5bb0efab178a"
  },
  "EXCHANGE_RATE_EUR_OTC": {
   "changed": "2026-12-11",
   "sha": "4fe0eef33847007f"
  },
  "EXCHANGE_RATE_RUB": {
-  "changed": "2026-12-26",
-  "sha": "ed9df399a8fd0b8f"
+  "changed": "2026-12-28",
+  "sha": "3316ff79cc22d6b2"
  },
  "EXCHANGE_RATE_RUB_OTC": {
   "changed": "2026-12-11",
@@ -1876,12 +1876,12 @@
   "sha": "764f55967b56f585"
  },
  "OIL_PRODUCTION": {
-  "changed": "2026-12-26",
-  "sha": "df0be2a6c322eb97"
+  "changed": "2026-12-28",
+  "sha": "9fefc33ef8a99a1c"
  },
  "OIL_PRODUCTION_ANNUAL": {
-  "changed": "2026-12-26",
-  "sha": "5764db668c969f17"
+  "changed": "2026-12-28",
+  "sha": "8b9432d2a199e08f"
  },
  "OIL_PRODUCTION_EI": {
   "changed": "2026-12-04",
