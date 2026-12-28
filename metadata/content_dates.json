@@ -1068,28 +1068,28 @@
   "sha": "48e0c6d2db2678ea"
  },
  "GS_YIELD_10Y": {
-  "changed": "2026-12-26",
-  "sha": "e177f564659a12e9"
+  "changed": "2026-12-28",
+  "sha": "5feb6ad415049a4f"
  },
  "GS_YIELD_1Y": {
-  "changed": "2026-12-26",
-  "sha": "1dab4249316a9384"
+  "changed": "2026-12-28",
+  "sha": "54962e7689cb900f"
  },
  "GS_YIELD_2Y": {
-  "changed": "2026-12-26",
-  "sha": "8a561773c7309b1a"
+  "changed": "2026-12-28",
+  "sha": "4a1d7ec70d64df33"
  },
  "GS_YIELD_3M": {
-  "changed": "2026-12-26",
-  "sha": "f6ecbc6e6461b531"
+  "changed": "2026-12-28",
+  "sha": "f861b9a01321988c"
  },
  "GS_YIELD_5Y": {
-  "changed": "2026-12-26",
-  "sha": "da78ab0346f39036"
+  "changed": "2026-12-28",
+  "sha": "ba3f91d3273e2f0b"
  },
  "GS_YIELD_6M": {
-  "changed": "2026-12-26",
-  "sha": "c17cd8ee5c250ea8"
+  "changed": "2026-12-28",
+  "sha": "2a8200a8d0650017"
  },
  "GVA_MINING_OIL": {
   "changed": "2026-12-04",
@@ -1496,12 +1496,12 @@
   "sha": "4a5098d734844ae6"
  },
  "KZ_EUROBOND_SPREAD": {
-  "changed": "2026-12-26",
-  "sha": "ad8bcdb3e970eb92"
+  "changed": "2026-12-28",
+  "sha": "fe90ae548406a1ec"
  },
  "KZ_EUROBOND_YIELD": {
-  "changed": "2026-12-26",
-  "sha": "48c3ebc833f6130a"
+  "changed": "2026-12-28",
+  "sha": "7ec4ecf408643671"
  },
  "LABOR_FORCE": {
   "changed": "2026-12-04",
@@ -2376,8 +2376,8 @@
   "sha": "c01bc0b935e107d1"
  },
  "SWAP_1D": {
-  "changed": "2026-12-26",
-  "sha": "f33afeade4ceced2"
+  "changed": "2026-12-28",
+  "sha": "e457a54d0c9a5e1c"
  },
  "TAXES_ON_PRODUCTS": {
   "changed": "2026-12-04",
@@ -2396,8 +2396,8 @@
   "sha": "fef95622595c1982"
  },
  "TONIA": {
-  "changed": "2026-12-26",
-  "sha": "f111e11c7fed6f86"
+  "changed": "2026-12-28",
+  "sha": "c971d1084787e9e3"
  },
  "TOTAL_CONSUMPTION_EXPENDITURE": {
   "changed": "2026-12-19",

@@ -33,7 +33,7 @@
  },
  "BUDGET_PLAN_BY_EDITION": {
   "changed": "2026-12-28",
-  "sha": "9bb4e8204e8a6216"
+  "sha": "5ea98d496dc5e76d"
  },
  "BUDGET_RECEIPTS_BY_CODE_YTD": {
   "changed": "2026-12-03",
@@ -208,16 +208,16 @@
   "sha": "6a6305e5c16a7845"
  },
  "EUROBOND_PRICE_BY_ISSUE": {
-  "changed": "2026-12-26",
-  "sha": "7a5c328cc2892bf5"
+  "changed": "2026-12-28",
+  "sha": "d21a4de18b600f15"
  },
  "EUROBOND_SPREAD_BY_ISSUE": {
-  "changed": "2026-12-26",
-  "sha": "36b68632e5797b74"
+  "changed": "2026-12-28",
+  "sha": "0185cdf30b69551a"
  },
  "EUROBOND_YTM_BY_ISSUE": {
-  "changed": "2026-12-26",
-  "sha": "1e7daec4ae01115e"
+  "changed": "2026-12-28",
+  "sha": "56618f27c8d4cec6"
  },
  "EXCHANGE_RATES_OFFICIAL_MONTHLY": {
   "changed": "2026-12-28",
@@ -685,7 +685,7 @@
  },
  "INVESTMENT_BY_SOURCE_BY_REGION": {
   "changed": "2026-12-28",
-  "sha": "ccd28f00c3e790e4"
+  "sha": "18e2cff3d0ee9b32"
  },
  "INVESTMENT_BY_SOURCE_BY_REGION_YTD": {
   "changed": "2026-12-03",
@@ -704,8 +704,8 @@
   "sha": "eb1ce88a2e40a07f"
  },
  "KASE_INDICES": {
-  "changed": "2026-12-26",
-  "sha": "c479e492f96bee04"
+  "changed": "2026-12-28",
+  "sha": "d5cd754e843bbd5d"
  },
  "KEI_MONTHLY": {
   "changed": "2026-12-19",
@@ -824,8 +824,8 @@
   "sha": "dffc2f280cf3a7a3"
  },
  "MONETARY_CONDITIONS": {
-  "changed": "2026-12-26",
-  "sha": "02c88ecb47cdd520"
+  "changed": "2026-12-28",
+  "sha": "0ce0c6fcc847dbdd"
  },
  "MONEY_MULTIPLIER": {
   "changed": "2026-12-19",
@@ -840,8 +840,8 @@
   "sha": "190dd54539e3003e"
  },
  "NBK_DEPOSIT_AUCTIONS": {
-  "changed": "2026-12-26",
-  "sha": "6e09cd374b4742b8"
+  "changed": "2026-12-28",
+  "sha": "f0a1f811279c7e87"
  },
  "NBK_FORECAST_ROUNDS": {
   "changed": "2026-12-03",
@@ -856,8 +856,8 @@
   "sha": "6c4abaa0dc52fdbd"
  },
  "NBK_OPEN_POSITION": {
-  "changed": "2026-12-26",
-  "sha": "53879f87a58ea591"
+  "changed": "2026-12-28",
+  "sha": "dd62a3aa16db1810"
  },
  "NBK_SURVEY_HISTORY": {
   "changed": "2026-12-09",
@@ -1304,7 +1304,7 @@
   "sha": "30b8abe33b055fc4"
  },
  "YIELD_CURVE_SPREADS": {
-  "changed": "2026-12-26",
-  "sha": "62aad11d6a09caca"
+  "changed": "2026-12-28",
+  "sha": "6231d7ffdb6effff"
  }
 }

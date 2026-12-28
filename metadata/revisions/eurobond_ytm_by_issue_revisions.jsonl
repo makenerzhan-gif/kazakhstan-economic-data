@@ -279,3 +279,12 @@
 {"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS2050933626", "old_value": 4.25, "new_value": 4.37, "detected_date": "2026-12-26", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS3212533262", "old_value": 5.48, "new_value": 5.37, "detected_date": "2026-12-26", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS3517357599", "old_value": 4.23, "new_value": 4.22, "detected_date": "2026-12-26", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS1120709826", "old_value": 6.33, "new_value": 5.8, "detected_date": "2026-12-28", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS1263139856", "old_value": 6.5, "new_value": 5.76, "detected_date": "2026-12-28", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS1901718335", "old_value": 4.09, "new_value": 2.37, "detected_date": "2026-12-28", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS2050933626", "old_value": 4.37, "new_value": 1.5, "detected_date": "2026-12-28", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS2914770545", "old_value": 5.85, "new_value": 5.58, "detected_date": "2026-12-28", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS3093655341", "old_value": 5.7, "new_value": 5.45, "detected_date": "2026-12-28", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS3093658014", "old_value": 6.12, "new_value": 5.64, "detected_date": "2026-12-28", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS3212533262", "old_value": 5.37, "new_value": 5.34, "detected_date": "2026-12-28", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_YTM_BY_ISSUE", "period": "2026-12-01 XS3517357599", "old_value": 4.22, "new_value": 4.29, "detected_date": "2026-12-28", "source": "kase", "reason": "not stated by source"}

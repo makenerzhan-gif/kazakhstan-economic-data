@@ -1,6 +1,6 @@
 # Update report — 2026-12-28
 
-Run timestamp: 2026-12-28T02:23:20.515594
+Run timestamp: 2026-12-28T16:51:01.495450
 Unified dataset updated: True
 Tests passed: True
 Cross-source checks failed: 0
@@ -58,18 +58,9 @@ Cross-source checks failed: 0
 - **nbk/DEMAND_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRICE_FACTORS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_ISSUED_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **bns/HOUSING_PRICE_INDEX_BY_CITY**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=120)
-- **bns/HOUSING_PRICE_M2_BY_CITY**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=120)
-- **bns/AGRI_PRODUCER_PRICE_INDEX_BY_REGION**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=120)
-- **bns/CONSTRUCTION_PRICE_INDEX_BY_REGION**: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=120)
-- **bns/FREIGHT_TARIFF_INDEX_BY_REGION**: taldau.stat.gov.kz answered with an empty tree for ['TOTAL.YOY', 'TOTAL.MOM'] (also after 2 retries) -- an outage, not a change of the index
-- **bns/LEGAL_ENTITIES_BY_REGION**: taldau.stat.gov.kz answered with an empty tree for ['ACTIVE'] (also after 2 retries) -- an outage, not a change of the index
-- **bns/WAGE_BY_REGION_QUARTERLY**: taldau.stat.gov.kz answered with an empty tree for ['TOTAL'] (also after 2 retries) -- an outage, not a change of the index
 - **nbk/LOANS_STOCK_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_PORTFOLIO_QUALITY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOV_SECURITIES_SECONDARY_MARKET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **bns/VACANCIES_BY_REGION_QUARTERLY**: taldau.stat.gov.kz answered with an empty tree for ['VACANCIES', 'HIRED'] (also after 2 retries) -- an outage, not a change of the index
-- **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD**: taldau.stat.gov.kz answered with an empty tree for ['TOTAL', 'OWN', 'REP_BUDGET', 'LOCAL_BUDGET', 'BANK_LOANS', 'BANK_LOANS_FOREIGN', 'OTHER_BORROWED', 'OTHER_BORROWED_NONRES'] (also after 2 retries) -- an outage, not a change of the index
 
 ## Stopped series with a known reason
 
@@ -134,109 +125,142 @@ Cross-source checks failed: 0
 - bns/QNA_GVA_BY_REGION_SECTION: last 2026-01-01 — stat.gov.kz element 471384 «Валовой региональный продукт на квартальной основе» ends at 2026 Q1 (file read 2026-11-28); the regional quarterly accounts come out later than the national ones.
 - bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY: last 2026-06-01 — Taldau index 701622 has no month after 2026-06 (checked 2026-11-22: its only segment, region dictionary 68, ends there; the other regional industry indices 701592 and 701608 run to 2026-09 and 2026-10). Remove when it re
 
-## Stored history changed shape
-
-Compared with the data committed before this run (scripts/lib/history_guard.py). A source may have published back history; a fetcher may also have damaged what was stored -- look at each.
-
-- **dims/investment_by_source_by_region.csv**: 462 stored observations removed (2000-12-31..2025-12-31)
-
 ## Revisions of stored history
 
-5 series changed values that were already stored (30 observations; metadata/revisions/).
+22 series changed values that were already stored (150 observations; metadata/revisions/).
 
-### Seldom revised (fewer than 5 earlier dates): 2
+### Seldom revised (fewer than 5 earlier dates): 3
 
+- **BUDGET_PLAN_BY_EDITION**: 58 observations, 2021-07-01..2025-12-01, largest change 1.01e+05%; revised on 0 earlier dates
 - **OIL_PRODUCTION**: 5 observations, 2025-07-01..2025-11-01, largest change 0.34%; revised on 2 earlier dates
 - **OIL_PRODUCTION_ANNUAL**: 3 observations, 2000-12-31..2002-12-31, largest change 0.000998%; revised on 1 earlier dates
 
-### Revised routinely: 3
+### Revised routinely: 19
 
-EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2)
+EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11), EUROBOND_PRICE_BY_ISSUE (9), EUROBOND_YTM_BY_ISSUE (9), EUROBOND_SPREAD_BY_ISSUE (5), YIELD_CURVE_SPREADS (5), NBK_DEPOSIT_AUCTIONS (2), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2), GS_YIELD_10Y (1), GS_YIELD_1Y (1), GS_YIELD_2Y (1), GS_YIELD_3M (1), GS_YIELD_5Y (1), GS_YIELD_6M (1), KZ_EUROBOND_SPREAD (1), KZ_EUROBOND_YIELD (1), MONETARY_CONDITIONS (1)
 
 ## Warnings
 
-12669 in all: jump 11240, gap 1122, not listed 176, other 73, not re-downloaded 58. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
+12787 in all: jump 11294, gap 1184, not listed 178, other 71, not re-downloaded 60. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
 
-### New this run: 71 in 16 datasets
+### New this run: 122 in 12 datasets
 
-- **bns/CPI**
-  - Unexpected jump of 61.3% in value between 1992-01-01 (312.3) and 1992-02-01 (121.0).
-  - Unexpected jump of 190.5% in value between 1991-12-01 (107.5) and 1992-01-01 (312.3).
-  - Unexpected jump of 53.8% in value between 1991-03-01 (104.7) and 1991-04-01 (161.0).
-- **bns/GFCF**
-  - Gap of 1826 days between 2009-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
-  - Unexpected jump of 80.9% in value between 2009-12-31 (4726718700000.0) and 2014-12-31 (8552487100000.0).
-  - Unexpected jump of 71.3% in value between 2000-12-31 (450258400000.0) and 2001-12-31 (771384600000.0).
-- **bns/GFCF_VOLUME_INDEX**
-  - Gap of 1826 days between 2009-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
-- **bns/NET_EXPORTS**
-  - Unexpected jump of 112.2% in value between 2021-12-31 (7237563500000.0) and 2022-12-31 (15361139200000.0).
-  - Unexpected jump of 154.1% in value between 2020-12-31 (2848124800000.0) and 2021-12-31 (7237563500000.0).
-  - Unexpected jump of 67.2% in value between 2017-12-31 (4334058800000.0) and 2018-12-31 (7246783000000.0).
-  - Unexpected jump of 173.3% in value between 2016-12-31 (1585830900000.0) and 2017-12-31 (4334058800000.0).
-  - Unexpected jump of 70.1% in value between 2014-12-31 (5440144500000.0) and 2015-12-31 (1628696000000.0).
-  - Gap of 1826 days between 2009-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
-  - Unexpected jump of 304.3% in value between 2009-12-31 (1345437100000.0) and 2014-12-31 (5440144500000.0).
-  - Unexpected jump of 58.1% in value between 2008-12-31 (3210257200000.0) and 2009-12-31 (1345437100000.0).
-  - Unexpected jump of 286.5% in value between 2007-12-31 (830611800000.0) and 2008-12-31 (3210257200000.0).
-  - Unexpected jump of 63.7% in value between 2005-12-31 (654780800000.0) and 2006-12-31 (1072142400000.0).
-  - Unexpected jump of 103.6% in value between 2003-12-31 (247695900000.0) and 2004-12-31 (504339700000.0).
-  - Unexpected jump of 13113.3% in value between 2002-12-31 (-1903400000.0) and 2003-12-31 (247695900000.0).
-  - Unexpected jump of 94.5% in value between 2001-12-31 (-34424800000.0) and 2002-12-31 (-1903400000.0).
-  - Unexpected jump of 117.6% in value between 2000-12-31 (195126800000.0) and 2001-12-31 (-34424800000.0).
-- **bns/HOUSEHOLD_CONSUMPTION**
-  - Gap of 1826 days between 2009-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
-  - Unexpected jump of 137.7% in value between 2009-12-31 (7912607000000.0) and 2014-12-31 (18805873900000.0).
-- **bns/GROSS_ACCUMULATION**
-  - Gap of 1826 days between 2009-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
-  - Unexpected jump of 104.5% in value between 2009-12-31 (5002725300000.0) and 2014-12-31 (10232495400000.0).
-  - Unexpected jump of 52.2% in value between 2004-12-31 (1544496300000.0) and 2005-12-31 (2350789200000.0).
-  - Unexpected jump of 85.3% in value between 2000-12-31 (471597400000.0) and 2001-12-31 (873643200000.0).
-- **bns/IMPORT_VOLUME_INDEX**
-  - Gap of 1826 days between 2009-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
-- **bns/EXPORT_VOLUME_INDEX**
-  - Gap of 1826 days between 2009-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
-- **bns/TOTAL_CONSUMPTION_EXPENDITURE**
-  - Gap of 1826 days between 2009-12-31 and 2014-12-31 is outside expected range for frequency=annual (350-380d).
-  - Unexpected jump of 133.2% in value between 2009-12-31 (10066102700000.0) and 2014-12-31 (23477055500000.0).
-- **bns/REAL_WAGE_INDEX**
-  - Gap of 731 days between 2019-12-31 and 2021-12-31 is outside expected range for frequency=annual (350-380d).
-- **bns/WHOLESALE_TRADE**
-  - Unexpected jump of 53.2% in value between 2003-12-31 (1565128050000.0) and 2004-12-31 (2398103407000.0).
-- **bns/GRADUATES_HIRED**
-  - Unexpected jump of 82.8% in value between 2019-12-31 (34139.0) and 2020-12-31 (62410.0).
-  - Unexpected jump of 73.3% in value between 2012-12-31 (11628.0) and 2013-12-31 (20157.0).
-- **bns/INVESTMENT_OIL_GAS**
-  - Unexpected jump of 62.3% in value between 2017-12-31 (2374466.917) and 2018-12-31 (3852730.9).
-  - Unexpected jump of 66.2% in value between 2004-12-31 (390272.136) and 2005-12-31 (648758.968).
+- **kase/KZ_EUROBOND_SPREAD**
+  - Unexpected jump of 63.7% in value between 2026-11-01 (104.7) and 2026-12-01 (38.0).
+- **kase/EUROBOND_YTM_BY_ISSUE**
+  - [XS2050933626] Unexpected jump of 64.0% in value between 2026-11-01 (4.17) and 2026-12-01 (1.5).
+- **kase/EUROBOND_SPREAD_BY_ISSUE**
+  - [XS1120709826] Unexpected jump of 50.7% in value between 2026-11-01 (91.9) and 2026-12-01 (45.3).
+  - [XS1263139856] Unexpected jump of 63.7% in value between 2026-11-01 (104.7) and 2026-12-01 (38.0).
 - **minfin/BUDGET_PLAN_BY_EDITION**
-  - [STATE.FIN_SALES] Unexpected jump of 323.5% in value between 2026-05-01 (493.382) and 2026-06-01 (2089.668).
-  - [REP.CAPITAL_SALES] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.CIT] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.DEFICIT] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXCISE] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.01] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.02] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.03] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.04] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.05] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.06] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.07] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.08] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.09] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.10] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.11] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.12] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.13] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.14] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
-  - [REP.EXP.15] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - 964016: 2025-12-01 STATE: the numbers printed on EXP.15 … FIN_ACQUISITION stand one row above their labels and are read as NET_LENDING … FIN_SALES: only so the identities hold (as printed: EXPENDITURE 33830779.5 != the sum of its groups 34180117.0; NET_LENDING 625705.5 != -255495.9; FIN_BALANCE 534928.8 != 3064.9; DEFICIT -4868234.1 != -5147667.0)
+  - 942586: 2025-11-01 STATE: the numbers printed on EXP.15 … LOANS stand one row above their labels and are read as NET_LENDING … LOAN_REPAYMENT: only so the identities hold (as printed: EXPENDITURE 34298279.3 != the sum of its groups 34666826.1; NET_LENDING 645765.3 != 277218.5; DEFICIT -5486423.2 != -5763641.6)
+- **bns/HOUSING_PRICE_INDEX_BY_CITY**
+  - [NEW.YOY@ULT] Gap of 2588 days between 2017-12-01 and 2025-01-01 is outside expected range for frequency=monthly (25-40d).
+  - [RENT.YOY@ULT] Gap of 1704 days between 2018-12-01 and 2023-08-01 is outside expected range for frequency=monthly (25-40d).
+  - [RESALE.YOY@ULT] Gap of 1704 days between 2018-12-01 and 2023-08-01 is outside expected range for frequency=monthly (25-40d).
+  - [NEW.MOM@ULT] Gap of 1857 days between 2017-12-01 and 2023-01-01 is outside expected range for frequency=monthly (25-40d).
+  - [RENT.MOM@ULT] Gap of 1339 days between 2018-12-01 and 2022-08-01 is outside expected range for frequency=monthly (25-40d).
+  - [RESALE.MOM@ULT] Gap of 1339 days between 2018-12-01 and 2022-08-01 is outside expected range for frequency=monthly (25-40d).
+  - [NEW.MOM@ZHT] Gap of 396 days between 2018-12-01 and 2020-01-01 is outside expected range for frequency=monthly (25-40d).
+  - [NEW.YOY@ZHT] Gap of 396 days between 2018-12-01 and 2020-01-01 is outside expected range for frequency=monthly (25-40d).
+  - [NEW.MOM@ZHT] Unexpected jump of 56.8% in value between 2017-06-01 (100.0) and 2017-07-01 (156.8).
+  - [NEW.YOY@ZHT] Unexpected jump of 56.8% in value between 2017-06-01 (100.0) and 2017-07-01 (156.8).
+- **bns/HOUSING_PRICE_M2_BY_CITY**
+  - [NEW@ULT] Unexpected jump of 129.5% in value between 2023-12-01 (160000.0) and 2024-01-01 (367177.0).
+  - [NEW@ULT] Gap of 1857 days between 2017-12-01 and 2023-01-01 is outside expected range for frequency=monthly (25-40d).
+  - [NEW@ULT] Unexpected jump of 77.8% in value between 2017-12-01 (90000.0) and 2023-01-01 (160000.0).
+  - [NEW@ZHM] Unexpected jump of 111.7% in value between 2022-12-01 (160000.0) and 2023-01-01 (338768.0).
+  - [NEW@ZHT] Unexpected jump of 70.2% in value between 2022-12-01 (189824.0) and 2023-01-01 (323110.0).
+  - [RENT@ULT] Unexpected jump of 50.1% in value between 2022-12-01 (1863.0) and 2023-01-01 (2797.0).
+  - [RENT@ULT] Gap of 1308 days between 2018-12-01 and 2022-07-01 is outside expected range for frequency=monthly (25-40d).
+  - [RESALE@ULT] Gap of 1308 days between 2018-12-01 and 2022-07-01 is outside expected range for frequency=monthly (25-40d).
+  - [RESALE@ULT] Unexpected jump of 105.5% in value between 2018-12-01 (143898.0) and 2022-07-01 (295712.0).
+  - [RENT] Unexpected jump of 76.1% in value between 2021-12-01 (1928.0) and 2022-01-01 (3395.0).
+  - [NEW@SKO] Unexpected jump of 78.2% in value between 2020-12-01 (140000.0) and 2021-01-01 (249466.0).
+  - [NEW@ZHT] Gap of 396 days between 2018-12-01 and 2020-01-01 is outside expected range for frequency=monthly (25-40d).
+  - [NEW@ZHT] Unexpected jump of 56.8% in value between 2017-06-01 (90000.0) and 2017-07-01 (141160.0).
+- **bns/CONSTRUCTION_PRICE_INDEX_BY_REGION**
+  - [MACHINERY.MOM@TRK] Gap of 61 days between 2018-06-01 and 2018-08-01 is outside expected range for frequency=monthly (25-40d).
+  - [MACHINERY.YOY@TRK] Gap of 61 days between 2018-06-01 and 2018-08-01 is outside expected range for frequency=monthly (25-40d).
+  - [TOTAL.MOM@TRK] Gap of 61 days between 2018-06-01 and 2018-08-01 is outside expected range for frequency=monthly (25-40d).
+  - [TOTAL.YOY@TRK] Gap of 61 days between 2018-06-01 and 2018-08-01 is outside expected range for frequency=monthly (25-40d).
+  - [WORKS.MOM@TRK] Gap of 61 days between 2018-06-01 and 2018-08-01 is outside expected range for frequency=monthly (25-40d).
+  - [WORKS.YOY@TRK] Gap of 61 days between 2018-06-01 and 2018-08-01 is outside expected range for frequency=monthly (25-40d).
+- **bns/FREIGHT_TARIFF_INDEX_BY_REGION**
+  - [TOTAL.YOY@KZL] Unexpected jump of 55.0% in value between 2026-09-01 (65.3) and 2026-10-01 (101.2).
+  - [TOTAL.MOM@KZL] Unexpected jump of 55.0% in value between 2025-10-01 (64.5) and 2025-11-01 (100.0).
+  - [TOTAL.MOM@TRK] Gap of 214 days between 2018-06-01 and 2019-01-01 is outside expected range for frequency=monthly (25-40d).
+  - [TOTAL.YOY@TRK] Gap of 214 days between 2018-06-01 and 2019-01-01 is outside expected range for frequency=monthly (25-40d).
+- **bns/LEGAL_ENTITIES_BY_REGION**
+  - [ACTIVE@ABY] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@AKM] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@AKT] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@ALA] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@ALM] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@AST] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@ATY] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@KRG] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@KST] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@KZL] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@MNG] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@PVL] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@SHM] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@SKO] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@TRK] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@ULT] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@VKO] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@ZHM] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@ZHT] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - [ACTIVE@ZKO] Gap of 59 days between 2023-01-01 and 2023-03-01 is outside expected range for frequency=monthly (25-40d).
+  - ... and 1 more
+- **nbk/NBK_OPEN_POSITION**
+  - [REVERSE_REPO.AVG] Unexpected jump of 75.6% in value between 2026-11-01 (0.9771) and 2026-12-01 (1.7161).
+  - [REVERSE_REPO.AVG] Unexpected jump of 668.5% in value between 2024-11-01 (0.4767) and 2024-12-01 (3.6633).
+- **bns/VACANCIES_BY_REGION_QUARTERLY**
+  - [VACANCIES@SHM] Unexpected jump of 53.5% in value between 2026-01-01 (2173.0) and 2026-04-01 (1011.0).
+  - [VACANCIES@ABY] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@AKM] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@AKT] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@ALA] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@ALM] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@AST] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@ATY] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@KRG] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@KST] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@KZL] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@MNG] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@PVL] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@SHM] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@SKO] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@TRK] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@TRK] Unexpected jump of 59.8% in value between 2025-07-01 (569.0) and 2026-01-01 (909.0).
+  - [VACANCIES@ULT] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@VKO] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
+  - [VACANCIES@ZHM] Gap of 184 days between 2025-07-01 and 2026-01-01 is outside expected range for frequency=quarterly (80-100d).
   - ... and 10 more
-- **krem/TARIFF_DECISIONS**
-  - records by source: {'documents': 3617, 'news': 90, 'electricity caps': 20, 'gas caps': 202}
-  - documents skipped by reason: {'estimate_only': 3, 'kazakh': 73, 'no_date': 167, 'no_service': 14, 'not_a_decision': 721, 'out_of_scope': 59}
-  - news clauses skipped by reason: {'no_region': 24, 'no_verb': 31, 'out_of_scope': 1, 'plan_or_unchanged': 28}
-- **bns/INVESTMENT_BY_SOURCE_BY_REGION**
-  - no national node (term not in this index any more?): ['TOTAL']
+- **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD**
+  - [BANK_LOANS@AKM] Unexpected jump of 2201.2% in own-period contribution between 2026-08-01 (148.63500000000022) and 2026-09-01 (3420.3309999999997).
+  - [BANK_LOANS@AKT] Unexpected jump of 822708.0% in own-period contribution between 2026-08-01 (2.438999999999851) and 2026-09-01 (20068.286999999997).
+  - [BANK_LOANS@ALM] Unexpected jump of 705.5% in own-period contribution between 2026-08-01 (2338.797999999995) and 2026-09-01 (18837.853000000003).
+  - [BANK_LOANS@AST] Unexpected jump of 517.3% in own-period contribution between 2026-08-01 (6238.445000000007) and 2026-09-01 (38509.435).
+  - [BANK_LOANS@PVL] Unexpected jump of 3587.9% in own-period contribution between 2026-08-01 (142.1110000000008) and 2026-09-01 (5240.975999999999).
+  - [BANK_LOANS@SHM] Unexpected jump of 93.8% in own-period contribution between 2026-08-01 (13027.024999999998) and 2026-09-01 (807.7960000000021).
+  - [BANK_LOANS@SKO] Unexpected jump of 70.0% in own-period contribution between 2026-08-01 (3223.763999999999) and 2026-09-01 (966.2019999999993).
+  - [BANK_LOANS@ULT] Unexpected jump of 71.7% in own-period contribution between 2026-08-01 (12843.552000000003) and 2026-09-01 (3635.6149999999907).
+  - [BANK_LOANS@VKO] Unexpected jump of 98.1% in own-period contribution between 2026-08-01 (4945.807) and 2026-09-01 (92.77499999999964).
+  - [BANK_LOANS@ZHM] Unexpected jump of 58.7% in own-period contribution between 2026-08-01 (599.8609999999999) and 2026-09-01 (247.78200000000015).
+  - [BANK_LOANS@ZHT] Unexpected jump of 318.5% in own-period contribution between 2026-08-01 (236.01599999999962) and 2026-09-01 (987.8139999999985).
+  - [BANK_LOANS@ZKO] Unexpected jump of 6051.6% in own-period contribution between 2026-08-01 (27.347000000000207) and 2026-09-01 (1682.2870000000003).
+  - [BANK_LOANS_FOREIGN@SHM] Unexpected jump of 100.0% in own-period contribution between 2026-08-01 (9876.13) and 2026-09-01 (0.0).
+  - [BANK_LOANS_FOREIGN] Unexpected jump of 80.7% in own-period contribution between 2026-08-01 (12411.745) and 2026-09-01 (22429.482999999997).
+  - [LOCAL_BUDGET@ABY] Unexpected jump of 88.0% in own-period contribution between 2026-08-01 (3795.0250000000015) and 2026-09-01 (7134.546999999999).
+  - [LOCAL_BUDGET@ALA] Unexpected jump of 58.1% in own-period contribution between 2026-08-01 (30901.070000000007) and 2026-09-01 (48839.438000000024).
+  - [LOCAL_BUDGET@ALM] Unexpected jump of 67.2% in own-period contribution between 2026-08-01 (13543.558000000005) and 2026-09-01 (22644.19799999999).
+  - [LOCAL_BUDGET@AST] Unexpected jump of 101.7% in own-period contribution between 2026-08-01 (20644.20000000001) and 2026-09-01 (41636.927999999985).
+  - [LOCAL_BUDGET@KRG] Unexpected jump of 55.5% in own-period contribution between 2026-08-01 (8629.944000000003) and 2026-09-01 (13418.521999999997).
+  - [LOCAL_BUDGET@PVL] Unexpected jump of 163.2% in own-period contribution between 2026-08-01 (3917.9799999999996) and 2026-09-01 (10314.010000000002).
+  - ... and 10 more
 
 ## Per-dataset results
 
@@ -828,8 +852,8 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2)
 - **ardfm/BANK_TOP5_LOANS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **ardfm/BANK_TOP5_DEPOSITS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **wb/OIL_PRICE_BRENT** — fetch+validate+process: ok (downloaded=803, processed=803, warnings=3)
-- **kase/TONIA** — fetch+validate+process: ok (downloaded=6256, processed=6256, warnings=891)
-- **kase/SWAP_1D** — fetch+validate+process: ok (downloaded=2867, processed=2867, warnings=172)
+- **kase/TONIA** — fetch+validate+process: ok (downloaded=6257, processed=6257, warnings=891)
+- **kase/SWAP_1D** — fetch+validate+process: ok (downloaded=2868, processed=2868, warnings=172)
 - **kase/GS_YIELD_3M** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/GS_YIELD_6M** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/GS_YIELD_1Y** — fetch+validate+process: ok (downloaded=86, processed=86)
@@ -837,7 +861,7 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2)
 - **kase/GS_YIELD_5Y** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/GS_YIELD_10Y** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/KZ_EUROBOND_YIELD** — fetch+validate+process: ok (downloaded=125, processed=125, warnings=2)
-- **kase/KZ_EUROBOND_SPREAD** — fetch+validate+process: ok (downloaded=125, processed=125, warnings=3)
+- **kase/KZ_EUROBOND_SPREAD** — fetch+validate+process: ok (downloaded=125, processed=125, warnings=4)
 - **cbr/RU_KEY_RATE** — fetch+validate+process: ok (downloaded=66, processed=66, warnings=2)
 - **cbr/RUB_USD** — fetch+validate+process: ok (downloaded=7194, processed=7194, warnings=67)
 - **eec/RU_CPI_MOM** — fetch+validate+process: ok (downloaded=263, processed=263)
@@ -1060,7 +1084,7 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2)
 - **bns/INCOME_UPPER_BOUND_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=160, processed=160, warnings=5)
 - **bns/HH_EXPENDITURE_BOTTOM_TOP_DECILE** — fetch+validate+process: ok (downloaded=400, processed=400, warnings=31)
 - **kase/EUROBOND_PRICE_BY_ISSUE** — fetch+validate+process: ok (downloaded=640, processed=640, warnings=2)
-- **kase/EUROBOND_YTM_BY_ISSUE** — fetch+validate+process: ok (downloaded=640, processed=640, warnings=18)
+- **kase/EUROBOND_YTM_BY_ISSUE** — fetch+validate+process: ok (downloaded=640, processed=640, warnings=19)
 - **kase/EUROBOND_SPREAD_BY_ISSUE** — fetch+validate+process: ok (downloaded=430, processed=430, warnings=31)
 - **bns/CPI_DETAIL_MOM** — fetch+validate+process: ok (downloaded=92272, processed=92272, warnings=31)
 - **bns/CPI_DETAIL_YTD** — fetch+validate+process: ok (downloaded=92378, processed=92378, warnings=31)
@@ -1116,19 +1140,19 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2)
 - **bns/IMPORT_PRICE_INDEX_NON_EAEU_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=1617, processed=1617, warnings=2)
 - **bns/IMPORT_PRICE_INDEX_YOY_BY_HS_SECTION** — fetch+validate+process: ok (downloaded=960, processed=960, warnings=1)
 - **nbk/EXCHANGE_RATES_OFFICIAL_MONTHLY** — fetch+validate+process: ok (downloaded=5322, processed=5322, warnings=12)
-- **comtrade/IMPORTS_BY_PARTNER_COMTRADE** — fetch+validate+process: ok (downloaded=9319, processed=9319, warnings=31)
+- **comtrade/IMPORTS_BY_PARTNER_COMTRADE** — fetch+validate+process: ok (downloaded=9319, processed=9319, warnings=32)
 - **gfss/SOCIAL_CONTRIBUTIONS_BY_REGION** — fetch+validate+process: ok (downloaded=7280, processed=7280, warnings=32)
 - **nbk/PENSION_FUND_FLOWS_YTD** — fetch+validate+process: ok (downloaded=658, processed=658, warnings=31)
 - **derived/NEER_IMPORT_WEIGHTED** — fetch+validate+process: ok (downloaded=746, processed=746, warnings=1)
 - **derived/NEER_IMPORT_WEIGHTS** — fetch+validate+process: ok (downloaded=1165, processed=1165, warnings=31)
 - **minfin/REGIONAL_BUDGETS_YTD** — fetch+validate+process: ok (downloaded=82978, processed=82978, warnings=84)
 - **minfin/RB_QUASIFISCAL_YTD** — fetch+validate+process: ok (downloaded=8364, processed=8364, warnings=39)
-- **minfin/BUDGET_PLAN_BY_EDITION** — fetch+validate+process: ok (downloaded=10407, processed=10407, warnings=31)
+- **minfin/BUDGET_PLAN_BY_EDITION** — fetch+validate+process: ok (downloaded=10443, processed=10443, warnings=33)
 - **imf/IMF_WEO_WORLD** — fetch+validate+process: ok (downloaded=82757, processed=82757, warnings=32)
 - **bns/CPI_WEIGHTS** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=24)
 - **derived/CPI_WEIGHTS_ESTIMATED** — fetch+validate+process: ok (downloaded=85, processed=85, warnings=5)
 - **derived/GVA_VOLUME_INDEX_BY_SECTION_DISCRETE** — fetch+validate+process: ok (downloaded=1729, processed=1729, warnings=31)
-- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3929, processed=3929, warnings=3)
+- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3929, processed=3929, warnings=1)
 - **derived/TARIFF_CHANGE_MONTHS** — fetch+validate+process: ok (downloaded=311, processed=311, warnings=31)
 - **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=2)
 - **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=32)
@@ -1139,21 +1163,14 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2)
 - **nbk/LOANS_ISSUED_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=564, processed=564, warnings=31)
 - **nbk/LOANS_ISSUED_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **bns/HOUSING_PRICE_INDEX_BY_CITY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=120)
-- **bns/HOUSING_PRICE_M2_BY_CITY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=120)
-- **bns/AGRI_PRODUCER_PRICE_INDEX_BY_REGION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=120)
-- **bns/CONSTRUCTION_PRICE_INDEX_BY_REGION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='taldau.stat.gov.kz', port=443): Read timed out. (read timeout=120)
-- **bns/FREIGHT_TARIFF_INDEX_BY_REGION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: taldau.stat.gov.kz answered with an empty tree for ['TOTAL.YOY', 'TOTAL.MOM'] (also after 2 retries) -- an outage, not a change of the index
+- **bns/HOUSING_PRICE_INDEX_BY_CITY** — fetch+validate+process: ok (downloaded=18083, processed=18083, warnings=10)
+- **bns/HOUSING_PRICE_M2_BY_CITY** — fetch+validate+process: ok (downloaded=9335, processed=9335, warnings=13)
+- **bns/AGRI_PRODUCER_PRICE_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=17948, processed=17948)
+- **bns/CONSTRUCTION_PRICE_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=21060, processed=21060, warnings=6)
+- **bns/FREIGHT_TARIFF_INDEX_BY_REGION** — fetch+validate+process: ok (downloaded=7002, processed=7002, warnings=4)
 - **bns/COMMUNICATION_TARIFF_INDEX** — fetch+validate+process: ok (downloaded=7022, processed=7022)
-- **bns/LEGAL_ENTITIES_BY_REGION** — fetch: error (downloaded=0, processed=0)
-  - ERROR: taldau.stat.gov.kz answered with an empty tree for ['ACTIVE'] (also after 2 retries) -- an outage, not a change of the index
-- **bns/WAGE_BY_REGION_QUARTERLY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: taldau.stat.gov.kz answered with an empty tree for ['TOTAL'] (also after 2 retries) -- an outage, not a change of the index
+- **bns/LEGAL_ENTITIES_BY_REGION** — fetch+validate+process: ok (downloaded=6959, processed=6959, warnings=21)
+- **bns/WAGE_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=798, processed=798)
 - **nbk/LOANS_STOCK_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=1078, processed=1078, warnings=18)
 - **nbk/LOANS_STOCK_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -1171,14 +1188,12 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NEER_IMPORT_WEIGHTED (2), OUTPUT_GAP (2)
 - **nbk/GOV_SECURITIES_PRIMARY_AUCTIONS** — fetch+validate+process: ok (downloaded=658, processed=658, warnings=31)
 - **nbk/GOV_SECURITIES_SECONDARY_MARKET** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **bns/VACANCIES_BY_REGION_QUARTERLY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: taldau.stat.gov.kz answered with an empty tree for ['VACANCIES', 'HIRED'] (also after 2 retries) -- an outage, not a change of the index
+- **bns/VACANCIES_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=1779, processed=1779, warnings=31)
 - **bns/EMPLOYEE_SEPARATIONS_BY_REGION_QUARTERLY** — fetch+validate+process: ok (downloaded=798, processed=798, warnings=17)
 - **bns/REGISTERED_UNEMPLOYED_SHARE** — fetch+validate+process: ok (downloaded=119, processed=119, warnings=19)
 - **bns/REGISTERED_UNEMPLOYED** — fetch+validate+process: ok (downloaded=25, processed=25, warnings=2)
-- **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD** — fetch: error (downloaded=0, processed=0)
-  - ERROR: taldau.stat.gov.kz answered with an empty tree for ['TOTAL', 'OWN', 'REP_BUDGET', 'LOCAL_BUDGET', 'BANK_LOANS', 'BANK_LOANS_FOREIGN', 'OTHER_BORROWED', 'OTHER_BORROWED_NONRES'] (also after 2 retries) -- an outage, not a change of the index
-- **bns/INVESTMENT_BY_SOURCE_BY_REGION** — fetch+validate+process: ok (downloaded=1993, processed=1993, warnings=32)
+- **bns/INVESTMENT_BY_SOURCE_BY_REGION_YTD** — fetch+validate+process: ok (downloaded=14168, processed=14168, warnings=31)
+- **bns/INVESTMENT_BY_SOURCE_BY_REGION** — fetch+validate+process: ok (downloaded=2455, processed=2455, warnings=31)
 - **kase/KASE_INDICES** — fetch+validate+process: ok (downloaded=1788, processed=1788, warnings=31)
 - **kase/KASE_CORPORATE_BOND_VOLUMES** — fetch+validate+process: ok (downloaded=285, processed=285, warnings=32)
 - **kmg/KMG_OIL_PRODUCTION_AND_TRANSPORT** — fetch+validate+process: ok (downloaded=1281, processed=1281, warnings=32)
