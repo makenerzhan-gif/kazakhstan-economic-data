@@ -218,7 +218,9 @@ def probe_missing_editions() -> None:
             if str(body[-1].get("created_date"))[:10] < "2020-04-01" or len(body) < 100:
                 break
         out.append(f"- direction {minfin.BUDGET_DIRECTION_ID}: {len(seen)} documents down to {min((str(d.get('created_date'))[:10] for d in seen.values()), default='-')}")
-        for title in ("Статистический бюллетень", "Statistical bulletin", "Статистикалық бюллетень", "бюллетень", "Статбюллетень"):
+        for title in ("Статистический бюллетень", "Statistical bulletin", "Статистикалық бюллетень", "бюллетень", "Статбюллетень",
+                      "на 1 мая 2026", "1 мая 2026", "исполнении государственного бюджета", "исполнении республиканского бюджета",
+                      "Исполнение республиканского бюджета", "Отчет об исполнении", "за 4 месяца 2026", "январь-апрель 2026"):
             n = 0
             for page in range(1, 9):
                 code, body = get(minfin.LISTING_URL, lang, **{"sort-by": "created_date:DESC", "page": str(page), "size": "100",
