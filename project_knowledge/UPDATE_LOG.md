@@ -1093,3 +1093,29 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   with it, a structural change when the node is gone; the TOTAL is in the processed file).
 - **Also in run 141, not acted on.** OIL_PRODUCTION 2025-07 … 2025-11 went back to the values held before
   2026-12-26 (8 034.7 -> 8 007.4 for 2025-10): Taldau has served two versions of these months within two days.
+
+## 2026-12-28 — oil production: the flip of 2026-12-26 was a Taldau outage, not a revision (user: «Сверь добычу нефти», «Да»)
+
+- **What happened.** OIL_PRODUCTION 2025-07 … 2025-11 rose by 12-27 thousand tonnes on 2026-12-26 (run 138) and
+  went back on 2026-12-28 (run 141); OIL_PRODUCTION_ANNUAL 2000-2002 moved by 0.2-0.4 and back. On 2026-12-26
+  Taldau answered the 2020-onward segment of index 701608 with an empty tree: the manifest of that download points
+  at the 2-byte `[]` payload. `_root_values` read it as "a segment the table does not carry", so the monthly
+  bulletin (preliminary figures) took over the months after 2019 that differ from Taldau, and the Energy Institute
+  figures (rounded to 10 thousand tonnes) took over 2000-2002 of the annual series.
+- **Which figures stand.** Taldau's, as the dataset's rule says and as stored now: 2025-07 8 607.1, 2025-08
+  8 864.4, 2025-09 8 341.8, 2025-10 8 007.4, 2025-11 8 096.7 (bulletin: 8 631.5, 8 879.5, 8 354.2, 8 034.7,
+  8 122.9). Taldau's answers archived on 2026-12-03 and 2026-12-24 carry the same 2025; the one of 2026-12-28 is
+  byte-identical to 2026-12-24. The annual total does not adjudicate: the months of 2025 sum to 99 375.3 (Taldau)
+  or 99 480.7 (bulletin) against the annual 99 556.6; the monthly sum is below the annual figure in 2022 (by 97.8)
+  and 2024 (by 187.6) as well. 99 375.3 is the Energy Institute figure for 2025 (99 375.6).
+- **Loader.** `bns_oil_gas._segment_values`: a segment that answers with no value although the stored series has
+  years of that segment raises RuntimeError (an outage, the stored data is kept). Used for the two monthly
+  segments of every product, the 2013 crude and condensate of 702142, and the three annual segments. A product
+  that starts later (diesel 2015, jet fuel 2019) still has an empty first segment without error.
+- **Data.** Unchanged. The 16 entries of 2026-12-26 and 2026-12-28 in
+  `metadata/revisions/oil_production_revisions.jsonl` and `oil_production_annual_revisions.jsonl` record this
+  outage and its reversal, not revisions by BNS; they are left as the record of what the pipeline saw.
+- **Not covered.** `bns_oil_sector.py` reads its segments through the same `_root_values`; an empty segment there
+  only leaves the series un-updated (no second source takes over), so it was left as is.
+- **Tests.** tests/test_oil_gas.py: three new (empty 2020-onward segment with and without stored history; a
+  product that starts later; an empty annual segment).
