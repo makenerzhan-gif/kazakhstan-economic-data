@@ -1150,3 +1150,61 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   `reports/backfill_minfin_bulletins.md` are as on main; the next regular run rebuilds the unified file.
 - **Tests.** tests/test_minfin_budget_plan.py: two new (the document is read from its Kazakh attachment and the
   listing is not edited; 2020-04 is in the processed plan).
+
+## 2026-12-28 — the budget plan: the law in every version (BUDGET_LAW_PLAN), April 2020 in every bulletin series, April 2026 not published (user: «Сделай все пункты по плану бюджета»)
+
+- **1. The initially approved plan: new dataset BUDGET_LAW_PLAN** (`scripts/fetchers/budget_law.py`, agency `legal`).
+  Article 1 of the fourteen laws «О республиканском бюджете на Y – Y+2 годы» (budget years 2013-2026), read on
+  old.adilet.zan.kz in every version of each law (page «История изменений»; 37 versions dated within their budget
+  year): revenue and its kinds, expenditure, net lending with loans and repayments, balance on financial assets with
+  acquisitions and sales, deficit and non-oil deficit (also in per cent of GDP), financing. Stored monthly, the
+  version in force at the end of each month, in million tenge, with the republican item codes of
+  BUDGET_PLAN_BY_EDITION (REP.*) plus REP.FINANCING, the two deficits in per cent of GDP and REP.LAW_VERSION; 2 800
+  rows. January is the law as adopted.
+  - Checks per version (1 million): revenue = the sum of its kinds; net lending = loans - repayments; balance on
+    financial assets = acquisitions - sales; deficit = revenue - expenditure - net lending - that balance; financing
+    = -deficit. All 37 pass. The version of 2013-06-24 prints the deficit without its minus sign (870 572.9); the
+    identity and the financing give the sign, and it is stored negative with a note.
+  - **Cross-check against the bulletin.** The January edition of BUDGET_PLAN_BY_EDITION equals the law as adopted on
+    every shared line in every year 2013-2026 (0.5 million), except two corrections already made in January: 2020
+    (expenditure 190.6 million higher) and 2026 (48.0 million moved from the acquisition of financial assets to
+    expenditure). So the bulletin's January edition is the initially approved plan, and both datasets confirm each
+    other. Of 165 months with a bulletin edition, 88 carry the law's figures on every shared line; in the rest the
+    bulletin's «с учётом корректировки» has moved without the law.
+  - Versions per law: 2013 four (2012-11-23, 2013-06-21, 2013-06-24, 2013-11-29); 2014 three; 2015 three; 2016 three;
+    2017 four; 2018 three; 2019 five; 2020-2024 two each (2020: 2019-12-04 and 2020-11-03 -- the April 2020 revised
+    budget was a decree of the President, not a change of the law); 2025 and 2026 one each.
+  - The law for 2027-2029 is not in LAWS: its id on adilet was not found (the site's search did not return it). To
+    add by hand when known; the staleness check will flag the dataset in 2027 otherwise.
+  - The processed file was produced here by `python scripts/update_dims.py --only BUDGET_LAW_PLAN` (old.adilet
+    answers the sandbox); the unified file is left to the regular run.
+- **2. April 2020 in the other bulletin series.** With `minfin.CORRECT_ATTACHMENTS` (the Kazakh attachment of
+  document 37703, merged in #103):
+  - Item-level datasets, `backfill-bulletins.yml` on the branch: BUDGET_RECEIPTS_BY_CODE_YTD +461 rows,
+    BUDGET_EXPENDITURE_ECONOMIC_YTD +230, RESOURCE_PAYMENTS_YTD +12 (run 52366655794, yearly 2005-2018);
+    RB_QUASIFISCAL_YTD +51, REGIONAL_BUDGETS_YTD +521 (run 52368001641, yearly 2013-2018). In each: rows of 2020-04-01
+    only, none removed or changed. The first run, with 2005-2018, had also added four editions of 2011-2012 to the
+    last two datasets, which start in 2013; they were reset to main and reloaded with the archives they were built
+    from. April lies between March and May in the cumulative series (all 195 of the economic classification, 213 of
+    219 receipt codes, 410 of 429 regional series; the rest carry refunds).
+  - Scalar series (data/processed/minfin): the workflow does not commit them, so `update_minfin` was run here on that
+    one workbook (downloaded from gov.kz/uploads, which answers the sandbox) through the backfill script's cache,
+    with the listing replaced by document 37703 alone. 21 series gained 2020-04-30 and nothing else. Two files the
+    run also touched were put back: GOV_ACCOUNTS_RECEIVABLE (its annual figures were overwritten by the 2020
+    vintage) and STATE_BUDGET_DEBT_SERVICING (gained 2017 from the old edition). STATE_NON_OIL_DEFICIT_YTD has no
+    April 2020: that edition does not print the line.
+- **3. April 2026: no source.** `--probe` (runs 52368823697, 52369603534) searched gov.kz, project minfin, for
+  everything dated «на 1 мая 2026» and for the execution reports. For 1 May 2026 Minfin posted only «Отчет об
+  исполнении местного бюджета» (document 1012330); the reports on the republican and the state budget exist for
+  1 June and 1 July 2026 (1023971, 1023954, 1040530) but not for 1 May, and the bulletin has no such edition. The
+  law did not change in 2026. Nothing is carried over.
+- **Seen on the way, not done.** The Treasury's monthly «Отчет об исполнении республиканского бюджета» (xlsx, the
+  whole classification) carries three plan columns -- «утвержденный», «уточненный», «скорректированный бюджет» --
+  next to execution. It would give the approved, the amended and the corrected plan by budget code every month it is
+  posted; a separate dataset.
+- **Not in this branch.** `data/unified/macro_dims_long.csv.gz`, `metadata/dims_content_dates.json` and
+  `reports/backfill_minfin_bulletins.md` are as on main; the next regular run rebuilds the unified file.
+- **Tests.** tests/test_budget_law.py (8: the wording of the 2026 and the 2013 law, the unsigned deficit, a version
+  that does not add up, the history page, the version in force each month, fetch; data: identities every month,
+  January equals the bulletin) and tests/test_bulletin_april_2020.py (8: every bulletin series with March and May
+  2020 has April).

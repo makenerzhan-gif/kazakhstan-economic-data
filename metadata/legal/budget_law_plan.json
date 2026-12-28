@@ -1,0 +1,21 @@
+{
+  "source": "legal",
+  "source_url": "https://old.adilet.zan.kz/rus/docs/Z2500000239",
+  "dataset_id": "adilet-republican-budget-laws",
+  "indicator_id": "BUDGET_LAW_PLAN",
+  "indicator_name": "The republican budget of the year as the budget law states it, in the version in force at the end of each month: revenue and its kinds, expenditure, net budget lending, balance on financial assets, deficit and non-oil deficit (also in per cent of GDP), financing of the deficit",
+  "description": "Республиканский бюджет на год по закону о республиканском бюджете, в редакции, действующей на конец каждого месяца: доходы и их виды, затраты, чистое бюджетное кредитование, сальдо по операциям с финансовыми активами, дефицит и ненефтяной дефицит (в том числе в % к ВВП), финансирование дефицита",
+  "frequency": "monthly",
+  "unit": "million KZT (REP.DEFICIT_PCT_GDP and REP.NON_OIL_DEFICIT_PCT_GDP: per cent of GDP as the law states it; REP.LAW_VERSION: ordinal of the version in force)",
+  "currency": "KZT",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Article 1 of each law «О республиканском бюджете на Y – Y+2 годы» (budget years 2013-2026), read on old.adilet.zan.kz in every version of the law («История изменений»): the first year's budget, thousand tenge in the law, million here. A value is the plan for the WHOLE YEAR in the version of the law in force at the end of the month, dated the first day of that month: the law as adopted (November-December of the previous year) stands from January, a change dated within a month stands from that month; it is not a flow. January is therefore the initially approved budget. Item codes are those of the republican budget in BUDGET_PLAN_BY_EDITION (REP.REVENUE, REP.TAX, REP.NONTAX, REP.CAPITAL_SALES, REP.SPECIAL from 2026, REP.TRANSFERS, REP.EXPENDITURE, REP.NET_LENDING, REP.LOANS, REP.LOAN_REPAYMENT, REP.FIN_BALANCE, REP.FIN_ACQUISITION, REP.FIN_SALES, REP.DEFICIT, REP.NON_OIL_DEFICIT from the April 2018 version), so the two join on date and item; added here: REP.FINANCING, the two deficits in per cent of GDP, REP.LAW_VERSION (1 = as adopted). The January edition of the bulletin equals the law as adopted in every year 2013-2026 (revenue, expenditure and deficit to 0.2 million). The bulletin's plan «с учётом корректировки» then moves without the law: by the Government's corrections, and in April 2020 by the President's decree on the revised budget (the law followed on 2020-11-03). Not in Article 1: the plan by functional group. The deficit of the 2013-06-24 version is printed without its minus sign and is stored negative. Checks per version: revenue = the sum of its kinds, net lending = loans - repayments, balance on financial assets = acquisitions - sales, deficit = revenue - expenditure - net lending - that balance, financing = -deficit (1 million). A law for a new budget year is added by hand in scripts/fetchers/budget_law.py (LAWS).",
+  "publication_date": null,
+  "last_update_date": "2026-12-28",
+  "download_date": "2026-12-28",
+  "period_start": "2013-01-01",
+  "period_end": "2026-12-01",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}
