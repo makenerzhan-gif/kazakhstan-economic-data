@@ -215,6 +215,24 @@ def misprinted_percentage(lines: dict[str, list], c: int) -> str | None:
             f"{len(groups)} functional groups add up to it")
 
 
+def identities(v: dict[str, float]) -> list[str]:
+    """The accounting identities of one budget's plan that do not hold (1 mln): net lending =
+    loans - repayments; balance on financial assets = acquisition - sales; deficit = revenue -
+    expenditure - net lending - balance on financial assets. A missing term fails a present total."""
+    out = []
+    for total, plus, minus in (("NET_LENDING", ("LOANS",), ("LOAN_REPAYMENT",)),
+                               ("FIN_BALANCE", ("FIN_ACQUISITION",), ("FIN_SALES",)),
+                               ("DEFICIT", ("REVENUE",), ("EXPENDITURE", "NET_LENDING", "FIN_BALANCE"))):
+        if total not in v:
+            if total == "DEFICIT" or any(k in v for k in plus + minus):
+                out.append(f"{total} absent")
+            continue
+        got = sum(v.get(k, 0.0) for k in plus) - sum(v.get(k, 0.0) for k in minus)
+        if abs(got - v[total]) > CHECK_TOLERANCE:
+            out.append(f"{total} {v[total]:.1f} != {got:.1f}")
+    return out
+
+
 def _label_col(row: list) -> int:
     return max((j for j, c in enumerate(row) if isinstance(c, str) and c.strip()), default=len(row))
 
@@ -294,6 +312,17 @@ def edition_records(sheets: dict[str, list[list]], strict: bool = True) -> tuple
             if v is not None:
                 records.append({"date": d, "region": dims.NATIONAL, "item_code": f"{b}.{code}",
                                 "item_name": ITEM_NAMES[f"{b}.{code}"], "value": v})
+    for b, col in cols.items():
+        v = {r["item_code"].split(".", 1)[1]: r["value"] for r in records if r["item_code"].startswith(b + ".")}
+        broken = identities(v)
+        if broken:
+            tail, seen = [], False
+            for r in rows:
+                n = qf.norm(minfin._row_label(r)) if r else ""
+                seen = seen or bool(re.match(_SEC + r"затраты", n))
+                if seen and r and any(qf.num(c) is not None for c in r):
+                    tail.append(f"{' '.join(minfin._row_label(r).split())[:28]}={[qf.num(c) for c in r[col:col + 2]]}")
+            notes.append(f"{d} {b}: IDENTITY {'; '.join(broken)} ROWS {' | '.join(tail)}")
     for b, key, table in (("REP", TABLE8_REVENUE, "табл 8 (дох)"), ("STATE", TABLE4, "табл 4")):
         if b not in cols:
             continue
