@@ -35,6 +35,41 @@ def test_segments_are_laid_end_to_end_and_the_later_one_stands(monkeypatch):
     assert g.monthly_product(t, "X") == {"2019-11-01": 1.0, "2019-12-01": 9.0, "2020-01-01": 3.0}
 
 
+def _stored(monkeypatch, tmp_path, **series):
+    for name, dates in series.items():
+        (tmp_path / f"{name.lower()}.csv").write_text("date,value,transformation\n" + "".join(f"{d},1.0,level\n" for d in dates), encoding="utf-8")
+    monkeypatch.setattr(g, "PROCESSED_BNS", tmp_path)
+
+
+def test_a_segment_answering_nothing_is_an_outage_when_the_series_has_its_years(monkeypatch, tmp_path):
+    """2026-12-26: the 2020-onward segment of oil came back empty and the bulletin took over 2025."""
+    t = g.TERM_OIL
+    old = {("701608", "4", "68,776,1973", f"741880,741917,{t}"): {"2019-12-01": 2.0}}
+    _fake_root(monkeypatch, old)
+    _stored(monkeypatch, tmp_path, OIL_PRODUCTION=["2019-12-01", "2025-07-01"])
+    with pytest.raises(RuntimeError, match="stored history in 2020-2100 -- an outage"):
+        g.monthly_product(t, "OIL_PRODUCTION")
+    _stored(monkeypatch, tmp_path, OIL_PRODUCTION=["2019-12-01"])              # nothing stored after 2019: a series that ends there
+    assert g.monthly_product(t, "OIL_PRODUCTION") == {"2019-12-01": 2.0}
+
+
+def test_a_product_that_starts_later_may_have_an_empty_first_segment(monkeypatch, tmp_path):
+    t = g.TERM_JET
+    _fake_root(monkeypatch, {("701608", "4", "68,90,1973", f"741880,741927,{t}"): {"2020-01-01": 3.0}})
+    _stored(monkeypatch, tmp_path, JET_FUEL_OUTPUT=["2020-01-01", "2026-10-01"])
+    assert g.monthly_product(t, "JET_FUEL_OUTPUT") == {"2020-01-01": 3.0}
+
+
+def test_an_empty_annual_segment_does_not_hand_the_years_to_the_energy_institute(monkeypatch, tmp_path):
+    """2026-12-26: 2000-2002 went from the BNS figures to the rounded EI ones and back."""
+    _fake_root(monkeypatch, {
+        ("701608", "7", "68,90,1973", f"741880,741927,{g.TERM_OIL_ANNUAL_2009_12}"): {"2009-12-31": 76482.8},
+        ("701608", "7", "68,90,1973", f"741880,741927,{g.TERM_OIL}"): {"2025-12-31": 99556.6}})
+    _stored(monkeypatch, tmp_path, OIL_PRODUCTION_ANNUAL=["2000-12-31", "2009-12-31", "2025-12-31"])
+    with pytest.raises(RuntimeError, match="stored history in 2000-2002"):
+        g.annual_bns()
+
+
 def test_oil_2013_is_crude_plus_condensate_and_only_2013(monkeypatch):
     _fake_root(monkeypatch, {
         ("702142", "4", "67,2968", "741880,3993707"): {"2013-01-01": 5883.3, "2014-01-01": 1.0},

@@ -8,7 +8,8 @@ region/ОКЭД dictionary BNS used while it kept the table:
 
 The segments do not overlap and are laid end to end (the later one stands where both have a month).
 Products are the BNS classifier terms below; a product a segment does not carry returns an empty
-node, which simply starts that series later (diesel 2015, jet fuel 2019).
+node, which simply starts that series later (diesel 2015, jet fuel 2019). A segment that returns
+nothing although the stored series has its years is an outage (_segment_values).
 
 Oil with condensate for January-December 2013 is from index 702142 (monthly, crude 3993707 and
 condensate 3993712 apart); their sums for 2014 and 2016 equal 701608 to the last digit, and 2013
@@ -34,8 +35,9 @@ from lib import validation
 
 INDEX_PHYSICAL = "701608"
 INDEX_PHYSICAL_OLD = "702142"
-SEGMENTS = (("68,776,1973", "741880,741917,{t}"),     # 2014-2019
-            ("68,90,1973", "741880,741927,{t}"))      # 2020 onward
+SEGMENTS = (("68,776,1973", "741880,741917,{t}", (2014, 2019)),
+            ("68,90,1973", "741880,741927,{t}", (2020, 9999)))
+PROCESSED_BNS = Path(__file__).resolve().parents[2] / "data" / "processed" / "bns"
 PERIOD_MONTH, PERIOD_YEAR = "4", "7"
 
 TERM_OIL = "4659551"            # «Нефть, включая конденсат газовый» (thousand tonnes)
@@ -99,18 +101,42 @@ def _root_values(index_id: str, period_id: str, dic_ids: str, terms: str, indica
     return out
 
 
+def _stored_years(indicator_id: str) -> set[int]:
+    path = PROCESSED_BNS / f"{indicator_id.lower()}.csv"
+    if not path.exists():
+        return set()
+    with path.open(encoding="utf-8") as f:
+        return {int(r["date"][:4]) for r in csv.DictReader(f)}
+
+
+def _segment_values(index_id: str, period_id: str, dic_ids: str, terms: str, indicator_id: str,
+                    years: tuple[int, int]) -> dict[str, float]:
+    """_root_values of a segment that covers `years`. A segment that answers with nothing although
+    the stored series has those years is an outage, not a segment the table does not carry: on
+    2026-12-26 Taldau answered the 2020-onward segment of oil with an empty tree, the monthly
+    bulletin took over July-November 2025 with its preliminary figures and the EI figures took over
+    2000-2002 of the annual series; two days later Taldau answered again and both went back -- 16
+    false revisions. RuntimeError keeps the stored data."""
+    values = _root_values(index_id, period_id, dic_ids, terms, indicator_id)
+    if not values and any(years[0] <= y <= years[1] for y in _stored_years(indicator_id)):
+        raise RuntimeError(f"taldau.stat.gov.kz answered index {index_id}, terms {terms} with no value, though "
+                           f"{indicator_id} has stored history in {years[0]}-{min(years[1], 2100)} -- an outage, "
+                           "not a segment the table does not carry")
+    return values
+
+
 def monthly_product(term: str, indicator_id: str) -> dict[str, float]:
     """One product of 701608, both segments laid end to end, thousand tonnes or million m3."""
     out: dict[str, float] = {}
-    for dics, terms in SEGMENTS:
-        out.update(_root_values(INDEX_PHYSICAL, PERIOD_MONTH, dics, terms.format(t=term), indicator_id))
+    for dics, terms, years in SEGMENTS:
+        out.update(_segment_values(INDEX_PHYSICAL, PERIOD_MONTH, dics, terms.format(t=term), indicator_id, years))
     return out
 
 
 def monthly_oil_2013() -> dict[str, float]:
     """January-December 2013, crude plus condensate from the predecessor index 702142."""
-    crude = _root_values(INDEX_PHYSICAL_OLD, PERIOD_MONTH, OLD_DICS, f"741880,{OLD_CRUDE}", "OIL_PRODUCTION")
-    cond = _root_values(INDEX_PHYSICAL_OLD, PERIOD_MONTH, OLD_DICS, f"741880,{OLD_CONDENSATE}", "OIL_PRODUCTION")
+    crude = _segment_values(INDEX_PHYSICAL_OLD, PERIOD_MONTH, OLD_DICS, f"741880,{OLD_CRUDE}", "OIL_PRODUCTION", (2013, 2013))
+    cond = _segment_values(INDEX_PHYSICAL_OLD, PERIOD_MONTH, OLD_DICS, f"741880,{OLD_CONDENSATE}", "OIL_PRODUCTION", (2013, 2013))
     return {d: round(v + cond[d], 1) for d, v in crude.items() if d.startswith("2013-") and d in cond}
 
 
@@ -222,11 +248,11 @@ def annual_bns() -> dict[int, float]:
     """BNS annual oil with condensate, thousand tonnes: 2000-2002, 2009-2012 and 2013 onward (three Taldau
     segments of 701608; 2003-2008 are empty in every segment)."""
     out: dict[int, float] = {}
-    segs = (("68,776,2813,59,60,1973", f"741880,741917,3629946,741907,741908,{TERM_OIL}", "2000-2002"),
-            ("68,90,1973", f"741880,741927,{TERM_OIL_ANNUAL_2009_12}", "2009-2012"),
-            ("68,90,1973", f"741880,741927,{TERM_OIL}", "2013 onward"))
-    for dics, terms, _ in segs:
-        for d, v in _root_values(INDEX_PHYSICAL, PERIOD_YEAR, dics, terms, "OIL_PRODUCTION_ANNUAL").items():
+    segs = (("68,776,2813,59,60,1973", f"741880,741917,3629946,741907,741908,{TERM_OIL}", (2000, 2002)),
+            ("68,90,1973", f"741880,741927,{TERM_OIL_ANNUAL_2009_12}", (2009, 2012)),
+            ("68,90,1973", f"741880,741927,{TERM_OIL}", (2013, 9999)))
+    for dics, terms, years in segs:
+        for d, v in _segment_values(INDEX_PHYSICAL, PERIOD_YEAR, dics, terms, "OIL_PRODUCTION_ANNUAL", years).items():
             out[int(d[:4])] = v
     return out
 
