@@ -34,12 +34,19 @@ Checks, per edition:
   * hard (see the exception below): in each budget's block the plan, the execution and the percentage follow one another,
     and execution / plan * 100 equals the printed percentage on both «I. ДОХОДЫ» and «II. ЗАТРАТЫ»
     (0.11 points). This is what tells the plan column from its neighbours whatever the layout. A
-    budget that fails is left out of its edition with a note in archive mode (the state budget of
-    the 2014-10 edition: 76.3 % computed, 78.0 % printed on «II. ЗАТРАТЫ»); the regular run stops;
+    budget that fails is left out of its edition with a note in archive mode; the regular run stops;
   * the exception: a block whose header names the budget, where the percentage fits on
     «I. ДОХОДЫ» but not on «II. ЗАТРАТЫ», is read all the same when the plans of the functional
     groups add up to the plan of «II. ЗАТРАТЫ» (1 mln, at least 10 groups) -- the sheet confirms the
-    plan, the misprint is in the percentage. Noted per edition;
+    plan, the misprint is in the percentage (the state budget of the 2014-10 edition: 78.0 %
+    printed, 76.3 % computed). Noted per edition;
+  * the identities of each budget's plan (identities()): expenditure = the sum of its functional
+    groups, net lending = loans - repayments, balance on financial assets = acquisition - sales,
+    deficit = revenue - expenditure - net lending - that balance (1 mln). In a dozen editions the
+    numbers of the lines from «15. Трансферты» down stand one row off their labels in one budget's
+    columns; realigned() puts them back when exactly one shift satisfies all the identities, and
+    notes it. A plan no shift explains stays as printed with a note (2022-02 and 2022-03: the
+    acquisition of financial assets is not printed; 2021-07: no republican deficit);
   * warning: the republican execution of «I. ДОХОДЫ» equals «ДОХОДЫ» of «табл 8 (дох)», the state
     one «ДОХОДЫ» of «табл 4», in the same edition (1 mln);
   * warning: a line of the sheet no pattern knows; a plan column headed with another year than
@@ -93,6 +100,7 @@ LINES = [                   # (item, pattern on the normalised label, name); the
     ("NON_OIL_DEFICIT", _SEC + r"ненефтяной дефицит", "ненефтяной дефицит (профицит)"),
     ("DEFICIT", _SEC + r"дефицит", "дефицит (профицит)"),
 ]
+TAIL = ["EXP.15", "NET_LENDING", "LOANS", "LOAN_REPAYMENT", "FIN_BALANCE", "FIN_ACQUISITION", "FIN_SALES", "DEFICIT", "NON_OIL_DEFICIT"]   # the order of the sheet
 SECTIONS = {"REVENUE", "EXPENDITURE", "NET_LENDING", "FIN_BALANCE", "DEFICIT", "NON_OIL_DEFICIT"}
 EXP_GROUPS = {
     1: "государственные услуги общего характера", 2: "оборона",
@@ -158,6 +166,11 @@ def table_lines(rows: list[list]) -> tuple[dict[str, list], list[str]]:
             continue
         if code in SECTIONS:
             in_expenditure = code == "EXPENDITURE"
+        if code == "FIN_ACQUISITION" and code in out and "FIN_SALES" not in out:
+            # the 2021-10 edition: «Қаржылық активтерді сатып алу», then «Приобретение финансовых
+            # активов» on the line of the sales -- the second label is the misprint
+            unknown.append(f"{' '.join(label.split())[:60]} (a second line of FIN_ACQUISITION, read as FIN_SALES)")
+            code = "FIN_SALES"
         if code in out:                                      # the first line wins; a second one with other numbers is reported
             if [_num(c) for c in r] != [_num(c) for c in out[code]]:
                 unknown.append(f"{' '.join(label.split())[:60]} (a second line of {code}, not read)")
@@ -221,10 +234,14 @@ def misprinted_percentage(lines: dict[str, list], c: int) -> str | None:
 
 
 def identities(v: dict[str, float]) -> list[str]:
-    """The accounting identities of one budget's plan that do not hold (1 mln): net lending =
-    loans - repayments; balance on financial assets = acquisition - sales; deficit = revenue -
-    expenditure - net lending - balance on financial assets. A missing term fails a present total."""
+    """The accounting identities of one budget's plan that do not hold (1 mln): expenditure = the
+    sum of its functional groups (when at least 10 are printed); net lending = loans - repayments;
+    balance on financial assets = acquisition - sales; deficit = revenue - expenditure - net
+    lending - balance on financial assets. A total that is absent while its terms are printed fails."""
     out = []
+    groups = [x for code, x in v.items() if code.startswith("EXP.")]
+    if "EXPENDITURE" in v and len(groups) >= MIN_GROUPS and abs(sum(groups) - v["EXPENDITURE"]) > CHECK_TOLERANCE:
+        out.append(f"EXPENDITURE {v['EXPENDITURE']:.1f} != the sum of its groups {sum(groups):.1f}")
     for total, plus, minus in (("NET_LENDING", ("LOANS",), ("LOAN_REPAYMENT",)),
                                ("FIN_BALANCE", ("FIN_ACQUISITION",), ("FIN_SALES",)),
                                ("DEFICIT", ("REVENUE",), ("EXPENDITURE", "NET_LENDING", "FIN_BALANCE"))):
@@ -236,6 +253,42 @@ def identities(v: dict[str, float]) -> list[str]:
         if abs(got - v[total]) > CHECK_TOLERANCE:
             out.append(f"{total} {v[total]:.1f} != {got:.1f}")
     return out
+
+
+def realigned(v: dict[str, float]) -> tuple[dict[str, float], str | None]:
+    """(values, note). In a dozen editions (the state budget of 2021-07 … 2021-09, 2023-01 … 2023-06,
+    2024-02, 2025-11, 2025-12; the republican one of 2023-07) the numbers of some lines from
+    «15. Трансферты» down stand one row above or below their labels: a cell was left out of, or put
+    into, one budget's columns. The identities show it and tell where. When they do not hold, every
+    shift of a run of consecutive lines of TAIL by one row into an empty neighbour is tried; if
+    exactly one result satisfies all the identities, it is taken and noted. Otherwise the values
+    stay as printed and the failing identities are noted."""
+    broken = identities(v)
+    if not broken:
+        return v, None
+    vals = [v.get(code) for code in TAIL]
+    found: dict[tuple, tuple[int, int, int]] = {}
+    for a in range(len(TAIL)):
+        for b in range(a, len(TAIL)):
+            if any(x is None for x in vals[a:b + 1]):
+                continue
+            for step in (1, -1):                         # +1: the numbers stand one row above their labels
+                empty = b + 1 if step == 1 else a - 1
+                if not 0 <= empty < len(TAIL) or vals[empty] is not None:
+                    continue
+                new = list(vals)
+                new[a:b + 1] = [None] * (b - a + 1)
+                for k in range(a, b + 1):
+                    new[k + step] = vals[k]
+                cand = {**{c: x for c, x in v.items() if c not in TAIL}, **{c: x for c, x in zip(TAIL, new) if x is not None}}
+                if not identities(cand):
+                    found.setdefault(tuple(new), (a, b, step))
+    if len(found) != 1:
+        return v, f"the plan as printed breaks the identities ({'; '.join(broken)}); {len(found)} re-alignments fit, left as printed"
+    new, (a, b, step) = next(iter(found.items()))
+    out = {**{c: x for c, x in v.items() if c not in TAIL}, **{c: x for c, x in zip(TAIL, new) if x is not None}}
+    return out, (f"the numbers printed on {TAIL[a]} … {TAIL[b]} stand one row {'above' if step == 1 else 'below'} their labels "
+                 f"and are read as {TAIL[a + step]} … {TAIL[b + step]}: only so the identities hold (as printed: {'; '.join(broken)})")
 
 
 def _label_col(row: list) -> int:
@@ -312,22 +365,12 @@ def edition_records(sheets: dict[str, list[list]], strict: bool = True) -> tuple
         headed = _YEAR_RE.findall(_header(rows, col))
         if headed and str(year) not in headed:
             notes.append(f"{d} {b}: the plan column is headed {', '.join(sorted(set(headed)))}, the edition is of {year}")
-        for code, row in lines.items():
-            v = _num(row[col]) if col < len(row) else None
-            if v is not None:
-                records.append({"date": d, "region": dims.NATIONAL, "item_code": f"{b}.{code}",
-                                "item_name": ITEM_NAMES[f"{b}.{code}"], "value": v})
-    for b, col in cols.items():
-        v = {r["item_code"].split(".", 1)[1]: r["value"] for r in records if r["item_code"].startswith(b + ".")}
-        broken = identities(v)
-        if broken:
-            tail, seen = [], False
-            for r in rows:
-                n = qf.norm(minfin._row_label(r)) if r else ""
-                seen = seen or bool(re.match(_SEC + r"затраты", n))
-                if seen and r and any(_num(c) is not None for c in r):
-                    tail.append(f"{' '.join(minfin._row_label(r).split())[:28]}={[_num(c) for c in r[col:col + 2]]}")
-            notes.append(f"{d} {b}: IDENTITY {'; '.join(broken)} ROWS {' | '.join(tail)}")
+        v = {code: x for code, row in lines.items() if col < len(row) and (x := _num(row[col])) is not None}
+        v, how = realigned(v)
+        if how:
+            notes.append(f"{d} {b}: {how}")
+        records += [{"date": d, "region": dims.NATIONAL, "item_code": f"{b}.{code}",
+                     "item_name": ITEM_NAMES[f"{b}.{code}"], "value": x} for code, x in v.items()]
     for b, key, table in (("REP", TABLE8_REVENUE, "табл 8 (дох)"), ("STATE", TABLE4, "табл 4")):
         if b not in cols:
             continue
