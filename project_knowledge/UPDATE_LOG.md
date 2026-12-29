@@ -1222,3 +1222,30 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
 - **Fix.** The test now requires that no series other than this one lacks April 2020; this one may lack it until
   a run has passed. No data change. The statement in the entry above that STATE_NON_OIL_DEFICIT_YTD has no April
   2020 holds only until the next run.
+
+## 2026-12-29 — the history guard blocks: a file that loses stored observations is put back (user: «Есть ли предложения по улучшению работы пайплайна и качества данных?», «Да, сделай PR»)
+
+- **Why.** `lib/history_guard` reported what a run did to stored history but never stopped it. In the fourteen runs
+  before this date eight processed files lost stored observations (measured on the data commits): six tourism
+  series cut to their last years on 2026-12-19, the 462 TOTAL observations of INVESTMENT_BY_SOURCE_BY_REGION on
+  2026-12-28 (Taldau answered one item with an empty tree), and 8 observations of WDI_KAZ on 2026-12-24 (the World
+  Bank withdrew them). Seven of the eight were faults, each repaired by hand days later (#87, #101). The loaders
+  fixed since (#101 taldau_dims, #102 bns_oil_gas) each cover one reader; the same answer from another source
+  would have gone through.
+- **What.** `history_guard.enforce()`, called by `update_all` after the updaters and before the unified files are
+  built: every processed CSV that lost stored observations since the commit the run started from is put back as
+  committed (with its revision log), and its dataset is logged as failed -- «history guard: N stored observations
+  would be removed (first..last; items …); the file is kept as committed». It appears in «Failed this run —
+  previous data kept» and in the run's issue; the rest of the run is committed.
+- **Not blocked.** A derived series (data/processed/derived, agency `derived`, `derived_from`): it follows its
+  inputs -- unless another file was put back in the same run, when it is put back too. A series with
+  `history_removal_ok: "<why>"` in its config entry, optionally `history_removal_ok_until: YYYY-MM-DD`. Set for
+  WDI_KAZ (the World Bank withdraws values). New points, revised values, points before the old start and points
+  inserted inside the stored span stay a report only.
+- **What it does not do.** It compares keys (date, region, item), not values: a wrong value written over a right
+  one is a revision, not a removal. A backfill or a load by hand is not guarded -- only `update_all` enforces.
+- **If it blocks a real withdrawal.** The dataset stays frozen and is reported in every run until the config entry
+  gets `history_removal_ok`; that is the intended cost of a false alarm.
+- **Tests.** tests/test_history_guard.py: six new, on a temporary repository (a dataset that loses an item is put
+  back with its revision log; new points and revised values pass; the standing and the dated exemption; derived
+  series; no git; this repository's exemptions).

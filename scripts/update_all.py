@@ -236,6 +236,13 @@ def main() -> int:
                   "probe at the start of the run (lib/preflight.py); they are not counted against the failure limit.", file=sys.stderr)
         announce_failures(failed)
 
+    # A processed file that lost stored observations is put back as committed before anything is built
+    # from it (lib/history_guard.enforce): its dataset keeps the previous data and is listed as failed.
+    for kept in history_guard.enforce():
+        logger.log(pipeline_logging.LogEntry(timestamp=datetime.now().isoformat(), source=kept["agency"], dataset=kept["dataset"],
+                                             action="history_guard", status="error", errors=[kept["error"]]))
+        print(f"::warning title=Stored history kept, update rejected::{kept['file']}: {kept['error'][:300]}")
+
     indicators = yaml.safe_load((REPO_ROOT / "config" / "indicators.yaml").read_text(encoding="utf-8"))["indicators"]
     unified.write_unified(indicators)   # macro_long/macro_wide (observed) + imf_weo_projections.csv
     update_dims.build_unified()   # item-level series: data/unified/macro_dims_long.csv.gz
