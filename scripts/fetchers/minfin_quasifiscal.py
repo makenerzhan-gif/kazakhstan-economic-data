@@ -80,8 +80,7 @@ Pitfalls:
   * gov.kz titles are unreliable: the Jan-Dec 2025 edition (document 964016) is titled only «(Is
     developed in Kazakh and Russian …)» and no title search finds it (UNTITLED_BULLETINS).
   * Missing editions: 2026-04 is not on gov.kz; the next month's flow then covers two. 2020-04 is
-    read from the Kazakh attachment of document 37703 since 2026-12-28 (minfin.CORRECT_ATTACHMENTS);
-    a dataset loaded before that lacks it until its next backfill.
+    read from the Kazakh attachment of document 37703 since 2026-12-28 (minfin.CORRECT_ATTACHMENTS).
   * Out of scope: quasi-fiscal current transfers booked in the ЗАТРАТЫ section (217/202 «Целевое
     перечисление в АО «Фонд проблемных кредитов»» 2,092.9 bn in 2017; Даму subsidies 243/087),
     National Fund / NBK / UAPF purchases of holding bonds, local-budget lending (in
