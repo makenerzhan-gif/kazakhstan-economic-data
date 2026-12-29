@@ -116,8 +116,23 @@ def test_bulletin_rows_are_found_inside_their_blocks():
             ["Платежные карточки", 1, 1, 1, 19466959.22263206, 1, 1, 1],
             ["Количество отправленных переводов (всего,тыс.транзакций), в том числе ", 1, 1, 1, 72.739, 1, 1, 1],
             ["Количество полученных переводов (всего, тыс. транзакций), \nв том числе", 1, 1, 1, 41.993, 1, 1, 1],
-            ["Объем отправленных переводов (всего, млн. теңге), в том числе ", 1, 1, 1, 36681.951836727, 1, 1, 1]]
+            ["Объем отправленных переводов (всего, млн. теңге), в том числе ", 1, 1, 1, 36681.951836727, 1, 1, 1],
+            ["Объем полученных переводов (всего, млн. теңге), в том числе", 1, 1, 1, 14155.009667122995, 1, 1, 1]]
+    grid[7:7] = [["Платежные карточки***"],                               # the card block, between the instruments and the remittances
+                 ["Количество платежей, всего, тыс. транзакций", 1, 1, 1, 1318699.231, 1, 1, 1],
+                 ["безналичные платежи и переводы денег", 1, 1, 1, 1300725.787, 1, 1, 1],
+                 ["безналичные платежи и переводы денег, в % к общему количеству", 1, 1, 1, 98.6, 1, 1, 1],
+                 ["по выдаче наличности:", 1, 1, 1, 17973.444, 1, 1, 1],
+                 ["по выдаче наличности в % к общему количеству", 1, 1, 1, 1.4, 1, 1, 1],
+                 ["Объем платежей, всего, млн.теңге", 1, 1, 1, 19085632.720847, 1, 1, 1],
+                 ["безналичные платежи и переводы денег", 1, 1, 1, 17068554.77733, 1, 1, 1],
+                 ["безналичные платежи и переводы денег, в % к общему объему", 1, 1, 1, 89.4, 1, 1, 1],
+                 ["по выдаче наличности:", 1, 1, 1, 2017077.943517, 1, 1, 1]]
     out = fb.parse_bulletin_payments(grid)
+    assert out["CASHLESS_PAYMENTS_COUNT"]["2026-10-01"] == 1300725.787 and out["CASH_WITHDRAWALS_COUNT"]["2026-10-01"] == 17973.444
+    assert out["CASHLESS_PAYMENTS_VALUE"]["2026-10-01"] == pytest.approx(17068.55477733)
+    assert out["CASH_WITHDRAWALS_VALUE"]["2026-10-01"] == pytest.approx(2017.077943517)
+    assert out["REMITTANCES_RECEIVED"]["2026-10-01"] == pytest.approx(14155.009667122995)
     assert out["PAYMENTS_TOTAL_COUNT"]["2026-10-01"] == 1379316.953
     assert out["PAYMENT_CARDS_VALUE"]["2026-10-01"] == pytest.approx(19466.95922263206)
     assert out["REMITTANCES_RECEIVED_COUNT"]["2026-10-01"] == 41.993 and "2025-01-01" not in out["REMITTANCES_SENT"]
@@ -128,3 +143,32 @@ def test_known_differences_are_neither_checked_nor_overwritten():
     merged, _, revised = fb.merge_release("PAYMENTS_TOTAL_COUNT", {**stored, "2025-01-01": 1.0},
                                           {**stored, "2025-01-01": 2.0}, 0.06)
     assert merged["2025-01-01"] == 1.0 and "2025-01-01" not in revised
+
+
+def test_an_ended_series_is_kept_quietly_while_the_api_is_down(monkeypatch):
+    """CAPITAL_ADEQUACY_RATIO and the four others stopped in 2024: nothing to fetch, nothing to report as failed."""
+    import update_nbk
+    from fetchers import nbk
+    monkeypatch.setattr(nbk, "_load_processed_series", lambda ind: {"2023-10-01": 4.5, "2024-01-01": 4.95})
+    monkeypatch.setattr(nbk, "_api_down", lambda exc: isinstance(exc, ConnectionError))
+
+    def down():
+        raise ConnectionError("data.nationalbank.kz unreachable")
+
+    metas = {"BANK_ROA": {"id": "BANK_ROA", "frequency": "quarterly", "lifecycle": "superseded", "superseded_by": "FSI_ROA",
+                          "date_basis": "next_period_start"},
+             "NPL_RATIO": {"id": "NPL_RATIO", "frequency": "quarterly", "lifecycle": "superseded_not_spliceable"},
+             "GOLD_BULLION_SALES": {"id": "GOLD_BULLION_SALES", "frequency": "quarterly"}}
+    monkeypatch.setattr(update_nbk, "_indicator_meta", lambda ind: metas[ind])
+    records, manifest = update_nbk._fetch("NPL_RATIO", down)
+    assert records == [{"date": "2023-10-01", "value": 4.5}, {"date": "2024-01-01", "value": 4.95}]
+    assert "ended at the source (superseded_not_spliceable)" in manifest["note"]
+    shifted, manifest = update_nbk._fetch("BANK_ROA", down)                       # back to the API's dating: update_nbk shifts it again
+    assert [r["date"] for r in shifted] == ["2024-01-01", "2024-04-01"] and "see FSI_ROA" in manifest["note"]
+    with pytest.raises(ConnectionError):
+        update_nbk._fetch("GOLD_BULLION_SALES", down)                             # a living series without a site source still fails
+
+    def changed():
+        raise ValueError("the form changed")
+    with pytest.raises(ValueError):
+        update_nbk._fetch("NPL_RATIO", changed)                                   # only an outage is passed over

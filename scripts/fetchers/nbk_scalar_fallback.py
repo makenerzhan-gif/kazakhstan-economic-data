@@ -325,8 +325,14 @@ def _pension_payments():
 # transactions, values in million KZT (payments stored in billion). Equal to the stored API series on 33 shared months
 # 2024-01..2026-09 to 0.05 for the remittances; the payment rows differ on 2024-10..12, 2025-01 and 2026-05 (the site
 # shows a revision; a revision of the latest 12 stored dates is taken from the site, an older one stops the series).
-# Not read: cashless payments and cash withdrawals by card (the bulletin's card block and the page «Статистика по
-# платежным инструментам» disagree on 2026-10), REMITTANCES_RECEIVED (2026-08 off by 1.76 against the monthly report).
+# Added 2026-12-29 (the API down again since 2026-12-26), each compared with the stored API series on every shared month
+# 2024-01 / 2024-08 … 2026-09: cashless payments and cash withdrawals by card, from the block «Платежные карточки***»
+# (count: 26 shared months, cash withdrawals equal on all, cashless differ on the revised 2024-10..12 only; value, million
+# in the sheet and billion in the series: equal but for 2024-10..12 and the API's rounding of 2026-05 to 0.1);
+# REMITTANCES_RECEIVED «Объем полученных переводов» (33 shared months, one differs: 2026-08, 12 152.07 in the API and
+# 12 150.30 on the site -- left as the API has it). For the latest month the card block and the instruments block of the
+# same sheet can disagree (2026-10: 1 318.7 mln card payments in the block read here, 1 326.1 mln on the line «Платежные
+# карточки» that PAYMENT_CARDS_COUNT reads), so cashless + cash need not add up to PAYMENT_CARDS_* until the API answers.
 BULLETIN_PAGE = "https://nationalbank.kz/ru/news/statisticheskiy-byulleten"
 BULLETIN_ROWS = {   # indicator -> (label prefix of the block's head or None, label prefix of the row, nth match after it, divisor)
     "PAYMENTS_TOTAL_COUNT": ("платежные инструменты на территории казахстана", "количество платежей - всего", 1, 1.0),
@@ -336,6 +342,13 @@ BULLETIN_ROWS = {   # indicator -> (label prefix of the block's head or None, la
     "REMITTANCES_SENT_COUNT": (None, "количество отправленных переводов", 1, 1.0),
     "REMITTANCES_RECEIVED_COUNT": (None, "количество полученных переводов", 1, 1.0),
     "REMITTANCES_SENT": (None, "объем отправленных переводов", 1, 1.0),
+    "REMITTANCES_RECEIVED": (None, "объем полученных переводов", 1, 1.0),
+    # the block «Платежные карточки***»: its first «безналичные платежи …» / «по выдаче наличности:» rows are the counts,
+    # the ones after «Объем платежей, всего, млн.теңге» the values
+    "CASHLESS_PAYMENTS_COUNT": ("платежные карточки***", "безналичные платежи и переводы денег", 1, 1.0),
+    "CASH_WITHDRAWALS_COUNT": ("платежные карточки***", "по выдаче наличности:", 1, 1.0),
+    "CASHLESS_PAYMENTS_VALUE": ("платежные карточки***", "безналичные платежи и переводы денег", 3, 1000.0),
+    "CASH_WITHDRAWALS_VALUE": ("платежные карточки***", "по выдаче наличности:", 2, 1000.0),
 }
 
 
@@ -511,6 +524,9 @@ KNOWN_DIFFERENCES = {
     "PAYMENTS_TOTAL_COUNT": {"2025-01-01", "2026-05-01"}, "PAYMENTS_TOTAL_VALUE": {"2025-01-01", "2026-05-01"},
     "PAYMENT_CARDS_COUNT": {"2024-10-01", "2024-11-01", "2024-12-01"},
     "PAYMENT_CARDS_VALUE": {"2024-10-01", "2024-11-01", "2024-12-01"},
+    "CASHLESS_PAYMENTS_COUNT": {"2024-10-01", "2024-11-01", "2024-12-01"},
+    "CASHLESS_PAYMENTS_VALUE": {"2024-10-01", "2024-11-01", "2024-12-01"},
+    "REMITTANCES_RECEIVED": {"2026-08-01"},
 }
 
 
@@ -543,6 +559,27 @@ def merge_release(indicator_id: str, stored: dict[str, float], site: dict[str, f
     added = sorted(d for d in site if d > max(stored))
     merged = {**stored, **{d: site[d] for d in revised + added}}
     return merged, added, revised
+
+
+def ended(meta: dict) -> bool:
+    """A series NBK stopped publishing (lifecycle superseded…): the API has nothing new for it."""
+    return str(meta.get("lifecycle") or "").startswith("superseded")
+
+
+def kept(indicator_id: str, exc: Exception, meta: dict) -> tuple[list[dict], dict]:
+    """The stored series of an ENDED indicator while the API does not answer. CAPITAL_ADEQUACY_RATIO, NPL_RATIO, BANK_ROA,
+    BANK_ROE and LOANS_TO_ECONOMY stopped in 2024 (their successors are named in config/indicators.yaml); with the API
+    down each was listed as a failed update in every run, five lines of noise for series that cannot change."""
+    stored = nbk._load_processed_series(indicator_id)
+    if not stored:
+        raise exc
+    frequency = meta.get("frequency", "quarterly")
+    if meta.get("date_basis") == periods.NEXT_PERIOD_START:        # back to the API's dating; update_nbk shifts it again
+        stored = {periods.shift_forward_one_period(d, frequency): v for d, v in stored.items()}
+    return [{"date": d, "value": v} for d, v in sorted(stored.items())], {
+        "frequency": frequency, "source_url": "https://data.nationalbank.kz", "dataset_id": "stored series (ended at the source)",
+        "note": f"The API did not answer ({type(exc).__name__}); the series ended at the source ({meta.get('lifecycle')}"
+                + (f", see {meta['superseded_by']}" if meta.get("superseded_by") else "") + "), the stored series is kept as it is."}
 
 
 def has_fallback(indicator_id: str) -> bool:
