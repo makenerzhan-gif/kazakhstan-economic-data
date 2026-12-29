@@ -42,7 +42,7 @@ financial assets = acquisition - sales, deficit = revenue - expenditure - net le
 balance, financing = -deficit, financing = borrowing - repayment + balances used. A report that
 breaks one is stored as printed, with a note.
 
-A regular run asks the listing by title, and downloads a report only if its month is not stored
+A regular run asks the listing by title (in Russian: _listing), and downloads a report only if its month is not stored
 yet or it is one of the RECHECK newest of its budget (a report is sometimes replaced).
 """
 from __future__ import annotations
@@ -216,6 +216,18 @@ def report_records(rows: list[list], title: str = "") -> tuple[str, str, list[di
 
 # ---------------------------------------------------------------- fetch
 
+def _listing(title: str, page: int) -> list[dict]:
+    """One page of the title search, in Russian. Without Accept-Language gov.kz answers with the English version
+    of the listing, which on 2026-12-29 held 83 of the 107 reports of the republican budget and none after
+    «на 1 июня 2025» (the Kazakh one held 7)."""
+    import requests
+    resp = requests.get(minfin.LISTING_URL, headers={**minfin.HEADERS, "Accept-Language": "ru"}, timeout=40,
+                        params={"sort-by": "created_date:DESC", "page": str(page), "size": "100", "title": title, "projects": "minfin"})
+    resp.raise_for_status()
+    body = resp.json()
+    return body if isinstance(body, list) else []
+
+
 def documents() -> tuple[dict[str, list[dict]], list[str]]:
     """({budget: its reports, newest first}, notes): one document per month (the newest posted wins); a report
     whose attachment is not a workbook is left out with a note."""
@@ -225,7 +237,7 @@ def documents() -> tuple[dict[str, list[dict]], list[str]]:
         found: dict[str, dict] = {}
         odd: list[str] = []
         for page in range(1, 6):
-            batch = minfin._list_documents(title=title, projects="minfin", page=str(page))
+            batch = _listing(title, page)
             for doc in sorted(batch, key=lambda x: x.get("created_date") or "", reverse=True):
                 d = as_of(doc.get("title") or "")
                 path = str((doc.get("full_text") or [{}])[0].get("document", ""))

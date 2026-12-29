@@ -144,7 +144,7 @@ def test_a_run_downloads_only_new_months_and_the_newest_three(monkeypatch):
             for b, w in mx.BUDGETS.items()}
     docs["REP"].append(_doc("old", "Отчет об исполнении республиканского бюджета на 1 июня 2026 года", "2026-06-01"))   # replaced later
     docs["REP"].append(_doc("pdf", "Отчет об исполнении республиканского бюджета на 1 июля 2026 года", "2026-07-10", "/uploads/x.pdf"))
-    monkeypatch.setattr(minfin, "_list_documents", lambda **p: [d for b, ds in docs.items() if mx.BUDGETS[b] in p["title"] for d in ds])
+    monkeypatch.setattr(mx, "_listing", lambda title, page: [d for b, ds in docs.items() if mx.BUDGETS[b] in title for d in ds] if page == 1 else [])
     listed, left_out = mx.documents()
     assert [d["id"] for d in listed["REP"]] == ["REP0", "REP1", "REP2", "REP3", "REP4"]
     assert left_out == ["pdf (Отчет об исполнении республиканского бюджета на 1 июля 2026 года): the attachment is not a workbook: /uploads/x.pdf"]
@@ -238,3 +238,24 @@ def test_the_corrected_budget_is_the_plan_the_bulletin_prints():
         assert len(pairs) >= 180, line
         off = {k for k, (a, b) in pairs.items() if abs(a - b) > 1.0}
         assert off <= {("STATE", "2019-11-01"), ("REP", "2019-03-01")}, (line, sorted(off))
+
+
+def test_the_listing_is_asked_in_russian(monkeypatch):
+    """The English listing lacks every report after «на 1 июня 2025»."""
+    import requests
+    seen = {}
+
+    class Resp:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return [{"id": 1}]
+
+    def get(url, headers=None, params=None, timeout=None):
+        seen.update(headers=headers, params=params)
+        return Resp()
+
+    monkeypatch.setattr(requests, "get", get)
+    assert mx._listing("Отчет об исполнении республиканского бюджета на 1", 2) == [{"id": 1}]
+    assert seen["headers"]["Accept-Language"] == "ru" and seen["params"]["page"] == "2" and seen["params"]["projects"] == "minfin"
