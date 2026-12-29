@@ -27,6 +27,8 @@ Not covered, no site source with the same breakdown: LOANS_ISSUED_BY_PURPOSE and
 purposes are grouped differently: «приобретение автотранспорта» apart, housing with new construction), LOANS_BY_CREDITOR_TYPE
 and LOANS_MICROFINANCE_* (the site's «Кредиты экономике в расширенном определении» has no borrower split by creditor),
 LOAN_PORTFOLIO_QUALITY (form 47).
+  EXTERNAL_DEBT_SERVICE_SCHEDULE (added 2026-12-29) -- NBK's file «Внешний долг по срокам, оставшимся до погашения …»,
+      sheet «1. график ВД»: the latest quarter only; all 121 items of 2026-07-01 equal the stored form 346.
 """
 from __future__ import annotations
 
@@ -454,7 +456,80 @@ def _fdi_country() -> tuple[dict, str]:
 
 
 # dataset id -> (reader returning ({(date, item): value}, url), tolerance, decimals the API publishes or None, description)
+# --------------------------------------------------------------------------------------- external debt service schedule
+# «Внешний долг по срокам, оставшимся до погашения (График платежей по обслуживанию внешнего долга, …)» on NBK's page
+# «Внешний долг», sheet «1. график ВД»: one date (the latest quarter, «Внешний долг на 01.07.2026 г.»), per sector the
+# principal and the interest by horizon. Equal to the stored form 346 on all 121 items of 2026-07-01 (to 0.01 mln USD,
+# checked 2026-12-29); cells the sheet leaves empty (interest on demand, after two years, no information) are the zeros
+# the API stores. The file is replaced each quarter, so only its own date can be added.
+DEBT_PAGE = "https://nationalbank.kz/ru/news/vneshniy-dolg"
+DEBT_SCHEDULE_TITLE = "Внешний долг по срокам, оставшимся до погашения"
+DEBT_SECTORS = (("органы государственного управления", "GG"), ("центральный банк", "CB"), ("банки", "BANKS"),
+                ("другие сектора", "OTHER"), ("прямые инвестиции", "FDI_LOANS"), ("справочно", "MEMO_GOODS"))
+DEBT_KINDS = {"основная сумма": "PRINCIPAL", "проценты": "INTEREST"}
+DEBT_MONTHS = {"1-3": "M01_03", "4-6": "M04_06", "7-9": "M07_09", "10-12": "M10_12", "13-15": "M13_15", "16-18": "M16_18",
+               "19-21": "M19_21", "22-24": "M22_24"}
+
+
+def parse_debt_schedule(grid: list[list]) -> dict[tuple[str, str], float]:
+    """{(as-at date, SECTOR_KIND_HORIZON | MEMO_GOODS_HORIZON): million USD} of the sheet «1. график ВД»."""
+    head = " ".join(site._clean(c) for row in grid[:8] for c in row if c is not None)
+    m = re.search(r"внешний долг на (\d\d)\.(\d\d)\.(\d{4})", head.lower())
+    if not m:
+        site._structural("no «Внешний долг на ДД.ММ.ГГГГ» in the head of the sheet", DEBT_SCHEDULE_TITLE)
+    d = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+    cols: dict[int, str] = {}
+    for row in grid[:8]:
+        for j, c in enumerate(row):
+            t = site._clean(c).lower().replace(" ", "")
+            if t in DEBT_MONTHS:
+                cols[j] = DEBT_MONTHS[t]
+            elif t.startswith("довостре"):
+                cols[j] = "ON_DEMAND"
+            elif t.startswith("после"):
+                cols[j] = "AFTER_2Y"
+            elif t.startswith("нетинфор"):
+                cols[j] = "NO_INFO"
+    if len(cols) != 11:
+        site._structural(f"{len(cols)} horizon columns found, 11 expected: {sorted(cols.values())}", DEBT_SCHEDULE_TITLE)
+    out: dict[tuple[str, str], float] = {}
+    sector = None
+    for row in grid:
+        label = site._clean(row[0] if row else "").lower()
+        if not label:
+            continue
+        hit = next((code for prefix, code in DEBT_SECTORS if label.startswith(prefix)), None)
+        if hit:
+            sector = hit
+        kind = DEBT_KINDS.get(label)
+        if sector == "MEMO_GOODS" and hit:
+            prefix = "MEMO_GOODS"
+        elif sector and sector != "MEMO_GOODS" and kind:
+            prefix = f"{sector}_{kind}"
+        else:
+            continue
+        for j, horizon in cols.items():
+            cell = row[j] if j < len(row) else None
+            out[(d, f"{prefix}_{horizon}")] = float(cell) if isinstance(cell, (int, float)) else 0.0
+    if len(out) != 121:
+        site._structural(f"{len(out)} items read, 121 expected (5 sectors x principal, interest x 11 horizons + the memo row)", DEBT_SCHEDULE_TITLE)
+    # The file carries one date, so a new quarter shares no point with the store (SELF_CHECKED): the sheet has to prove
+    # itself. The principal of the five sectors adds up to «ВСЕГО ВД» -- the identity form 346 is stored under.
+    total = next((float(row[1]) for row in grid if site._clean(row[0] if row else "").lower().startswith("всего вд")
+                  and len(row) > 1 and isinstance(row[1], (int, float))), None)
+    principal = sum(v for (_, item), v in out.items() if "_PRINCIPAL_" in item)
+    if total is None or abs(principal - total) > 0.5:
+        site._structural(f"the principal of the sectors adds up to {principal:.2f}, «ВСЕГО ВД» is {total}", DEBT_SCHEDULE_TITLE)
+    return out
+
+
+def _debt_schedule() -> tuple[dict, str]:
+    content, url = site._site_file(DEBT_PAGE, DEBT_SCHEDULE_TITLE, "EXTERNAL_DEBT_SCHEDULE_SITE_FILE", exact=False)
+    return parse_debt_schedule(_sheet(site._grids(content), "1.")), url
+
+
 SOURCES = {
+    "EXTERNAL_DEBT_SERVICE_SCHEDULE": (_debt_schedule, 0.01, None, f"NBK's file «{DEBT_SCHEDULE_TITLE} …», sheet «1. график ВД»"),
     "LOAN_RATES_BY_MATURITY": (_rates_by_maturity, 1e-5, 6, "NBK's file «Ставки вознаграждения по кредитам, выданным БВУ»"),
     "LOAN_RATES_BY_PURPOSE": (_rates_by_purpose, 1e-6, None,
                               "sheet «Ставки» of NBK's file «Кредиты банковского сектора экономике, январь-…»"),
@@ -476,6 +551,10 @@ SOURCES = {
 
 
 # ------------------------------------------------------------------------------------------------------------- merge
+# Sources that carry one date and check themselves: a new date may be added with no point shared with the store.
+SELF_CHECKED = {"EXTERNAL_DEBT_SERVICE_SCHEDULE"}
+
+
 def extend_dims(ds_id: str, stored: list[dict], site_values: dict[tuple[str, str], float], tolerance: float,
                 ndigits: int | None = None) -> tuple[list[dict], list[str]]:
     """Stored national records plus the site's dates after the last stored date. Every shared (date, item) must agree
@@ -487,7 +566,7 @@ def extend_dims(ds_id: str, stored: list[dict], site_values: dict[tuple[str, str
     own = {(r["date"], r["item_code"]): float(r["value"]) for r in stored if (r.get("region") or dims.NATIONAL) == dims.NATIONAL}
     shared = sorted(set(own) & set(site_values))
     differ = [(k, own[k], site_values[k]) for k in shared if abs(own[k] - site_values[k]) > tolerance]
-    if not shared or differ:
+    if (not shared and ds_id not in SELF_CHECKED) or differ:
         raise validation.StructuralChangeError("\n".join([
             f"STRUCTURAL CHANGE DETECTED in nbk/{ds_id} (site fallback)",
             f"WHAT CHANGED: {len(differ)} of {len(shared)} shared points differ" + (f", first {differ[0]}" if differ else ""),

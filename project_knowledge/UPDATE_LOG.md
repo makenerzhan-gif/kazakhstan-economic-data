@@ -1366,3 +1366,17 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
 - **Minfin's listing by language, checked on the probe of 2026-12-29:** the Statistical Bulletins are complete in the
   English listing the regular run reads (115 documents by two titles against 119 in the Russian one, the same
   editions); only the Treasury's execution reports are cut there.
+
+## 2026-12-29 — site fallback for the external debt service schedule (user: «Дальше»)
+
+- EXTERNAL_DEBT_SERVICE_SCHEDULE (form 346) gets a site source (fetchers/nbk_dims_fallback.py): NBK's file «Внешний
+  долг по срокам, оставшимся до погашения (График платежей по обслуживанию внешнего долга, …)» on the page «Внешний
+  долг», sheet «1. график ВД». All 121 items of 2026-07-01 (5 sectors x principal, interest x 11 horizons, and the memo
+  row of repayment in goods) equal the stored API figures to 0.000001 mln USD; the sectors' principal adds up to
+  187 871.07 mln USD = EXTERNAL_DEBT.
+- The file carries the latest quarter only, so when NBK replaces it there is no point shared with the store. Such a
+  source has to prove itself (`SELF_CHECKED`): the reader refuses a sheet whose sectors' principal does not add up to
+  its «ВСЕГО ВД», or that does not give 121 items; the same quarter with other numbers is still a structural change.
+- Nothing is added today: NBK's page still ends at 1 July 2026 (only the preliminary estimate of 1 October is
+  posted, and it is not read). The final figures for 1 October usually come in early January; if the API is still
+  down then, the dataset takes them from the site.
