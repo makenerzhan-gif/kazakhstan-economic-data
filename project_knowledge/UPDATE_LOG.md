@@ -1301,17 +1301,19 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   one fresh run is started as before. Runs 117 and 137 were rerun whole (about three hours each) for conflicts in
   built files. The job now fails with «The run's data did not reach main» only when neither way worked.
 - **5. New dataset BUDGET_EXECUTION_REPORT_YTD** (scripts/fetchers/minfin_execution.py): the Treasury's monthly
-  «Отчет об исполнении республиканского / государственного бюджета на 1 …», 2017-12 … 2026-07 (205 reports,
-  32 157 observations): for each line of the budget the APPROVED, AMENDED and CORRECTED budget of the year, the plan
+  «Отчет об исполнении республиканского / государственного бюджета на 1 …», 2017-12 … 2026-11 (213 reports,
+  33 473 observations): for each line of the budget the APPROVED, AMENDED and CORRECTED budget of the year, the plan
   for the period and the execution -- revenue and its kinds, expenditure by the 15 functional groups, lending,
   financial assets, deficit, non-oil deficit, financing. The only source with the three annual plans side by
-  side. Checks on all 205 reports: seven identities per report and measure -- two reports break one (the state
+  side. Checks on all 213 reports: seven identities per report and measure -- two reports break one (the state
   budget's transfers of 2020-01 repeat the line above; its annual deficit of 2022-07 is 2.0 bn off its lines), both
   in config/source_issues.yaml. Against the other sources: APPROVED = the law as adopted in 1 385 comparisons of
   1 385; the state budget's execution = the bulletin's scalar series in every month but 2021-09 (the bulletin's own
-  break); CORRECTED = the bulletin's plan on revenue, taxes and expenditure in all but two editions. The files were
+  break); CORRECTED = the bulletin's plan on revenue, taxes and expenditure in all but two editions. 205 files were
   downloaded from gov.kz in the sandbox by the paths the probe listed; the four newest reports of each budget
-  (2026-08 … 2026-11) have paths the probe cut and are loaded from GitHub Actions.
+  (2026-08 … 2026-11) were loaded from GitHub Actions (backfill run 52461787950). gov.kz's listing has to be asked
+  with `Accept-Language: ru`: without it the English version answers, which holds 83 of the 107 reports of the
+  republican budget and none after «на 1 июня 2025» -- the first two loads from Actions found nothing new for that reason.
 - **6. «Not updated for days».** metadata/failing_since.json keeps, for every dataset whose update failed, the day
   its current row of failures began; the run report lists them by source («nbk: 54 dataset(s), the longest for 4
   days (since 2026-12-26)») and the run's issue carries the section. A dataset that updates again leaves the file.
