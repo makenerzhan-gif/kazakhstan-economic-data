@@ -7,9 +7,15 @@ name: Backfill Minfin bulletin datasets
 # are read by scripts/fetchers/minfin_pdf.py). gov.kz answers GitHub's runners
 # but not the development sandbox, which is why this is a workflow.
 #
-# Started by hand, or by a push to a claude/** branch that touches the files below (so the
-# readers can be fixed against old layouts without a merge per attempt). The result is committed
-# to the branch the workflow ran on -- never straight to main unless it was started there.
+# Started by hand only (workflow_dispatch on the branch that carries the reader). Until 2026-12-29 a
+# push to a claude/** branch that touched the script started it too, with the default datasets: that
+# run cancelled, or was cancelled by, the one started by hand a second later (the concurrency group
+# below), twice on 2026-12-28. The result is committed to the branch the workflow ran on -- never
+# straight to main unless it was started there.
+#
+# `scalars: true` loads the scalar bulletin series instead (data/processed/minfin, through
+# update_minfin); `datasets` is then ignored. `probe: true` only lists what gov.kz holds
+# (scripts/backfill_minfin_bulletins.py --probe) into the report.
 
 on:
   workflow_dispatch:
@@ -20,13 +26,12 @@ on:
       datasets:
         description: "Datasets (space-separated)"
         default: "BUDGET_EXPENDITURE_ECONOMIC_YTD BUDGET_EXPENDITURE_ECONOMIC_2005_2012_YTD RESOURCE_PAYMENTS_YTD BUDGET_RECEIPTS_BY_CODE_YTD"
-  push:
-    branches: ["claude/**"]
-    paths:
-      - ".github/workflows/backfill-bulletins.yml"
-      - "scripts/backfill_minfin_bulletins.py"
-      - "scripts/fetchers/minfin_classification.py"
-      - "scripts/fetchers/minfin_pdf.py"
+      scalars:
+        description: "Load the scalar bulletin series instead of the item-level datasets (true/false)"
+        default: "false"
+      probe:
+        description: "Only list what gov.kz holds around missing editions and reports (true/false)"
+        default: "false"
 
 concurrency:
   group: backfill-bulletins-${{ github.ref }}
@@ -41,6 +46,8 @@ jobs:
     env:
       YEARLY: ${{ github.event.inputs.yearly || '2005-2018' }}
       DATASETS: ${{ github.event.inputs.datasets || 'BUDGET_EXPENDITURE_ECONOMIC_YTD BUDGET_EXPENDITURE_ECONOMIC_2005_2012_YTD RESOURCE_PAYMENTS_YTD BUDGET_RECEIPTS_BY_CODE_YTD' }}
+      SCALARS: ${{ github.event.inputs.scalars || 'false' }}
+      PROBE: ${{ github.event.inputs.probe || 'false' }}
     steps:
       - uses: actions/checkout@v5
 
@@ -72,8 +79,13 @@ jobs:
 
       - name: Read every edition
         run: |
-          args=(--cache bulletin_cache --dims $DATASETS)
-          if [ -n "$YEARLY" ]; then args+=(--yearly "$YEARLY"); fi
+          args=(--cache bulletin_cache)
+          if [ "$PROBE" = "true" ]; then
+            args+=(--probe)
+          elif [ "$SCALARS" != "true" ]; then
+            args+=(--dims $DATASETS)
+          fi
+          if [ -n "$YEARLY" ] && [ "$PROBE" != "true" ]; then args+=(--yearly "$YEARLY"); fi
           python scripts/backfill_minfin_bulletins.py "${args[@]}"
 
       - name: Upload the report
@@ -89,7 +101,8 @@ jobs:
           git config user.name "kz-data-bot"
           git config user.email "actions@users.noreply.github.com"
           git config lfs.locksverify false
-          git add data/processed/dims/ data/unified/ metadata/ reports/backfill_minfin_bulletins.md
+          # the scalar series too: until 2026-12-29 only the item-level files were added, so a scalar load was lost
+          git add data/processed/dims/ data/processed/minfin/ data/unified/ metadata/ reports/backfill_minfin_bulletins.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
