@@ -1249,3 +1249,36 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
 - **Tests.** tests/test_history_guard.py: six new, on a temporary repository (a dataset that loses an item is put
   back with its revision log; new points and revised values pass; the standing and the dated exemption; derived
   series; no git; this repository's exemptions).
+
+## 2026-12-29 — the identities of budget execution checked; three faults of the regional reader fixed (user: «Сделай проверку тождеств по исполнению бюджета»)
+
+- **What was checked**, on the stored data:
+  - state budget, табл 3 (scalar `STATE_*_YTD`), 168 months: deficit = revenue - expenditure - net lending -
+    financial assets. One break, 2021-09 (-90 372.1), already in source_issues.
+  - BUDGET_RECEIPTS_BY_CODE_YTD: specifics -> subclass -> class -> category. The loader checks these itself; apart
+    from rounding in the PDF years, the only breaks are the 18 subclasses of 2015-2018 its note describes.
+  - BUDGET_EXPENDITURE_ECONOMIC_YTD: a subclass = its specifics, 5 943 checks, one break (LOCAL.210, 2021-02, 17.2).
+  - REGIONAL_BUDGETS_YTD, about 2 950 region-editions: revenue = its kinds; expenditure = its groups; balance =
+    revenue - expenditure - net lending - financial assets; regions = all local budgets (0.5 %).
+- **Faults of the reader found and fixed** (`scripts/fetchers/minfin_regions.py`):
+  1. «Специальные поступления», a kind of revenue since the 2026 Budget Code, was not read: REV exceeded its kinds
+     in every region of every 2026 edition (Aktobe, January-October 2026: by 15.7 bn). New item REV.SPECIAL.
+  2. The January-August 2019 edition leaves the period cell of «II. ЗАТРАТЫ» empty in the region sheets; the reader
+     then did not enter the section and dropped its fifteen groups. The section is now entered without its total.
+  3. «табл 12» of the 2013-01 … 2014-11 editions is another table; its «социальный налог» row was stored as the
+     national REV.SOCIAL_TAX (23.6 bn where the regions add up to 301.8 bn). A table 12 without «I. ДОХОДЫ» in the
+     period column is not read.
+- **Data.** Backfill run 52445769487 (`REGIONAL_BUDGETS_YTD`, yearly 2013-2018): 83 922 rows (83 499 before); +255
+  EXP.01 … EXP.15 of 2019-08 (17 regions), +189 REV.SPECIAL of 2026, -21 national REV.SOCIAL_TAX of 2013-2014;
+  nothing else changed.
+- **Misprints of the bulletin, now in config/source_issues.yaml.** `regional_budgets_revenue_kinds_2023_11`: in all
+  17 region sheets of January-November 2023 the kinds of revenue add up to exactly twice the revenue (Akmola: 1 091.2
+  against 545.6 bn); the totals are in line. `regional_budgets_expenditure_2019_08`: no «II. ЗАТРАТЫ» in the region
+  sheets, and the balance is printed as if expenditure were zero.
+- **Small one-offs, listed in the test, not in source_issues.** 2013-04 Aktobe and North Kazakhstan: expenditure
+  439.7 and 560.6 mln below its groups. 2014-07 Almaty region: balance 20.5 mln off. 2015-12: 19.0 bn that table 12
+  books in group 12 is financial assets in the region sheets (regions 0.53 % below the total).
+- **Permanent checks.** tests/test_budget_identities.py, eight tests marked `cross_source`: the run reports a break
+  and commits the data all the same. Each known break is listed with its cause; a new one fails the check.
+- **Not in this branch.** The unified file, `metadata/dims_content_dates.json` and the backfill report are as on
+  main; the next regular run rebuilds the unified file.

@@ -16,7 +16,7 @@ year-to-date flows): 2026-07-01 = January-July 2026.
 
 Items (Russian row labels, the last text cell of a row):
   REV, REV.TAX, REV.CIT, REV.PIT, REV.SOCIAL_TAX, REV.EXCISE, REV.NONTAX, REV.CAPITAL,
-  REV.TRANSFERS; EXP and EXP.01 … EXP.15 (functional groups: 04 education, 05 health, 06 social
+  REV.SPECIAL (from 2026), REV.TRANSFERS; EXP and EXP.01 … EXP.15 (functional groups: 04 education, 05 health, 06 social
   assistance, 07 housing and utilities …); NET_LENDING; FIN_ASSETS; BALANCE (deficit − /
   surplus +); SUBVENTIONS and WITHDRAWALS (table 18). Targeted transfers received =
   REV.TRANSFERS − SUBVENTIONS.
@@ -40,6 +40,8 @@ LINES = [  # (code, name, regex on the normalised Russian label)
     ("REV.EXCISE", "Акцизы", r"^акцизы"),
     ("REV.NONTAX", "Неналоговые поступления", r"^неналоговые поступления"),
     ("REV.CAPITAL", "Поступления от продажи основного капитала", r"^поступления от продажи основного капитала"),
+    # a kind of revenue since the 2026 Budget Code; without it REV exceeded its kinds in every 2026 edition (found 2026-12-29)
+    ("REV.SPECIAL", "Специальные поступления", r"^специальные поступления"),
     ("REV.TRANSFERS", "Поступления трансфертов", r"^поступлени[ея] трансфертов"),
     ("EXP", "Затраты", r"^ii\. (затраты|расходы)"),
     ("NET_LENDING", "Чистое бюджетное кредитование", r"^iii\. чистое бюджетное кредитование"),
@@ -99,12 +101,15 @@ def budget_lines(rows: list[list], col: int) -> dict[str, tuple[str, float]]:
         if not norm or col >= len(r):
             continue
         v = _value(r[col])
-        if v is None:
-            continue
         hit = next(((c, n) for c, n, rx in _LINES if rx.search(norm)), None)
         if hit:
+            # The section is entered even when its total is not printed: the January-August 2019 edition leaves the
+            # period cell of «II. ЗАТРАТЫ» empty in every region sheet, and the fifteen groups under it were lost.
             in_expenditure = hit[0] == "EXP"
-            out.setdefault(hit[0], (hit[1], v))
+            if v is not None:
+                out.setdefault(hit[0], (hit[1], v))
+            continue
+        if v is None:
             continue
         m = FUNCTION_RE.match(" ".join(label.split()))
         if in_expenditure and m and 1 <= int(m.group(1)) <= 15:
@@ -222,8 +227,14 @@ def edition_records(sheets: dict[str, list[list]]) -> tuple[str | None, list[dic
                 continue
             if region[0] in seen:
                 raise validation.StructuralChangeError(f"minfin_regions: two sheets for region {region[0]} in the {d} edition ({name})")
+            lines = budget_lines(rows, col)
+            if "REV" not in lines:
+                # Not a budget-execution table: «табл 12» of the 2013-01 … 2014-11 editions is another table, and its
+                # «социальный налог» row was stored as the national REV.SOCIAL_TAX (23.6 bn against 301.8 bn in the regions).
+                notes.append(f"{name}: no «I. ДОХОДЫ» in the column for {d}; not read")
+                continue
             seen.add(region[0])
-            for item, (label, v) in budget_lines(rows, col).items():
+            for item, (label, v) in lines.items():
                 records.append({"date": d, "region": region[0], "item_code": item, "item_name": label, "value": v})
         elif col is not None and any("субвенции из республиканского" in _norm(minfin._row_label(r)) for r in rows):
             for region, item, v in transfer_lines(rows, col):
