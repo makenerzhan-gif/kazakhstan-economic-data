@@ -288,6 +288,32 @@ issues:
       sum to 7 720 bn. January and April 2021 add up.
     advice: For national local-budget totals of 2021-02 and 2021-03 use the sum of the regions.
 
+  - id: regional_budgets_revenue_kinds_2023_11
+    kind: error
+    variable: REGIONAL_BUDGETS_YTD
+    observations:
+      - {date: "2023-11-01", item: REV.TAX, region: AKM, value: 300640.44651964}
+      - {date: "2023-11-01", item: REV.TRANSFERS, region: AKM, value: 765594.6078}
+    evidence: >
+      The January-November 2023 bulletin, tables 12.1-12.17 (all 17 region sheets): the kinds of revenue add up
+      to exactly twice «I. ДОХОДЫ». Akmola: tax 300 640.4 + non-tax 17 761.4 + capital 7 164.8 + transfers
+      765 594.6 = 1 091 161.3 against revenue 545 580.7 (October: tax 135.0 bn, transfers 333.7 bn; December:
+      166.8 and 449.0). Almaty city: tax 2 532 222 against revenue 1 434 810. The totals (REV, EXP, BALANCE) and
+      table 12 of the same edition are in line with the neighbouring months; the lines under revenue are not.
+    advice: Do not use REV.TAX, REV.CIT, REV.PIT, REV.SOCIAL_TAX, REV.EXCISE, REV.NONTAX, REV.CAPITAL and REV.TRANSFERS of the regions for 2023-11; REV itself and the national rows are fine.
+
+  - id: regional_budgets_expenditure_2019_08
+    kind: error
+    variable: REGIONAL_BUDGETS_YTD
+    observations:
+      - {date: "2019-08-01", item: BALANCE, region: AKM, value: 162337.75304341}
+    evidence: >
+      The January-August 2019 bulletin, tables 12.1-12.17: the period cell of «II. ЗАТРАТЫ» is empty in every
+      region sheet, and «V. ДЕФИЦИТ (ПРОФИЦИТ)» is printed as if expenditure were zero (Akmola: balance 162 337.8
+      = revenue 161 383.8 - net lending (-934.5) - financial assets (-19.5); the fifteen groups add up to
+      157 564.6). The groups EXP.01 … EXP.15 are printed and stored; EXP is absent; table 12 is complete.
+    advice: For the regions in 2019-08 take expenditure as the sum of EXP.01 … EXP.15 and the balance as revenue less that sum, net lending and financial assets; do not use BALANCE as printed.
+
   - id: regional_budgets_new_regions_2022_2024
     kind: caveat
     variable: REGIONAL_BUDGETS_YTD
