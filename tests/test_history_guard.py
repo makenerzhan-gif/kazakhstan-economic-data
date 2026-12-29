@@ -142,3 +142,67 @@ def test_the_config_of_this_repository_names_its_exemptions():
     allowed = g.exemptions(date(2026, 12, 29))
     assert allowed.get("wdi_kaz", "").startswith("The World Bank withdraws")
     assert allowed.get("hh_net_lending_gap") == "derived" and "investment_by_source_by_region" not in allowed
+
+
+# ---------------------------------------------------------------- values (2026-12-29)
+
+def _monthly(values, start=2024):
+    return _csv([(f"{start + i // 12}-{i % 12 + 1:02d}-01", v) for i, v in enumerate(values)])
+
+
+def test_values_moved_one_observation_along_the_dates_are_a_fault():
+    """The ARDFM fault: every date carries the value of the month after it."""
+    values = [100 + 3 * i + (i % 5) for i in range(24)]
+    found = g.value_faults(_monthly(values), _monthly(values[1:] + [values[-1]]))
+    assert len(found) == 1 and found[0].startswith("the stored values moved one observation earlier: 23 of 23 dates")
+    later = g.value_faults(_monthly(values), _monthly([values[0]] + values[:-1]))
+    assert len(later) == 1 and "one observation later" in later[0]
+
+
+def test_a_unit_read_differently_is_a_fault_in_scalar_and_item_level_files():
+    values = [1500.5 + 7 * i for i in range(20)]
+    found = g.value_faults(_monthly(values), _monthly([v / 1000 for v in values]))
+    assert found == ["20 of 20 stored observations changed by a factor of 10^-3 (2024-01-01..2025-08-01): a unit was read differently"]
+    rows = [(f"2025-{m:02d}-01", item, 10.0 * m + n) for m in range(1, 13) for n, item in enumerate(("A", "B"))]
+    assert g.value_faults(_items(rows), _items([(d, i, v * 1000) for d, i, v in rows]))[0].startswith("24 of 24 stored observations changed by a factor of 10^3")
+    assert g.value_faults(_items(rows), _items([(d, i, v * 1000 if i == "A" else v) for d, i, v in rows])) == []      # one item of two: not the file
+
+
+def test_what_a_source_does_to_its_history_is_not_a_fault():
+    values = [100 + 3 * i + (i % 5) for i in range(36)]
+    old = _monthly(values)
+    assert g.value_faults(old, _monthly([v * 1.013 for v in values])) == []                 # every value revised
+    assert g.value_faults(old, _monthly([v * 100 / values[12] for v in values])) == []      # an index rebased
+    assert g.value_faults(old, _monthly([v + (5 if i > 20 else 0) for i, v in enumerate(values)])) == []
+    assert g.value_faults(old, _monthly(values + [values[-1]] * 9)) == []                   # new points, even flat ones
+    assert g.value_faults(old, _monthly(values[:30])) == []                                 # removals are removed_keys' business
+    assert g.value_faults(_monthly([5.0] * 30), _monthly([5.0] * 30 + [6.0])) == []         # a constant series cannot shift
+    short = [1.0, 2.0, 3.0, 4.0, 5.0]
+    assert g.value_faults(_monthly(short), _monthly(short[1:] + [5.0])) == []               # too few points to tell
+
+
+def test_a_file_with_a_value_fault_is_put_back_unless_the_change_is_allowed(tmp_path, monkeypatch):
+    values = [100 + 3 * i + (i % 5) for i in range(24)]
+    old, new = _monthly(values), _monthly([v * 1000 for v in values])
+    indicators = "indicators:\n  - {id: OK, agency: bns, history_change_ok: the source moved from million to thousand}\n"
+    root = _repo(tmp_path, monkeypatch, {"data/processed/bns/x.csv": old, "data/processed/bns/ok.csv": old,
+                                         "data/processed/derived/d.csv": old}, indicators=indicators)
+    for name in ("bns/x.csv", "bns/ok.csv"):
+        (root / "data/processed" / name).write_text(new, encoding="utf-8")
+    kept = g.enforce()
+    assert [k["file"] for k in kept] == ["bns/x.csv"]
+    assert "changed by a factor of 10^3" in kept[0]["error"] and "history_change_ok" in kept[0]["error"]
+    assert (root / "data/processed/bns/x.csv").read_text(encoding="utf-8") == old
+    assert (root / "data/processed/bns/ok.csv").read_text(encoding="utf-8") == new
+
+
+def test_the_ardfm_shift_of_2026_would_have_been_put_back(tmp_path, monkeypatch):
+    """The stored rows a month back and one value repeated: `flat` alone blocks it."""
+    old = _csv([(f"2025-{m:02d}-01", 700 + m) for m in range(1, 13)] + [(f"2026-{m:02d}-01", 795.9) for m in range(1, 4)]
+               + [("2026-04-01", 800.1)])
+    new = _csv([(f"2025-{m:02d}-01", 700 + m) for m in range(1, 7)] + [(f"2025-{m:02d}-01", 795.9) for m in range(7, 13)]
+               + [(f"2026-{m:02d}-01", 795.9) for m in range(1, 4)] + [("2026-04-01", 800.1)])
+    root = _repo(tmp_path, monkeypatch, {"data/processed/ardfm/x.csv": old})
+    (root / "data/processed/ardfm/x.csv").write_text(new, encoding="utf-8")
+    kept = g.enforce()
+    assert len(kept) == 1 and "9 identical values in a row" in kept[0]["error"]

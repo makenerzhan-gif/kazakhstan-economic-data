@@ -29,8 +29,8 @@ OKED_06 = "447291"
 OKED_ROOT = "741885"
 
 INVESTMENT_INDEX, INVESTMENT_VOLUME_INDEX = "701830", "701852"
-INVESTMENT_SEGMENTS = (("68,859,776,90,59,459", "741880,741885,741917,741927,741907,807855", "1"),   # 2003-2012
-                       ("68,776,59,459,3028", "741880,741917,741907,807855,741885", "4"))             # 2013 onward
+INVESTMENT_SEGMENTS = (("68,859,776,90,59,459", "741880,741885,741917,741927,741907,807855", "1", (2003, 2012)),
+                       ("68,776,59,459,3028", "741880,741917,741907,807855,741885", "4", (2013, 9999)))
 VOLUME_DICS, VOLUME_TERMS, VOLUME_POS = "68,859,776,59,848", "741880,741885,741917,741907,2695730", "1"
 
 EMPLOYEES_INDEX = "702894"
@@ -52,7 +52,18 @@ def _records(values: dict[str, float]) -> list[dict]:
     return [{"date": d, "value": v} for d, v in sorted(values.items())]
 
 
+def _outage(values: dict, indicator_id: str, what: str, years: tuple[int, int] = (0, 9999)) -> None:
+    """An empty answer for years the stored series has is an outage, not a table that changed: on 2026-12-26
+    Taldau answered one segment of oil production with an empty tree and its history was replaced from other
+    sources (fetchers/bns_oil_gas.py::_segment_values). Here one empty segment of investment would have cut the
+    series to the other segment's years. RuntimeError keeps the stored data and reads as a failed source."""
+    if not values and any(years[0] <= y <= years[1] for y in g._stored_years(indicator_id)):
+        raise RuntimeError(f"taldau.stat.gov.kz answered {what} of {indicator_id} with no value, though the series has stored "
+                           f"history in {years[0] or 'its'}-{years[1] if years[1] < 9999 else 'latest'} years -- an outage, not a changed table")
+
+
 def _need(values: dict, indicator_id: str, what: str) -> None:
+    _outage(values, indicator_id, what)
     if not values:
         raise validation.StructuralChangeError("\n".join([
             f"STRUCTURAL CHANGE DETECTED in bns/{indicator_id}", f"WHAT CHANGED: Taldau returned no value for {what}",
@@ -65,8 +76,10 @@ def _manifest(index_id: str, frequency: str, note: str) -> dict:
 
 def fetch_investment_oil_gas() -> tuple[list[dict], dict]:
     values: dict[str, float] = {}
-    for dics, terms, pos in INVESTMENT_SEGMENTS:
-        values.update(_child(INVESTMENT_INDEX, g.PERIOD_YEAR, dics, terms, pos, "INVESTMENT_OIL_GAS"))
+    for dics, terms, pos, years in INVESTMENT_SEGMENTS:
+        segment = _child(INVESTMENT_INDEX, g.PERIOD_YEAR, dics, terms, pos, "INVESTMENT_OIL_GAS")
+        _outage(segment, "INVESTMENT_OIL_GAS", f"the {years[0]}-{'onward' if years[1] == 9999 else years[1]} segment of ОКЭД 06", years)
+        values.update(segment)
     _need(values, "INVESTMENT_OIL_GAS", "ОКЭД 06")
     values = {d: round(v / 1e6, 3) for d, v in values.items()}
     return _records(values), _manifest(INVESTMENT_INDEX, "annual",

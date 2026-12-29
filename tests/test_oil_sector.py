@@ -45,10 +45,31 @@ def test_ppi_asks_for_the_oil_extraction_node_with_the_right_comparison(monkeypa
     assert seen["PPI_OIL_EXTRACTION_YOY"][1] == "4" and seen["PPI_OIL_EXTRACTION_YOY"][3] == "7"
 
 
-def test_an_empty_node_is_a_structural_change(monkeypatch):
+def test_an_empty_node_is_a_structural_change_for_a_series_with_no_history(monkeypatch):
     monkeypatch.setattr(g, "_root_values", lambda *a, **k: {})
+    monkeypatch.setattr(g, "_stored_years", lambda indicator_id: set())
     with pytest.raises(validation.StructuralChangeError):
         s.fetch_employees_oil_gas_quarterly()
+
+
+def test_an_empty_answer_for_stored_years_is_an_outage_and_keeps_the_series(monkeypatch):
+    """Taldau's empty tree of 2026-12-26: one empty segment of investment would cut the series to the other's years."""
+    monkeypatch.setattr(g, "_stored_years", lambda indicator_id: set(range(2003, 2026)))
+    monkeypatch.setattr(g, "_root_values", lambda *a, **kw: {} if kw.get("pos") == "1" else {"2013-12-31": 1115633739000.0})
+    with pytest.raises(RuntimeError, match="the 2003-2012 segment of ОКЭД 06 of INVESTMENT_OIL_GAS"):
+        s.fetch_investment_oil_gas()
+    monkeypatch.setattr(g, "_root_values", lambda *a, **kw: {"2012-12-31": 1.0} if kw.get("pos") == "1" else {})
+    with pytest.raises(RuntimeError, match="2013-onward segment"):
+        s.fetch_investment_oil_gas()
+    monkeypatch.setattr(g, "_root_values", lambda *a, **kw: {})
+    for fetch in (s.fetch_employees_oil_gas, s.fetch_employees_oil_gas_quarterly, s.fetch_investment_oil_gas_volume_index,
+                  s.fetch_ppi_oil_extraction_mom, s.fetch_ppi_oil_extraction_yoy):
+        with pytest.raises(RuntimeError, match="an outage, not a changed table"):
+            fetch()
+    # a segment the stored series does not reach is not an outage: a series that starts in 2013 may lack 2003-2012
+    monkeypatch.setattr(g, "_stored_years", lambda indicator_id: {2013, 2014})
+    monkeypatch.setattr(g, "_root_values", lambda *a, **kw: {} if kw.get("pos") == "1" else {"2013-12-31": 2e6})
+    assert s.fetch_investment_oil_gas()[0] == [{"date": "2013-12-31", "value": 2.0}]
 
 
 def test_oil_and_gas_investment_is_a_part_of_section_b():

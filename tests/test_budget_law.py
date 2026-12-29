@@ -3,6 +3,7 @@ in the version in force at the end of each month. Parser tests on the wording of
 processed file when it exists."""
 import csv
 import sys
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -38,6 +39,12 @@ ARTICLE_2013 = (
     "числе: приобретение финансовых активов – 145 010 407 тысяч тенге; поступления от продажи финансовых активов государства – "
     "14 437 500 тысяч тенге; 5) дефицит – 870 572 907 тысяч тенге, или 2,5 процента к валовому внутреннему продукту страны; "
     "6) финансирование дефицита бюджета – 870 572 907 тысяч тенге. Сноска. Статья 1 в редакции Закона ")
+
+
+def test_the_2027_law_writes_tenge_the_kazakh_way_and_is_listed():
+    year, v = bl.parse_article(ARTICLE_2026.replace("тенге", "теңге").replace("2026 год", "2027 год"))
+    assert year == 2027 and v["REVENUE"] == 22889278.204 and bl.check(v) == []
+    assert bl.LAWS[2027] == "Z2600000014"
 
 
 def test_article_1_of_the_2026_law():
@@ -88,6 +95,9 @@ def test_each_month_carries_the_version_in_force_at_its_end():
     versions = [("2019-12-04", {"REVENUE": 1.0}), ("2020-04-30", {"REVENUE": 2.0}), ("2020-11-03", {"REVENUE": 3.0}),
                 ("2021-02-01", {"REVENUE": 9.0})]
     recs = bl.monthly_records(2020, [v for v in versions if v[0] <= "2020-12-31"])
+    assert bl.monthly_records(2027, [("2026-11-30", {"REVENUE": 1.0})], today=date(2026, 12, 29)) == []     # no month of 2027 yet
+    assert {r["date"] for r in bl.monthly_records(2027, [("2026-11-30", {"REVENUE": 1.0})], today=date(2027, 2, 3))} == {
+        "2027-01-01", "2027-02-01"}
     rev = {r["date"]: r["value"] for r in recs if r["item_code"] == "REP.REVENUE"}
     ver = {r["date"]: r["value"] for r in recs if r["item_code"] == "REP.LAW_VERSION"}
     assert len(rev) == 12 and rev["2020-01-01"] == rev["2020-03-01"] == 1.0          # adopted in December 2019: from January
@@ -121,6 +131,7 @@ def _load(path):
         return {(r["date"], r["item_code"]): float(r["value"]) for r in csv.DictReader(f)}
 
 
+@pytest.mark.cross_source   # data, not code: reported by the run, never blocks its commit (run 143 was lost to a blocking data test)
 @pytest.mark.skipif(not PROCESSED.exists(), reason="BUDGET_LAW_PLAN not loaded yet")
 def test_processed_law_plan():
     v = _load(PROCESSED)
@@ -142,6 +153,7 @@ JANUARY_CORRECTIONS = {2020: {"REP.EXPENDITURE": 190.6, "REP.DEFICIT": -190.6},
                        2026: {"REP.EXPENDITURE": 48.0, "REP.FIN_ACQUISITION": -48.0, "REP.FIN_BALANCE": -48.0}}
 
 
+@pytest.mark.cross_source   # data, not code: reported by the run, never blocks its commit (run 143 was lost to a blocking data test)
 @pytest.mark.skipif(not (PROCESSED.exists() and PLAN_BY_EDITION.exists()), reason="the two plan datasets are not both loaded")
 def test_the_january_bulletin_prints_the_law_as_adopted():
     """Every line the two share, in every January 2013-2026: the bulletin's January edition is the initially approved budget."""

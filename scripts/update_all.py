@@ -208,9 +208,14 @@ def announce_cross_source(failed: list[str]) -> None:
                 fh.write(f"- `{f[:300]}`\n")
 
 
-def main() -> int:
+def main(rebuild: bool = False) -> int:
+    """`rebuild`: nothing is downloaded; everything built FROM the processed files (unified datasets, project
+    knowledge, calendar, dashboard, model_data) is built again and tested. scripts/ci/rebuild_on_main.sh runs it
+    when the run's commit conflicted with a change to main only in such built files (2026-12-29)."""
     run_ts = datetime.now().isoformat()
     logger = pipeline_logging.RunLogger(run_timestamp=run_ts)
+    if rebuild:
+        return _build_and_test(run_ts, logger, rebuild=True)
 
     # The agencies' scalar updaters read and write only their own files, so they run side by side
     # (PARALLEL_GROUPS); the rest follows in order. update_derived last: its scalar series are
@@ -235,7 +240,12 @@ def main() -> int:
             print(f"update_all: {len(not_requested)} of them were not requested at all -- their host did not answer the "
                   "probe at the start of the run (lib/preflight.py); they are not counted against the failure limit.", file=sys.stderr)
         announce_failures(failed)
+    return _build_and_test(run_ts, logger)
 
+
+def _build_and_test(run_ts: str, logger: pipeline_logging.RunLogger, rebuild: bool = False) -> int:
+    """Everything after the downloads. In a rebuild the run's own update report is kept (this process has no
+    per-dataset results to write one from)."""
     # A processed file that lost stored observations is put back as committed before anything is built
     # from it (lib/history_guard.enforce): its dataset keeps the previous data and is listed as failed.
     for kept in history_guard.enforce():
@@ -254,8 +264,9 @@ def main() -> int:
         print(test_result.stderr, file=sys.stderr)
         print("update_all: tests failed — production dataset changes will NOT be committed.",
               file=sys.stderr)
-        _write_report(run_ts, logger, unified_updated=True, tests_passed=False,
-                      cross_source_failed=cross_failed)
+        if not rebuild:
+            _write_report(run_ts, logger, unified_updated=True, tests_passed=False,
+                          cross_source_failed=cross_failed)
         return 1
     if cross_failed:
         print(f"update_all: {len(cross_failed)} cross-source check(s) failed -- one publication is "
@@ -274,6 +285,9 @@ def main() -> int:
     except Exception as exc:  # noqa: BLE001 -- a page, never a reason to lose the run
         print(f"::warning title=Dashboard not rebuilt::{type(exc).__name__}: {str(exc)[:300]}")
     model_problem = build_model_data_safely()
+    if rebuild:
+        print("update_all: rebuilt from the processed files; tests passed.")
+        return 0
     stale = staleness.stale_series(indicators) + staleness.stale_datasets()
     announce_stale(stale)
     _write_report(run_ts, logger, unified_updated=True, tests_passed=True,
@@ -315,6 +329,8 @@ def _write_report(run_ts: str, logger: pipeline_logging.RunLogger, unified_updat
         lines.append("")
     if model_problem:
         lines += ["## model_data not rebuilt — previous panel kept", "", f"- {model_problem}", ""]
+    failing = run_report.failing_since(logger.entries, run_report.load_failing(REPO_ROOT / "metadata" / "failing_since.json"), today)
+    lines += run_report.failing_lines(failing, today)
     lines += staleness.report_lines(stale or [])
     # What the run did to the history already stored, the revisions it recorded, and the
     # warnings not raised by the run before it (lib/history_guard, lib/run_report).
@@ -330,6 +346,7 @@ def _write_report(run_ts: str, logger: pipeline_logging.RunLogger, unified_updat
     lines += run_report.warning_lines(logger.entries, new_warnings, kinds, baseline=known is None)
     if unified_updated and tests_passed:
         run_report.save_known(seen, known_path)      # a run that is not committed must not move the baseline
+        run_report.save_failing(failing, REPO_ROOT / "metadata" / "failing_since.json")
     lines += ["## Per-dataset results", ""]
     for e in logger.entries:
         lines.append(f"- **{e.source}/{e.dataset}** — {e.action}: {e.status} "
@@ -341,4 +358,7 @@ def _write_report(run_ts: str, logger: pipeline_logging.RunLogger, unified_updat
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    import argparse
+    ap = argparse.ArgumentParser(description="Run every updater, rebuild the unified datasets, test, report.")
+    ap.add_argument("--rebuild", action="store_true", help="download nothing: rebuild and test what is built from the processed files")
+    sys.exit(main(rebuild=ap.parse_args().rebuild))

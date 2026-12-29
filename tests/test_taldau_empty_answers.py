@@ -84,6 +84,7 @@ def test_an_item_with_stored_history_gone_from_the_tree_is_a_structural_change(m
         taldau_dims.fetch_regional(DS8)
 
 
+@pytest.mark.cross_source   # data, not code: reported by the run, never blocks its commit (run 143 was lost to a blocking data test)
 def test_the_investment_total_is_stored():
     import csv
     path = Path(__file__).resolve().parents[1] / "data" / "processed" / "dims" / "investment_by_source_by_region.csv"

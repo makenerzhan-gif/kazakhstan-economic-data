@@ -143,3 +143,95 @@ def test_no_national_row_before_table_12_has_a_period_column():
     data = _regional()
     assert set(data[("2013-10-01", "national")]) == {"SUBVENTIONS", "WITHDRAWALS"}
     assert "REV" in data[("2014-12-01", "national")]
+
+
+# ---------------------------------------------------------------------------------- receipts by budget code (табл 4, табл 8)
+
+def _by_budget(name):
+    out = defaultdict(dict)
+    with (ROOT / "dims" / f"{name}.csv").open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            budget, _, code = r["item_code"].partition(".")
+            out[(r["date"], budget)][code] = float(r["value"])
+    return out
+
+
+def _tolerance(d):
+    return 2.5 if d < "2013" else TOLERANCE          # the editions of 2005-2012 are PDF, printed in whole millions
+
+
+def _children(v, parent, length):
+    return [v[c] for c in v if c.isdigit() and len(c) == length and c.startswith(parent)]
+
+
+def test_receipts_add_up_from_categories_to_revenue_and_to_all_receipts():
+    """«ДОХОДЫ» = categories 1-5 (tax, non-tax, sale of fixed capital, special receipts, transfers); «ПОСТУПЛЕНИЯ» =
+    categories 1-9, in both budgets and every edition since 2005."""
+    data = _by_budget("budget_receipts_by_code_ytd")
+    assert len(data) >= 470
+    broken = {(d, b, name) for (d, b), v in data.items() for name, cats in (("REVENUE", "12345"), ("TOTAL", "123456789"))
+              if name in v and abs(v[name] - sum(v.get(c, 0.0) for c in cats)) > _tolerance(d)}
+    assert broken == {("2007-02-01", "STATE", "TOTAL")}          # 3 million in a PDF edition
+
+
+def test_receipts_categories_and_classes_are_the_sums_of_the_level_below():
+    data = _by_budget("budget_receipts_by_code_ytd")
+    checked, broken = 0, set()
+    for (d, b), v in data.items():
+        for parent_len, child_len in ((1, 3), (3, 4)):
+            for p in [c for c in v if c.isdigit() and len(c) == parent_len]:
+                kids = _children(v, p, child_len)
+                if kids:
+                    checked += 1
+                    if abs(v[p] - sum(kids)) > _tolerance(d):
+                        broken.add((d, b, p))
+    assert checked > 12000 and broken == set()
+
+
+# The bulletin prints a subclass larger than the specifics under it (a specific left out of the table); 2015-2018 only.
+SUBCLASS_ABOVE_ITS_SPECIFICS = {
+    ("2015-01-01", "REP", "1052"), ("2015-01-01", "REP", "5011"), ("2015-01-01", "STATE", "1052"), ("2015-02-01", "STATE", "1061"),
+    ("2015-12-01", "REP", "5011"), ("2017-04-01", "STATE", "2041"), ("2017-05-01", "STATE", "2041"), ("2017-06-01", "STATE", "2041"),
+    ("2017-07-01", "STATE", "2041"), ("2017-08-01", "STATE", "2041"), ("2017-10-01", "REP", "2041"), ("2017-10-01", "STATE", "2041"),
+    ("2017-10-01", "STATE", "3011"), ("2017-10-01", "STATE", "7011"), ("2017-11-01", "REP", "2041"), ("2017-11-01", "STATE", "2041"),
+    ("2017-11-01", "STATE", "3011"), ("2017-11-01", "STATE", "7011"), ("2017-12-01", "STATE", "3011"), ("2018-06-01", "STATE", "1054"),
+    ("2018-07-01", "STATE", "1054")}
+
+
+def test_receipts_subclasses_are_the_sums_of_their_specifics_since_2013():
+    """Not checked before 2013: the PDF editions print only some specifics of a subclass."""
+    data = _by_budget("budget_receipts_by_code_ytd")
+    checked, broken = 0, set()
+    for (d, b), v in data.items():
+        if d < "2013":
+            continue
+        for p in [c for c in v if c.isdigit() and len(c) == 4]:
+            kids = _children(v, p, 6)
+            if kids:
+                checked += 1
+                if abs(v[p] - sum(kids)) > TOLERANCE:
+                    broken.add((d, b, p))
+    assert checked > 9000 and broken == SUBCLASS_ABOVE_ITS_SPECIFICS, sorted(broken ^ SUBCLASS_ABOVE_ITS_SPECIFICS)
+
+
+# ---------------------------------------------------------------------------------- expenditure by economic classification (табл 5-7)
+
+def test_expenditure_by_economic_classification_adds_up_at_every_level():
+    """Total = the six categories = the classes (X?0); a class = its specifics, in the state, republican and local budgets."""
+    data = _by_budget("budget_expenditure_economic_ytd")
+    assert len(data) >= 400
+    checked, broken = 0, set()
+    for (d, b), v in data.items():
+        classes = [c for c in v if c.isdigit() and c.endswith("0")]
+        for name, parts in (("categories", [v[c] for c in v if c.startswith("CAT")]), ("classes", [v[c] for c in classes])):
+            if "TOTAL" in v and parts:
+                checked += 1
+                if abs(v["TOTAL"] - sum(parts)) > TOLERANCE:
+                    broken.add((d, b, name))
+        for p in classes:
+            kids = [v[c] for c in v if c.isdigit() and c[:2] == p[:2] and c != p]
+            if kids:
+                checked += 1
+                if abs(v[p] - sum(kids)) > TOLERANCE:
+                    broken.add((d, b, p))
+    assert checked > 6000 and broken == {("2021-02-01", "LOCAL", "210")}       # 17.2 million of interest not split by specific

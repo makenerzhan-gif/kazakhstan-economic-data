@@ -1282,3 +1282,54 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   and commits the data all the same. Each known break is listed with its cause; a new one fails the check.
 - **Not in this branch.** The unified file, `metadata/dims_content_dates.json` and the backfill report are as on
   main; the next regular run rebuilds the unified file.
+
+## 2026-12-29 — items 2-11 of the list of open proposals (user: «Сделай все пункты с 2 до 11»)
+
+- **2. Data tests no longer block a run.** The tests of mine that read processed files (tests/test_minfin_budget_plan.py,
+  test_budget_law.py, test_taldau_empty_answers.py, test_bulletin_april_2020.py) are marked `cross_source`: the run
+  reports a failure and commits the data. Run 143 of 2026-12-29 was lost to one of them. Parser tests stay blocking.
+- **3. The 2027 budget in BUDGET_LAW_PLAN.** The law of 30 November 2026 № 14-I «О республиканском бюджете на
+  2027-2029 годы» (old.adilet.zan.kz/rus/docs/Z2600000014; Parliament's numbering of laws restarted in autumn 2026, so
+  the id was found by going through the ids, the site's search does not find it): revenue 25 443 bn, expenditure
+  29 044 bn, deficit -4 565 bn (2.3 % of GDP); every identity of Article 1 holds. The law writes «теңге» in one
+  place; the reader accepts it. A budget year is stored only up to the current month, so 2027 enters on 2027-01.
+- **4. A conflict with main is rebuilt, not rerun.** scripts/ci/rebuild_on_main.sh, called by the update workflow
+  when the run's commit does not rebase: if main changed none of the DOWNLOADED files the run changed
+  (data/processed, data/raw, metadata, dictionaries), the run's downloaded files are laid over the new main and
+  everything BUILT from them (unified datasets, project_knowledge, model_data, dashboard) is built and tested again
+  with main's code (`python scripts/update_all.py --rebuild`, new), then pushed. Otherwise, or if the rebuild fails,
+  one fresh run is started as before. Runs 117 and 137 were rerun whole (about three hours each) for conflicts in
+  built files. The job now fails with «The run's data did not reach main» only when neither way worked.
+- **5. New dataset BUDGET_EXECUTION_REPORT_YTD** (scripts/fetchers/minfin_execution.py): the Treasury's monthly
+  «Отчет об исполнении республиканского / государственного бюджета на 1 …», 2017-12 … 2026-07 (205 reports,
+  32 157 observations): for each line of the budget the APPROVED, AMENDED and CORRECTED budget of the year, the plan
+  for the period and the execution -- revenue and its kinds, expenditure by the 15 functional groups, lending,
+  financial assets, deficit, non-oil deficit, financing. The only source with the three annual plans side by
+  side. Checks on all 205 reports: seven identities per report and measure -- two reports break one (the state
+  budget's transfers of 2020-01 repeat the line above; its annual deficit of 2022-07 is 2.0 bn off its lines), both
+  in config/source_issues.yaml. Against the other sources: APPROVED = the law as adopted in 1 385 comparisons of
+  1 385; the state budget's execution = the bulletin's scalar series in every month but 2021-09 (the bulletin's own
+  break); CORRECTED = the bulletin's plan on revenue, taxes and expenditure in all but two editions. The files were
+  downloaded from gov.kz in the sandbox by the paths the probe listed; the four newest reports of each budget
+  (2026-08 … 2026-11) have paths the probe cut and are loaded from GitHub Actions.
+- **6. «Not updated for days».** metadata/failing_since.json keeps, for every dataset whose update failed, the day
+  its current row of failures began; the run report lists them by source («nbk: 54 dataset(s), the longest for 4
+  days (since 2026-12-26)») and the run's issue carries the section. A dataset that updates again leaves the file.
+- **7. Standing identity checks** for BUDGET_RECEIPTS_BY_CODE_YTD (revenue = categories 1-5, all receipts =
+  categories 1-9, category = classes, class = subclasses in every edition since 2005; subclass = specifics since
+  2013 with the 21 known breaks of 2015-2018 listed) and BUDGET_EXPENDITURE_ECONOMIC_YTD (total = categories =
+  classes, class = specifics; one break, LOCAL.210 of 2021-02, 17.2 mln). `cross_source`.
+- **8. bns_oil_sector.py**: an empty Taldau answer for years the stored series has is an outage (RuntimeError,
+  previous data kept), for each segment of investment separately -- one empty segment would have cut
+  INVESTMENT_OIL_GAS to the other segment's years.
+- **9, 10. Backfill workflow**: commits data/processed/minfin too (a scalar load was lost before), has the inputs
+  `scalars` and `probe`, and is started by hand only (a push used to start a second run that cancelled the first).
+- **11. The history guard looks at values**, in three narrow shapes that a reader's fault produces and a revision
+  does not (lib/history_guard.value_faults): the stored values moved one observation along the dates (12 dates or
+  more, nine in ten of those that can show it); a run of identical values grew inside the stored span (the `flat`
+  finding, now blocking); nine in ten stored observations of a file changed by one power of ten (a unit read
+  differently). The file is put back as committed and the dataset listed as failed; `history_change_ok: "<why>"`
+  exempts a series. On the last 40 data commits (1 334 file comparisons) none of the three fires. A general
+  «values changed too much» rule is deliberately absent: sources revise history, and revisions are recorded.
+- **Not in this branch.** The unified file and `metadata/dims_content_dates.json` are as on main; the next regular
+  run rebuilds them.

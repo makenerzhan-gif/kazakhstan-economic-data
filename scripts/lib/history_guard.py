@@ -32,6 +32,20 @@ nothing else of the run is held back. Not blocked:
     `history_removal_ok_until: YYYY-MM-DD` -- for a source that withdraws what it published, or
     for the one run after a fault was traced to the source.
 
+VALUES block too, in three narrow shapes (value_faults(), added 2026-12-29) -- each the signature of a
+fault in a reader, none of them something a statistical revision produces:
+
+  shifted   (scalar series) the stored values moved one observation along the dates: at least SHIFT_MIN
+            dates carry the value their neighbour had (the ARDFM fault of 2026-10..11);
+  flat      (scalar series) the `flat` finding above;
+  scale     at least SCALE_MIN stored observations, nine in ten of the file, changed by one and the same
+            power of ten (thousand read as million, a unit taken from the wrong header).
+
+A revision of any size, a rebasing of an index, a new seasonal adjustment do not match; a general
+"values changed too much" rule is deliberately absent -- sources do revise history, and the revisions
+are recorded (metadata/revisions) and shown in the run report. The exemption is `history_change_ok:
+"<why>"` (optionally `history_change_ok_until`); `history_removal_ok` covers removals only.
+
 Only update_all enforces; a backfill or a load by hand writes what it reads.
 """
 from __future__ import annotations
@@ -45,6 +59,8 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PROCESSED = "data/processed"
 FLAT_MIN, FLAT_GROWTH = 6, 3
+SHIFT_MIN, SHIFT_SHARE = 12, 0.9        # dates that must carry their neighbour's value, and their share of those that can
+SCALE_MIN, SCALE_SHARE = 12, 0.9        # stored observations changed by one power of ten, and their share of the file
 
 
 def _rows(text: str) -> list[dict]:
@@ -126,9 +142,52 @@ def removed_keys(old_text: str, new_text: str) -> list[tuple]:
     return sorted({(r["date"],) + _key(r) for r in old} - {(r["date"],) + _key(r) for r in new})
 
 
-def exemptions(today: date | None = None) -> dict[str, str]:
-    """{processed file stem: why its stored observations may go} from config/indicators.yaml and
-    config/dims.yaml: derived series, and entries with `history_removal_ok` that still holds."""
+def _float(text) -> float | None:
+    try:
+        v = float(text)
+    except (TypeError, ValueError):
+        return None
+    return v if v == v else None
+
+
+def _same(a: float, b: float) -> bool:
+    return abs(a - b) <= 1e-9 * max(abs(a), abs(b), 1.0)
+
+
+def value_faults(old_text: str, new_text: str) -> list[str]:
+    """The reader faults the stored VALUES show (module docstring: shifted, flat, scale); [] for anything a
+    source's revision can produce."""
+    import math
+    old, new = _rows(old_text), _rows(new_text)
+    if not old or not new or "date" not in old[0] or "date" not in new[0]:
+        return []
+    out = []
+    scalar = "item_code" not in new[0]
+    new_by = {(r["date"],) + _key(r): _float(r.get("value")) for r in new}
+    pairs = sorted((k, a, new_by[k]) for r in old
+                   if (k := (r["date"],) + _key(r)) in new_by and (a := _float(r.get("value"))) is not None and new_by[k] is not None)
+    if scalar and len(pairs) >= SHIFT_MIN:
+        a, b = [p[1] for p in pairs], [p[2] for p in pairs]
+        for step, name in ((1, "earlier"), (-1, "later")):
+            can = [i for i in range(len(a)) if 0 <= i + step < len(a) and not _same(a[i], a[i + step])]
+            hit = [i for i in can if _same(b[i], a[i + step]) and not _same(b[i], a[i])]
+            if len(hit) >= SHIFT_MIN and len(hit) >= SHIFT_SHARE * len(can):
+                out.append(f"the stored values moved one observation {name}: {len(hit)} of {len(can)} dates carry the value "
+                           f"their neighbour had ({pairs[hit[0]][0][0]}..{pairs[hit[-1]][0][0]})")
+        out += [f for f in compare(old_text, new_text) if "identical values in a row" in f]
+    changed = [(k, math.log10(abs(b / a))) for k, a, b in pairs if a and b and a * b > 0 and not _same(a, b)]
+    powers = {round(x) for _, x in changed if abs(x - round(x)) < 5e-4}
+    if (len(changed) >= SCALE_MIN and len(changed) >= SCALE_SHARE * len(pairs) and len(powers) == 1 and 0 not in powers
+            and all(abs(x - round(x)) < 5e-4 for _, x in changed)):
+        k = powers.pop()
+        out.append(f"{len(changed)} of {len(pairs)} stored observations changed by a factor of 10^{k} "
+                   f"({changed[0][0][0]}..{changed[-1][0][0]}): a unit was read differently")
+    return out
+
+
+def exemptions(today: date | None = None, flag: str = "history_removal_ok") -> dict[str, str]:
+    """{processed file stem: why its stored observations may go (or, with flag `history_change_ok`, may change
+    shape)} from config/indicators.yaml and config/dims.yaml: derived series, and entries with `flag` that still holds."""
     import yaml
     today = today or date.today()
     out: dict[str, str] = {}
@@ -141,19 +200,21 @@ def exemptions(today: date | None = None) -> dict[str, str]:
             stem = str(e.get("id", "")).lower()
             if e.get("agency") == "derived" or e.get("derived_from"):
                 out[stem] = "derived"
-            elif e.get("history_removal_ok") and str(e.get("history_removal_ok_until") or "9999-12-31") >= today.isoformat():
-                out[stem] = str(e["history_removal_ok"])
+            elif e.get(flag) and str(e.get(f"{flag}_until") or "9999-12-31") >= today.isoformat():
+                out[stem] = str(e[flag])
     return out
 
 
 def enforce(base: str = "HEAD", today: date | None = None) -> list[dict]:
-    """Put back every processed CSV that lost stored observations since `base`, unless it is exempt.
-    [{file, agency, dataset, error}] for the files put back. [] when git is not available."""
+    """Put back every processed CSV that lost stored observations since `base`, or whose stored values show a
+    reader fault (value_faults), unless it is exempt. [{file, agency, dataset, error}] for the files put back.
+    [] when git is not available."""
     try:
         names = _git("diff", "--name-only", base, "--", PROCESSED).split("\n")
     except (OSError, subprocess.CalledProcessError):
         return []
     allowed = exemptions(today)
+    may_change = exemptions(today, "history_change_ok")
     out: list[dict] = []
     # The inputs first, the derived series after them: a derived series follows its inputs, so it may lose
     # observations -- but not in a run where an input was just put back, when it was computed from the damage.
@@ -163,17 +224,21 @@ def enforce(base: str = "HEAD", today: date | None = None) -> list[dict]:
         path = REPO_ROOT / name
         stem = path.stem
         derived = path.parent.name == "derived" or allowed.get(stem) == "derived"
-        if (derived and not out) or (stem in allowed and not derived):
+        if derived and not out:
             continue
         try:
-            gone = removed_keys(_git("show", f"{base}:{name}"), path.read_text(encoding="utf-8"))
+            old_text, new_text = _git("show", f"{base}:{name}"), path.read_text(encoding="utf-8")
         except (OSError, subprocess.CalledProcessError):
             continue                     # a new file, or one the run removed
-        if not gone:
+        gone = [] if stem in allowed and not derived else removed_keys(old_text, new_text)
+        faults = [] if derived or stem in may_change else value_faults(old_text, new_text)
+        if not gone and not faults:
             continue
         items = sorted({k[2] for k in gone if k[2]})
-        what = (f"{len(gone)} stored observations would be removed ({gone[0][0]}..{gone[-1][0]}"
-                + (f"; items {', '.join(items[:6])}{' …' if len(items) > 6 else ''}" if items else "") + ")")
+        what = "; ".join(
+            ([f"{len(gone)} stored observations would be removed ({gone[0][0]}..{gone[-1][0]}"
+              + (f"; items {', '.join(items[:6])}{' …' if len(items) > 6 else ''}" if items else "") + ")"] if gone else [])
+            + faults)
         try:
             _git("checkout", base, "--", name)
             revisions = f"metadata/revisions/{stem}_revisions.jsonl"
@@ -185,8 +250,9 @@ def enforce(base: str = "HEAD", today: date | None = None) -> list[dict]:
         except (OSError, subprocess.CalledProcessError) as exc:
             what += f" -- and the file could not be put back: {exc}"
         out.append({"file": name[len(PROCESSED) + 1:], "agency": path.parent.name, "dataset": stem.upper(),
-                    "error": f"history guard: {what}; the file is kept as committed. If the source did withdraw them, "
-                             "set history_removal_ok on the series in the config."})
+                    "error": f"history guard: {what}; the file is kept as committed. If the source did "
+                             + ("withdraw them, set history_removal_ok" if gone else "change its history so, set history_change_ok")
+                             + " on the series in the config."})
     return out
 
 
