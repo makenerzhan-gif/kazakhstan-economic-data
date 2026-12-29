@@ -444,8 +444,8 @@
   "sha": "4cfc6577cd8de065"
  },
  "CUSTOMS_DUTIES": {
-  "changed": "2026-12-04",
-  "sha": "22599433e4c3ad9f"
+  "changed": "2026-12-29",
+  "sha": "bb3e22bee63b6383"
  },
  "DEATHS_TOTAL": {
   "changed": "2026-12-04",
@@ -548,32 +548,32 @@
   "sha": "1a1e7a2bac5a9a51"
  },
  "EXCHANGE_RATE": {
-  "changed": "2026-12-28",
-  "sha": "07126b5f911b66cf"
+  "changed": "2026-12-29",
+  "sha": "52a9bb21f6f364b2"
  },
  "EXCHANGE_RATE_AVG": {
   "changed": "2026-12-04",
   "sha": "9fda20e06bd1f2d3"
  },
  "EXCHANGE_RATE_CNY": {
-  "changed": "2026-12-28",
-  "sha": "205007692ae30324"
+  "changed": "2026-12-29",
+  "sha": "38d217fa9aa99446"
  },
  "EXCHANGE_RATE_CNY_KASE": {
   "changed": "2026-11-30",
   "sha": "19978e072caa6dfb"
  },
  "EXCHANGE_RATE_EUR": {
-  "changed": "2026-12-28",
-  "sha": "040f5bb0efab178a"
+  "changed": "2026-12-29",
+  "sha": "47bfac424dab6237"
  },
  "EXCHANGE_RATE_EUR_OTC": {
   "changed": "2026-12-11",
   "sha": "4fe0eef33847007f"
  },
  "EXCHANGE_RATE_RUB": {
-  "changed": "2026-12-28",
-  "sha": "3316ff79cc22d6b2"
+  "changed": "2026-12-29",
+  "sha": "b65190a634d9df93"
  },
  "EXCHANGE_RATE_RUB_OTC": {
   "changed": "2026-12-11",
@@ -968,8 +968,8 @@
   "sha": "9d1925d4c277d685"
  },
  "GOV_CAPITAL_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "9c9baf695819ebba"
+  "changed": "2026-12-29",
+  "sha": "9cc1a9f7e1439ce0"
  },
  "GOV_DEBT": {
   "changed": "2026-12-06",
@@ -1020,8 +1020,8 @@
   "sha": "eba448f4e374dd54"
  },
  "GOV_PENSIONS_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "1890f05ab9bde36d"
+  "changed": "2026-12-29",
+  "sha": "c360ae54ddb3717e"
  },
  "GOV_PROCUREMENT_TOTAL_VALUE": {
   "changed": "2026-12-04",
@@ -1044,16 +1044,16 @@
   "sha": "1d13925cff226f0b"
  },
  "GOV_SUBSIDIES_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "ceac291db137d163"
+  "changed": "2026-12-29",
+  "sha": "d51d655bfdf3ea76"
  },
  "GOV_TRANSPORT_SPENDING": {
   "changed": "2026-12-04",
   "sha": "4c3a7515ff8c9e65"
  },
  "GOV_WAGES_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "55376b3d79dc76f7"
+  "changed": "2026-12-29",
+  "sha": "1bb247def7349cc4"
  },
  "GRADUATES_HIRED": {
   "changed": "2026-12-04",
@@ -1496,8 +1496,8 @@
   "sha": "4a5098d734844ae6"
  },
  "KZ_EUROBOND_SPREAD": {
-  "changed": "2026-12-28",
-  "sha": "fe90ae548406a1ec"
+  "changed": "2026-12-29",
+  "sha": "c90b6c5ffbcbfadc"
  },
  "KZ_EUROBOND_YIELD": {
   "changed": "2026-12-28",
@@ -1516,8 +1516,8 @@
   "sha": "d2be8fcd8c6065ce"
  },
  "LAND_TAX": {
-  "changed": "2026-12-04",
-  "sha": "fedddc136b41c386"
+  "changed": "2026-12-29",
+  "sha": "d718a005522bfa79"
  },
  "LENDING_RATE": {
   "changed": "2026-12-26",
@@ -1600,20 +1600,20 @@
   "sha": "ad9578d3db008403"
  },
  "LOCAL_GOV_CAPITAL_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "d99089ac0dfa7555"
+  "changed": "2026-12-29",
+  "sha": "dc438e3b66b91440"
  },
  "LOCAL_GOV_DEBT": {
   "changed": "2026-12-04",
   "sha": "84a4b90aae7d2dcb"
  },
  "LOCAL_GOV_SUBSIDIES_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "0b896b1a34aa0ea7"
+  "changed": "2026-12-29",
+  "sha": "0a69c889a966ccc6"
  },
  "LOCAL_GOV_WAGES_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "b38e425f905e0ccd"
+  "changed": "2026-12-29",
+  "sha": "373dbb2875e0f18e"
  },
  "LOCAL_HOUSING_UTILITIES_EXPENDITURE": {
   "changed": "2026-12-04",
@@ -1856,8 +1856,8 @@
   "sha": "f11b90cc2e6b04fc"
  },
  "OIL_EXPORT_DUTY": {
-  "changed": "2026-12-04",
-  "sha": "e53448b554d38a6c"
+  "changed": "2026-12-29",
+  "sha": "6f081e68ea8a772c"
  },
  "OIL_NGL_PRODUCTION_JODI": {
   "changed": "2026-12-24",
@@ -1888,8 +1888,8 @@
   "sha": "42e1574b5bc03270"
  },
  "OIL_PRODUCTS_EXPORT_DUTY": {
-  "changed": "2026-12-04",
-  "sha": "c07813ea31e0de29"
+  "changed": "2026-12-29",
+  "sha": "dcc1922ddc90a5ad"
  },
  "ORGANIZATIONS_USING_COMPUTERS": {
   "changed": "2026-12-04",
@@ -2020,8 +2020,8 @@
   "sha": "2dff0a568588aaf5"
  },
  "PROPERTY_TAX": {
-  "changed": "2026-12-04",
-  "sha": "c7f0fd350ddc551f"
+  "changed": "2026-12-29",
+  "sha": "2036adcaac08f9af"
  },
  "RAW_MATERIALS_PRICE_DIFFUSION_INDEX": {
   "changed": "2026-11-30",
@@ -2212,8 +2212,8 @@
   "sha": "b2990c66d857d71e"
  },
  "RUB_USD": {
-  "changed": "2026-12-26",
-  "sha": "3f1201e44e8baefc"
+  "changed": "2026-12-29",
+  "sha": "d8effe624f66812f"
  },
  "RU_CPI_MOM": {
   "changed": "2026-12-26",
@@ -2260,8 +2260,8 @@
   "sha": "dfe6719c6bf71a4d"
  },
  "STATE_BUDGET_DEFICIT_YTD": {
-  "changed": "2026-12-04",
-  "sha": "7af490de7d488a8f"
+  "changed": "2026-12-29",
+  "sha": "e5e3aa365db64115"
  },
  "STATE_BUDGET_EXPENDITURE": {
   "changed": "2026-12-04",
@@ -2276,8 +2276,8 @@
   "sha": "c9553bafb51779ca"
  },
  "STATE_BUDGET_EXPENDITURE_YTD": {
-  "changed": "2026-12-04",
-  "sha": "e515296d0be5c3e4"
+  "changed": "2026-12-29",
+  "sha": "cf3dc884faea937a"
  },
  "STATE_BUDGET_REVENUE": {
   "changed": "2026-12-04",
@@ -2292,8 +2292,8 @@
   "sha": "72ee9a0102b49303"
  },
  "STATE_BUDGET_REVENUE_YTD": {
-  "changed": "2026-12-04",
-  "sha": "e7759db398c5c9ec"
+  "changed": "2026-12-29",
+  "sha": "e28bb13c640a87e6"
  },
  "STATE_BUDGET_TAX_REVENUE_PLAN": {
   "changed": "2026-12-04",
@@ -2312,36 +2312,36 @@
   "sha": "c38efe49150a69b1"
  },
  "STATE_FINANCIAL_ASSETS_BALANCE_YTD": {
-  "changed": "2026-12-04",
-  "sha": "20ebe615ca6b1d06"
+  "changed": "2026-12-29",
+  "sha": "f2071976ac827b3e"
  },
  "STATE_GOV_CAPITAL_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "aa1c2ba1f232e481"
+  "changed": "2026-12-29",
+  "sha": "9085e11705f81d6e"
  },
  "STATE_GOV_SUBSIDIES_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "fb57d9c7a47b1c21"
+  "changed": "2026-12-29",
+  "sha": "bbce23d76ae70bf1"
  },
  "STATE_GOV_WAGES_EXPENDITURE": {
-  "changed": "2026-12-04",
-  "sha": "f3c784b55fe8525c"
+  "changed": "2026-12-29",
+  "sha": "7c9dc3ac38fb6729"
  },
  "STATE_GUARANTEED_DEBT": {
   "changed": "2026-12-04",
   "sha": "d8493841ffa68a82"
  },
  "STATE_NET_BUDGET_LENDING_YTD": {
-  "changed": "2026-12-04",
-  "sha": "6adf161686b3b649"
+  "changed": "2026-12-29",
+  "sha": "eaca43abb4c6d71e"
  },
  "STATE_NON_OIL_DEFICIT": {
   "changed": "2026-12-04",
   "sha": "9b7be1665186511e"
  },
  "STATE_NON_OIL_DEFICIT_YTD": {
-  "changed": "2026-12-04",
-  "sha": "2d4e41cb9623f3fb"
+  "changed": "2026-12-29",
+  "sha": "9ef69349cb10240b"
  },
  "STATE_PIT_YTD": {
   "changed": "2026-12-04",
@@ -2356,8 +2356,8 @@
   "sha": "255a0490dd44bb7f"
  },
  "STATE_TRANSFERS_RECEIVED_YTD": {
-  "changed": "2026-12-04",
-  "sha": "a726e949e9992494"
+  "changed": "2026-12-29",
+  "sha": "aa4e761e24fc3893"
  },
  "STATE_VAT_YTD": {
   "changed": "2026-12-04",

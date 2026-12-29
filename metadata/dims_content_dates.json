@@ -28,16 +28,20 @@
   "sha": "60e506c9d03fdb57"
  },
  "BUDGET_EXPENDITURE_ECONOMIC_YTD": {
-  "changed": "2026-12-03",
-  "sha": "12583a30ced0838a"
+  "changed": "2026-12-29",
+  "sha": "4207a6b622df9cc2"
+ },
+ "BUDGET_LAW_PLAN": {
+  "changed": "2026-12-29",
+  "sha": "a43663fc6f5fe300"
  },
  "BUDGET_PLAN_BY_EDITION": {
-  "changed": "2026-12-28",
-  "sha": "5ea98d496dc5e76d"
+  "changed": "2026-12-29",
+  "sha": "cc1fc3676376b2be"
  },
  "BUDGET_RECEIPTS_BY_CODE_YTD": {
-  "changed": "2026-12-03",
-  "sha": "fdf0301274b3837f"
+  "changed": "2026-12-29",
+  "sha": "b5dae04e8a00b862"
  },
  "CAPACITY_UTILIZATION_BY_SECTOR": {
   "changed": "2026-12-03",
@@ -212,16 +216,16 @@
   "sha": "d21a4de18b600f15"
  },
  "EUROBOND_SPREAD_BY_ISSUE": {
-  "changed": "2026-12-28",
-  "sha": "0185cdf30b69551a"
+  "changed": "2026-12-29",
+  "sha": "52844d77476a7752"
  },
  "EUROBOND_YTM_BY_ISSUE": {
   "changed": "2026-12-28",
   "sha": "56618f27c8d4cec6"
  },
  "EXCHANGE_RATES_OFFICIAL_MONTHLY": {
-  "changed": "2026-12-28",
-  "sha": "55f5d127bc067099"
+  "changed": "2026-12-29",
+  "sha": "454897e7d6373c16"
  },
  "EXPORTS_VALUE_BY_COMMODITY_GROUP": {
   "changed": "2026-12-24",
@@ -864,8 +868,8 @@
   "sha": "994f69a940b1f8c6"
  },
  "NEER_IMPORT_WEIGHTED": {
-  "changed": "2026-12-28",
-  "sha": "90262b3bb1331122"
+  "changed": "2026-12-29",
+  "sha": "e5ac949f5df4581d"
  },
  "NEER_IMPORT_WEIGHTS": {
   "changed": "2026-12-03",
@@ -1068,16 +1072,16 @@
   "sha": "e5c50ac584917188"
  },
  "RB_QUASIFISCAL_YTD": {
-  "changed": "2026-12-03",
-  "sha": "61b683c95fd8a4ef"
+  "changed": "2026-12-29",
+  "sha": "42c46e7986cc8fe0"
  },
  "REAL_SOCIAL_STANDARDS": {
   "changed": "2026-12-11",
   "sha": "f78e55bed361d4f9"
  },
  "REGIONAL_BUDGETS_YTD": {
-  "changed": "2026-12-03",
-  "sha": "6d0949ec9d9c0bd4"
+  "changed": "2026-12-29",
+  "sha": "5db369e2b811142f"
  },
  "REGIONAL_PRODUCT_BALANCE": {
   "changed": "2026-12-26",
@@ -1092,8 +1096,8 @@
   "sha": "06f3e7ff50df3c82"
  },
  "RESOURCE_PAYMENTS_YTD": {
-  "changed": "2026-12-24",
-  "sha": "31c3af5faac75161"
+  "changed": "2026-12-29",
+  "sha": "08cc451633b46cae"
  },
  "RESOURCE_USE_ANNUAL": {
   "changed": "2026-12-03",
@@ -1164,8 +1168,8 @@
   "sha": "d3ec59ab585a01a3"
  },
  "TARIFF_DECISIONS": {
-  "changed": "2026-12-26",
-  "sha": "f2a76fea034410cf"
+  "changed": "2026-12-29",
+  "sha": "d0ec8125bae777f6"
  },
  "TAX_RATES": {
   "changed": "2026-12-03",
