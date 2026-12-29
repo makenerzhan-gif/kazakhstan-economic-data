@@ -3514,6 +3514,7 @@ datasets:
     name_ru: "Показатели мирового развития (WDI, Всемирный банк) по Казахстану — все ряды"
     name_en: "World Development Indicators (World Bank), Kazakhstan — every series"
     agency: wb
+    history_removal_ok: "The World Bank withdraws values it published: on 2026-12-24 the WDI release dropped 8 observations of Kazakhstan (2000-2025) while revising others. Not a fault of the loader."
     fetcher: gravity
     table: wdi_country
     country_code: KAZ
