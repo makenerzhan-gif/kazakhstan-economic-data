@@ -209,3 +209,14 @@
 {"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 NOTES.AVG", "old_value": -2066.8535, "new_value": -2064.08, "detected_date": "2026-12-28", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 REVERSE_REPO.AVG", "old_value": 1.8171, "new_value": 1.7161, "detected_date": "2026-12-28", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 REVERSE_REPO.EOM", "old_value": 9.39, "new_value": 0.0, "detected_date": "2026-12-28", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 BALANCE.AVG", "old_value": -8572.6611, "new_value": -8586.9811, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 BALANCE.EOM", "old_value": -9071.86, "new_value": -8844.74, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 CORR_ACCOUNTS.AVG", "old_value": -4040.5983, "new_value": -4044.7353, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 CORR_ACCOUNTS.EOM", "old_value": -3654.03, "new_value": -4119.2, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 DEPOSITS.AVG", "old_value": -640.7194, "new_value": -631.3389, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 DEPOSITS.EOM", "old_value": -381.01, "new_value": -462.49, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 DEPOSIT_AUCTION.AVG", "old_value": -5869.5817, "new_value": -5895.9595, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 DEPOSIT_AUCTION.EOM", "old_value": -6673.92, "new_value": -6370.76, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 NOTES.AVG", "old_value": -2064.08, "new_value": -2061.5984, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 REVERSE_REPO.AVG", "old_value": 1.7161, "new_value": 1.9116, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NBK_OPEN_POSITION", "period": "2026-12-01 REVERSE_REPO.EOM", "old_value": 0.0, "new_value": 5.43, "detected_date": "2026-12-29", "source": "nbk", "reason": "not stated by source"}

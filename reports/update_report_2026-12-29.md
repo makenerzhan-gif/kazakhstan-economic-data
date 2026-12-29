@@ -1,22 +1,14 @@
 # Update report — 2026-12-29
 
-Run timestamp: 2026-12-29T02:17:04.335690
+Run timestamp: 2026-12-29T07:13:16.959906
 Unified dataset updated: True
 Tests passed: True
 Cross-source checks failed: 0
 
 ## Failed this run — previous data kept
 
-- **nbk/REMITTANCES_RECEIVED**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/NON_CASH_PAYMENTS_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/CAPITAL_ADEQUACY_RATIO**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/NPL_RATIO**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/LOANS_TO_ECONOMY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/EXCHANGE_RATE_CNY_KASE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/CASHLESS_PAYMENTS_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/CASH_WITHDRAWALS_COUNT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/BANK_ROA**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/BANK_ROE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INSURANCE_PREMIUMS_GENERAL**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INSURANCE_PREMIUMS_LIFE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRODUCTION_VOLUME_DIFFUSION_INDEX**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -36,8 +28,6 @@ Cross-source checks failed: 0
 - **nbk/OVERDUE_ACCOUNTS_PAYABLE_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/OVERDUE_ACCOUNTS_RECEIVABLE_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/OVERDUE_BANK_LOANS_SHARE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/CASHLESS_PAYMENTS_VALUE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/CASH_WITHDRAWALS_VALUE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_MICROFINANCE_INDIVIDUALS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_MICROFINANCE_BUSINESS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/GOLD_BULLION_SALES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -48,12 +38,7 @@ Cross-source checks failed: 0
 - **nbk/REMITTANCES_RECEIVED_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INFLATION_TARGET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **eec/RU_CPI_MOM**: HTTPSConnectionPool(host='eec.eaeunion.org', port=443): Max retries exceeded with url: /upload/files/dep_stat/econstat/Series_CPI/CPI_1.xls (Caused by ConnectTimeoutError(<HTTPSConnection(host='eec.eaeunion.org', port=443) at 0x7fd84a519eb0>, 'Connection to eec.eaeunion.org timed out. (connect timeo
-- **eec/RU_CPI_YOY**: HTTPSConnectionPool(host='eec.eaeunion.org', port=443): Max retries exceeded with url: /upload/files/dep_stat/econstat/Series_CPI/CPI_3.xls (Caused by ConnectTimeoutError(<HTTPSConnection(host='eec.eaeunion.org', port=443) at 0x7fd84a4f6060>, 'Connection to eec.eaeunion.org timed out. (connect timeo
-- **eec/BY_CPI_YOY**: HTTPSConnectionPool(host='eec.eaeunion.org', port=443): Max retries exceeded with url: /upload/files/dep_stat/econstat/Series_CPI/CPI_3.xls (Caused by ConnectTimeoutError(<HTTPSConnection(host='eec.eaeunion.org', port=443) at 0x7fd84a4834d0>, 'Connection to eec.eaeunion.org timed out. (connect timeo
-- **eec/KG_CPI_YOY**: HTTPSConnectionPool(host='eec.eaeunion.org', port=443): Max retries exceeded with url: /upload/files/dep_stat/econstat/Series_CPI/CPI_3.xls (Caused by ConnectTimeoutError(<HTTPSConnection(host='eec.eaeunion.org', port=443) at 0x7fd84a1be090>, 'Connection to eec.eaeunion.org timed out. (connect timeo
 - **nbk/CAPACITY_UTILIZATION_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (probed again, still no answer; not requested)
-- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_BY_CREDITOR_TYPE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINISHED_GOODS_PRICE_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -129,100 +114,83 @@ Cross-source checks failed: 0
 - bns/QNA_GVA_BY_REGION_SECTION: last 2026-01-01 — stat.gov.kz element 471384 «Валовой региональный продукт на квартальной основе» ends at 2026 Q1 (file read 2026-11-28); the regional quarterly accounts come out later than the national ones.
 - bns/INDUSTRY_SHIPMENTS_BY_REGION_MONTHLY: last 2026-06-01 — Taldau index 701622 has no month after 2026-06 (checked 2026-11-22: its only segment, region dictionary 68, ends there; the other regional industry indices 701592 and 701608 run to 2026-09 and 2026-10). Remove when it re
 
-## Stored history changed shape
-
-Compared with the data committed before this run (scripts/lib/history_guard.py). A source may have published back history; a fetcher may also have damaged what was stored -- look at each.
-
-- **minfin/state_non_oil_deficit_ytd.csv**: 1 observations inserted inside the stored span (2020-04-30..2020-04-30)
-
 ## Revisions of stored history
 
-4 series changed values that were already stored (26 observations; metadata/revisions/).
+15 series changed values that were already stored (72 observations; metadata/revisions/).
 
-### Revised routinely: 4
+### Revised routinely: 15
 
-EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_WEIGHTED (2), KZ_EUROBOND_SPREAD (1)
+EXCHANGE_RATES_OFFICIAL_MONTHLY (18), NBK_OPEN_POSITION (11), EUROBOND_SPREAD_BY_ISSUE (10), EUROBOND_PRICE_BY_ISSUE (9), EUROBOND_YTM_BY_ISSUE (9), YIELD_CURVE_SPREADS (4), KZ_EUROBOND_SPREAD (2), NEER_IMPORT_WEIGHTED (2), GS_YIELD_10Y (1), GS_YIELD_1Y (1), GS_YIELD_2Y (1), GS_YIELD_3M (1), GS_YIELD_5Y (1), GS_YIELD_6M (1), KZ_EUROBOND_YIELD (1)
 
 ## Warnings
 
-12804 in all: jump 11294, gap 1184, not listed 178, other 89, not re-downloaded 59. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
+12845 in all: jump 11316, gap 1218, not listed 179, other 71, not re-downloaded 61. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
 
-### New this run: 55 in 19 datasets
+### New this run: 61 in 11 datasets
 
-- **minfin/CUSTOMS_DUTIES**
-  - Unexpected jump of 56.5% in own-period contribution between 2020-04-30 (44944.33832005004) and 2020-05-31 (19544.388916809985).
-  - Unexpected jump of 63.4% in own-period contribution between 2020-03-31 (122880.28720130998) and 2020-04-30 (44944.33832005004).
-- **minfin/GOV_CAPITAL_EXPENDITURE**
-  - Unexpected jump of 52.0% in own-period contribution between 2020-05-31 (127892.96347720001) and 2020-06-30 (61337.31493345997).
-  - Unexpected jump of 58.7% in own-period contribution between 2020-04-30 (80608.32770366999) and 2020-05-31 (127892.96347720001).
-  - Unexpected jump of 98.8% in own-period contribution between 2020-03-31 (40548.38231798001) and 2020-04-30 (80608.32770366999).
-- **minfin/GOV_PENSIONS_EXPENDITURE**
-  - Unexpected jump of 55.5% in own-period contribution between 2020-05-31 (136355.919) and 2020-06-30 (212080.87400000007).
-  - Unexpected jump of 52.2% in own-period contribution between 2020-04-30 (285213.40099999995) and 2020-05-31 (136355.919).
-- **minfin/GOV_SUBSIDIES_EXPENDITURE**
-  - Unexpected jump of 62.9% in own-period contribution between 2020-05-31 (17748.629) and 2020-06-30 (6580.737285280004).
-  - Unexpected jump of 341.1% in own-period contribution between 2020-04-30 (4024.0529853799962) and 2020-05-31 (17748.629).
-  - Unexpected jump of 82.0% in own-period contribution between 2020-03-31 (22402.807228419995) and 2020-04-30 (4024.0529853799962).
-- **minfin/LOCAL_GOV_CAPITAL_EXPENDITURE**
-  - Unexpected jump of 60.0% in own-period contribution between 2020-04-30 (128446.82551044002) and 2020-05-31 (205552.27571098995).
-  - Unexpected jump of 52.9% in own-period contribution between 2020-03-31 (83980.68481391002) and 2020-04-30 (128446.82551044002).
-- **minfin/STATE_BUDGET_DEFICIT_YTD**
-  - Unexpected jump of 354.5% in own-period contribution between 2020-05-31 (-77033.89511543) and 2020-06-30 (-350124.82500561).
-  - Unexpected jump of 77.7% in own-period contribution between 2020-04-30 (-345099.27704728005) and 2020-05-31 (-77033.89511543).
-  - Unexpected jump of 93.3% in own-period contribution between 2020-03-31 (-178565.04591155) and 2020-04-30 (-345099.27704728005).
-- **minfin/STATE_NET_BUDGET_LENDING_YTD**
-  - Unexpected jump of 1044.1% in own-period contribution between 2020-05-31 (6215.933528389985) and 2020-06-30 (71117.61490363002).
-  - Unexpected jump of 82.9% in own-period contribution between 2020-04-30 (36332.51242405) and 2020-05-31 (6215.933528389985).
-  - Unexpected jump of 358.6% in own-period contribution between 2020-03-31 (7923.086462760009) and 2020-04-30 (36332.51242405).
-- **minfin/STATE_FINANCIAL_ASSETS_BALANCE_YTD**
-  - Unexpected jump of 90.0% in own-period contribution between 2020-05-31 (156837.16841113998) and 2020-06-30 (15677.74697665).
-  - Unexpected jump of 226.5% in own-period contribution between 2020-04-30 (48030.417981369996) and 2020-05-31 (156837.16841113998).
-  - Unexpected jump of 89246.3% in own-period contribution between 2020-03-31 (53.757569389999844) and 2020-04-30 (48030.417981369996).
-- **minfin/STATE_TRANSFERS_RECEIVED_YTD**
-  - Unexpected jump of 107.0% in own-period contribution between 2020-03-31 (341000.0) and 2020-04-30 (706000.0).
-- **minfin/PROPERTY_TAX**
-  - Unexpected jump of 90.6% in own-period contribution between 2020-05-31 (52899.11044208001) and 2020-06-30 (4950.327391209983).
-  - Unexpected jump of 1574.7% in own-period contribution between 2020-04-30 (3158.763606280001) and 2020-05-31 (52899.11044208001).
-- **minfin/LAND_TAX**
-  - Unexpected jump of 69.5% in own-period contribution between 2020-05-31 (2740.77369129) and 2020-06-30 (836.1878596699999).
-  - Unexpected jump of 959.2% in own-period contribution between 2020-04-30 (258.76157908000005) and 2020-05-31 (2740.77369129).
-- **minfin/STATE_GOV_CAPITAL_EXPENDITURE**
-  - Unexpected jump of 67.9% in own-period contribution between 2020-03-31 (92125.98823189) and 2020-04-30 (154680.19631411).
-- **minfin/OIL_EXPORT_DUTY**
-  - Unexpected jump of 671.0% in own-period contribution between 2020-05-31 (0.0005559999844990671) and 2020-06-30 (0.004286999988835305).
-  - Unexpected jump of 100.0% in own-period contribution between 2020-04-30 (24447.679466120026) and 2020-05-31 (0.0005559999844990671).
-  - Unexpected jump of 73.1% in own-period contribution between 2020-03-31 (90945.08593390998) and 2020-04-30 (24447.679466120026).
-- **minfin/OIL_PRODUCTS_EXPORT_DUTY**
-  - Unexpected jump of 102.2% in own-period contribution between 2020-05-31 (-30.535820499999772) and 2020-06-30 (0.6650599999998121).
-  - Unexpected jump of 1396.3% in own-period contribution between 2020-04-30 (2.3557019999998374) and 2020-05-31 (-30.535820499999772).
-  - Unexpected jump of 99.8% in own-period contribution between 2020-03-31 (1178.684839) and 2020-04-30 (2.3557019999998374).
-- **minfin/STATE_NON_OIL_DEFICIT_YTD**
-  - Unexpected jump of 76.2% in own-period contribution between 2020-03-31 (-610510.131845) and 2020-04-30 (-1075546.956514).
-- **kase/KZ_EUROBOND_SPREAD**
-  - Unexpected jump of 65.6% in value between 2026-11-01 (104.7) and 2026-12-01 (36.0).
+- **nbk/REMITTANCES_RECEIVED**
+  - Unexpected jump of 105.1% in value between 2022-03-01 (25583.625044329) and 2022-04-01 (52467.054826664).
+  - Unexpected jump of 50.1% in value between 2021-12-01 (27253.83888086) and 2022-01-01 (13594.67906766).
+- **nbk/CASHLESS_PAYMENTS_COUNT**
+  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
+- **nbk/CASH_WITHDRAWALS_COUNT**
+  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
+- **nbk/BANK_ROE**
+  - Unexpected jump of 65.5% in value between 2022-04-01 (15.55) and 2022-07-01 (25.74).
+  - Unexpected jump of 50.4% in value between 2022-01-01 (31.32) and 2022-04-01 (15.55).
+- **nbk/CASHLESS_PAYMENTS_VALUE**
+  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
+- **nbk/CASH_WITHDRAWALS_VALUE**
+  - Gap of 243 days between 2025-08-01 and 2026-04-01 is outside expected range for frequency=monthly (25-40d).
+- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE**
+  - [BANKS_PRINCIPAL_M10_12] Unexpected jump of 86.6% in value between 2026-04-01 (1037.310433) and 2026-07-01 (1935.72456).
+  - [BANKS_PRINCIPAL_M19_21] Unexpected jump of 60.6% in value between 2026-04-01 (609.423081) and 2026-07-01 (240.28996).
+  - [CB_PRINCIPAL_M01_03] Unexpected jump of 58.0% in value between 2026-04-01 (260.693057) and 2026-07-01 (109.444938).
+  - [CB_PRINCIPAL_ON_DEMAND] Unexpected jump of 78.6% in value between 2026-04-01 (140.884212) and 2026-07-01 (30.214513).
+  - [GG_PRINCIPAL_M22_24] Unexpected jump of 87.1% in value between 2026-04-01 (181.5848) and 2026-07-01 (339.734155).
+  - [BANKS_PRINCIPAL_M01_03] Unexpected jump of 69.0% in value between 2026-01-01 (1823.493371) and 2026-04-01 (3081.595896).
+  - [BANKS_PRINCIPAL_M13_15] Unexpected jump of 213.6% in value between 2026-01-01 (367.28231) and 2026-04-01 (1151.672673).
+  - [BANKS_PRINCIPAL_M22_24] Unexpected jump of 56.9% in value between 2026-01-01 (670.831841) and 2026-04-01 (289.223123).
+  - [CB_INTEREST_M01_03] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
+  - [CB_INTEREST_M04_06] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
+  - [CB_INTEREST_M07_09] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
+  - [CB_INTEREST_M10_12] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
+  - [CB_INTEREST_M13_15] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
+  - [CB_INTEREST_M16_18] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
+  - [CB_INTEREST_M19_21] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
+  - [CB_INTEREST_M22_24] Unexpected jump of 79.3% in value between 2026-01-01 (16.27827) and 2026-04-01 (29.18308).
+  - [CB_PRINCIPAL_ON_DEMAND] Unexpected jump of 53.0% in value between 2026-01-01 (299.6748) and 2026-04-01 (140.884212).
+  - [GG_PRINCIPAL_M01_03] Unexpected jump of 245.5% in value between 2026-01-01 (117.139778) and 2026-04-01 (404.691357).
+  - [GG_PRINCIPAL_M16_18] Unexpected jump of 54.1% in value between 2026-01-01 (191.108714) and 2026-04-01 (294.50792).
+- **bns/INCOME_UPPER_BOUND_BY_DECILE_QUARTERLY**
+  - [D10] Unexpected jump of 67.0% in value between 2026-04-01 (1563720.0) and 2026-07-01 (2612007.0).
 - **kase/EUROBOND_SPREAD_BY_ISSUE**
-  - [XS1120709826] Unexpected jump of 52.9% in value between 2026-11-01 (91.9) and 2026-12-01 (43.3).
-  - [XS1263139856] Unexpected jump of 65.6% in value between 2026-11-01 (104.7) and 2026-12-01 (36.0).
-- **legal/BUDGET_LAW_PLAN**
-  - 2026 (Z2500000239): versions of 2025-12-08
-  - 2024 (Z2300000043): versions of 2023-12-05, 2024-12-13
-  - 2025 (Z2400000141): versions of 2024-12-04
-  - 2023 (Z2200000163): versions of 2022-12-01, 2023-03-28
-  - 2022 (Z2100000077): versions of 2021-12-02, 2022-05-12
-  - 2021 (Z2000000379): versions of 2020-12-02, 2021-05-24
-  - 2020 (Z1900000276): versions of 2019-12-04, 2020-11-03
-  - 2019 (Z1800000197): versions of 2018-11-30, 2019-04-13, 2019-04-19, 2019-07-05, 2019-10-22
-  - 2018 (Z1700000113): versions of 2017-11-30, 2018-04-27, 2018-10-29
-  - 2017 (Z1600000025): versions of 2016-11-29, 2017-02-20, 2017-07-11, 2017-11-13
-  - 2016 (Z1500000426): versions of 2015-11-30, 2016-03-05, 2016-10-07
-  - 2015 (Z1400000259): versions of 2014-11-28, 2015-03-11, 2015-11-30
-  - 2014 (Z1300000148): versions of 2013-12-03, 2014-03-31, 2014-11-07
-  - 2013 (Z1200000054): versions of 2012-11-23, 2013-06-21, 2013-06-24, 2013-11-29
-  - Z1200000054 as of 2013-06-24: the deficit is printed without its minus sign; taken as -870572.9
-- **krem/TARIFF_DECISIONS**
-  - records by source: {'documents': 3619, 'news': 90, 'electricity caps': 20, 'gas caps': 202}
-  - documents skipped by reason: {'estimate_only': 3, 'kazakh': 73, 'no_date': 172, 'no_service': 14, 'not_a_decision': 741, 'out_of_scope': 60}
-  - news clauses skipped by reason: {'no_region': 24, 'no_verb': 31, 'out_of_scope': 1, 'plan_or_unchanged': 28}
+  - [XS1120709669] Unexpected jump of 602.5% in value between 2022-06-01 (12.0) and 2022-07-01 (84.3).
+  - [XS1120709826] Unexpected jump of 460.8% in value between 2022-06-01 (24.5) and 2022-07-01 (137.4).
+- **minfin/BUDGET_EXECUTION_REPORT_YTD**
+  - [REP.BALANCES_USED.AMENDED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.BALANCES_USED.CORRECTED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.BALANCES_USED.EXECUTED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.BALANCES_USED.PERIOD_PLAN] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.BORROWING.AMENDED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.BORROWING.APPROVED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.BORROWING.CORRECTED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.BORROWING.EXECUTED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.BORROWING.PERIOD_PLAN] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.CAPITAL_SALES.AMENDED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.CAPITAL_SALES.APPROVED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.CAPITAL_SALES.CORRECTED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.CAPITAL_SALES.EXECUTED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.CAPITAL_SALES.PERIOD_PLAN] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.DEBT_REPAYMENT.AMENDED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.DEBT_REPAYMENT.APPROVED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.DEBT_REPAYMENT.CORRECTED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.DEBT_REPAYMENT.EXECUTED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.DEBT_REPAYMENT.PERIOD_PLAN] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - [REP.DEFICIT.AMENDED] Gap of 61 days between 2026-03-01 and 2026-05-01 is outside expected range for frequency=monthly (25-40d).
+  - ... and 10 more
+- **nbk/NBK_OPEN_POSITION**
+  - [REVERSE_REPO.AVG] Unexpected jump of 95.6% in value between 2026-11-01 (0.9771) and 2026-12-01 (1.9116).
 
 ## Per-dataset results
 
@@ -356,10 +324,10 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_
 - **bns/PASSENGER_TURNOVER_MONTHLY** — fetch+validate+process: ok (downloaded=71, processed=71, warnings=1)
 - **bns/FREIGHT_CARRIED** — fetch+validate+process: ok (downloaded=7, processed=7, warnings=1)
 - **bns/PASSENGERS_CARRIED** — fetch+validate+process: ok (downloaded=7, processed=7, warnings=1)
-- **bns/GINI_COEFFICIENT** — fetch+validate+process: ok (downloaded=58, processed=58, warnings=2)
-- **bns/DECILE_INCOME_RATIO** — fetch+validate+process: ok (downloaded=16, processed=16)
-- **bns/POVERTY_DEPTH** — fetch+validate+process: ok (downloaded=16, processed=16)
-- **bns/POVERTY_SEVERITY** — fetch+validate+process: ok (downloaded=16, processed=16, warnings=1)
+- **bns/GINI_COEFFICIENT** — fetch+validate+process: ok (downloaded=59, processed=59, warnings=2)
+- **bns/DECILE_INCOME_RATIO** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **bns/POVERTY_DEPTH** — fetch+validate+process: ok (downloaded=17, processed=17)
+- **bns/POVERTY_SEVERITY** — fetch+validate+process: ok (downloaded=17, processed=17, warnings=1)
 - **bns/CORE_CPI_YOY_EX3** — fetch+validate+process: ok (downloaded=191, processed=191)
 - **bns/CORE_CPI_MOM_EX3** — fetch+validate+process: ok (downloaded=191, processed=191)
 - **bns/CORE_CPI_YOY_EX7** — fetch+validate+process: ok (downloaded=47, processed=47)
@@ -432,18 +400,14 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_
 - **nbk/NATIONAL_FUND_TRANSFERS** — fetch+validate+process: ok (downloaded=34, processed=34, warnings=7)
 - **nbk/KASE_USD_VOLUME** — fetch+validate+process: ok (downloaded=24, processed=24)
 - **nbk/REMITTANCES_SENT** — fetch+validate+process: ok (downloaded=62, processed=62, warnings=1)
-- **nbk/REMITTANCES_RECEIVED** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/REMITTANCES_RECEIVED** — fetch+validate+process: ok (downloaded=62, processed=62, warnings=2)
 - **nbk/INFLATION_EXPECTATIONS** — fetch+validate+process: ok (downloaded=130, processed=130, warnings=2)
 - **nbk/BUSINESS_ACTIVITY_INDEX** — fetch+validate+process: ok (downloaded=83, processed=83)
 - **nbk/NON_CASH_PAYMENTS_SHARE** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/CAPITAL_ADEQUACY_RATIO** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/NPL_RATIO** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/LOANS_TO_ECONOMY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CAPITAL_ADEQUACY_RATIO** — fetch+validate+process: ok (downloaded=18, processed=18)
+- **nbk/NPL_RATIO** — fetch+validate+process: ok (downloaded=18, processed=18)
+- **nbk/LOANS_TO_ECONOMY** — fetch+validate+process: ok (downloaded=18, processed=18)
 - **nbk/FDI_NET_INFLOW** — fetch+validate+process: ok (downloaded=86, processed=86, warnings=54)
 - **nbk/GOV_SECURITIES_MEUKAM** — fetch+validate+process: ok (downloaded=203, processed=203)
 - **nbk/IIP_NET** — fetch+validate+process: ok (downloaded=103, processed=103)
@@ -466,16 +430,12 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_
 - **nbk/KASE_RUB_VOLUME** — fetch+validate+process: ok (downloaded=24, processed=24, warnings=2)
 - **nbk/PAYMENTS_TOTAL_COUNT** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
 - **nbk/PAYMENT_CARDS_COUNT** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
-- **nbk/CASHLESS_PAYMENTS_COUNT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/CASH_WITHDRAWALS_COUNT** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASHLESS_PAYMENTS_COUNT** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
+- **nbk/CASH_WITHDRAWALS_COUNT** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
 - **nbk/REMITTANCES_SENT_COUNT** — fetch+validate+process: ok (downloaded=62, processed=62, warnings=3)
 - **nbk/REMITTANCES_RECEIVED_COUNT** — fetch+validate+process: ok (downloaded=62, processed=62, warnings=1)
-- **nbk/BANK_ROA** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/BANK_ROE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/BANK_ROA** — fetch+validate+process: ok (downloaded=18, processed=18)
+- **nbk/BANK_ROE** — fetch+validate+process: ok (downloaded=18, processed=18, warnings=2)
 - **nbk/PENSION_FUND_ASSETS** — fetch+validate+process: ok (downloaded=47, processed=47, warnings=1)
 - **nbk/INSURANCE_PREMIUMS_GENERAL** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -524,10 +484,8 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_
 - **nbk/EXPORTERS_SHARE** — fetch+validate+process: ok (downloaded=27, processed=27)
 - **nbk/IMPORTERS_SHARE** — fetch+validate+process: ok (downloaded=27, processed=27)
 - **nbk/PAYMENTS_TOTAL_VALUE** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
-- **nbk/CASHLESS_PAYMENTS_VALUE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/CASH_WITHDRAWALS_VALUE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/CASHLESS_PAYMENTS_VALUE** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
+- **nbk/CASH_WITHDRAWALS_VALUE** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
 - **nbk/PAYMENT_CARDS_VALUE** — fetch+validate+process: ok (downloaded=75, processed=75, warnings=1)
 - **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT** — fetch+validate+process: ok (downloaded=48, processed=48)
 - **nbk/HOUSEHOLD_DEPOSITS_FIXED_TERM_FX** — fetch+validate+process: ok (downloaded=48, processed=48)
@@ -815,7 +773,7 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_
 - **ardfm/BANK_TOP5_DEPOSITS_SHARE** — fetch+validate+process: ok (downloaded=7, processed=7)
 - **wb/OIL_PRICE_BRENT** — fetch+validate+process: ok (downloaded=803, processed=803, warnings=3)
 - **kase/TONIA** — fetch+validate+process: ok (downloaded=6257, processed=6257, warnings=891)
-- **kase/SWAP_1D** — fetch+validate+process: ok (downloaded=2868, processed=2868, warnings=172)
+- **kase/SWAP_1D** — fetch+validate+process: ok (downloaded=2869, processed=2869, warnings=172)
 - **kase/GS_YIELD_3M** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/GS_YIELD_6M** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/GS_YIELD_1Y** — fetch+validate+process: ok (downloaded=86, processed=86)
@@ -823,13 +781,11 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_
 - **kase/GS_YIELD_5Y** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/GS_YIELD_10Y** — fetch+validate+process: ok (downloaded=86, processed=86)
 - **kase/KZ_EUROBOND_YIELD** — fetch+validate+process: ok (downloaded=125, processed=125, warnings=2)
-- **kase/KZ_EUROBOND_SPREAD** — fetch+validate+process: ok (downloaded=125, processed=125, warnings=4)
+- **kase/KZ_EUROBOND_SPREAD** — fetch+validate+process: ok (downloaded=125, processed=125, warnings=3)
 - **cbr/RU_KEY_RATE** — fetch+validate+process: ok (downloaded=66, processed=66, warnings=2)
 - **cbr/RUB_USD** — fetch+validate+process: ok (downloaded=7195, processed=7195, warnings=67)
-- **eec/RU_CPI_MOM** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='eec.eaeunion.org', port=443): Max retries exceeded with url: /upload/files/dep_stat/econstat/Series_CPI/CPI_1.xls (Caused by ConnectTimeoutError(<HTTPSConnection(host='eec.eaeunion.org', port=443) at 0x7fd84a519eb0>, 'Connection to eec.eaeunion.org timed out. (connect timeout=60)'))
-- **eec/RU_CPI_YOY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='eec.eaeunion.org', port=443): Max retries exceeded with url: /upload/files/dep_stat/econstat/Series_CPI/CPI_3.xls (Caused by ConnectTimeoutError(<HTTPSConnection(host='eec.eaeunion.org', port=443) at 0x7fd84a4f6060>, 'Connection to eec.eaeunion.org timed out. (connect timeout=60)'))
+- **eec/RU_CPI_MOM** — fetch+validate+process: ok (downloaded=263, processed=263)
+- **eec/RU_CPI_YOY** — fetch+validate+process: ok (downloaded=263, processed=263)
 - **imf/RU_GDP_REAL** — fetch+validate+process: ok (downloaded=50, processed=50)
 - **fred/US_FED_FUNDS** — fetch+validate+process: ok (downloaded=869, processed=869, warnings=15)
 - **fred/US_TREASURY_1Y** — fetch+validate+process: ok (downloaded=884, processed=884, warnings=9)
@@ -843,10 +799,8 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_
 - **fred/USD_EME_INDEX** — fetch+validate+process: ok (downloaded=251, processed=251)
 - **fred/US_BAA_SPREAD** — fetch+validate+process: ok (downloaded=491, processed=491, warnings=1)
 - **fred/US_NFCI** — fetch+validate+process: ok (downloaded=671, processed=671, warnings=104)
-- **eec/BY_CPI_YOY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='eec.eaeunion.org', port=443): Max retries exceeded with url: /upload/files/dep_stat/econstat/Series_CPI/CPI_3.xls (Caused by ConnectTimeoutError(<HTTPSConnection(host='eec.eaeunion.org', port=443) at 0x7fd84a4834d0>, 'Connection to eec.eaeunion.org timed out. (connect timeout=60)'))
-- **eec/KG_CPI_YOY** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='eec.eaeunion.org', port=443): Max retries exceeded with url: /upload/files/dep_stat/econstat/Series_CPI/CPI_3.xls (Caused by ConnectTimeoutError(<HTTPSConnection(host='eec.eaeunion.org', port=443) at 0x7fd84a1be090>, 'Connection to eec.eaeunion.org timed out. (connect timeout=60)'))
+- **eec/BY_CPI_YOY** — fetch+validate+process: ok (downloaded=263, processed=263)
+- **eec/KG_CPI_YOY** — fetch+validate+process: ok (downloaded=263, processed=263)
 - **imf/CN_CPI_YOY** — fetch+validate+process: ok (downloaded=394, processed=394, warnings=82)
 - **nbs/CN_GDP_REAL_YOY** — fetch+validate+process: ok (downloaded=135, processed=135)
 - **ecb/EA_HICP_YOY** — fetch+validate+process: ok (downloaded=359, processed=359, warnings=29)
@@ -1040,17 +994,16 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_
 - **wb/WGI_CC** — fetch+validate+process: ok (downloaded=5408, processed=5408, warnings=32)
 - **wb/WGI_VA** — fetch+validate+process: ok (downloaded=5488, processed=5488, warnings=32)
 - **wb/WGI_PV** — fetch+validate+process: ok (downloaded=5462, processed=5462, warnings=32)
-- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE** — fetch: error (downloaded=0, processed=0)
-  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_SERVICE_SCHEDULE** — fetch+validate+process: ok (downloaded=363, processed=363, warnings=19)
 - **bns/INCOME_SHARE_BY_DECILE** — fetch+validate+process: ok (downloaded=150, processed=150)
-- **bns/INCOME_SHARE_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=580, processed=580, warnings=20)
+- **bns/INCOME_SHARE_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=590, processed=590, warnings=20)
 - **bns/INCOME_MEAN_BY_DECILE** — fetch+validate+process: ok (downloaded=40, processed=40)
-- **bns/INCOME_MEAN_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=160, processed=160)
+- **bns/INCOME_MEAN_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=170, processed=170)
 - **bns/INCOME_UPPER_BOUND_BY_DECILE** — fetch+validate+process: ok (downloaded=40, processed=40, warnings=2)
-- **bns/INCOME_UPPER_BOUND_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=160, processed=160, warnings=5)
+- **bns/INCOME_UPPER_BOUND_BY_DECILE_QUARTERLY** — fetch+validate+process: ok (downloaded=170, processed=170, warnings=6)
 - **bns/HH_EXPENDITURE_BOTTOM_TOP_DECILE** — fetch+validate+process: ok (downloaded=400, processed=400, warnings=31)
 - **kase/EUROBOND_PRICE_BY_ISSUE** — fetch+validate+process: ok (downloaded=640, processed=640, warnings=2)
-- **kase/EUROBOND_YTM_BY_ISSUE** — fetch+validate+process: ok (downloaded=640, processed=640, warnings=19)
+- **kase/EUROBOND_YTM_BY_ISSUE** — fetch+validate+process: ok (downloaded=640, processed=640, warnings=18)
 - **kase/EUROBOND_SPREAD_BY_ISSUE** — fetch+validate+process: ok (downloaded=430, processed=430, warnings=31)
 - **bns/CPI_DETAIL_MOM** — fetch+validate+process: ok (downloaded=92272, processed=92272, warnings=31)
 - **bns/CPI_DETAIL_YTD** — fetch+validate+process: ok (downloaded=92378, processed=92378, warnings=31)
@@ -1111,15 +1064,16 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), EUROBOND_SPREAD_BY_ISSUE (5), NEER_IMPORT_
 - **nbk/PENSION_FUND_FLOWS_YTD** — fetch+validate+process: ok (downloaded=658, processed=658, warnings=31)
 - **derived/NEER_IMPORT_WEIGHTED** — fetch+validate+process: ok (downloaded=746, processed=746, warnings=1)
 - **derived/NEER_IMPORT_WEIGHTS** — fetch+validate+process: ok (downloaded=1165, processed=1165, warnings=31)
-- **minfin/REGIONAL_BUDGETS_YTD** — fetch+validate+process: ok (downloaded=83499, processed=83499, warnings=84)
+- **minfin/REGIONAL_BUDGETS_YTD** — fetch+validate+process: ok (downloaded=83922, processed=83922, warnings=84)
 - **minfin/RB_QUASIFISCAL_YTD** — fetch+validate+process: ok (downloaded=8415, processed=8415, warnings=39)
 - **minfin/BUDGET_PLAN_BY_EDITION** — fetch+validate+process: ok (downloaded=10505, processed=10505, warnings=33)
-- **legal/BUDGET_LAW_PLAN** — fetch+validate+process: ok (downloaded=2800, processed=2800, warnings=15)
+- **legal/BUDGET_LAW_PLAN** — fetch+validate+process: ok (downloaded=2800, processed=2800, warnings=1)
+- **minfin/BUDGET_EXECUTION_REPORT_YTD** — fetch+validate+process: ok (downloaded=33473, processed=33473, warnings=31)
 - **imf/IMF_WEO_WORLD** — fetch+validate+process: ok (downloaded=82757, processed=82757, warnings=32)
 - **bns/CPI_WEIGHTS** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=24)
 - **derived/CPI_WEIGHTS_ESTIMATED** — fetch+validate+process: ok (downloaded=85, processed=85, warnings=5)
 - **derived/GVA_VOLUME_INDEX_BY_SECTION_DISCRETE** — fetch+validate+process: ok (downloaded=1729, processed=1729, warnings=31)
-- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3931, processed=3931, warnings=3)
+- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3931, processed=3931, warnings=1)
 - **derived/TARIFF_CHANGE_MONTHS** — fetch+validate+process: ok (downloaded=311, processed=311, warnings=31)
 - **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=2)
 - **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=32)

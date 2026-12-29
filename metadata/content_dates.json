@@ -288,20 +288,20 @@
   "sha": "28ac7fa4f0da4a25"
  },
  "CASHLESS_PAYMENTS_COUNT": {
-  "changed": "2026-11-30",
-  "sha": "2852cdb557135841"
+  "changed": "2026-12-29",
+  "sha": "be48fce505b840ed"
  },
  "CASHLESS_PAYMENTS_VALUE": {
-  "changed": "2026-11-30",
-  "sha": "a339b6fccb7fb08f"
+  "changed": "2026-12-29",
+  "sha": "7c053e4d8fe7a0e4"
  },
  "CASH_WITHDRAWALS_COUNT": {
-  "changed": "2026-11-30",
-  "sha": "03da6ec6aaed01a5"
+  "changed": "2026-12-29",
+  "sha": "334721ad2358d08d"
  },
  "CASH_WITHDRAWALS_VALUE": {
-  "changed": "2026-11-30",
-  "sha": "753a17ba988a32ad"
+  "changed": "2026-12-29",
+  "sha": "a3d6eb4edb00b96f"
  },
  "CENTRAL_GOV_DEBT": {
   "changed": "2026-12-04",
@@ -452,8 +452,8 @@
   "sha": "3385a4356da40824"
  },
  "DECILE_INCOME_RATIO": {
-  "changed": "2026-12-04",
-  "sha": "ec84a67377e83455"
+  "changed": "2026-12-29",
+  "sha": "63df288a2474764c"
  },
  "DECILE_INCOME_RATIO_ANNUAL": {
   "changed": "2026-12-04",
@@ -944,8 +944,8 @@
   "sha": "5c3bd35c4c3044f6"
  },
  "GINI_COEFFICIENT": {
-  "changed": "2026-12-04",
-  "sha": "b7ad65b2c1e72c1f"
+  "changed": "2026-12-29",
+  "sha": "2a89a379093f3441"
  },
  "GINI_COEFFICIENT_ANNUAL": {
   "changed": "2026-12-04",
@@ -1068,28 +1068,28 @@
   "sha": "48e0c6d2db2678ea"
  },
  "GS_YIELD_10Y": {
-  "changed": "2026-12-28",
-  "sha": "5feb6ad415049a4f"
+  "changed": "2026-12-29",
+  "sha": "6017b45f74b8ac05"
  },
  "GS_YIELD_1Y": {
-  "changed": "2026-12-28",
-  "sha": "54962e7689cb900f"
+  "changed": "2026-12-29",
+  "sha": "4114cb063f2f3693"
  },
  "GS_YIELD_2Y": {
-  "changed": "2026-12-28",
-  "sha": "4a1d7ec70d64df33"
+  "changed": "2026-12-29",
+  "sha": "50a4e0d02f50bfa0"
  },
  "GS_YIELD_3M": {
-  "changed": "2026-12-28",
-  "sha": "f861b9a01321988c"
+  "changed": "2026-12-29",
+  "sha": "ab699a11ed68916d"
  },
  "GS_YIELD_5Y": {
-  "changed": "2026-12-28",
-  "sha": "ba3f91d3273e2f0b"
+  "changed": "2026-12-29",
+  "sha": "ebbadcb748f73264"
  },
  "GS_YIELD_6M": {
-  "changed": "2026-12-28",
-  "sha": "2a8200a8d0650017"
+  "changed": "2026-12-29",
+  "sha": "5550a3727a16b897"
  },
  "GVA_MINING_OIL": {
   "changed": "2026-12-04",
@@ -1497,11 +1497,11 @@
  },
  "KZ_EUROBOND_SPREAD": {
   "changed": "2026-12-29",
-  "sha": "c90b6c5ffbcbfadc"
+  "sha": "86a3ddf5526bc24a"
  },
  "KZ_EUROBOND_YIELD": {
-  "changed": "2026-12-28",
-  "sha": "7ec4ecf408643671"
+  "changed": "2026-12-29",
+  "sha": "c733f7ea9e5f6dc8"
  },
  "LABOR_FORCE": {
   "changed": "2026-12-04",
@@ -1964,16 +1964,16 @@
   "sha": "8fcb490e4a5c8249"
  },
  "POVERTY_DEPTH": {
-  "changed": "2026-12-04",
-  "sha": "eb84c2aa5d3fdec9"
+  "changed": "2026-12-29",
+  "sha": "adf778f73098d3a5"
  },
  "POVERTY_HEADCOUNT": {
   "changed": "2026-12-04",
   "sha": "7e2cd61f48900cac"
  },
  "POVERTY_SEVERITY": {
-  "changed": "2026-12-04",
-  "sha": "2860f64377c5c113"
+  "changed": "2026-12-29",
+  "sha": "be2abe5116f43786"
  },
  "PPI": {
   "changed": "2026-12-04",
@@ -2088,8 +2088,8 @@
   "sha": "0179ec5643098a78"
  },
  "REMITTANCES_RECEIVED": {
-  "changed": "2026-11-30",
-  "sha": "490e1810d9449644"
+  "changed": "2026-12-29",
+  "sha": "38efa7ae248935a8"
  },
  "REMITTANCES_RECEIVED_COUNT": {
   "changed": "2026-12-11",
@@ -2376,8 +2376,8 @@
   "sha": "c01bc0b935e107d1"
  },
  "SWAP_1D": {
-  "changed": "2026-12-28",
-  "sha": "e457a54d0c9a5e1c"
+  "changed": "2026-12-29",
+  "sha": "53296b58bda4d52b"
  },
  "TAXES_ON_PRODUCTS": {
   "changed": "2026-12-04",
