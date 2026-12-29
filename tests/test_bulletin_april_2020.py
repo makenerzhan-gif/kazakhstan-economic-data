@@ -5,6 +5,9 @@ from pathlib import Path
 
 import pytest
 
+# data, not code: reported by the run, never blocks its commit (run 143 was lost to this file's blocking test)
+pytestmark = pytest.mark.cross_source
+
 ROOT = Path(__file__).resolve().parents[1] / "data" / "processed"
 DIMS = ["budget_plan_by_edition", "budget_receipts_by_code_ytd", "budget_expenditure_economic_ytd", "resource_payments_ytd",
         "rb_quasifiscal_ytd", "regional_budgets_ytd"]

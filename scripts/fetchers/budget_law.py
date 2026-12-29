@@ -10,7 +10,8 @@ and the latest under /rus/docs/<id>. (The new adilet.zan.kz is a SPA whose API n
 
 What is stored: for each month of each budget year, the version of that year's law in force at the
 end of the month, in million tenge -- the law as adopted (dated in November-December of the
-previous year) stands from January, a change dated within a month stands from that month. The
+previous year) stands from January, a change dated within a month stands from that month; months after the
+current one are not written, so a law adopted for the next year appears in January. The
 January value is therefore the initially approved budget, which Minfin's Statistical Bulletin does
 not print (BUDGET_PLAN_BY_EDITION carries the plan «с учётом корректировки»). Item codes are those
 of BUDGET_PLAN_BY_EDITION's republican budget (REP.REVENUE …), so the two join on date and item.
@@ -49,11 +50,14 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; KZEconDataPipeline/1.0; +http
 # budget year -> the law's id on adilet (each title checked on its page, 2026-12-28)
 LAWS = {2013: "Z1200000054", 2014: "Z1300000148", 2015: "Z1400000259", 2016: "Z1500000426", 2017: "Z1600000025",
         2018: "Z1700000113", 2019: "Z1800000197", 2020: "Z1900000276", 2021: "Z2000000379", 2022: "Z2100000077",
-        2023: "Z2200000163", 2024: "Z2300000043", 2025: "Z2400000141", 2026: "Z2500000239"}
+        2023: "Z2200000163", 2024: "Z2300000043", 2025: "Z2400000141", 2026: "Z2500000239",
+        # 30 November 2026, № 14-І: the numbering of laws restarted in autumn 2026 (the last law of the previous
+        # convocation is № 352-VIII of 23 July 2026), so the id is not the next after the 2026 law's
+        2027: "Z2600000014"}
 TOLERANCE = 1.0          # million KZT
 
 _DASH = r"\s*[–—-]?\s*"
-_NUM = r"([-–—−]?\s?\d[\d ]*(?:,\d+)?)\s*тысяч[аи]?\s+тенге"
+_NUM = r"([-–—−]?\s?\d[\d ]*(?:,\d+)?)\s*тысяч[аи]?\s+те[нң]ге"      # «теңге» in the Russian text of the 2027 law
 # (item, pattern before the number, name); patterns are tried on the article's normalised text
 ITEMS = [
     ("REVENUE", r"1\)\s*доходы", "доходы"),
@@ -172,10 +176,15 @@ def history(page: str, law_id: str) -> list[tuple[str, str]]:
     return out
 
 
-def monthly_records(year: int, versions: list[tuple[str, dict[str, float]]]) -> list[dict]:
-    """The version in force at the end of each month of `year`; `versions` are (ISO date, values), oldest first."""
+def monthly_records(year: int, versions: list[tuple[str, dict[str, float]]], today: date | None = None) -> list[dict]:
+    """The version in force at the end of each month of `year`, up to the current month -- the months to come
+    have no version in force yet, so the law of the next year gives nothing before January; `versions` are
+    (ISO date, values), oldest first."""
+    today = today or date.today()
     out = []
     for month in range(1, 13):
+        if (year, month) > (today.year, today.month):
+            break
         end = f"{year}-{month:02d}-{calendar.monthrange(year, month)[1]:02d}"
         in_force = [(n, v) for n, (d, v) in enumerate(versions, 1) if d <= end]
         if not in_force:

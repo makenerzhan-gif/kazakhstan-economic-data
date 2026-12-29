@@ -314,6 +314,32 @@ issues:
       157 564.6). The groups EXP.01 … EXP.15 are printed and stored; EXP is absent; table 12 is complete.
     advice: For the regions in 2019-08 take expenditure as the sum of EXP.01 … EXP.15 and the balance as revenue less that sum, net lending and financial assets; do not use BALANCE as printed.
 
+  - id: execution_report_state_transfers_2020_01
+    kind: error
+    variable: BUDGET_EXECUTION_REPORT_YTD
+    observations:
+      - {date: "2020-01-01", item: STATE.TRANSFERS.EXECUTED, region: national, value: 7820.8152}
+    evidence: >
+      «Отчет об исполнении государственного бюджета на 1 февраля 2020 года» (gov.kz document 27440): the execution
+      of «ПОСТУПЛЕНИЯ ТРАНСФЕРТОВ» repeats the line above it (sales of fixed capital, 7 820.8). Revenue 1 123 262.6
+      less taxes 520 872.7, non-tax 19 569.1 and capital sales 7 820.8 leaves 575 000.0; the three annual plans and
+      the other lines of the report add up.
+    advice: For the state budget in 2020-01 take the execution of transfers as STATE.REVENUE.EXECUTED less the other kinds (575 000.0).
+
+  - id: execution_report_state_deficit_2022_07
+    kind: inconsistent
+    variable: BUDGET_EXECUTION_REPORT_YTD
+    also: [BUDGET_PLAN_BY_EDITION]
+    observations:
+      - {date: "2022-07-01", item: STATE.DEFICIT.CORRECTED, region: national, value: -3377544.1854}
+    evidence: >
+      «Отчет об исполнении государственного бюджета на 1 августа 2022 года» (document 337813): in the three annual
+      plans the printed deficit is 2 000.0 smaller in size than revenue - expenditure - net lending - balance on
+      financial assets (corrected: -3 377 544.2 printed, -3 379 544.2 by the lines), while the financing lines
+      (borrowing - repayment + balances used) add up to the printed figure. The Statistical Bulletin for
+      January-July 2022 prints -3 379 544.2. The execution column is consistent.
+    advice: The state budget's annual deficit plan in 2022-07 is known to 2 bn tenge only; the lines above it equal the bulletin's.
+
   - id: regional_budgets_new_regions_2022_2024
     kind: caveat
     variable: REGIONAL_BUDGETS_YTD

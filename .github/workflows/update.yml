@@ -83,19 +83,39 @@ jobs:
         # scripts/ci/commit_and_push.sh (tested in tests/test_ci_commit_and_push.py): commits, rebases onto the current origin/main and
         # pushes, retrying for about half an hour (GitHub outages of 2026-09-04 and 2026-10-07 each cost a run). This job takes up to three
         # hours; a push to main meanwhile (a merged pull request) can make the rebase conflict, as on 2026-12-03 (run 117 lost its data
-        # that way). A conflict is no longer resolved by picking a side -- the run's files are a function of the code it started from --
-        # the run's commit is kept on a side branch (bot/data-update-<time>) and the next step starts one fresh run on the new main.
+        # that way). A conflict is not resolved by picking a side -- the run's files are a function of the code it started from --
+        # the run's commit is kept on a side branch (bot/data-update-<time>) and the steps below take over.
+        # continue-on-error: the steps below decide whether the job failed («The run's data did not reach main»).
+        continue-on-error: true
         run: bash scripts/ci/commit_and_push.sh
+
+      - name: Rebuild on the new main after a conflict
+        id: rebuild
+        # scripts/ci/rebuild_on_main.sh (2026-12-29; tests/test_ci_rebuild_on_main.py). Most conflicts are in files the run BUILDS (the
+        # unified datasets, project_knowledge): the run's downloaded files are laid over the new main and everything is built and tested
+        # again with the new main's code -- minutes instead of a second three-hour run (runs 117 and 137 were rerun whole). When main
+        # changed a downloaded file the run changed too, the script declines and the next step starts a fresh run, as before.
+        if: steps.push.outcome == 'failure' && steps.push.outputs.conflict == 'true'
+        continue-on-error: true
+        run: |
+          bash scripts/ci/rebuild_on_main.sh
+          echo "Run ${{ github.run_id }}: the commit conflicted with a change to main; the downloaded files were kept and the built files rebuilt on the new main." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Start a fresh run after a conflict
         # Once: the fresh run is started with retry=true and does not start another. Dispatched events are not blocked by the
         # GITHUB_TOKEN rule; the concurrency group above queues it behind this run.
-        if: failure() && steps.push.outputs.conflict == 'true' && inputs.retry != true
+        if: steps.push.outcome == 'failure' && steps.push.outputs.conflict == 'true' && steps.rebuild.outcome != 'success' && inputs.retry != true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh workflow run update.yml --ref main -f retry=true
           echo "Run ${{ github.run_id }}: the commit conflicted with a change to main; kept on branch ${{ steps.push.outputs.branch }}. A fresh run was started on the new main." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: The run's data did not reach main
+        if: steps.push.outcome == 'failure' && steps.rebuild.outcome != 'success'
+        run: |
+          echo "::error::The run's commit was not pushed to main (conflict: ${{ steps.push.outputs.conflict || 'false' }}, branch: ${{ steps.push.outputs.branch || 'none' }})."
+          exit 1
 
       - name: Report problems in an issue
         # Runs whatever happened above. Opens an issue (or comments on the open one) when the run

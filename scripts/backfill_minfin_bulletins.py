@@ -220,7 +220,8 @@ def probe_missing_editions() -> None:
         out.append(f"- direction {minfin.BUDGET_DIRECTION_ID}: {len(seen)} documents down to {min((str(d.get('created_date'))[:10] for d in seen.values()), default='-')}")
         for title in ("Статистический бюллетень", "Statistical bulletin", "Статистикалық бюллетень", "бюллетень", "Статбюллетень",
                       "на 1 мая 2026", "1 мая 2026", "исполнении государственного бюджета", "исполнении республиканского бюджета",
-                      "Исполнение республиканского бюджета", "Отчет об исполнении", "за 4 месяца 2026", "январь-апрель 2026"):
+                      "Исполнение республиканского бюджета", "Отчет об исполнении", "за 4 месяца 2026", "январь-апрель 2026",
+                      "Отчет об исполнении республиканского бюджета на 1", "Отчет об исполнении государственного бюджета на 1"):
             n = 0
             for page in range(1, 9):
                 code, body = get(minfin.LISTING_URL, lang, **{"sort-by": "created_date:DESC", "page": str(page), "size": "100",
@@ -230,7 +231,7 @@ def probe_missing_editions() -> None:
                 n += len(body)
                 for d in body:
                     seen.setdefault(d.get("id"), d)
-                    if "2026" in title:                  # the searches for one edition: every hit, whenever it was created
+                    if "2026" in title or title.startswith("Отчет об исполнении "):   # one edition or one report: every hit, whenever it was created
                         out.append(f"    «{title}»: {show(d)}")
                 if len(body) < 100:
                     break

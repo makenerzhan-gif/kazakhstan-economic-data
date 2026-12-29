@@ -24,6 +24,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 KNOWN_WARNINGS = REPO_ROOT / "metadata" / "known_warnings.txt"
+FAILING_SINCE = REPO_ROOT / "metadata" / "failing_since.json"
 REVISIONS_ROOT = REPO_ROOT / "metadata" / "revisions"
 MAX_NEW_PER_DATASET = 20
 ROUTINE_RUNS = 5
@@ -153,4 +154,63 @@ def revision_lines(rows: list[dict]) -> list[str]:
     if routine:
         lines += [f"### Revised routinely: {len(routine)}", "",
                   ", ".join(f"{r['id']} ({r['n']})" for r in routine), ""]
+    return lines
+
+
+# ---------------------------------------------------------------- days without an update (2026-12-29)
+#
+# A failed dataset keeps its previous data, and the report said so run by run -- but not for how long. On
+# 2026-12-29 54 NBK series had been failing since 2026-12-26 (data.nationalbank.kz down) and the only way to
+# see «since when» was to open the earlier reports. metadata/failing_since.json keeps, for every dataset whose
+# update failed, the date of the first run in the current row of failures; a dataset that updates again leaves
+# the file. The staleness check (lib/staleness.py) looks at the last OBSERVATION and has limits of months;
+# this counts RUNS and shows an outage from its second day.
+
+def load_failing(path: Path = FAILING_SINCE) -> dict[str, str]:
+    import json
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return {str(k): str(v) for k, v in data.items()} if isinstance(data, dict) else {}
+
+
+def failing_since(entries: list, known: dict[str, str], today: str) -> dict[str, str]:
+    """{«source/dataset»: the day its current row of failures began}. A dataset this run did not touch keeps
+    its state; one with any failed entry is failing (since the stored day, or today); the rest are dropped."""
+    failed = {f"{e.source}/{e.dataset}" for e in entries if e.status in ("error", "structural_change")}
+    touched = {f"{e.source}/{e.dataset}" for e in entries}
+    out = {k: v for k, v in known.items() if k not in touched}
+    out.update({k: known.get(k, today) for k in failed})
+    return dict(sorted(out.items()))
+
+
+def save_failing(state: dict[str, str], path: Path = FAILING_SINCE) -> None:
+    import json
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def failing_lines(state: dict[str, str], today: str, min_days: int = 1) -> list[str]:
+    """«## Not updated for days»: per source, the datasets failing since before today, the longest first."""
+    from datetime import date
+    by_source: dict[str, list[tuple[int, str, str]]] = {}
+    for k, since in state.items():
+        try:
+            days = (date.fromisoformat(today) - date.fromisoformat(since)).days
+        except ValueError:
+            continue
+        if days >= min_days:
+            source, _, dataset = k.partition("/")
+            by_source.setdefault(source, []).append((days, since, dataset))
+    if not by_source:
+        return []
+    lines = ["## Not updated for days", "",
+             "Datasets whose update failed in this run and in every run since the date shown (metadata/failing_since.json); "
+             "their previous data is kept.", ""]
+    for source, rows in sorted(by_source.items(), key=lambda kv: (-max(r[0] for r in kv[1]), kv[0])):
+        rows.sort(key=lambda r: (-r[0], r[2]))
+        names = ", ".join(r[2] for r in rows[:8]) + (f" … and {len(rows) - 8} more" if len(rows) > 8 else "")
+        lines.append(f"- **{source}**: {len(rows)} dataset(s), the longest for {rows[0][0]} days (since {rows[0][1]}): {names}")
+    lines.append("")
     return lines

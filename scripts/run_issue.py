@@ -20,6 +20,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 SECTIONS = {"failed": "## Failed this run", "cross": "## Cross-source checks that failed",
             "model": "## model_data not rebuilt",
+            "days": "## Not updated for days",
             "history": "## Stored history changed shape", "stale": "## Series with no new observations"}
 
 
@@ -40,6 +41,7 @@ def body(report_text: str | None, job_status: str, run_url: str) -> str | None:
         if report_text is None:
             out += ["Отчёт не был записан: прогон упал до этапа отчёта. Смотрите лог шага «Run pipeline».", ""]
     for key, title in (("failed", "Не загрузились (сохранены прежние данные)"),
+                       ("days", "Не обновляются несколько прогонов подряд (по источникам)"),
                        ("cross", "Не сошлись сверки двух публикаций (данные закоммичены)"),
                        ("model", "Модельный набор model_data не пересобран (оставлен прежний)"),
                        ("history", "Изменилась уже сохранённая история рядов (проверить: публикация источника или ошибка загрузчика)"),
