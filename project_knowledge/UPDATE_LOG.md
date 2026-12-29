@@ -1208,3 +1208,17 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   that does not add up, the history page, the version in force each month, fetch; data: identities every month,
   January equals the bulletin) and tests/test_bulletin_april_2020.py (8: every bulletin series with March and May
   2020 has April).
+
+## 2026-12-29 — run 143 failed on a test of mine; the test is fixed (user: «как прошел прогон?»)
+
+- **What happened.** Run 143 (52422987925, manual, main c32dcf961, 40 min) fetched everything but the 54 NBK
+  datasets (data.nationalbank.kz did not answer the probe) and then stopped at the test step: `tests failed —
+  production dataset changes will NOT be committed`. 1 failed, 1179 passed.
+- **The test.** `tests/test_bulletin_april_2020.py::test_scalar_bulletin_series_have_april_2020`, added in #104,
+  required that exactly one scalar series, STATE_NON_OIL_DEFICIT_YTD, lack April 2020, because the January-April
+  2020 bulletin does not print the line. But before April 2022 that series is the identity deficit - National Fund
+  transfers - oil export duty (`fetch_state_non_oil_deficit_ytd`), and with April 2020 now present in those three
+  the run computed it. The data was right; the test demanded an absence the pipeline is built to fill.
+- **Fix.** The test now requires that no series other than this one lacks April 2020; this one may lack it until
+  a run has passed. No data change. The statement in the entry above that STATE_NON_OIL_DEFICIT_YTD has no April
+  2020 holds only until the next run.
