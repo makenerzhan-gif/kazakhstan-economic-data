@@ -1335,3 +1335,34 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   «values changed too much» rule is deliberately absent: sources revise history, and revisions are recorded.
 - **Not in this branch.** The unified file and `metadata/dims_content_dates.json` are as on main; the next regular
   run rebuilds them.
+
+## 2026-12-29 — NBK series that stand while data.nationalbank.kz is down: what can be backed up and what cannot (user: «Дальше»)
+
+- **Finding.** The site fallbacks of 2026-12-11 work (in run 144 the balance of payments, external debt, KASE volumes,
+  payments and the other 70-odd covered series updated from nationalbank.kz). The 54 NBK entries that failed in every
+  run since 2026-12-26 are the ones with NO site source; my line «the fallback does not switch on» in the list of
+  proposals was wrong.
+- **Now backed up (5).** CASHLESS_PAYMENTS_COUNT / _VALUE and CASH_WITHDRAWALS_COUNT / _VALUE from the block
+  «Платежные карточки***» of sheet 4.1 of the Statistical Bulletin tables, REMITTANCES_RECEIVED from «Объем полученных
+  переводов» (fetchers/nbk_scalar_fallback.py BULLETIN_ROWS). Compared with the stored API series on every shared
+  month: cash withdrawals equal on all 26; cashless differ only on 2024-10..12 (the site shows the revision the
+  payment-card series already list in KNOWN_DIFFERENCES) and by the API's rounding of 2026-05; remittances received
+  equal on 32 of 33 months (2026-08: 12 152.07 in the API, 12 150.30 on the site, left as the API has it). A dry run
+  adds 2026-10 to all five: cashless 1 300.7 mln transactions and 17 068.6 bn tenge, cash withdrawals 18.0 mln and
+  2 017.1 bn, remittances received 14 155.0 mln tenge. Caveat kept in the module: for the latest month the card block
+  and the instruments block of the same sheet disagree (2026-10: 1 318.7 against 1 326.1 mln card payments), so
+  cashless + cash need not equal PAYMENT_CARDS_* until the API answers.
+- **No longer reported as failed (5).** CAPITAL_ADEQUACY_RATIO, NPL_RATIO, BANK_ROA, BANK_ROE, LOANS_TO_ECONOMY ended
+  at the source in 2024 (`lifecycle: superseded…`, successors named in the config). While the API is down their
+  stored series is returned as it is (nbk_scalar_fallback.kept) instead of five failure lines a run. Any other error
+  than an outage is raised as before.
+- **Still without a source (44), by cause.** Enterprise survey, 17 scalar series and 7 by-sector datasets: PDF only,
+  the next edition in February 2027 (the PDF reader is prepared). Remittances by currency (6) and
+  NON_CASH_PAYMENTS_SHARE: no figures on the site. Insurance premiums (2): the site is quarterly, the series monthly.
+  GOLD_BULLION_SALES, INFLATION_TARGET, EXCHANGE_RATE_CNY_KASE, LOANS_MICROFINANCE_* (2): no site table.
+  LOANS_*_BY_PURPOSE (2), LOANS_BY_CREDITOR_TYPE, LOAN_PORTFOLIO_QUALITY: the site groups differently.
+  GOV_SECURITIES_SECONDARY_MARKET: the site's months are revised vintages. EXTERNAL_DEBT_SERVICE_SCHEDULE: a source
+  exists but ends where the store does (2026-07-01), not wired.
+- **Minfin's listing by language, checked on the probe of 2026-12-29:** the Statistical Bulletins are complete in the
+  English listing the regular run reads (115 documents by two titles against 119 in the Russian one, the same
+  editions); only the Treasury's execution reports are cut there.

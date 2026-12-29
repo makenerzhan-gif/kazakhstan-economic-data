@@ -330,6 +330,8 @@ def _fetch(indicator_id: str, fetch) -> tuple[list[dict], dict]:
     except Exception as exc:  # noqa: BLE001
         if nbk_scalar_fallback.has_fallback(indicator_id) and nbk_fetchers._api_down(exc):
             return nbk_scalar_fallback.fallback(indicator_id, exc, _indicator_meta(indicator_id))
+        if nbk_fetchers._api_down(exc) and nbk_scalar_fallback.ended(_indicator_meta(indicator_id)):
+            return nbk_scalar_fallback.kept(indicator_id, exc, _indicator_meta(indicator_id))
         raise
 
 
