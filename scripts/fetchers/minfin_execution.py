@@ -216,34 +216,43 @@ def report_records(rows: list[list], title: str = "") -> tuple[str, str, list[di
 
 # ---------------------------------------------------------------- fetch
 
-def documents() -> dict[str, list[dict]]:
-    """{budget: its reports, newest first}, one document per month (the newest posted wins)."""
+def documents() -> tuple[dict[str, list[dict]], list[str]]:
+    """({budget: its reports, newest first}, notes): one document per month (the newest posted wins); a report
+    whose attachment is not a workbook is left out with a note."""
     out: dict[str, list[dict]] = {}
+    notes: list[str] = []
     for b, title in TITLES.items():
         found: dict[str, dict] = {}
+        odd: list[str] = []
         for page in range(1, 6):
             batch = minfin._list_documents(title=title, projects="minfin", page=str(page))
             for doc in sorted(batch, key=lambda x: x.get("created_date") or "", reverse=True):
                 d = as_of(doc.get("title") or "")
                 path = str((doc.get("full_text") or [{}])[0].get("document", ""))
-                if d and budget_of(doc.get("title") or "") == b and path.lower().endswith((".xlsx", ".xls")):
+                if not d or budget_of(doc.get("title") or "") != b:
+                    continue
+                if not path.lower().endswith((".xlsx", ".xls")):
+                    odd.append(f"{doc.get('id')} ({doc.get('title')}): the attachment is not a workbook: {path or 'none'}")
+                else:
                     if d not in found or (doc.get("created_date") or "") > (found[d].get("created_date") or ""):
                         found[d] = doc
             if len(batch) < 100:
                 break
         out[b] = [found[d] for d in sorted(found, reverse=True)]
-    return out
+        notes += [n for n in odd if as_of(n) not in found]           # unless another document of the month has the workbook
+    return out, notes
 
 
 def fetch(ds: dict) -> tuple[list[dict], dict]:
     dataset_id = ds.get("id", DATASET_ID)
     stored = [{**r, "value": float(r["value"])} for r in dims.load_processed(dataset_id)]
     have = {(r["item_code"].split(".")[0], r["date"]) for r in stored}
-    listed = documents()
+    listed, left_out = documents()
     if not any(listed.values()):
         raise validation.StructuralChangeError("minfin_execution: no execution report in the listing")
     got: dict[tuple[str, str], list[dict]] = {}
-    warnings: list[str] = [f"{b}: no report in the listing" for b, docs in listed.items() if not docs]
+    warnings: list[str] = [f"{b}: no report in the listing" for b, docs in listed.items() if not docs] + left_out
+    read: list[str] = []
     for b, docs in listed.items():
         for n, doc in enumerate(docs):
             if n >= RECHECK and (b, as_of(doc["title"])) in have:
@@ -261,7 +270,12 @@ def fetch(ds: dict) -> tuple[list[dict], dict]:
                 warnings.append(f"{doc.get('id')}: titled {b}, the sheet says {budget}; skipped")
                 continue
             got.setdefault((budget, d), records)
+            read.append(f"{budget} {d}")
             warnings += [f"{doc.get('id')}: {note}" for note in notes]
+    from fetchers import minfin_classification      # its EDITION_NOTES is what the backfill report prints in full
+    minfin_classification.EDITION_NOTES[dataset_id] = (
+        [f"{b}: {len(docs)} reports listed, {as_of(docs[-1]['title'])} … {as_of(docs[0]['title'])}" for b, docs in listed.items() if docs]
+        + [f"read this run: {', '.join(sorted(read)) or 'none'}"] + warnings)
     records = [r for recs in got.values() for r in recs]
     records += [r for r in stored if (r["item_code"].split(".")[0], r["date"]) not in got]
     return sorted(qf.drop_zero_series(records), key=lambda r: (r["item_code"], r["date"])), {

@@ -145,8 +145,9 @@ def test_a_run_downloads_only_new_months_and_the_newest_three(monkeypatch):
     docs["REP"].append(_doc("old", "Отчет об исполнении республиканского бюджета на 1 июня 2026 года", "2026-06-01"))   # replaced later
     docs["REP"].append(_doc("pdf", "Отчет об исполнении республиканского бюджета на 1 июля 2026 года", "2026-07-10", "/uploads/x.pdf"))
     monkeypatch.setattr(minfin, "_list_documents", lambda **p: [d for b, ds in docs.items() if mx.BUDGETS[b] in p["title"] for d in ds])
-    listed = mx.documents()
+    listed, left_out = mx.documents()
     assert [d["id"] for d in listed["REP"]] == ["REP0", "REP1", "REP2", "REP3", "REP4"]
+    assert left_out == ["pdf (Отчет об исполнении республиканского бюджета на 1 июля 2026 года): the attachment is not a workbook: /uploads/x.pdf"]
     asked = []
 
     def download(path):
