@@ -8,8 +8,11 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1] / "data" / "processed"
 DIMS = ["budget_plan_by_edition", "budget_receipts_by_code_ytd", "budget_expenditure_economic_ytd", "resource_payments_ytd",
         "rb_quasifiscal_ytd", "regional_budgets_ytd"]
-# no «ненефтяной дефицит» line in the state budget table of that edition
-NOT_IN_THE_EDITION = {"state_non_oil_deficit_ytd"}
+# The edition does not print «ненефтяной дефицит»: before April 2022 the series is the identity deficit - National
+# Fund transfers - oil export duty, which the regular run computes once those three have April 2020. So this one
+# series may lack April until a run has passed (run 143 of 2026-12-29 computed it, and a test that demanded its
+# absence failed the run).
+MAY_LACK_APRIL_UNTIL_THE_NEXT_RUN = {"state_non_oil_deficit_ytd"}
 
 
 def _months(path):
@@ -31,7 +34,7 @@ def test_item_level_bulletin_datasets_have_april_2020(name):
 def test_scalar_bulletin_series_have_april_2020():
     lacking = sorted(p.stem for p in (ROOT / "minfin").glob("*.csv")
                      if {"2020-03", "2020-05"} <= (m := _months(p)) and "2020-04" not in m)
-    assert set(lacking) == NOT_IN_THE_EDITION
+    assert set(lacking) <= MAY_LACK_APRIL_UNTIL_THE_NEXT_RUN
 
 
 def test_april_2020_lies_between_march_and_may():
