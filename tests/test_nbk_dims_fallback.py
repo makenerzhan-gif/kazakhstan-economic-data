@@ -165,3 +165,53 @@ def test_fdi_country_uses_stored_names_then_aliases():
 def test_monetary_survey_lines_carry_the_form_signs():
     assert fb.FORM50_FROM_CB["n_i_r_scv_minus"] == ("1.1.2", -1) and fb.FORM50_FROM_CB["n_d_a_fund_national_fund"] == ("2.2", -1)
     assert len({line for line, _ in fb.FORM50_FROM_CB.values()}) == 26
+
+
+def _schedule_grid(d="01.07.2026", total=None):
+    """The sheet «1. график ВД»: each sector's principal is 10 per horizon, interest 1 in the eight quarterly columns."""
+    head = [["График платежей по обслуживанию внешнего долга"], [], [None] * 14 + ["млн. долл. США"],
+            [None, f"Внешний долг на {d} г.", "в т.ч."],
+            [None, None, "до востре-бования", "подлежащий погашению в течение (месяцев)"] + [None] * 10 + ["нет инфор-мации"],
+            [None, None, None, "1-3", "4-6", "3-4 кв 2026", "7-9", "10-12", "13-15", "16-18", "2027", "19-21", "22-24", "после 30.06.2028"]]
+    principal = [None, 10.0, 10.0, 10.0, 20.0, 10.0, 10.0, 10.0, 10.0, 40.0, 10.0, 10.0, 10.0, 10.0]
+    interest = [None, 0, 1.0, 1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 4.0, 1.0, 1.0]
+    rows = [["ВСЕГО ВД", 550.0 if total is None else total], ["Основная сумма"] + principal, ["Проценты"] + interest]
+    for name in ("Органы государственного управления", "Центральный банк", "Банки", "Другие сектора",
+                 "Прямые инвестиции: межфирменная задолженность"):
+        rows += [[name, 110.0], ["Основная сумма"] + principal, ["Проценты"] + interest]
+    rows.append(["Справочно: Из них погашение внешнего долга товарами", 99.0, None, 3.0, 3.0, 6.0, 3.0, 3.0, 3.0, 3.0, 12.0, 3.0, 3.0, 5.0, 0])
+    return head + rows
+
+
+def test_debt_schedule_reads_sectors_kinds_and_horizons_and_skips_the_half_year_and_year_columns():
+    out = fb.parse_debt_schedule(_schedule_grid())
+    assert len(out) == 121 and {d for d, _ in out} == {"2026-07-01"}
+    assert out[("2026-07-01", "GG_PRINCIPAL_ON_DEMAND")] == 10.0 and out[("2026-07-01", "BANKS_PRINCIPAL_M04_06")] == 10.0
+    assert out[("2026-07-01", "FDI_LOANS_PRINCIPAL_AFTER_2Y")] == 10.0 and out[("2026-07-01", "OTHER_PRINCIPAL_NO_INFO")] == 10.0
+    assert out[("2026-07-01", "CB_INTEREST_M22_24")] == 1.0
+    assert out[("2026-07-01", "CB_INTEREST_AFTER_2Y")] == 0.0 and out[("2026-07-01", "CB_INTEREST_NO_INFO")] == 0.0     # empty cells
+    assert out[("2026-07-01", "MEMO_GOODS_M01_03")] == 3.0 and out[("2026-07-01", "MEMO_GOODS_AFTER_2Y")] == 5.0
+    assert out[("2026-07-01", "MEMO_GOODS_ON_DEMAND")] == 0.0
+    assert not any(v in (20.0, 40.0, 2.0, 4.0, 6.0, 12.0) for v in out.values())          # «3-4 кв 2026» and «2027» are sums
+    assert not any(item.startswith(("TOTAL", "ВСЕГО")) for _, item in out)                # the «ВСЕГО ВД» block is not a sector
+
+
+def test_debt_schedule_must_add_up_to_the_total_of_the_sheet():
+    with pytest.raises(validation.StructuralChangeError):
+        fb.parse_debt_schedule(_schedule_grid(total=600.0))
+    with pytest.raises(validation.StructuralChangeError):
+        fb.parse_debt_schedule([row for row in _schedule_grid() if row[:1] != ["Банки"]][:-4])
+
+
+def test_a_one_date_source_adds_its_new_quarter_without_a_shared_point():
+    old = fb.parse_debt_schedule(_schedule_grid())
+    stored = [{"date": d, "region": "national", "item_code": item, "item_name": item.lower(), "value": v} for (d, item), v in old.items()]
+    new = fb.parse_debt_schedule(_schedule_grid("01.10.2026"))
+    records, added = fb.extend_dims("EXTERNAL_DEBT_SERVICE_SCHEDULE", stored, new, 0.01)
+    assert added == ["2026-10-01"] and len(records) == 242
+    _, same = fb.extend_dims("EXTERNAL_DEBT_SERVICE_SCHEDULE", stored, old, 0.01)        # the file not replaced yet: nothing to add
+    assert same == []
+    with pytest.raises(validation.StructuralChangeError):                                 # the same quarter, other numbers
+        fb.extend_dims("EXTERNAL_DEBT_SERVICE_SCHEDULE", stored, {k: v + 1 for k, v in old.items()}, 0.01)
+    with pytest.raises(validation.StructuralChangeError):                                 # any other dataset still needs shared points
+        fb.extend_dims("LOAN_RATES_BY_PURPOSE", stored, new, 0.01)
