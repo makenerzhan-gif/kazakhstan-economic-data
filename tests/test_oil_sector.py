@@ -77,7 +77,7 @@ def test_oil_and_gas_investment_is_a_part_of_section_b():
     inv = _series("bns", "investment_oil_gas")
     b = pd.read_csv(ROOT / "data/processed/dims/investment_by_section.csv")
     b = b[(b.item_code == "B") & (b.region == "national")].set_index("date").value
-    assert min(inv) == "2003-12-31" and len(inv) == 23
+    assert sorted(inv) == [f"{y}-12-31" for y in range(2003, 2003 + len(inv))] and len(inv) >= 23      # no year missing
     for d, v in inv.items():
         assert 0.5 < v / b[d] < 0.9, d             # 52.7 % (2025) to 85.7 % (2018) on 2026-12-03
 
@@ -101,9 +101,11 @@ def test_headcount_is_about_fifty_thousand_and_the_series_start_where_the_source
 
 def test_fdi_into_oil_and_gas_is_in_mining_data_and_the_quarters_are_complete():
     mining, oil = _series("nbk", "fdi_gross_inflow_mining"), _series("nbk", "fdi_gross_inflow_oil_gas")
-    assert set(mining) == set(oil) and min(mining) == "2005-01-01" and len(mining) == 86
-    # B.OIL_GAS exceeds B only where the other sub-sectors are negative (2009Q1, 2010Q3, 2015Q4, 2017Q3)
-    assert sum(1 for d in oil if oil[d] > mining[d] + 1e-6) == 4
+    # complete whatever the length: the count was fixed at 86 and stopped the run that added 2026 Q3 (2026-12-30)
+    quarters = [f"{2005 + i // 4}-{3 * (i % 4) + 1:02d}-01" for i in range(len(mining))]
+    assert set(mining) == set(oil) and sorted(mining) == quarters and len(mining) >= 86
+    # B.OIL_GAS exceeds B only where the other sub-sectors are negative; checked for the years no release revises
+    assert [d for d in sorted(oil) if d < "2024" and oil[d] > mining[d] + 1e-6] == ["2009-01-01", "2010-07-01", "2015-10-01", "2017-07-01"]
 
 
 def test_fuel_prices_are_ordered_and_diesel_winter_has_gaps_outside_the_season():

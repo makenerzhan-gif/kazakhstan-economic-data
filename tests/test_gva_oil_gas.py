@@ -43,4 +43,5 @@ def test_shares_follow_gva_over_gdp_within_the_gdp_vintage_difference():
 def test_volume_indices_are_around_100_and_complete():
     for name in ("gva_oil_gas_sector_volume_index", "gva_mining_oil_volume_index"):
         s = _series(name)
-        assert len(s) == 16 and all(80 < v < 130 for v in s.values()), name
+        assert sorted(s) == [f"{y}-12-31" for y in range(2010, 2010 + len(s))] and len(s) >= 16, name
+        assert all(80 < v < 130 for v in s.values()), name

@@ -1396,3 +1396,6 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   by instrument, and the site prints it undivided (82 529 mln USD on 1 October 2026). Without it loans would read about
   80 bn lower. They stay at 2026-07-01, before the revision, until the API answers.
 - **Gross FDI** may now be revised in its latest 8 quarters (`REVISABLE`); every earlier point must still be equal.
+- **Run 147 loaded both and was stopped by a test**, nothing committed: `test_oil_sector.py` expected exactly 86 quarters
+  of gross FDI in mining and got 87. It and two annual counts of the same kind (oil and gas investment, 23 years; volume
+  indices of oil and gas value added, 16) now check that no period is missing, whatever the length.
