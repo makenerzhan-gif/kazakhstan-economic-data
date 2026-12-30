@@ -4423,8 +4423,8 @@ NBK_XLSX_FILES = {  # key: (section page, regex on the link text, sheet)
     "ED": ("https://nationalbank.kz/ru/news/vneshniy-dolg",
            r"^Внешний долг Республики Казахстан на", "1. стандартное представление"),
     # read by the site fallbacks (fetchers/nbk_scalar_fallback.py, added 2026-12-11)
-    "ED_ANALYTIC": ("https://nationalbank.kz/ru/news/vneshniy-dolg",
-                    r"^Внешний долг Республики Казахстан на", "2. аналитическое представление"),
+    "ED_MATURITY": ("https://nationalbank.kz/ru/news/vneshniy-dolg",
+                    r"^Внешний долг по срокам, оставшимся до погашения", "2. КВД"),
     "BOP_PARAMS": ("https://nationalbank.kz/ru/news/platezhnyy-balans-vn-sektora",
                    r"^Платежный баланс Республики Казахстан за период с 2000", "4. Параметры ПБ"),
     "PSDS": ("https://nationalbank.kz/ru/news/vneshniy-dolg-gosudarstvennogo-sektora-v-rasshirennom-opredelenii",

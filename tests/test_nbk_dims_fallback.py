@@ -89,7 +89,7 @@ STORED = [{"date": "2026-09-01", "region": "national", "item_code": "KZT.ALL", "
 def test_extend_dims_adds_later_dates_of_known_items_only():
     site = {("2026-09-01", "KZT.ALL"): 20.5, ("2026-10-01", "KZT.ALL"): 20.42, ("2026-10-01", "FX.ALL"): 6.85,
             ("2026-10-01", "NEW.ITEM"): 1.0}
-    records, added = fb.extend_dims("X", STORED, site, 1e-6)
+    records, added, _ = fb.extend_dims("X", STORED, site, 1e-6)
     assert added == ["2026-10-01"]
     assert {(r["date"], r["item_code"]) for r in records} == {("2026-09-01", "KZT.ALL"), ("2026-09-01", "FX.ALL"),
                                                               ("2026-10-01", "KZT.ALL"), ("2026-10-01", "FX.ALL")}
@@ -207,11 +207,25 @@ def test_a_one_date_source_adds_its_new_quarter_without_a_shared_point():
     old = fb.parse_debt_schedule(_schedule_grid())
     stored = [{"date": d, "region": "national", "item_code": item, "item_name": item.lower(), "value": v} for (d, item), v in old.items()]
     new = fb.parse_debt_schedule(_schedule_grid("01.10.2026"))
-    records, added = fb.extend_dims("EXTERNAL_DEBT_SERVICE_SCHEDULE", stored, new, 0.01)
+    records, added, _ = fb.extend_dims("EXTERNAL_DEBT_SERVICE_SCHEDULE", stored, new, 0.01)
     assert added == ["2026-10-01"] and len(records) == 242
-    _, same = fb.extend_dims("EXTERNAL_DEBT_SERVICE_SCHEDULE", stored, old, 0.01)        # the file not replaced yet: nothing to add
+    _, same, _ = fb.extend_dims("EXTERNAL_DEBT_SERVICE_SCHEDULE", stored, old, 0.01)        # the file not replaced yet: nothing to add
     assert same == []
     with pytest.raises(validation.StructuralChangeError):                                 # the same quarter, other numbers
         fb.extend_dims("EXTERNAL_DEBT_SERVICE_SCHEDULE", stored, {k: v + 1 for k, v in old.items()}, 0.01)
     with pytest.raises(validation.StructuralChangeError):                                 # any other dataset still needs shared points
         fb.extend_dims("LOAN_RATES_BY_PURPOSE", stored, new, 0.01)
+
+
+def test_fdi_accepts_a_revision_of_the_latest_quarters_only():
+    ds = "FDI_GROSS_INFLOW_BY_INDUSTRY"
+    quarters = [f"{y}-{m:02d}-01" for y in (2023, 2024, 2025) for m in (1, 4, 7, 10)]
+    stored = [{"date": d, "region": "national", "item_code": "B", "item_name": "Mining", "value": 10.0} for d in quarters]
+    site = {(d, "B"): 10.0 for d in quarters} | {("2025-10-01", "B"): 0.0, ("2026-01-01", "B"): 12.0}
+    records, added, revised = fb.extend_dims(ds, stored, site, 0.01)
+    assert added == ["2026-01-01"] and revised == ["2025-10-01"]
+    assert [r["value"] for r in records[-2:]] == [0.0, 12.0] and len(records) == 13
+    with pytest.raises(validation.StructuralChangeError):                  # older than the latest eight quarters
+        fb.extend_dims(ds, stored, site | {("2023-10-01", "B"): 11.0}, 0.01)
+    with pytest.raises(validation.StructuralChangeError):                  # a dataset not listed as revisable
+        fb.extend_dims("LOAN_RATES_BY_PURPOSE", stored, site, 0.01)

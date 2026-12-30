@@ -12,9 +12,17 @@ Sources (scripts/fetchers/nbk.py NBK_XLSX_FILES; each equal to the stored API se
   ED          «Внешний долг Республики Казахстан на …», sheet «1. стандартное представление», by line code: EXTERNAL_DEBT (1),
               _SHORT_TERM (2), _LONG_TERM (3), _GOV_LOANS_LT (15), _BANKS_SECURITIES_LT (41), _BANKS_LOANS_LT (42),
               _OTHER_SECURITIES_LT (55); 86-103 shared quarters.
-  ED_ANALYTIC same file, sheet «2. аналитическое представление» (forms 348-351), codes 6-27; 50 shared quarters each.
+              The release «на 1 октября 2026 года» (2026-12-30) dropped the sheet «2. аналитическое представление» the forms
+              348-351 were read from. Nine of its rows are sums of lines of the standard presentation (ED_SUMS): equal on
+              all 50 quarters 2014-04..2026-07 of the last file that had both sheets (downloaded 2026-11-26).
+              EXTERNAL_DEBT_DEBT_SECURITIES, _LOANS, _TRADE_CREDITS and _OTHER_LIABILITIES have no source any more: they
+              hold the intercompany debt by instrument, and the site prints intercompany debt (line 65) undivided.
+  ED_MATURITY «Внешний долг по срокам, оставшимся до погашения …», sheet «2. КВД»: EXTERNAL_DEBT_DUE_WITHIN_YEAR, one date
+              (the latest quarter; published some weeks after the main file), equal to the stored 2026-07-01.
   PSDS        «Внешний долг государственного сектора в расширенном определении на …», sheet «динамика с 3кв2014»:
-              PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT (28), _INTERCOMPANY (29); 48 shared quarters.
+              PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT (28), _INTERCOMPANY (29); 48 shared quarters. Since 2026-12-30 also
+              EXTERNAL_DEBT_PUBLIC_SECTOR (1), _STATE_CONTROLLED (10), _PRIVATE_SECTOR (23): equal on 46 of 48 quarters,
+              the two others (2026-04, 2026-07) revised by the release of 1 October.
   IIP         «Международная инвестиционная позиция … (стандартное представление …)»: IIP_NET (1), IIP_ASSETS (2),
               IIP_LIABILITIES (141).
   BOP         «Платежный баланс Республики Казахстан за период с 2000 …», sheet «2. Аналитический ПБ», IMF codes: current
@@ -47,6 +55,51 @@ def _line(key: str, line: int):
         rows, url = nbk._nbk_xlsx_rows(key)
         return nbk.nbk_stock_by_line(rows, line), url
     return read
+
+
+def sum_lines(rows: list[list], lines: tuple[int, ...]) -> dict[str, float]:
+    """Sum of lines of the sheet on the dates all of them have; a negative number subtracts the line."""
+    series = [(nbk.nbk_stock_by_line(rows, abs(n)), 1 if n > 0 else -1) for n in lines]
+    if any(not values for values, _ in series):         # a renumbered sheet must not read as a smaller debt
+        return {}
+    dates = set.intersection(*(set(values) for values, _ in series))
+    return {d: sum(sign * values[d] for values, sign in series) for d in dates}
+
+
+def _lines(key: str, lines: tuple[int, ...]):
+    def read():
+        rows, url = nbk._nbk_xlsx_rows(key)
+        return sum_lines(rows, lines), url
+    return read
+
+
+def parse_due_within_year(rows: list[list]) -> dict[str, float]:
+    """{as-at date: external debt due within a year} of the sheet «2. КВД», which carries one date. It shares no point with
+    the store when it is new, so the sheet has to prove itself: the total is the sum of short-term debt and long-term debt
+    due within a year, and of the five sectors."""
+    as_at = next((c for r in rows[:6] for c in r if isinstance(c, datetime)), None)
+    found: dict[str, float] = {}
+    for r in rows:
+        label = site._clean(r[0] if r else "").lower()
+        value = next((float(c) for c in r[1:] if isinstance(c, (int, float))), None)
+        if value is None:
+            continue
+        for prefix, key in (("всего краткосрочный внешний долг", "TOTAL"), ("краткосрочный долг по первоначальному", "SHORT"),
+                            ("долгосрочный долг, подлежащий", "LONG"), ("органы государственного управления", "GG"),
+                            ("центральный банк", "CB"), ("банки", "BANKS"), ("другие сектора", "OTHER"),
+                            ("прямые инвестиции", "FDI")):
+            if label.startswith(prefix):
+                found.setdefault(key, value)            # the first SHORT and LONG rows are the ones under the total
+    parts = [("SHORT", "LONG"), ("GG", "CB", "BANKS", "OTHER", "FDI")]
+    if as_at is None or "TOTAL" not in found or any(
+            not set(p) <= set(found) or abs(sum(found[k] for k in p) - found["TOTAL"]) > 0.5 for p in parts):
+        site._structural(f"date {as_at}, rows {found}: no date, or the parts do not add up to the total", "EXTERNAL_DEBT_DUE_WITHIN_YEAR")
+    return {as_at.date().isoformat(): found["TOTAL"]}
+
+
+def _due_within_year():
+    rows, url = nbk._nbk_xlsx_rows("ED_MATURITY")
+    return parse_due_within_year(rows), url
 
 
 def _bop(key: str, code: str, as_at_next_quarter: bool = False):
@@ -446,12 +499,14 @@ def _bai():
     return nbk_survey_pdf.monthly_values()
 
 
-ED_ANALYTIC_CODES = {"EXTERNAL_DEBT_DUE_WITHIN_YEAR": 6, "EXTERNAL_DEBT_GENERAL_GOVERNMENT": 8, "EXTERNAL_DEBT_CENTRAL_BANK": 9,
-                     "EXTERNAL_DEBT_BANKS": 10, "EXTERNAL_DEBT_OTHER_SECTORS": 11, "EXTERNAL_DEBT_EX_INTERCOMPANY": 13,
-                     "EXTERNAL_DEBT_STATE_CONTROLLED": 16, "EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED": 17,
-                     "EXTERNAL_DEBT_PRIVATE_SECTOR": 18, "EXTERNAL_DEBT_GOV_GUARANTEED": 19, "EXTERNAL_DEBT_PUBLIC_SECTOR": 20,
-                     "EXTERNAL_DEBT_SDR": 22, "EXTERNAL_DEBT_CURRENCY_DEPOSITS": 23, "EXTERNAL_DEBT_DEBT_SECURITIES": 24,
-                     "EXTERNAL_DEBT_LOANS": 25, "EXTERNAL_DEBT_TRADE_CREDITS": 26, "EXTERNAL_DEBT_OTHER_LIABILITIES": 27}
+# indicator id -> lines of the sheet «1. стандартное представление» that add up to it
+ED_SUMS = {"EXTERNAL_DEBT_GENERAL_GOVERNMENT": (4,), "EXTERNAL_DEBT_CENTRAL_BANK": (18,), "EXTERNAL_DEBT_BANKS": (32,),
+           "EXTERNAL_DEBT_OTHER_SECTORS": (45,), "EXTERNAL_DEBT_EX_INTERCOMPANY": (1, -65),
+           "EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED": (69,), "EXTERNAL_DEBT_GOV_GUARANTEED": (4, 18, 69),
+           "EXTERNAL_DEBT_SDR": (12, 26), "EXTERNAL_DEBT_CURRENCY_DEPOSITS": (6, 13, 20, 27, 34, 40, 48, 54)}
+PSDS_LINES = {"EXTERNAL_DEBT_PUBLIC_SECTOR": 1, "EXTERNAL_DEBT_STATE_CONTROLLED": 10, "EXTERNAL_DEBT_PRIVATE_SECTOR": 23}
+# Sources that carry one date and check themselves: a new date may be added with no date shared with the store.
+SELF_CHECKED = {"EXTERNAL_DEBT_DUE_WITHIN_YEAR"}
 USD = 0.01
 RATIO = 1e-4
 
@@ -464,9 +519,15 @@ SOURCES: dict[str, tuple] = {
     "EXTERNAL_DEBT_BANKS_SECURITIES_LT": (_line("ED", 41), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 41"),
     "EXTERNAL_DEBT_BANKS_LOANS_LT": (_line("ED", 42), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 42"),
     "EXTERNAL_DEBT_OTHER_SECURITIES_LT": (_line("ED", 55), USD, "NBK's file «Внешний долг Республики Казахстан на …», line 55"),
-    **{ind: (_line("ED_ANALYTIC", code), USD,
-             f"NBK's file «Внешний долг Республики Казахстан на …», sheet «2. аналитическое представление», code {code}")
-       for ind, code in ED_ANALYTIC_CODES.items()},
+    **{ind: (_lines("ED", lines), USD,
+             "NBK's file «Внешний долг Республики Казахстан на …», sheet «1. стандартное представление», "
+             + ("line " if len(lines) == 1 else "sum of lines ") + ", ".join(map(str, lines)))
+       for ind, lines in ED_SUMS.items()},
+    **{ind: (_line("PSDS", line), USD,
+             f"NBK's file «Внешний долг государственного сектора в расширенном определении», code {line}")
+       for ind, line in PSDS_LINES.items()},
+    "EXTERNAL_DEBT_DUE_WITHIN_YEAR": (_due_within_year, USD,
+                                      "NBK's file «Внешний долг по срокам, оставшимся до погашения», sheet «2. КВД» (one date)"),
     "PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT": (_line("PSDS", 28), USD,
                                              "NBK's file «Внешний долг государственного сектора в расширенном определении», code 28"),
     "PRIVATE_EXTERNAL_DEBT_INTERCOMPANY": (_line("PSDS", 29), USD,
@@ -540,7 +601,7 @@ def merge_release(indicator_id: str, stored: dict[str, float], site: dict[str, f
     """(merged series, dates added, dates revised). A new release may revise the latest REVISABLE stored dates (NBK's
     regular revisions of the last quarters); every earlier shared date must be equal within `tolerance`, or the series
     stops: a disagreement deep in the history means a wrong row, not a revision. A FIRST_RELEASE source revises nothing:
-    every shared date must agree."""
+    every shared date must agree. A SELF_CHECKED source carries one date and may share none."""
     if not stored or not site:
         raise validation.StructuralChangeError(f"nbk/{indicator_id} (site fallback): {'no stored series' if not stored else 'nothing read from the site'}")
     first_release = indicator_id in FIRST_RELEASE
@@ -548,7 +609,7 @@ def merge_release(indicator_id: str, stored: dict[str, float], site: dict[str, f
     known = KNOWN_DIFFERENCES.get(indicator_id, set())
     shared = sorted((set(stored) & set(site)) - known)
     old_differ = [(d, stored[d], site[d]) for d in shared if d not in recent and abs(stored[d] - site[d]) > tolerance]
-    if len(shared) < (2 if first_release else 4) or old_differ:
+    if len(shared) < (0 if indicator_id in SELF_CHECKED else 2 if first_release else 4) or old_differ:
         raise validation.StructuralChangeError("\n".join([
             f"STRUCTURAL CHANGE DETECTED in nbk/{indicator_id} (site fallback)",
             f"WHAT CHANGED: {len(shared)} shared dates; {len(old_differ)} of those before the latest {REVISABLE} differ"
