@@ -1,6 +1,6 @@
 {
-  "downloaded_at": "2026-12-30T13:22:57.561145",
-  "raw_file": "fred_vix_2026-12-30.csv",
+  "downloaded_at": "2026-12-30T19:32:44.204539",
+  "raw_file": "fred_vix_2026-12-30_193244.csv",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
   "series": "VIXCLS"
 }

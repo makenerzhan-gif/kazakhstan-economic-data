@@ -628,8 +628,8 @@
   "sha": "94bf20f92307ff25"
  },
  "EXTERNAL_DEBT_BANKS": {
-  "changed": "2026-11-30",
-  "sha": "7a699bf5de889cad"
+  "changed": "2026-12-30",
+  "sha": "2571a87391133a4f"
  },
  "EXTERNAL_DEBT_BANKS_LOANS_LT": {
   "changed": "2026-12-30",
@@ -640,12 +640,12 @@
   "sha": "405cafbbd3fce324"
  },
  "EXTERNAL_DEBT_CENTRAL_BANK": {
-  "changed": "2026-11-30",
-  "sha": "a8f43f3ebd749be5"
+  "changed": "2026-12-30",
+  "sha": "371882d3947a3ba6"
  },
  "EXTERNAL_DEBT_CURRENCY_DEPOSITS": {
-  "changed": "2026-11-30",
-  "sha": "bb82eaf02c84e8ef"
+  "changed": "2026-12-30",
+  "sha": "2a9218bb81550092"
  },
  "EXTERNAL_DEBT_DEBT_SECURITIES": {
   "changed": "2026-11-30",
@@ -656,16 +656,16 @@
   "sha": "f07e816ac10bc3d0"
  },
  "EXTERNAL_DEBT_EX_INTERCOMPANY": {
-  "changed": "2026-11-30",
-  "sha": "afe2ff46d0259e6a"
+  "changed": "2026-12-30",
+  "sha": "75c60bfdeb907f7b"
  },
  "EXTERNAL_DEBT_GENERAL_GOVERNMENT": {
-  "changed": "2026-11-30",
-  "sha": "16280e3740002aa6"
+  "changed": "2026-12-30",
+  "sha": "691639107e891ba6"
  },
  "EXTERNAL_DEBT_GOV_GUARANTEED": {
-  "changed": "2026-11-30",
-  "sha": "50e2443aa3d916aa"
+  "changed": "2026-12-30",
+  "sha": "bd17a6aa756de07c"
  },
  "EXTERNAL_DEBT_GOV_LOANS_LT": {
   "changed": "2026-12-30",
@@ -684,48 +684,48 @@
   "sha": "bedf3335812bb642"
  },
  "EXTERNAL_DEBT_OTHER_SECTORS": {
-  "changed": "2026-11-30",
-  "sha": "0920e4881fc67943"
+  "changed": "2026-12-30",
+  "sha": "f9a13c702752af23"
  },
  "EXTERNAL_DEBT_OTHER_SECURITIES_LT": {
   "changed": "2026-12-30",
   "sha": "5f8214e08132a629"
  },
  "EXTERNAL_DEBT_PRIVATE_SECTOR": {
-  "changed": "2026-11-30",
-  "sha": "97b75ed3cf0a288b"
+  "changed": "2026-12-30",
+  "sha": "25139e986956160e"
  },
  "EXTERNAL_DEBT_PUBLIC_SECTOR": {
-  "changed": "2026-11-30",
-  "sha": "41cdf61e8f2dd567"
+  "changed": "2026-12-30",
+  "sha": "0b894d339ff5837a"
  },
  "EXTERNAL_DEBT_SDR": {
-  "changed": "2026-11-30",
-  "sha": "03b0b77a22ee74b9"
+  "changed": "2026-12-30",
+  "sha": "0bcb1611c501cb75"
  },
  "EXTERNAL_DEBT_SHORT_TERM": {
   "changed": "2026-12-30",
   "sha": "bbe62e31d569f81a"
  },
  "EXTERNAL_DEBT_STATE_CONTROLLED": {
-  "changed": "2026-11-30",
-  "sha": "5aa12211bee6cadd"
+  "changed": "2026-12-30",
+  "sha": "8df760ef6a3f6b75"
  },
  "EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED": {
-  "changed": "2026-11-30",
-  "sha": "c61435763e16b54e"
+  "changed": "2026-12-30",
+  "sha": "bb9f49a7de09deef"
  },
  "EXTERNAL_DEBT_TRADE_CREDITS": {
   "changed": "2026-11-30",
   "sha": "99cc26c73918272b"
  },
  "FDI_GROSS_INFLOW_MINING": {
-  "changed": "2026-12-04",
-  "sha": "62927722b42be0f3"
+  "changed": "2026-12-30",
+  "sha": "b6fc47ae563691b1"
  },
  "FDI_GROSS_INFLOW_OIL_GAS": {
-  "changed": "2026-12-04",
-  "sha": "e92f8d38604b8212"
+  "changed": "2026-12-30",
+  "sha": "e7fc0492a6576c6b"
  },
  "FDI_NET_INFLOW": {
   "changed": "2026-12-30",
@@ -2488,8 +2488,8 @@
   "sha": "367b7b26871c6bdd"
  },
  "US_NFCI": {
-  "changed": "2026-12-24",
-  "sha": "0df3f3b56c19cd67"
+  "changed": "2026-12-30",
+  "sha": "12003dea3695e0a1"
  },
  "US_TREASURY_10Y": {
   "changed": "2026-12-04",

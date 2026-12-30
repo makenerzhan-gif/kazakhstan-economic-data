@@ -1,6 +1,6 @@
 {
-  "downloaded_at": "2026-12-30T13:22:56.588253",
-  "raw_file": "fred_oil_price_brent_eia_2026-12-24.csv",
+  "downloaded_at": "2026-12-30T19:32:43.239725",
+  "raw_file": "fred_oil_price_brent_eia_2026-12-30.csv",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
   "series": "DCOILBRENTEU"
 }

@@ -168,7 +168,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,ARE,Объединенные Арабские Эмираты,327.265836,level
 2025-10-01,national,ARE,Объединенные Арабские Эмираты,231.541992,level
 2026-01-01,national,ARE,Объединенные Арабские Эмираты,632.38201,level
-2026-04-01,national,ARE,Объединенные Арабские Эмираты,79.24632,level
+2026-04-01,national,ARE,Объединенные Арабские Эмираты,107.20469,level
 2008-07-01,national,ARG,Аргентина,0.02067,level
 2009-04-01,national,ARG,Аргентина,0.00341,level
 2010-10-01,national,ARG,Аргентина,0.0013,level
@@ -312,8 +312,8 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,AUS,Австралия,3.79625,level
 2025-07-01,national,AUS,Австралия,6.17441,level
 2025-10-01,national,AUS,Австралия,7.27385,level
-2026-01-01,national,AUS,Австралия,5.79289,level
-2026-04-01,national,AUS,Австралия,2.50745,level
+2026-01-01,national,AUS,Австралия,5.921889999999999,level
+2026-04-01,national,AUS,Австралия,2.62445,level
 2005-01-01,national,AUT,Австрия,16.07616,level
 2005-04-01,national,AUT,Австрия,16.5636,level
 2005-07-01,national,AUT,Австрия,1.0777,level
@@ -399,7 +399,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,AUT,Австрия,20.1283,level
 2025-10-01,national,AUT,Австрия,36.40343,level
 2026-01-01,national,AUT,Австрия,40.27173,level
-2026-04-01,national,AUT,Австрия,10.12969,level
+2026-04-01,national,AUT,Австрия,21.75434,level
 2005-01-01,national,AZE,Азербайджан,0.8881,level
 2005-04-01,national,AZE,Азербайджан,0.021,level
 2005-07-01,national,AZE,Азербайджан,0.037,level
@@ -864,7 +864,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,BLR,Беларусь,5.08678,level
 2025-10-01,national,BLR,Беларусь,6.30935,level
 2026-01-01,national,BLR,Беларусь,4.48357,level
-2026-04-01,national,BLR,Беларусь,1.82885,level
+2026-04-01,national,BLR,Беларусь,3.89223,level
 2005-01-01,national,BLZ,Белиз,0.3043,level
 2005-04-01,national,BLZ,Белиз,1.0325,level
 2005-07-01,national,BLZ,Белиз,1.0838,level
@@ -1221,7 +1221,7 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,CHE,Швейцария,470.57617,level
 2025-07-01,national,CHE,Швейцария,469.49921,level
 2025-10-01,national,CHE,Швейцария,43.78414,level
-2026-01-01,national,CHE,Швейцария,247.65119,level
+2026-01-01,national,CHE,Швейцария,247.68116,level
 2026-04-01,national,CHE,Швейцария,-257.891601,level
 2006-07-01,national,CHI,Нормандские острова,0.0549,level
 2007-07-01,national,CHI,Нормандские острова,3.2,level
@@ -1324,8 +1324,8 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,CHN,Китай,587.16114,level
 2025-07-01,national,CHN,Китай,1232.67043,level
 2025-10-01,national,CHN,Китай,181.652,level
-2026-01-01,national,CHN,Китай,586.40707,level
-2026-04-01,national,CHN,Китай,884.59234,level
+2026-01-01,national,CHN,Китай,586.25289,level
+2026-04-01,national,CHN,Китай,885.52379,level
 2010-04-01,national,COG,Конго,0.00542,level
 2011-04-01,national,COG,Конго,0.00107,level
 2013-10-01,national,COG,Конго,0.00266,level
@@ -1563,7 +1563,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,CYP,Кипр,-7.09357,level
 2025-10-01,national,CYP,Кипр,129.61867,level
 2026-01-01,national,CYP,Кипр,142.57582,level
-2026-04-01,national,CYP,Кипр,350.98301,level
+2026-04-01,national,CYP,Кипр,343.98001,level
 2005-01-01,national,CZE,Чешская Республика,1.04424,level
 2005-04-01,national,CZE,Чешская Республика,0.234,level
 2005-07-01,national,CZE,Чешская Республика,0.257,level
@@ -1822,7 +1822,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,DNK,Дания,18.53361,level
 2025-10-01,national,DNK,Дания,18.39059,level
 2026-01-01,national,DNK,Дания,6.32754,level
-2026-04-01,national,DNK,Дания,10.00715,level
+2026-04-01,national,DNK,Дания,11.10015,level
 2009-10-01,national,DZA,Алжир,0.01553,level
 2010-10-01,national,DZA,Алжир,0.00531,level
 2011-01-01,national,DZA,Алжир,0.01844,level
@@ -2327,7 +2327,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,GBR,Соединенное Королевство,155.46975,level
 2025-10-01,national,GBR,Соединенное Королевство,160.71579,level
 2026-01-01,national,GBR,Соединенное Королевство,160.93641,level
-2026-04-01,national,GBR,Соединенное Королевство,236.50204,level
+2026-04-01,national,GBR,Соединенное Королевство,238.23323000000002,level
 2006-04-01,national,GEO,Грузия,0.0002,level
 2008-01-01,national,GEO,Грузия,0.00101,level
 2008-04-01,national,GEO,Грузия,0.0005,level
@@ -2660,8 +2660,8 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,HKG,Гонконг,77.36686,level
 2025-07-01,national,HKG,Гонконг,2.11958,level
 2025-10-01,national,HKG,Гонконг,51.63705,level
-2026-01-01,national,HKG,Гонконг,43.81465,level
-2026-04-01,national,HKG,Гонконг,28.75698,level
+2026-01-01,national,HKG,Гонконг,43.92715,level
+2026-04-01,national,HKG,Гонконг,30.03648,level
 2011-04-01,national,HRV,Хорватия,0.399,level
 2011-07-01,national,HRV,Хорватия,0.0494,level
 2011-10-01,national,HRV,Хорватия,0.486,level
@@ -3321,7 +3321,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,ISR,Израиль,23.088922,level
 2025-10-01,national,ISR,Израиль,17.581417,level
 2026-01-01,national,ISR,Израиль,-2.77043,level
-2026-04-01,national,ISR,Израиль,-2.38666,level
+2026-04-01,national,ISR,Израиль,-2.41647,level
 2005-01-01,national,ITA,Италия,82.16431,level
 2005-04-01,national,ITA,Италия,73.29957,level
 2005-07-01,national,ITA,Италия,76.55015,level
@@ -3730,7 +3730,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,KGZ,Кыргызстан,3.46628,level
 2025-10-01,national,KGZ,Кыргызстан,4.84203,level
 2026-01-01,national,KGZ,Кыргызстан,7.32736,level
-2026-04-01,national,KGZ,Кыргызстан,2.57966,level
+2026-04-01,national,KGZ,Кыргызстан,2.74206,level
 2005-07-01,national,KNA,Сент-Китс И Невис,0.15,level
 2006-10-01,national,KNA,Сент-Китс И Невис,0.086,level
 2007-04-01,national,KNA,Сент-Китс И Невис,1.0999,level
@@ -3882,7 +3882,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,KOR,Республика Корея,230.38959,level
 2025-10-01,national,KOR,Республика Корея,232.63827,level
 2026-01-01,national,KOR,Республика Корея,251.87709,level
-2026-04-01,national,KOR,Республика Корея,264.65755,level
+2026-04-01,national,KOR,Республика Корея,234.3021,level
 2005-01-01,national,KWT,Кувейт,0.002,level
 2005-04-01,national,KWT,Кувейт,0.005,level
 2005-07-01,national,KWT,Кувейт,0.001,level
@@ -4845,8 +4845,8 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,NLD,Нидерланды,706.66834,level
 2025-07-01,national,NLD,Нидерланды,1120.61226,level
 2025-10-01,national,NLD,Нидерланды,1226.26113,level
-2026-01-01,national,NLD,Нидерланды,1221.74646,level
-2026-04-01,national,NLD,Нидерланды,746.56954,level
+2026-01-01,national,NLD,Нидерланды,1221.86146,level
+2026-04-01,national,NLD,Нидерланды,727.7237200000001,level
 2005-01-01,national,NOR,Норвегия,0.121,level
 2005-10-01,national,NOR,Норвегия,0.131,level
 2006-01-01,national,NOR,Норвегия,0.232,level
@@ -5547,7 +5547,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,RUS,Россия,950.25641,level
 2025-10-01,national,RUS,Россия,756.99611,level
 2026-01-01,national,RUS,Россия,743.15293,level
-2026-04-01,national,RUS,Россия,751.68728,level
+2026-04-01,national,RUS,Россия,733.7853799999999,level
 2005-04-01,national,SAU,Саудовская Аравия,1.167,level
 2005-07-01,national,SAU,Саудовская Аравия,0.013,level
 2006-01-01,national,SAU,Саудовская Аравия,0.165,level
@@ -5704,7 +5704,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,SGP,Сингапур,36.64353,level
 2025-10-01,national,SGP,Сингапур,1232.21001,level
 2026-01-01,national,SGP,Сингапур,232.40578,level
-2026-04-01,national,SGP,Сингапур,82.77026,level
+2026-04-01,national,SGP,Сингапур,115.88241000000001,level
 2008-10-01,national,SRB,Сербия,0.65,level
 2009-01-01,national,SRB,Сербия,0.259,level
 2009-10-01,national,SRB,Сербия,0.00589,level
@@ -6298,8 +6298,8 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,TOTAL,"Валовой приток ПИИ, всего",3040.1945,level
 2025-07-01,national,TOTAL,"Валовой приток ПИИ, всего",5224.887727999998,level
 2025-10-01,national,TOTAL,"Валовой приток ПИИ, всего",5039.021360999998,level
-2026-01-01,national,TOTAL,"Валовой приток ПИИ, всего",6291.880030000003,level
-2026-04-01,national,TOTAL,"Валовой приток ПИИ, всего",3073.0302489999985,level
+2026-01-01,national,TOTAL,"Валовой приток ПИИ, всего",6292.112319999999,level
+2026-04-01,national,TOTAL,"Валовой приток ПИИ, всего",3077.367879104608,level
 2005-01-01,national,TUN,Тунис,-0.114,level
 2006-07-01,national,TUN,Тунис,0.03862,level
 2006-10-01,national,TUN,Тунис,0.0407,level
@@ -6398,7 +6398,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,TUR,Турция,20.97053,level
 2025-10-01,national,TUR,Турция,199.28872,level
 2026-01-01,national,TUR,Турция,91.45681,level
-2026-04-01,national,TUR,Турция,123.05053,level
+2026-04-01,national,TUR,Турция,123.27604000000001,level
 2005-01-01,national,UKR,Украина,0.02548,level
 2005-04-01,national,UKR,Украина,0.068,level
 2005-07-01,national,UKR,Украина,0.64933,level
@@ -6610,7 +6610,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,USA,Соединенные Штаты Америки,-671.12392,level
 2025-10-01,national,USA,Соединенные Штаты Америки,-998.61598,level
 2026-01-01,national,USA,Соединенные Штаты Америки,485.27689,level
-2026-04-01,national,USA,Соединенные Штаты Америки,-2119.55906,level
+2026-04-01,national,USA,Соединенные Штаты Америки,-2121.38137,level
 2005-01-01,national,UZB,Узбекистан,0.1014,level
 2005-04-01,national,UZB,Узбекистан,0.0875,level
 2005-07-01,national,UZB,Узбекистан,0.3225,level
@@ -6928,3 +6928,91 @@ date,region,item_code,item_name,value,transformation
 2025-10-01,national,ZAF,Южная Африка,7.445,level
 2026-01-01,national,ZAF,Южная Африка,13.29849,level
 2026-04-01,national,ZAF,Южная Африка,11.80429,level
+2026-07-01,national,AFG,Афганистан,0.015,level
+2026-07-01,national,ARE,Объединенные Арабские Эмираты,366.78303,level
+2026-07-01,national,ARG,Аргентина,0.02566,level
+2026-07-01,national,ARM,Армения,6.9824,level
+2026-07-01,national,AUS,Австралия,3.41756,level
+2026-07-01,national,AUT,Австрия,40.78087,level
+2026-07-01,national,AZE,Азербайджан,2.73672,level
+2026-07-01,national,BEL,Бельгия,118.3577,level
+2026-07-01,national,BGR,Болгария,1.95729,level
+2026-07-01,national,BHR,Бахрейн,0.82294,level
+2026-07-01,national,BHS,Багамы,0.0001,level
+2026-07-01,national,BLR,Беларусь,6.69465,level
+2026-07-01,national,BMU,Бермуды,30.35962,level
+2026-07-01,national,CAN,Канада,31.11014,level
+2026-07-01,national,CHE,Швейцария,475.30359,level
+2026-07-01,national,CHN,Китай,547.5796,level
+2026-07-01,national,CRI,Коста-Рика,0.041,level
+2026-07-01,national,CUW,Кюрасао,3.05913,level
+2026-07-01,national,CYM,Каймановы Острова (Брит.),14.44209,level
+2026-07-01,national,CYP,Кипр,-111.05504,level
+2026-07-01,national,CZE,Чешская Республика,13.29238,level
+2026-07-01,national,DEU,Германия,196.55002,level
+2026-07-01,national,DNK,Дания,13.51518,level
+2026-07-01,national,ESP,Испания,16.84857,level
+2026-07-01,national,EST,Эстония,9.38701,level
+2026-07-01,national,FIN,Финляндия,8.39701,level
+2026-07-01,national,FRA,Франция,365.99022,level
+2026-07-01,national,GBR,Соединенное Королевство,237.79826,level
+2026-07-01,national,GEO,Грузия,31.60022,level
+2026-07-01,national,GGY,Гернси,3.80956,level
+2026-07-01,national,GRC,Греция,2.4943,level
+2026-07-01,national,HKG,Гонконг,136.03226,level
+2026-07-01,national,HRV,Хорватия,-5.28667,level
+2026-07-01,national,HUN,Венгрия,16.24108,level
+2026-07-01,national,IND,Индия,32.37054,level
+2026-07-01,national,INTORG,Международные организации,1.59507,level
+2026-07-01,national,IRL,Ирландия,-0.21318,level
+2026-07-01,national,IRN,"Иран, Исламская Республика",14.09898,level
+2026-07-01,national,ISL,Исландия,0.394,level
+2026-07-01,national,ISR,Израиль,11.12677,level
+2026-07-01,national,ITA,Италия,26.797320000000003,level
+2026-07-01,national,JOR,Иордания,0.060169999999999994,level
+2026-07-01,national,JPN,Япония,87.97296,level
+2026-07-01,national,KGZ,Кыргызстан,5.18636,level
+2026-07-01,national,KNA,Сент-Китс И Невис,0.026,level
+2026-07-01,national,KOR,Республика Корея,311.72031999999996,level
+2026-07-01,national,LBN,Ливан,1.494,level
+2026-07-01,national,LIE,Лихтенштейн,17.8794,level
+2026-07-01,national,LTU,Литва,11.54846,level
+2026-07-01,national,LUX,Люксембург,133.50372,level
+2026-07-01,national,LVA,Республика Латвия,7.516430000000001,level
+2026-07-01,national,MCO,Монако,0.03388,level
+2026-07-01,national,MDA,"Молдова, Республика",1.19708,level
+2026-07-01,national,MHL,Маршалловы Острова,-0.010000000000000002,level
+2026-07-01,national,MLT,Мальта,1.20355,level
+2026-07-01,national,MNG,Монголия,10.66161,level
+2026-07-01,national,MYS,Малайзия,18.35,level
+2026-07-01,national,NLD,Нидерланды,2216.96484,level
+2026-07-01,national,NOR,Норвегия,0.169,level
+2026-07-01,national,OMN,Оман,101.63215,level
+2026-07-01,national,PAK,Пакистан,0.003,level
+2026-07-01,national,PAN,Панама,-11.71539,level
+2026-07-01,national,POL,Польша,33.761070000000004,level
+2026-07-01,national,PRT,Португалия,-3.3087,level
+2026-07-01,national,QAT,Катар,221.71013000000002,level
+2026-07-01,national,ROU,Румыния,-0.088,level
+2026-07-01,national,RUS,Россия,1138.4608,level
+2026-07-01,national,SAU,Саудовская Аравия,0.45938,level
+2026-07-01,national,SGP,Сингапур,156.95241,level
+2026-07-01,national,SRB,Сербия,-0.188,level
+2026-07-01,national,SVK,Словакия,1.05441,level
+2026-07-01,national,SVN,Словения,5.92221,level
+2026-07-01,national,SWE,Швеция,16.84581,level
+2026-07-01,national,SYC,Сейшелы,-0.31431,level
+2026-07-01,national,THA,Таиланд,0.2285,level
+2026-07-01,national,TJK,Таджикистан,0.94579,level
+2026-07-01,national,TKM,Туркменистан,0.02725,level
+2026-07-01,national,TOTAL,"Валовой приток ПИИ, всего",6221.557089999998,level
+2026-07-01,national,TUN,Тунис,0.015,level
+2026-07-01,national,TUR,Турция,192.9117,level
+2026-07-01,national,UKR,Украина,3.97831,level
+2026-07-01,national,USA,Соединенные Штаты Америки,-1306.3545199999999,level
+2026-07-01,national,UZB,Узбекистан,22.63513,level
+2026-07-01,national,VCT,Сент-Винсент И Гренадины,1.033,level
+2026-07-01,national,VGB,Виргинские Острова (Брит.),136.73050999999998,level
+2026-07-01,national,VNM,Вьетнам,6.5,level
+2026-07-01,national,WSM,"Самоа, Независимое Государство",-0.0198,level
+2026-07-01,national,ZAF,Южная Африка,4.00852,level

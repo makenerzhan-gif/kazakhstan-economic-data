@@ -84,7 +84,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,A,"Сельское, лесное и рыбное хозяйство",13.04526,level
 2025-10-01,national,A,"Сельское, лесное и рыбное хозяйство",26.10556,level
 2026-01-01,national,A,"Сельское, лесное и рыбное хозяйство",18.84129,level
-2026-04-01,national,A,"Сельское, лесное и рыбное хозяйство",14.2107,level
+2026-04-01,national,A,"Сельское, лесное и рыбное хозяйство",14.1297,level
 2005-01-01,national,B,Горнодобывающая промышленность и разработка карьеров,325.17503,level
 2005-04-01,national,B,Горнодобывающая промышленность и разработка карьеров,510.51162,level
 2005-07-01,national,B,Горнодобывающая промышленность и разработка карьеров,528.60532,level
@@ -170,7 +170,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,B,Горнодобывающая промышленность и разработка карьеров,1002.5624199999999,level
 2025-10-01,national,B,Горнодобывающая промышленность и разработка карьеров,654.7275099999999,level
 2026-01-01,national,B,Горнодобывающая промышленность и разработка карьеров,1486.3653299999999,level
-2026-04-01,national,B,Горнодобывающая промышленность и разработка карьеров,-670.3560399999999,level
+2026-04-01,national,B,Горнодобывающая промышленность и разработка карьеров,-679.07276,level
 2005-01-01,national,B.COAL,Горнодобывающая промышленность и разработка карьеров | Mining of coal and lignite,0.993,level
 2005-04-01,national,B.COAL,Горнодобывающая промышленность и разработка карьеров | Mining of coal and lignite,1.28,level
 2005-07-01,national,B.COAL,Горнодобывающая промышленность и разработка карьеров | Mining of coal and lignite,12.354,level
@@ -342,7 +342,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,B.METAL_ORES,Горнодобывающая промышленность и разработка карьеров | Mining of metal ores,962.9756,level
 2025-10-01,national,B.METAL_ORES,Горнодобывающая промышленность и разработка карьеров | Mining of metal ores,534.70542,level
 2026-01-01,national,B.METAL_ORES,Горнодобывающая промышленность и разработка карьеров | Mining of metal ores,219.35311,level
-2026-04-01,national,B.METAL_ORES,Горнодобывающая промышленность и разработка карьеров | Mining of metal ores,802.68573,level
+2026-04-01,national,B.METAL_ORES,Горнодобывающая промышленность и разработка карьеров | Mining of metal ores,802.58873,level
 2005-01-01,national,B.MINING_SUPPORT,Горнодобывающая промышленность и разработка карьеров | Mining support service activities,18.37307,level
 2005-04-01,national,B.MINING_SUPPORT,Горнодобывающая промышленность и разработка карьеров | Mining support service activities,42.41377,level
 2005-07-01,national,B.MINING_SUPPORT,Горнодобывающая промышленность и разработка карьеров | Mining support service activities,48.96382,level
@@ -428,7 +428,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,B.MINING_SUPPORT,Горнодобывающая промышленность и разработка карьеров | Mining support service activities,34.23566,level
 2025-10-01,national,B.MINING_SUPPORT,Горнодобывающая промышленность и разработка карьеров | Mining support service activities,77.05025,level
 2026-01-01,national,B.MINING_SUPPORT,Горнодобывающая промышленность и разработка карьеров | Mining support service activities,48.94938,level
-2026-04-01,national,B.MINING_SUPPORT,Горнодобывающая промышленность и разработка карьеров | Mining support service activities,24.95838,level
+2026-04-01,national,B.MINING_SUPPORT,Горнодобывающая промышленность и разработка карьеров | Mining support service activities,26.05138,level
 2005-01-01,national,B.OIL_GAS,Горнодобывающая промышленность и разработка карьеров | Extraction of crude petroleum and natural gas,280.26615,level
 2005-04-01,national,B.OIL_GAS,Горнодобывающая промышленность и разработка карьеров | Extraction of crude petroleum and natural gas,430.4939,level
 2005-07-01,national,B.OIL_GAS,Горнодобывающая промышленность и разработка карьеров | Extraction of crude petroleum and natural gas,429.81613,level
@@ -514,7 +514,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,B.OIL_GAS,Горнодобывающая промышленность и разработка карьеров | Extraction of crude petroleum and natural gas,-36.65596,level
 2025-10-01,national,B.OIL_GAS,Горнодобывающая промышленность и разработка карьеров | Extraction of crude petroleum and natural gas,-72.32716,level
 2026-01-01,national,B.OIL_GAS,Горнодобывающая промышленность и разработка карьеров | Extraction of crude petroleum and natural gas,1180.4156,level
-2026-04-01,national,B.OIL_GAS,Горнодобывающая промышленность и разработка карьеров | Extraction of crude petroleum and natural gas,-1529.37978,level
+2026-04-01,national,B.OIL_GAS,Горнодобывающая промышленность и разработка карьеров | Extraction of crude petroleum and natural gas,-1539.0925,level
 2005-01-01,national,B.OTHER_MINING,Горнодобывающая промышленность и разработка карьеров | Other mining and quarrying,3.6945,level
 2005-04-01,national,B.OTHER_MINING,Горнодобывающая промышленность и разработка карьеров | Other mining and quarrying,0.0,level
 2005-07-01,national,B.OTHER_MINING,Горнодобывающая промышленность и разработка карьеров | Other mining and quarrying,0.0,level
@@ -686,7 +686,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,C,Обрабатывающая промышленность,1562.39711,level
 2025-10-01,national,C,Обрабатывающая промышленность,686.6642500000002,level
 2026-01-01,national,C,Обрабатывающая промышленность,961.97847,level
-2026-04-01,national,C,Обрабатывающая промышленность,850.81424,level
+2026-04-01,national,C,Обрабатывающая промышленность,855.33856,level
 2005-01-01,national,C.CHEMICALS,Обрабатывающая промышленность | Manufacture of chemicals and chemical products,5.11283,level
 2005-04-01,national,C.CHEMICALS,Обрабатывающая промышленность | Manufacture of chemicals and chemical products,7.372,level
 2005-07-01,national,C.CHEMICALS,Обрабатывающая промышленность | Manufacture of chemicals and chemical products,3.30342,level
@@ -772,7 +772,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,C.CHEMICALS,Обрабатывающая промышленность | Manufacture of chemicals and chemical products,213.99016,level
 2025-10-01,national,C.CHEMICALS,Обрабатывающая промышленность | Manufacture of chemicals and chemical products,362.10312,level
 2026-01-01,national,C.CHEMICALS,Обрабатывающая промышленность | Manufacture of chemicals and chemical products,264.31033,level
-2026-04-01,national,C.CHEMICALS,Обрабатывающая промышленность | Manufacture of chemicals and chemical products,367.75792,level
+2026-04-01,national,C.CHEMICALS,Обрабатывающая промышленность | Manufacture of chemicals and chemical products,368.46592,level
 2005-01-01,national,C.ELECTRICAL,Обрабатывающая промышленность | Manufacture of electrical equipment,15.7483,level
 2005-04-01,national,C.ELECTRICAL,Обрабатывающая промышленность | Manufacture of electrical equipment,12.13747,level
 2005-07-01,national,C.ELECTRICAL,Обрабатывающая промышленность | Manufacture of electrical equipment,10.38125,level
@@ -1030,7 +1030,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,C.FOOD,"Обрабатывающая промышленность | Manufacture of food products, beverages and tobacco products",104.87346,level
 2025-10-01,national,C.FOOD,"Обрабатывающая промышленность | Manufacture of food products, beverages and tobacco products",143.09569,level
 2026-01-01,national,C.FOOD,"Обрабатывающая промышленность | Manufacture of food products, beverages and tobacco products",404.95553,level
-2026-04-01,national,C.FOOD,"Обрабатывающая промышленность | Manufacture of food products, beverages and tobacco products",358.23818,level
+2026-04-01,national,C.FOOD,"Обрабатывающая промышленность | Manufacture of food products, beverages and tobacco products",278.11518,level
 2005-01-01,national,C.MACHINERY,Обрабатывающая промышленность | Manufacture of machineryand equipment n.e.c.,1.51951,level
 2005-04-01,national,C.MACHINERY,Обрабатывающая промышленность | Manufacture of machineryand equipment n.e.c.,0.06328,level
 2005-07-01,national,C.MACHINERY,Обрабатывающая промышленность | Manufacture of machineryand equipment n.e.c.,0.2059,level
@@ -1546,7 +1546,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,C.RUBBER_MINERALS,"Обрабатывающая промышленность | Manufacture of rubber and plastics products, and other non-metallic mineral products",46.18764,level
 2025-10-01,national,C.RUBBER_MINERALS,"Обрабатывающая промышленность | Manufacture of rubber and plastics products, and other non-metallic mineral products",128.52435,level
 2026-01-01,national,C.RUBBER_MINERALS,"Обрабатывающая промышленность | Manufacture of rubber and plastics products, and other non-metallic mineral products",21.87594,level
-2026-04-01,national,C.RUBBER_MINERALS,"Обрабатывающая промышленность | Manufacture of rubber and plastics products, and other non-metallic mineral products",110.80247,level
+2026-04-01,national,C.RUBBER_MINERALS,"Обрабатывающая промышленность | Manufacture of rubber and plastics products, and other non-metallic mineral products",194.74447,level
 2005-01-01,national,C.TEXTILES,"Обрабатывающая промышленность | Manufacture of textiles, apparel, leather and related products",0.00042,level
 2005-04-01,national,C.TEXTILES,"Обрабатывающая промышленность | Manufacture of textiles, apparel, leather and related products",0.0007,level
 2005-07-01,national,C.TEXTILES,"Обрабатывающая промышленность | Manufacture of textiles, apparel, leather and related products",0.0,level
@@ -2061,8 +2061,8 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,F,Строительство,-212.09676,level
 2025-07-01,national,F,Строительство,-83.48555,level
 2025-10-01,national,F,Строительство,2.39863,level
-2026-01-01,national,F,Строительство,278.10305,level
-2026-04-01,national,F,Строительство,826.18719,level
+2026-01-01,national,F,Строительство,278.23205,level
+2026-04-01,national,F,Строительство,826.30419,level
 2005-01-01,national,G,Оптовая и розничная торговля; ремонт автомобилей и мотоциклов,61.37559,level
 2005-04-01,national,G,Оптовая и розничная торговля; ремонт автомобилей и мотоциклов,118.39622,level
 2005-07-01,national,G,Оптовая и розничная торговля; ремонт автомобилей и мотоциклов,51.34458,level
@@ -2148,7 +2148,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,G,Оптовая и розничная торговля; ремонт автомобилей и мотоциклов,1055.14113,level
 2025-10-01,national,G,Оптовая и розничная торговля; ремонт автомобилей и мотоциклов,1561.726182,level
 2026-01-01,national,G,Оптовая и розничная торговля; ремонт автомобилей и мотоциклов,1404.15815,level
-2026-04-01,national,G,Оптовая и розничная торговля; ремонт автомобилей и мотоциклов,797.16138,level
+2026-04-01,national,G,Оптовая и розничная торговля; ремонт автомобилей и мотоциклов,814.24478,level
 2005-01-01,national,G.OTHER,"Оптовая и розничная торговля; ремонт автомобилей и мотоциклов | WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES, others",60.43809,level
 2005-04-01,national,G.OTHER,"Оптовая и розничная торговля; ремонт автомобилей и мотоциклов | WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES, others",117.79292,level
 2005-07-01,national,G.OTHER,"Оптовая и розничная торговля; ремонт автомобилей и мотоциклов | WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES, others",50.98928,level
@@ -2234,7 +2234,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,G.OTHER,"Оптовая и розничная торговля; ремонт автомобилей и мотоциклов | WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES, others",1033.81763,level
 2025-10-01,national,G.OTHER,"Оптовая и розничная торговля; ремонт автомобилей и мотоциклов | WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES, others",1472.044452,level
 2026-01-01,national,G.OTHER,"Оптовая и розничная торговля; ремонт автомобилей и мотоциклов | WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES, others",1397.38449,level
-2026-04-01,national,G.OTHER,"Оптовая и розничная торговля; ремонт автомобилей и мотоциклов | WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES, others",795.12669,level
+2026-04-01,national,G.OTHER,"Оптовая и розничная торговля; ремонт автомобилей и мотоциклов | WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES, others",811.26309,level
 2005-01-01,national,H,Транспорт и складирование,14.036930000000002,level
 2005-04-01,national,H,Транспорт и складирование,395.5682,level
 2005-07-01,national,H,Транспорт и складирование,33.970079999999996,level
@@ -2320,7 +2320,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,H,Транспорт и складирование,771.7519299999999,level
 2025-10-01,national,H,Транспорт и складирование,-304.53339,level
 2026-01-01,national,H,Транспорт и складирование,327.74539000000004,level
-2026-04-01,national,H,Транспорт и складирование,211.25714,level
+2026-04-01,national,H,Транспорт и складирование,228.51038,level
 2005-01-01,national,H.AIR,Транспорт и складирование | Air transport,0.354,level
 2005-04-01,national,H.AIR,Транспорт и складирование | Air transport,0.788,level
 2005-07-01,national,H.AIR,Транспорт и складирование | Air transport,1.15028,level
@@ -2492,7 +2492,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,H.LAND_PIPELINE,Транспорт и складирование | Land transport and transport via pipelines,708.38254,level
 2025-10-01,national,H.LAND_PIPELINE,Транспорт и складирование | Land transport and transport via pipelines,-336.38793000000004,level
 2026-01-01,national,H.LAND_PIPELINE,Транспорт и складирование | Land transport and transport via pipelines,172.50491000000002,level
-2026-04-01,national,H.LAND_PIPELINE,Транспорт и складирование | Land transport and transport via pipelines,210.95995,level
+2026-04-01,national,H.LAND_PIPELINE,Транспорт и складирование | Land transport and transport via pipelines,209.24845000000002,level
 2005-01-01,national,H.POSTAL,Транспорт и складирование | Postal and courier activities,0.106,level
 2005-04-01,national,H.POSTAL,Транспорт и складирование | Postal and courier activities,0.146,level
 2005-07-01,national,H.POSTAL,Транспорт и складирование | Postal and courier activities,0.112,level
@@ -2664,7 +2664,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,H.WAREHOUSING,Транспорт и складирование | Warehousing and support activities for transportation,53.9939,level
 2025-10-01,national,H.WAREHOUSING,Транспорт и складирование | Warehousing and support activities for transportation,55.57839,level
 2026-01-01,national,H.WAREHOUSING,Транспорт и складирование | Warehousing and support activities for transportation,170.37804,level
-2026-04-01,national,H.WAREHOUSING,Транспорт и складирование | Warehousing and support activities for transportation,-0.53008,level
+2026-04-01,national,H.WAREHOUSING,Транспорт и складирование | Warehousing and support activities for transportation,18.43466,level
 2005-01-01,national,H.WATER_TRANSPORT,Транспорт и складирование | Water transport,1.603,level
 2005-04-01,national,H.WATER_TRANSPORT,Транспорт и складирование | Water transport,377.769,level
 2005-07-01,national,H.WATER_TRANSPORT,Транспорт и складирование | Water transport,3.214,level
@@ -2835,8 +2835,8 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,I,Услуги по проживанию и питанию,7.52709,level
 2025-07-01,national,I,Услуги по проживанию и питанию,-18.49022,level
 2025-10-01,national,I,Услуги по проживанию и питанию,17.22523,level
-2026-01-01,national,I,Услуги по проживанию и питанию,-4.70073,level
-2026-04-01,national,I,Услуги по проживанию и питанию,8.77732,level
+2026-01-01,national,I,Услуги по проживанию и питанию,-4.7555,level
+2026-04-01,national,I,Услуги по проживанию и питанию,9.37617,level
 2005-01-01,national,J,Информация и связь,44.28055,level
 2005-04-01,national,J,Информация и связь,-13.154,level
 2005-07-01,national,J,Информация и связь,-3.2242800000000003,level
@@ -2922,7 +2922,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,J,Информация и связь,67.57926,level
 2025-10-01,national,J,Информация и связь,78.19261,level
 2026-01-01,national,J,Информация и связь,54.19626,level
-2026-04-01,national,J,Информация и связь,224.61669899999998,level
+2026-04-01,national,J,Информация и связь,225.90464910460665,level
 2005-01-01,national,J.IT,Информация и связь | IT and other information services,0.06155,level
 2005-04-01,national,J.IT,Информация и связь | IT and other information services,2.43649,level
 2005-07-01,national,J.IT,Информация и связь | IT and other information services,2.20169,level
@@ -3008,7 +3008,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,J.IT,Информация и связь | IT and other information services,12.0687,level
 2025-10-01,national,J.IT,Информация и связь | IT and other information services,18.86261,level
 2026-01-01,national,J.IT,Информация и связь | IT and other information services,3.28361,level
-2026-04-01,national,J.IT,Информация и связь | IT and other information services,199.81249,level
+2026-04-01,national,J.IT,Информация и связь | IT and other information services,201.10044,level
 2005-01-01,national,J.PUBLISHING,"Информация и связь | Publishing, audiovisual and broadcasting activities",0.0,level
 2005-04-01,national,J.PUBLISHING,"Информация и связь | Publishing, audiovisual and broadcasting activities",0.0,level
 2005-07-01,national,J.PUBLISHING,"Информация и связь | Publishing, audiovisual and broadcasting activities",0.0,level
@@ -3266,7 +3266,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,K,Финансовая и страховая деятельность,697.559767,level
 2025-10-01,national,K,Финансовая и страховая деятельность,1751.04624,level
 2026-01-01,national,K,Финансовая и страховая деятельность,1354.29884,level
-2026-04-01,national,K,Финансовая и страховая деятельность,577.82982,level
+2026-04-01,national,K,Финансовая и страховая деятельность,550.0583700000001,level
 2005-01-01,national,K.AUXILIARY,Финансовая и страховая деятельность | Activities auxiliary to financial services and insurance activities,0.18,level
 2005-04-01,national,K.AUXILIARY,Финансовая и страховая деятельность | Activities auxiliary to financial services and insurance activities,0.202,level
 2005-07-01,national,K.AUXILIARY,Финансовая и страховая деятельность | Activities auxiliary to financial services and insurance activities,0.0,level
@@ -3438,7 +3438,7 @@ date,region,item_code,item_name,value,transformation
 2025-07-01,national,K.FINANCIAL_SERVICES,"Финансовая и страховая деятельность | Financial service activities, except insurance and pension funding",640.260647,level
 2025-10-01,national,K.FINANCIAL_SERVICES,"Финансовая и страховая деятельность | Financial service activities, except insurance and pension funding",1703.43229,level
 2026-01-01,national,K.FINANCIAL_SERVICES,"Финансовая и страховая деятельность | Financial service activities, except insurance and pension funding",1302.71996,level
-2026-04-01,national,K.FINANCIAL_SERVICES,"Финансовая и страховая деятельность | Financial service activities, except insurance and pension funding",534.6796,level
+2026-04-01,national,K.FINANCIAL_SERVICES,"Финансовая и страховая деятельность | Financial service activities, except insurance and pension funding",506.90815,level
 2005-01-01,national,K.INSURANCE,"Финансовая и страховая деятельность | Insurance, reinsurance and pension funding, except compulsorysocial security",0.7975,level
 2005-04-01,national,K.INSURANCE,"Финансовая и страховая деятельность | Insurance, reinsurance and pension funding, except compulsorysocial security",0.253,level
 2005-07-01,national,K.INSURANCE,"Финансовая и страховая деятельность | Insurance, reinsurance and pension funding, except compulsorysocial security",0.112,level
@@ -3609,7 +3609,7 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,L,Операции с недвижимым имуществом,2.48577,level
 2025-07-01,national,L,Операции с недвижимым имуществом,9.56511,level
 2025-10-01,national,L,Операции с недвижимым имуществом,37.01157,level
-2026-01-01,national,L,Операции с недвижимым имуществом,80.59353,level
+2026-01-01,national,L,Операции с недвижимым имуществом,80.70853,level
 2026-04-01,national,L,Операции с недвижимым имуществом,-39.48223,level
 2005-01-01,national,M,"Профессиональная, научная и техническая деятельность",759.64094,level
 2005-04-01,national,M,"Профессиональная, научная и техническая деятельность",1236.1958499999998,level
@@ -3695,7 +3695,7 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,M,"Профессиональная, научная и техническая деятельность",11.257349999999995,level
 2025-07-01,national,M,"Профессиональная, научная и техническая деятельность",6.959610000000005,level
 2025-10-01,national,M,"Профессиональная, научная и техническая деятельность",188.67124,level
-2026-01-01,national,M,"Профессиональная, научная и техническая деятельность",71.73196,level
+2026-01-01,national,M,"Профессиональная, научная и техническая деятельность",71.76193,level
 2026-04-01,national,M,"Профессиональная, научная и техническая деятельность",92.74019999999999,level
 2005-01-01,national,M.ENGINEERING,"Профессиональная, научная и техническая деятельность | Architectural and engineering activities; technical testing and analysis activities",756.51272,level
 2005-04-01,national,M.ENGINEERING,"Профессиональная, научная и техническая деятельность | Architectural and engineering activities; technical testing and analysis activities",1225.03579,level
@@ -3781,7 +3781,7 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,M.ENGINEERING,"Профессиональная, научная и техническая деятельность | Architectural and engineering activities; technical testing and analysis activities",-4.801220000000001,level
 2025-07-01,national,M.ENGINEERING,"Профессиональная, научная и техническая деятельность | Architectural and engineering activities; technical testing and analysis activities",-12.67991,level
 2025-10-01,national,M.ENGINEERING,"Профессиональная, научная и техническая деятельность | Architectural and engineering activities; technical testing and analysis activities",137.49663,level
-2026-01-01,national,M.ENGINEERING,"Профессиональная, научная и техническая деятельность | Architectural and engineering activities; technical testing and analysis activities",44.744969999999995,level
+2026-01-01,national,M.ENGINEERING,"Профессиональная, научная и техническая деятельность | Architectural and engineering activities; technical testing and analysis activities",44.77494,level
 2026-04-01,national,M.ENGINEERING,"Профессиональная, научная и техническая деятельность | Architectural and engineering activities; technical testing and analysis activities",38.5469,level
 2005-01-01,national,M.HEAD_OFFICES,"Профессиональная, научная и техническая деятельность | Activities of head offices; management consultancy activities",1.76261,level
 2005-04-01,national,M.HEAD_OFFICES,"Профессиональная, научная и техническая деятельность | Activities of head offices; management consultancy activities",0.67685,level
@@ -4456,8 +4456,8 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,PQR,"Образование; здравоохранение и социальные услуги; искусство, развлечения и отдых",-7.02489,level
 2025-07-01,national,PQR,"Образование; здравоохранение и социальные услуги; искусство, развлечения и отдых",64.3337,level
 2025-10-01,national,PQR,"Образование; здравоохранение и социальные услуги; искусство, развлечения и отдых",38.942,level
-2026-01-01,national,PQR,"Образование; здравоохранение и социальные услуги; искусство, развлечения и отдых",35.45149,level
-2026-04-01,national,PQR,"Образование; здравоохранение и социальные услуги; искусство, развлечения и отдых",36.81681,level
+2026-01-01,national,PQR,"Образование; здравоохранение и социальные услуги; искусство, развлечения и отдых",35.46458,level
+2026-04-01,national,PQR,"Образование; здравоохранение и социальные услуги; искусство, развлечения и отдых",36.8587,level
 2005-01-01,national,S,Предоставление прочих видов услуг,2.52298,level
 2005-04-01,national,S,Предоставление прочих видов услуг,17.50998,level
 2005-07-01,national,S,Предоставление прочих видов услуг,17.74328,level
@@ -4714,5 +4714,57 @@ date,region,item_code,item_name,value,transformation
 2025-04-01,national,TOTAL,"Валовой приток ПИИ, всего",3040.1944999999996,level
 2025-07-01,national,TOTAL,"Валовой приток ПИИ, всего",5224.887727,level
 2025-10-01,national,TOTAL,"Валовой приток ПИИ, всего",5039.021362000002,level
-2026-01-01,national,TOTAL,"Валовой приток ПИИ, всего",6291.880030000002,level
-2026-04-01,national,TOTAL,"Валовой приток ПИИ, всего",3073.030249000001,level
+2026-01-01,national,TOTAL,"Валовой приток ПИИ, всего",6292.112319999998,level
+2026-04-01,national,TOTAL,"Валовой приток ПИИ, всего",3077.3678791046073,level
+2026-07-01,national,A,"Сельское, лесное и рыбное хозяйство",12.17117,level
+2026-07-01,national,B,Горнодобывающая промышленность и разработка карьеров,1553.6456799999999,level
+2026-07-01,national,B.COAL,Горнодобывающая промышленность и разработка карьеров | Mining of coal and lignite,50.10693,level
+2026-07-01,national,B.METAL_ORES,Горнодобывающая промышленность и разработка карьеров | Mining of metal ores,770.50433,level
+2026-07-01,national,B.MINING_SUPPORT,Горнодобывающая промышленность и разработка карьеров | Mining support service activities,130.99016,level
+2026-07-01,national,B.OIL_GAS,Горнодобывающая промышленность и разработка карьеров | Extraction of crude petroleum and natural gas,579.4450099999999,level
+2026-07-01,national,B.OTHER_MINING,Горнодобывающая промышленность и разработка карьеров | Other mining and quarrying,22.59925,level
+2026-07-01,national,C,Обрабатывающая промышленность,1619.69238,level
+2026-07-01,national,C.CHEMICALS,Обрабатывающая промышленность | Manufacture of chemicals and chemical products,497.96962,level
+2026-07-01,national,C.ELECTRICAL,Обрабатывающая промышленность | Manufacture of electrical equipment,2.62256,level
+2026-07-01,national,C.ELECTRONICS,"Обрабатывающая промышленность | Manufacture of computer, electronic and optical products",25.34826,level
+2026-07-01,national,C.FOOD,"Обрабатывающая промышленность | Manufacture of food products, beverages and tobacco products",200.89571,level
+2026-07-01,national,C.MACHINERY,Обрабатывающая промышленность | Manufacture of machineryand equipment n.e.c.,34.99619,level
+2026-07-01,national,C.METALS,"Обрабатывающая промышленность | Manufacture of basic metals and fabricated metal products, except machinery and equipment",545.6682900000001,level
+2026-07-01,national,C.OTHER_MANUFACTURING,"Обрабатывающая промышленность | Other manufacturing, and repair and installation of machinery and equipment",29.79468,level
+2026-07-01,national,C.PHARMA,Обрабатывающая промышленность | Manufacture of basic pharmaceutical products and pharmaceutical preparations,35.11161,level
+2026-07-01,national,C.REFINING,Обрабатывающая промышленность | Manufacture of coke and refined petroleum products,42.19621,level
+2026-07-01,national,C.RUBBER_MINERALS,"Обрабатывающая промышленность | Manufacture of rubber and plastics products, and other non-metallic mineral products",190.78821,level
+2026-07-01,national,C.TEXTILES,"Обрабатывающая промышленность | Manufacture of textiles, apparel, leather and related products",3.5104,level
+2026-07-01,national,C.TRANSPORT_EQUIPMENT,Обрабатывающая промышленность | Manufacture of transport equipment,6.7990699999999995,level
+2026-07-01,national,C.WOOD_PAPER,"Обрабатывающая промышленность | Manufacture of wood and paper products, and printing",3.99157,level
+2026-07-01,national,D,"Электроснабжение, подача газа, пара и воздушное кондиционирование",269.26057000000003,level
+2026-07-01,national,E,"Водоснабжение; канализационная система, контроль над сбором и распределением отходов",5.24455,level
+2026-07-01,national,F,Строительство,274.99086,level
+2026-07-01,national,G,Оптовая и розничная торговля; ремонт автомобилей и мотоциклов,1239.5365100000001,level
+2026-07-01,national,G.OTHER,"Оптовая и розничная торговля; ремонт автомобилей и мотоциклов | WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES, others",1235.2953200000002,level
+2026-07-01,national,H,Транспорт и складирование,-133.76595,level
+2026-07-01,national,H.AIR,Транспорт и складирование | Air transport,2.1993,level
+2026-07-01,national,H.LAND_PIPELINE,Транспорт и складирование | Land transport and transport via pipelines,-194.77114,level
+2026-07-01,national,H.POSTAL,Транспорт и складирование | Postal and courier activities,3.33582,level
+2026-07-01,national,H.WAREHOUSING,Транспорт и складирование | Warehousing and support activities for transportation,55.115019999999994,level
+2026-07-01,national,H.WATER_TRANSPORT,Транспорт и складирование | Water transport,0.35505,level
+2026-07-01,national,I,Услуги по проживанию и питанию,-11.9289,level
+2026-07-01,national,J,Информация и связь,107.4292,level
+2026-07-01,national,J.IT,Информация и связь | IT and other information services,26.137130000000003,level
+2026-07-01,national,J.PUBLISHING,"Информация и связь | Publishing, audiovisual and broadcasting activities",-0.51226,level
+2026-07-01,national,J.TELECOM,Информация и связь | Telecommunications,81.80433000000001,level
+2026-07-01,national,K,Финансовая и страховая деятельность,870.99919,level
+2026-07-01,national,K.AUXILIARY,Финансовая и страховая деятельность | Activities auxiliary to financial services and insurance activities,93.28135,level
+2026-07-01,national,K.FINANCIAL_SERVICES,"Финансовая и страховая деятельность | Financial service activities, except insurance and pension funding",766.64689,level
+2026-07-01,national,K.INSURANCE,"Финансовая и страховая деятельность | Insurance, reinsurance and pension funding, except compulsorysocial security",11.07095,level
+2026-07-01,national,L,Операции с недвижимым имуществом,59.23012,level
+2026-07-01,national,M,"Профессиональная, научная и техническая деятельность",247.01467,level
+2026-07-01,national,M.ENGINEERING,"Профессиональная, научная и техническая деятельность | Architectural and engineering activities; technical testing and analysis activities",76.788,level
+2026-07-01,national,M.HEAD_OFFICES,"Профессиональная, научная и техническая деятельность | Activities of head offices; management consultancy activities",173.63662000000002,level
+2026-07-01,national,M.LEGAL,"Профессиональная, научная и техническая деятельность | Legal and accounting activities",5.31571,level
+2026-07-01,national,M.OTHER_PROFESSIONAL,"Профессиональная, научная и техническая деятельность | Other professional, scientific and technical activities",-8.505659999999999,level
+2026-07-01,national,M.RESEARCH,"Профессиональная, научная и техническая деятельность | Scientific research and development",-0.22,level
+2026-07-01,national,N,Деятельность в области административного и вспомогательного обслуживания,30.668029999999998,level
+2026-07-01,national,PQR,"Образование; здравоохранение и социальные услуги; искусство, развлечения и отдых",41.904540000000004,level
+2026-07-01,national,S,Предоставление прочих видов услуг,35.46447,level
+2026-07-01,national,TOTAL,"Валовой приток ПИИ, всего",6221.557089999998,level

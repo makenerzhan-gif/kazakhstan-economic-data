@@ -7,3 +7,5 @@
 {"indicator_id": "EXTERNAL_DEBT_EX_INTERCOMPANY", "period": "2025-10-01", "old_value": 82850.468504, "new_value": 82801.237984, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "EXTERNAL_DEBT_EX_INTERCOMPANY", "period": "2026-01-01", "old_value": 91944.214429, "new_value": 93161.287039, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "EXTERNAL_DEBT_EX_INTERCOMPANY", "period": "2026-04-01", "old_value": 95399.862451, "new_value": 97423.43417, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "EXTERNAL_DEBT_EX_INTERCOMPANY", "period": "2026-04-01", "old_value": 97423.43417, "new_value": 97886.90146960002, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "EXTERNAL_DEBT_EX_INTERCOMPANY", "period": "2026-07-01", "old_value": 101651.418271, "new_value": 102077.58490062764, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

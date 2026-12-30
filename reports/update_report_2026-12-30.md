@@ -1,6 +1,6 @@
 # Update report — 2026-12-30
 
-Run timestamp: 2026-12-30T13:08:02.979985
+Run timestamp: 2026-12-30T19:18:56.334521
 Unified dataset updated: True
 Tests passed: True
 Cross-source checks failed: 0
@@ -37,28 +37,11 @@ Cross-source checks failed: 0
 - **nbk/REMITTANCES_RECEIVED_USD**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_KZT**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/REMITTANCES_RECEIVED_RUB**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_CENTRAL_BANK**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_BANKS**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_OTHER_SECTORS**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_GOV_GUARANTEED**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_LOANS**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_TRADE_CREDITS**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_SDR**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-- **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR**: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
+- **nbk/EXTERNAL_DEBT_LOANS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_TRADE_CREDITS**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/INFLATION_TARGET**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **wits/WITS_KZ_EXPORTS_BY_PARTNER**: HTTPSConnectionPool(host='wits.worldbank.org', port=443): Read timed out. (read timeout=120)
-- **wits/WITS_KZ_IMPORTS_BY_PARTNER**: wits.worldbank.org not asked again in this run: it failed earlier (ReadTimeout)
-- **wits/KZ_TARIFF_AVERAGES**: wits.worldbank.org not asked again in this run: it failed earlier (ReadTimeout)
-- **wits/KZ_TARIFF_APPLIED_BY_PARTNER**: wits.worldbank.org not asked again in this run: it failed earlier (ReadTimeout)
 - **nbk/CAPACITY_UTILIZATION_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (probed again, still no answer; not requested)
 - **nbk/LOANS_BY_CREDITOR_TYPE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/FINISHED_GOODS_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -67,8 +50,6 @@ Cross-source checks failed: 0
 - **nbk/IMPORT_PRICE_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/DEMAND_EXPECTATIONS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/PRICE_FACTORS_BY_SECTOR**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
-- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY**: STRUCTURAL CHANGE DETECTED in nbk/FDI_GROSS_INFLOW_BY_INDUSTRY (site fallback)
-- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY**: STRUCTURAL CHANGE DETECTED in nbk/FDI_GROSS_INFLOW_BY_COUNTRY (site fallback)
 - **nbk/LOANS_ISSUED_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOANS_STOCK_BY_PURPOSE**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
 - **nbk/LOAN_PORTFOLIO_QUALITY**: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -152,10 +133,12 @@ The source answered, but its newest observation is old: it may have stopped publ
 
 ## Revisions of stored history
 
-44 series changed values that were already stored (152 observations; metadata/revisions/).
+56 series changed values that were already stored (781 observations; metadata/revisions/).
 
-### Seldom revised (fewer than 5 earlier dates): 26
+### Seldom revised (fewer than 5 earlier dates): 37
 
+- **FDI_GROSS_INFLOW_BY_INDUSTRY**: 29 observations, 2026-01-01..2026-04-01, largest change 3.58e+03%; revised on 0 earlier dates
+- **FDI_GROSS_INFLOW_BY_COUNTRY**: 24 observations, 2026-01-01..2026-04-01, largest change 115%; revised on 0 earlier dates
 - **BOP_GOODS_BALANCE**: 6 observations, 2025-01-01..2026-04-01, largest change 39.5%; revised on 1 earlier dates
 - **BOP_SERVICES_BALANCE**: 6 observations, 2025-01-01..2026-04-01, largest change 30.6%; revised on 1 earlier dates
 - **CURRENT_ACCOUNT_BALANCE**: 6 observations, 2025-01-01..2026-04-01, largest change 69.7%; revised on 1 earlier dates
@@ -169,9 +152,16 @@ The source answered, but its newest observation is old: it may have stopped publ
 - **BOP_PRIMARY_INCOME**: 2 observations, 2026-01-01..2026-04-01, largest change 1.18%; revised on 1 earlier dates
 - **BOP_SECONDARY_INCOME**: 2 observations, 2026-01-01..2026-04-01, largest change 214%; revised on 1 earlier dates
 - **BOP_SERVICES_EXPORTS**: 2 observations, 2026-01-01..2026-04-01, largest change 1.94%; revised on 0 earlier dates
+- **EXTERNAL_DEBT_EX_INTERCOMPANY**: 2 observations, 2026-04-01..2026-07-01, largest change 0.476%; revised on 1 earlier dates
+- **EXTERNAL_DEBT_GOV_GUARANTEED**: 2 observations, 2026-04-01..2026-07-01, largest change 0.211%; revised on 1 earlier dates
 - **EXTERNAL_DEBT_LONG_TERM**: 2 observations, 2026-04-01..2026-07-01, largest change 0.298%; revised on 1 earlier dates
+- **EXTERNAL_DEBT_OTHER_SECTORS**: 2 observations, 2026-04-01..2026-07-01, largest change 0.781%; revised on 1 earlier dates
+- **EXTERNAL_DEBT_PRIVATE_SECTOR**: 2 observations, 2026-04-01..2026-07-01, largest change 0.302%; revised on 1 earlier dates
+- **EXTERNAL_DEBT_PUBLIC_SECTOR**: 2 observations, 2026-04-01..2026-07-01, largest change 0.104%; revised on 1 earlier dates
 - **EXTERNAL_DEBT**: 2 observations, 2026-04-01..2026-07-01, largest change 0.254%; revised on 1 earlier dates
 - **EXTERNAL_DEBT_SHORT_TERM**: 2 observations, 2026-04-01..2026-07-01, largest change 0.104%; revised on 1 earlier dates
+- **EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED**: 2 observations, 2026-04-01..2026-07-01, largest change 1.43%; revised on 0 earlier dates
+- **EXTERNAL_DEBT_STATE_CONTROLLED**: 2 observations, 2026-04-01..2026-07-01, largest change 0.181%; revised on 0 earlier dates
 - **FDI_NET_INFLOW**: 2 observations, 2026-01-01..2026-04-01, largest change 1.62%; revised on 1 earlier dates
 - **FINANCIAL_ACCOUNT_BALANCE**: 2 observations, 2026-01-01..2026-04-01, largest change 28.3%; revised on 1 earlier dates
 - **IIP_ASSETS**: 2 observations, 2026-04-01..2026-07-01, largest change 0.367%; revised on 1 earlier dates
@@ -180,162 +170,185 @@ The source answered, but its newest observation is old: it may have stopped publ
 - **PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT**: 2 observations, 2026-04-01..2026-07-01, largest change 1.46%; revised on 1 earlier dates
 - **PRIVATE_EXTERNAL_DEBT_INTERCOMPANY**: 2 observations, 2026-04-01..2026-07-01, largest change 0.747%; revised on 1 earlier dates
 - **EXTERNAL_DEBT_OTHER_SECURITIES_LT**: 1 observations, 2026-07-01..2026-07-01, largest change 0.183%; revised on 0 earlier dates
+- **FDI_GROSS_INFLOW_MINING**: 1 observations, 2026-04-01..2026-04-01, largest change 1.3%; revised on 0 earlier dates
+- **FDI_GROSS_INFLOW_OIL_GAS**: 1 observations, 2026-04-01..2026-04-01, largest change 0.635%; revised on 0 earlier dates
 - **IIP_PORTFOLIO_LIABILITIES**: 1 observations, 2026-07-01..2026-07-01, largest change 0.0576%; revised on 0 earlier dates
 - **SWAP_1D**: 1 observations, 2026-12-29..2026-12-29, largest change 0.0799%; revised on 1 earlier dates
 
-### Revised routinely: 18
+### Revised routinely: 19
 
-EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11), EUROBOND_PRICE_BY_ISSUE (9), EUROBOND_YTM_BY_ISSUE (7), EUROBOND_SPREAD_BY_ISSUE (5), YIELD_CURVE_SPREADS (5), NBK_DEPOSIT_AUCTIONS (2), NEER_IMPORT_WEIGHTED (2), GS_YIELD_10Y (1), GS_YIELD_1Y (1), GS_YIELD_2Y (1), GS_YIELD_3M (1), GS_YIELD_5Y (1), GS_YIELD_6M (1), KZ_EUROBOND_SPREAD (1), KZ_EUROBOND_YIELD (1), MONETARY_CONDITIONS (1)
+US_NFCI (560), EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11), EUROBOND_PRICE_BY_ISSUE (9), EUROBOND_YTM_BY_ISSUE (7), EUROBOND_SPREAD_BY_ISSUE (5), YIELD_CURVE_SPREADS (5), NBK_DEPOSIT_AUCTIONS (2), NEER_IMPORT_WEIGHTED (2), GS_YIELD_10Y (1), GS_YIELD_1Y (1), GS_YIELD_2Y (1), GS_YIELD_3M (1), GS_YIELD_5Y (1), GS_YIELD_6M (1), KZ_EUROBOND_SPREAD (1), KZ_EUROBOND_YIELD (1), MONETARY_CONDITIONS (1)
 
 ## Warnings
 
-12686 in all: jump 11190, gap 1188, not listed 174, other 74, not re-downloaded 60. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
+12864 in all: jump 11335, gap 1218, not listed 179, other 71, not re-downloaded 61. Only those not raised by the previous run are printed (metadata/known_warnings.txt); the full text of every warning is in logs/ of the run's artifact.
 
-### New this run: 134 in 28 datasets
+### New this run: 271 in 12 datasets
 
-- **nbk/FDI_NET_INFLOW**
-  - Unexpected jump of 74.1% in value between 2026-04-01 (-2527.6531308953936) and 2026-07-01 (-654.0681600000005).
-  - Unexpected jump of 185.4% in value between 2026-01-01 (2959.4837699999994) and 2026-04-01 (-2527.6531308953936).
-  - Unexpected jump of 216.4% in value between 2025-10-01 (-2542.090277) and 2026-01-01 (2959.4837699999994).
-- **nbk/CURRENT_ACCOUNT_BALANCE**
-  - Unexpected jump of 219.8% in value between 2026-01-01 (-801.407096926557) and 2026-04-01 (960.4804636325275).
-  - Unexpected jump of 85.8% in value between 2025-10-01 (-5661.27575249016) and 2026-01-01 (-801.407096926557).
-  - Unexpected jump of 59.2% in value between 2025-07-01 (-3555.449796584307) and 2025-10-01 (-5661.27575249016).
-  - Unexpected jump of 64.6% in value between 2025-04-01 (-2159.433616341162) and 2025-07-01 (-3555.449796584307).
-  - Unexpected jump of 84.7% in value between 2025-01-01 (-1169.3249553120597) and 2025-04-01 (-2159.433616341162).
-  - Unexpected jump of 67.6% in value between 2024-10-01 (-3612.047077) and 2025-01-01 (-1169.3249553120597).
-- **nbk/BOP_GOODS_BALANCE**
-  - Unexpected jump of 87.2% in value between 2026-01-01 (4883.707153741854) and 2026-04-01 (9141.233822544447).
-  - Unexpected jump of 2666.3% in value between 2025-10-01 (-190.29877740126904) and 2026-01-01 (4883.707153741854).
-  - Unexpected jump of 106.1% in value between 2025-07-01 (3127.380935254212) and 2025-10-01 (-190.29877740126904).
-  - Unexpected jump of 92.4% in value between 2024-10-01 (2437.075141) and 2025-01-01 (4688.231927579962).
-- **nbk/BOP_SERVICES_BALANCE**
-  - Unexpected jump of 93.7% in value between 2026-04-01 (-474.4185529019842) and 2026-07-01 (-29.92951685778644).
-  - Unexpected jump of 55.6% in value between 2026-01-01 (-304.9866507943616) and 2026-04-01 (-474.4185529019842).
-  - Unexpected jump of 975.7% in value between 2025-07-01 (-41.51266448839715) and 2025-10-01 (-446.56630906294413).
-  - Unexpected jump of 87.4% in value between 2025-04-01 (-329.62560493992123) and 2025-07-01 (-41.51266448839715).
-- **nbk/BOP_SECONDARY_INCOME**
-  - Unexpected jump of 402.4% in value between 2026-04-01 (-58.43659846376477) and 2026-07-01 (176.69512529639212).
-  - Unexpected jump of 184.6% in value between 2026-01-01 (69.0507157859663) and 2026-04-01 (-58.43659846376477).
-  - Unexpected jump of 187.3% in value between 2025-10-01 (-79.09401) and 2026-01-01 (69.0507157859663).
-- **nbk/FINANCIAL_ACCOUNT_BALANCE**
-  - Unexpected jump of 112.4% in value between 2026-04-01 (3990.9434431624773) and 2026-07-01 (-493.2622713169271).
-  - Unexpected jump of 251.4% in value between 2026-01-01 (1135.7121855607456) and 2026-04-01 (3990.9434431624773).
-  - Unexpected jump of 134.3% in value between 2025-10-01 (-3313.188989) and 2026-01-01 (1135.7121855607456).
-- **nbk/BOP_OVERALL_BALANCE_GDP_SHARE**
-  - Unexpected jump of 115.7% in value between 2026-04-01 (0.580275) and 2026-07-01 (-0.09096529203931597).
-  - Unexpected jump of 903.8% in value between 2025-10-01 (0.3996199014126814) and 2026-01-01 (4.011331).
-  - Unexpected jump of 84.7% in value between 2025-07-01 (2.61856299745974) and 2025-10-01 (0.3996199014126814).
-- **minfin/STATE_TAX_REVENUE_YTD**
-  - Unexpected jump of 110.4% in own-period contribution between 2026-10-01 (1627181.5376915) and 2026-11-01 (3422855.753332302).
-- **minfin/STATE_VAT_YTD**
-  - Unexpected jump of 186.3% in own-period contribution between 2026-10-01 (460429.98142717965) and 2026-11-01 (1318049.6881159805).
-- **minfin/CUSTOMS_DUTIES**
-  - Unexpected jump of 277.5% in own-period contribution between 2026-10-31 (93265.43295709998) and 2026-11-30 (352056.19116819).
-- **minfin/GOV_SUBSIDIES_EXPENDITURE**
-  - Unexpected jump of 2176.3% in own-period contribution between 2026-10-31 (9014.08289595996) and 2026-11-30 (205185.42740102997).
-- **minfin/GOV_FINANCIAL_ASSETS_SOLD**
-  - Unexpected jump of 853995.4% in own-period contribution between 2026-10-31 (2090.06) and 2026-11-30 (17851106.84).
-- **minfin/STATE_BUDGET_REVENUE_YTD**
-  - Unexpected jump of 106.0% in own-period contribution between 2026-10-31 (1720647.6622064002) and 2026-11-30 (3544120.1916531995).
-- **minfin/STATE_BUDGET_DEFICIT_YTD**
-  - Unexpected jump of 121.1% in own-period contribution between 2026-10-31 (-851876.27849884) and 2026-11-30 (179709.82094981987).
-- **minfin/STATE_NET_BUDGET_LENDING_YTD**
-  - Unexpected jump of 1000.7% in own-period contribution between 2026-10-31 (2749.766488019959) and 2026-11-30 (30266.12730719999).
-- **minfin/STATE_FINANCIAL_ASSETS_BALANCE_YTD**
-  - Unexpected jump of 264.9% in own-period contribution between 2026-10-31 (13751.40817496) and 2026-11-30 (50183.173976249935).
-- **minfin/PROPERTY_TAX**
-  - Unexpected jump of 2033.6% in own-period contribution between 2026-10-31 (6738.108473430038) and 2026-11-30 (143767.17265870998).
-- **minfin/LAND_TAX**
-  - Unexpected jump of 153.6% in own-period contribution between 2026-10-31 (347.1416031099998) and 2026-11-30 (880.2969311400002).
-- **minfin/STATE_GOV_SUBSIDIES_EXPENDITURE**
-  - Unexpected jump of 203.9% in own-period contribution between 2026-10-31 (94850.9544204399) and 2026-11-30 (288296.54099826).
-- **minfin/OIL_EXPORT_DUTY**
-  - Unexpected jump of 662.1% in own-period contribution between 2026-10-31 (38734.01198229985) and 2026-11-30 (295183.62525377003).
-- **minfin/STATE_NON_OIL_DEFICIT_YTD**
-  - Unexpected jump of 87.0% in own-period contribution between 2026-10-31 (-890610.2904811399) and 2026-11-30 (-115473.8043039497).
-- **minfin/REGIONAL_BUDGETS_YTD**
-  - [BALANCE@ABY] Unexpected jump of 188.9% in value between 2026-10-01 (-3014.75547188) and 2026-11-01 (-8710.73030586).
-  - [BALANCE@AKM] Unexpected jump of 60.9% in value between 2026-10-01 (-13224.5487416) and 2026-11-01 (-5164.43777599).
-  - [BALANCE@AKT] Unexpected jump of 63.9% in value between 2026-10-01 (10561.94945928) and 2026-11-01 (17307.83913015).
-  - [BALANCE@ALM] Unexpected jump of 50.9% in value between 2026-10-01 (32865.72385602) and 2026-11-01 (49584.27774773).
-  - [BALANCE@AST] Unexpected jump of 159.4% in value between 2026-10-01 (8752.80873984) and 2026-11-01 (-5197.89445423).
-  - [BALANCE@ATY] Unexpected jump of 2650.0% in value between 2026-10-01 (-2348.91885495) and 2026-11-01 (59896.90806929).
-  - [BALANCE@PVL] Unexpected jump of 63.0% in value between 2026-10-01 (-32236.79538071) and 2026-11-01 (-11919.79203851).
-  - [BALANCE@TRK] Unexpected jump of 69.5% in value between 2026-10-01 (7528.83291882) and 2026-11-01 (12761.44275714).
-  - [BALANCE@ULT] Unexpected jump of 667.5% in value between 2026-10-01 (1810.69781916) and 2026-11-01 (13897.54500077).
-  - [BALANCE@ZHM] Unexpected jump of 59.8% in value between 2026-10-01 (10902.59114525) and 2026-11-01 (17422.63186069).
-  - [EXP.02@AKT] Unexpected jump of 78.2% in value between 2026-10-01 (1844.91636005) and 2026-11-01 (3286.94320925).
-  - [EXP.02@KZL] Unexpected jump of 57.6% in value between 2026-10-01 (1000.98533964) and 2026-11-01 (1577.73214241).
-  - [EXP.09@KZL] Unexpected jump of 55.2% in value between 2026-10-01 (5494.49944079) and 2026-11-01 (8529.76517011).
-  - [EXP.11@KZL] Unexpected jump of 86.6% in value between 2026-10-01 (1411.29232608) and 2026-11-01 (2633.05252032).
-  - [FIN_ASSETS@ABY] Unexpected jump of 5070.3% in value between 2026-10-01 (16.42503536) and 2026-11-01 (-816.37965464).
-  - [FIN_ASSETS@MNG] Unexpected jump of 58.6% in value between 2026-10-01 (5858.9754348) and 2026-11-01 (9294.7733168).
-  - [NET_LENDING@ALM] Unexpected jump of 52.4% in value between 2026-10-01 (1673.5857063) and 2026-11-01 (2551.20739442).
-  - [NET_LENDING@KZL] Unexpected jump of 200.1% in value between 2026-10-01 (300.27737235) and 2026-11-01 (-300.48434596).
-  - [NET_LENDING@MNG] Unexpected jump of 172.9% in value between 2026-10-01 (3149.75718265) and 2026-11-01 (8596.3608385).
-  - [NET_LENDING@ZHM] Unexpected jump of 135.4% in value between 2026-10-01 (-322.27732887) and 2026-11-01 (-758.49823054).
-  - ... and 2 more
-- **minfin/RB_QUASIFISCAL_YTD**
-  - [LOAN] Unexpected jump of 780.0% in own-period contribution between 2026-10-01 (5000.0) and 2026-11-01 (44000.0).
-- **krem/TARIFF_DECISIONS**
-  - records by source: {'documents': 3624, 'news': 90, 'electricity caps': 20, 'gas caps': 202}
-  - documents skipped by reason: {'estimate_only': 3, 'kazakh': 75, 'no_date': 178, 'no_service': 15, 'not_a_decision': 762, 'out_of_scope': 60}
-  - news clauses skipped by reason: {'no_region': 24, 'no_verb': 31, 'out_of_scope': 1, 'plan_or_unchanged': 28}
-- **nbk/NBK_OPEN_POSITION**
-  - [REVERSE_REPO.AVG] Unexpected jump of 85.9% in value between 2026-11-01 (0.9771) and 2026-12-01 (1.816).
-- **minfin/BUDGET_EXPENDITURE_ECONOMIC_YTD**
-  - [LOCAL.112] Unexpected jump of 55.7% in own-period contribution between 2026-10-01 (15726.13949999999) and 2026-11-01 (6959.62920000001).
-  - [LOCAL.114] Unexpected jump of 502.1% in own-period contribution between 2026-10-01 (0.34499999999999975) and 2026-11-01 (2.0770999999999997).
-  - [LOCAL.125] Unexpected jump of 66.3% in own-period contribution between 2026-10-01 (0.11359999999999998) and 2026-11-01 (0.0383).
-  - [LOCAL.151] Unexpected jump of 50.9% in own-period contribution between 2026-10-01 (13493.715400000016) and 2026-11-01 (20367.60699999999).
-  - [LOCAL.154] Unexpected jump of 170.4% in own-period contribution between 2026-10-01 (48.11329999999998) and 2026-11-01 (130.10999999999996).
-  - [LOCAL.156] Gap of 335 days between 2025-12-01 and 2026-11-01 is outside expected range for frequency=monthly (25-40d).
-  - [LOCAL.156] Unexpected jump of 77.4% in own-period contribution between 2025-12-01 (39.857699999999994) and 2026-11-01 (9.0033).
-  - [LOCAL.210] Unexpected jump of 84.7% in own-period contribution between 2026-10-01 (23369.6284) and 2026-11-01 (3566.5005999999994).
-  - [LOCAL.212] Unexpected jump of 1924.1% in own-period contribution between 2026-10-01 (5.429300000000012) and 2026-11-01 (109.89189999999985).
-  - [LOCAL.213] Unexpected jump of 85.2% in own-period contribution between 2026-10-01 (23364.199200000003) and 2026-11-01 (3456.608699999997).
-  - [LOCAL.330] Unexpected jump of 1340.3% in own-period contribution between 2026-10-01 (7502.603499999968) and 2026-11-01 (108060.96499999997).
-  - [LOCAL.332] Unexpected jump of 1341.0% in own-period contribution between 2026-10-01 (7499.020000000019) and 2026-11-01 (108060.96500000003).
-  - [LOCAL.338] Unexpected jump of 100.0% in own-period contribution between 2026-10-01 (3.583499999999731) and 2026-11-01 (0.0).
-  - [LOCAL.350] Unexpected jump of 100.0% in own-period contribution between 2026-10-01 (4.9703000000008615) and 2026-11-01 (0.0).
-  - [LOCAL.352] Unexpected jump of 100.0% in own-period contribution between 2026-10-01 (4.9703000000008615) and 2026-11-01 (0.0).
-  - [LOCAL.360] Unexpected jump of 59.5% in own-period contribution between 2026-10-01 (1629.5575) and 2026-11-01 (2598.6476000000002).
-  - [LOCAL.361] Unexpected jump of 59.5% in own-period contribution between 2026-10-01 (1629.5575) and 2026-11-01 (2598.6476000000002).
-  - [LOCAL.370] Unexpected jump of 176.8% in own-period contribution between 2026-10-01 (114.27209999999923) and 2026-11-01 (316.3603000000003).
-  - [LOCAL.374] Unexpected jump of 729.9% in own-period contribution between 2026-10-01 (-20.16820000000007) and 2026-11-01 (127.04100000000017).
-  - [LOCAL.411] Unexpected jump of 69.7% in own-period contribution between 2026-10-01 (7308.417600000001) and 2026-11-01 (2211.2012000000104).
+- **nbk/EXTERNAL_DEBT_CENTRAL_BANK**
+  - Unexpected jump of 78.0% in value between 2021-07-01 (1714.690681) and 2021-10-01 (3051.342042).
+  - Unexpected jump of 65.0% in value between 2020-10-01 (805.595509) and 2021-01-01 (1329.369253).
+  - Unexpected jump of 105.0% in value between 2018-01-01 (926.315338) and 2018-04-01 (1899.180947).
+- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS**
+  - Unexpected jump of 66.9% in value between 2022-07-01 (2461.514757) and 2022-10-01 (4108.944138).
+- **nbk/EXTERNAL_DEBT_SDR**
+  - Unexpected jump of 315.7% in value between 2021-07-01 (495.690733) and 2021-10-01 (2060.49031).
+- **fred/US_NFCI**
+  - Unexpected jump of 51.2% in value between 2022-10-01 (-0.1065) and 2022-11-01 (-0.161).
+  - Unexpected jump of 209.3% in value between 2020-05-01 (-0.1138) and 2020-06-01 (-0.352).
+  - Unexpected jump of 145.7% in value between 2020-04-01 (0.2492) and 2020-05-01 (-0.1138).
+  - Unexpected jump of 188.1% in value between 2020-03-01 (0.0865) and 2020-04-01 (0.2492).
+  - Unexpected jump of 118.9% in value between 2020-02-01 (-0.4587) and 2020-03-01 (0.0865).
+  - Unexpected jump of 50.0% in value between 2012-01-01 (-0.2533) and 2012-02-01 (-0.38).
+  - Unexpected jump of 163.3% in value between 2011-12-01 (-0.0962) and 2012-01-01 (-0.2533).
+  - Unexpected jump of 78.2% in value between 2011-08-01 (-0.2243) and 2011-09-01 (-0.049).
+  - Unexpected jump of 51.1% in value between 2011-07-01 (-0.4588) and 2011-08-01 (-0.2243).
+  - Unexpected jump of 342.2% in value between 2010-06-01 (-0.0393) and 2010-07-01 (-0.1738).
+  - Unexpected jump of 75.4% in value between 2010-05-01 (-0.16) and 2010-06-01 (-0.0393).
+  - Unexpected jump of 61.3% in value between 2010-04-01 (-0.413) and 2010-05-01 (-0.16).
+  - Unexpected jump of 66.6% in value between 2010-02-01 (-0.2065) and 2010-03-01 (-0.344).
+  - Unexpected jump of 98.7% in value between 2009-12-01 (-0.094) and 2010-01-01 (-0.1868).
+  - Unexpected jump of 7933.3% in value between 2009-11-01 (0.0012) and 2009-12-01 (-0.094).
+  - Unexpected jump of 97.9% in value between 2009-10-01 (0.0562) and 2009-11-01 (0.0012).
+  - Unexpected jump of 64.8% in value between 2009-09-01 (0.1595) and 2009-10-01 (0.0562).
+  - Unexpected jump of 78.5% in value between 2008-09-01 (1.3895) and 2008-10-01 (2.4802).
+  - Unexpected jump of 91.3% in value between 2008-08-01 (0.7262) and 2008-09-01 (1.3895).
+  - Unexpected jump of 54.1% in value between 2008-02-01 (0.6092) and 2008-03-01 (0.9387).
+  - ... and 75 more
+- **wits/WITS_KZ_EXPORTS_BY_PARTNER**
+  - [AGO] Unexpected jump of 38411.5% in value between 2022-12-31 (1.76219) and 2023-12-31 (678.64622).
+  - [ALB] Unexpected jump of 99.6% in value between 2022-12-31 (7311.74692) and 2023-12-31 (32.50046).
+  - [AUT] Unexpected jump of 623.2% in value between 2022-12-31 (1339.14682) and 2023-12-31 (9685.22772).
+  - [AZE] Unexpected jump of 55.7% in value between 2022-12-31 (293327.1878) and 2023-12-31 (456737.1172).
+  - [BGD] Unexpected jump of 224.0% in value between 2022-12-31 (2478.444) and 2023-12-31 (8030.56225).
+  - [BGR] Unexpected jump of 78.1% in value between 2022-12-31 (124432.62778) and 2023-12-31 (27277.76988).
+  - [BHS] Unexpected jump of 1569.1% in value between 2022-12-31 (1.82) and 2023-12-31 (30.37728).
+  - [BIH] Unexpected jump of 3132.8% in value between 2022-12-31 (7.34396) and 2023-12-31 (237.41199).
+  - [BOL] Gap of 1095 days between 2020-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [BOL] Unexpected jump of 972.1% in value between 2020-12-31 (0.27507) and 2023-12-31 (2.949).
+  - [BRA] Unexpected jump of 75.3% in value between 2022-12-31 (84654.10008) and 2023-12-31 (20901.97362).
+  - [CAN] Unexpected jump of 60.8% in value between 2022-12-31 (640424.32676) and 2023-12-31 (250965.06899).
+  - [CHL] Unexpected jump of 83.0% in value between 2022-12-31 (10954.68071) and 2023-12-31 (1862.41773).
+  - [CIV] Unexpected jump of 35500.2% in value between 2022-12-31 (0.23033) and 2023-12-31 (81.99793).
+  - [CMR] Unexpected jump of 4018.4% in value between 2022-12-31 (1.436) and 2023-12-31 (59.1404).
+  - [COL] Unexpected jump of 6608.8% in value between 2022-12-31 (18.17011) and 2023-12-31 (1218.99401).
+  - [CUB] Unexpected jump of 185.2% in value between 2022-12-31 (0.38733) and 2023-12-31 (1.10448).
+  - [CYP] Unexpected jump of 99.9% in value between 2022-12-31 (177902.90103) and 2023-12-31 (243.55447).
+  - [DNK] Unexpected jump of 105.1% in value between 2022-12-31 (36893.35868) and 2023-12-31 (75672.61661).
+  - [DOM] Unexpected jump of 69.6% in value between 2022-12-31 (1746.16188) and 2023-12-31 (531.0875).
   - ... and 10 more
-- **minfin/RESOURCE_PAYMENTS_YTD**
-  - [BONUS_NON_OIL] Unexpected jump of 1257.8% in own-period contribution between 2026-10-01 (-36.566899999999805) and 2026-11-01 (423.3798000000006).
-  - [EXPORT_DUTY_CRUDE] Unexpected jump of 662.1% in own-period contribution between 2026-10-01 (38734.01190000004) and 2026-11-01 (295183.62529999996).
-  - [HISTORICAL_COSTS] Unexpected jump of 323.8% in own-period contribution between 2026-10-01 (587.8153000000002) and 2026-11-01 (2490.983).
-  - [MET_COMMON_MINERALS] Unexpected jump of 1799.2% in own-period contribution between 2026-10-01 (301.83140000000094) and 2026-11-01 (5732.475699999999).
-  - [MET_NON_OIL] Unexpected jump of 8014.9% in own-period contribution between 2026-10-01 (4936.359899999807) and 2026-11-01 (400581.06220000004).
-  - [NON_OIL_SUBSOIL] Unexpected jump of 6970.0% in own-period contribution between 2026-10-01 (5789.439599999925) and 2026-11-01 (409315.19589999993).
-  - [RESOURCE_USE_TOTAL] Unexpected jump of 7132.3% in own-period contribution between 2026-10-01 (5771.399899999844) and 2026-11-01 (417403.8966000001).
-- **minfin/BUDGET_RECEIPTS_BY_CODE_YTD**
-  - [REP.1] Unexpected jump of 147.5% in own-period contribution between 2026-10-01 (1085084.7674000002) and 2026-11-01 (2685093.0364999995).
-  - [REP.105] Unexpected jump of 263.1% in own-period contribution between 2026-10-01 (475901.50430000015) and 2026-11-01 (1728228.4732).
-  - [REP.1051] Unexpected jump of 186.3% in own-period contribution between 2026-10-01 (460429.98139999993) and 2026-11-01 (1318049.6882000007).
-  - [REP.105101] Unexpected jump of 1139.5% in own-period contribution between 2026-10-01 (71814.95330000017) and 2026-11-01 (890180.4840000002).
-  - [REP.105104] Unexpected jump of 401.2% in own-period contribution between 2026-10-01 (11605.166999999987) and 2026-11-01 (58169.47159999999).
-  - [REP.105116] Unexpected jump of 54.2% in own-period contribution between 2026-10-01 (21753.54819999999) and 2026-11-01 (9973.651400000002).
-  - [REP.105278] Unexpected jump of 146.6% in own-period contribution between 2026-10-01 (19.421600000000012) and 2026-11-01 (47.8938).
-  - [REP.105279] Unexpected jump of 110.3% in own-period contribution between 2026-10-01 (773.4438) and 2026-11-01 (1626.8887000000004).
-  - [REP.105282] Unexpected jump of 55.2% in own-period contribution between 2026-10-01 (334.6215999999995) and 2026-11-01 (149.92529999999988).
-  - [REP.105283] Unexpected jump of 280.6% in own-period contribution between 2026-10-01 (3.182000000000002) and 2026-11-01 (12.110599999999991).
-  - [REP.1053] Unexpected jump of 10633.4% in own-period contribution between 2026-10-01 (3734.59580000001) and 2026-11-01 (400848.1431).
-  - [REP.105301] Unexpected jump of 24526.7% in own-period contribution between 2026-10-01 (-0.008600000001024455) and 2026-11-01 (2.10070000000087).
-  - [REP.105305] Unexpected jump of 1257.8% in own-period contribution between 2026-10-01 (-36.566899999999805) and 2026-11-01 (423.3798000000006).
-  - [REP.105306] Unexpected jump of 8014.9% in own-period contribution between 2026-10-01 (4936.359899999807) and 2026-11-01 (400581.06220000004).
-  - [REP.105309] Unexpected jump of 78.9% in own-period contribution between 2026-10-01 (-1165.1885000000002) and 2026-11-01 (-245.6947).
-  - [REP.105431] Unexpected jump of 100.0% in own-period contribution between 2026-10-01 (-0.1297) and 2026-11-01 (0.0).
-  - [REP.105432] Unexpected jump of 102.6% in own-period contribution between 2026-10-01 (8.2492) and 2026-11-01 (-0.21630000000000038).
-  - [REP.106] Unexpected jump of 251.1% in own-period contribution between 2026-10-01 (102938.99800000014) and 2026-11-01 (361373.86620000005).
-  - [REP.1061] Unexpected jump of 277.5% in own-period contribution between 2026-10-01 (93265.43299999996) and 2026-11-01 (352056.1911000002).
-  - [REP.106110] Unexpected jump of 662.1% in own-period contribution between 2026-10-01 (38734.01190000004) and 2026-11-01 (295183.62529999996).
+- **wits/WITS_KZ_IMPORTS_BY_PARTNER**
+  - [AFG] Unexpected jump of 138.1% in value between 2022-12-31 (8892.33045) and 2023-12-31 (21170.07937).
+  - [AGO] Unexpected jump of 98.3% in value between 2022-12-31 (1.09472) and 2023-12-31 (0.01915).
+  - [AIA] Unexpected jump of 169.3% in value between 2022-12-31 (1.27332) and 2023-12-31 (3.42908).
+  - [ARE] Unexpected jump of 316.2% in value between 2022-12-31 (28499.36697) and 2023-12-31 (118610.92015).
+  - [ATF] Gap of 1461 days between 2019-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [ATF] Unexpected jump of 90.1% in value between 2019-12-31 (0.27898) and 2023-12-31 (0.02766).
+  - [ATG] Unexpected jump of 95.9% in value between 2022-12-31 (2.66244) and 2023-12-31 (0.10924).
+  - [AUS] Unexpected jump of 555.1% in value between 2022-12-31 (14045.55581) and 2023-12-31 (92005.84158).
+  - [AUT] Unexpected jump of 224.2% in value between 2022-12-31 (99608.18952) and 2023-12-31 (322913.1636).
+  - [BDI] Unexpected jump of 353582.7% in value between 2022-12-31 (0.01055) and 2023-12-31 (37.31353).
+  - [BEL] Unexpected jump of 68.5% in value between 2022-12-31 (179704.94752) and 2023-12-31 (302843.43115).
+  - [BFA] Unexpected jump of 100.0% in value between 2022-12-31 (53.61783) and 2023-12-31 (0.01421).
+  - [BGD] Unexpected jump of 79.5% in value between 2022-12-31 (49685.17306) and 2023-12-31 (89200.7388).
+  - [BGR] Unexpected jump of 216.1% in value between 2022-12-31 (21463.99653) and 2023-12-31 (67854.47143).
+  - [BHS] Unexpected jump of 25451.8% in value between 2022-12-31 (0.02771) and 2023-12-31 (7.0804).
+  - [BIH] Unexpected jump of 273.9% in value between 2022-12-31 (811.30134) and 2023-12-31 (3033.24351).
+  - [BLZ] Gap of 1461 days between 2019-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [BLZ] Unexpected jump of 87.9% in value between 2019-12-31 (1.0) and 2023-12-31 (0.12121).
+  - [BOL] Unexpected jump of 83.8% in value between 2022-12-31 (1603.52978) and 2023-12-31 (260.2776).
+  - [BRB] Unexpected jump of 874.5% in value between 2022-12-31 (19.88386) and 2023-12-31 (193.76482).
   - ... and 10 more
+- **wits/KZ_TARIFF_AVERAGES**
+  - [MFN_SMPL_AVRG] Gap of 730 days between 2008-12-31 and 2010-12-31 is outside expected range for frequency=annual (350-380d).
+  - [MFN_SMPL_AVRG] Unexpected jump of 56.4% in value between 2008-12-31 (5.51950490619315) and 2010-12-31 (8.63248104268445).
+  - [MFN_WGHTD_AVRG] Gap of 730 days between 2008-12-31 and 2010-12-31 is outside expected range for frequency=annual (350-380d).
+  - [MFN_WGHTD_AVRG] Unexpected jump of 51.0% in value between 2008-12-31 (4.748080082226) and 2010-12-31 (7.16766860435901).
+  - [AHS_SMPL_AVRG] Gap of 730 days between 2008-12-31 and 2010-12-31 is outside expected range for frequency=annual (350-380d).
+  - [AHS_SMPL_AVRG] Unexpected jump of 68.8% in value between 2008-12-31 (4.47834512285481) and 2010-12-31 (7.56072528681301).
+  - [AHS_WGHTD_AVRG] Gap of 730 days between 2008-12-31 and 2010-12-31 is outside expected range for frequency=annual (350-380d).
+  - [AHS_WGHTD_AVRG] Unexpected jump of 98.0% in value between 2008-12-31 (2.22352165489152) and 2010-12-31 (4.40173664562136).
+  - [MFN_SMPL_AVRG] Gap of 1461 days between 2004-12-31 and 2008-12-31 is outside expected range for frequency=annual (350-380d).
+  - [MFN_SMPL_AVRG] Unexpected jump of 95.3% in value between 2004-12-31 (2.82552622360184) and 2008-12-31 (5.51950490619315).
+  - [MFN_WGHTD_AVRG] Gap of 1461 days between 2004-12-31 and 2008-12-31 is outside expected range for frequency=annual (350-380d).
+  - [MFN_WGHTD_AVRG] Unexpected jump of 148.5% in value between 2004-12-31 (1.91051236537065) and 2008-12-31 (4.748080082226).
+  - [AHS_SMPL_AVRG] Gap of 1461 days between 2004-12-31 and 2008-12-31 is outside expected range for frequency=annual (350-380d).
+  - [AHS_SMPL_AVRG] Unexpected jump of 85.3% in value between 2004-12-31 (2.41720651193124) and 2008-12-31 (4.47834512285481).
+  - [AHS_WGHTD_AVRG] Gap of 1461 days between 2004-12-31 and 2008-12-31 is outside expected range for frequency=annual (350-380d).
+  - [MFN_SMPL_AVRG] Gap of 2922 days between 1996-12-31 and 2004-12-31 is outside expected range for frequency=annual (350-380d).
+  - [MFN_SMPL_AVRG] Unexpected jump of 70.1% in value between 1996-12-31 (9.45350118809639) and 2004-12-31 (2.82552622360184).
+- **wits/KZ_TARIFF_APPLIED_BY_PARTNER**
+  - [AGO] Unexpected jump of 77.2% in value between 2022-12-31 (5.64329230537017) and 2023-12-31 (10.0).
+  - [AND] Unexpected jump of 54.1% in value between 2022-12-31 (8.77875337158282) and 2023-12-31 (4.02757603327433).
+  - [ATG] Unexpected jump of 52.6% in value between 2022-12-31 (9.14558347533731) and 2023-12-31 (4.33333349227905).
+  - [BDI] Unexpected jump of 100.0% in value between 2022-12-31 (5.89226102828979) and 2023-12-31 (0.0).
+  - [BFA] Unexpected jump of 100.0% in value between 2022-12-31 (5.12744998931885) and 2023-12-31 (0.0).
+  - [BHS] Unexpected jump of 208.6% in value between 2022-12-31 (4.37675046920776) and 2023-12-31 (13.5077884197235).
+  - [BLZ] Gap of 1461 days between 2019-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [BLZ] Unexpected jump of 100.0% in value between 2019-12-31 (7.0) and 2023-12-31 (0.0).
+  - [BRB] Unexpected jump of 52.4% in value between 2022-12-31 (7.25372791290283) and 2023-12-31 (11.0528113047282).
+  - [BTN] Gap of 2922 days between 2015-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [BTN] Unexpected jump of 100.0% in value between 2015-12-31 (7.14285707473755) and 2023-12-31 (0.0).
+  - [CAF] Gap of 1461 days between 2019-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CAF] Unexpected jump of 96.7% in value between 2019-12-31 (15.0) and 2023-12-31 (0.5).
+  - [CCK] Gap of 1461 days between 2019-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [CCK] Unexpected jump of 173.5% in value between 2019-12-31 (2.92500001192093) and 2023-12-31 (8.0).
+  - [CIV] Unexpected jump of 89.5% in value between 2022-12-31 (2.5153274834156) and 2023-12-31 (4.76539928262884).
+  - [CMR] Unexpected jump of 73.3% in value between 2022-12-31 (5.47183520453317) and 2023-12-31 (1.45833333333333).
+  - [COK] Gap of 3287 days between 2014-12-31 and 2023-12-31 is outside expected range for frequency=annual (350-380d).
+  - [COM] Unexpected jump of 100.0% in value between 2022-12-31 (0.548387110233307) and 2023-12-31 (0.0).
+  - [CPV] Unexpected jump of 90.7% in value between 2022-12-31 (8.64923620223999) and 2023-12-31 (0.806451618671417).
+  - ... and 10 more
+- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY**
+  - [B] Unexpected jump of 328.8% in value between 2026-04-01 (-679.07276) and 2026-07-01 (1553.6456799999999).
+  - [B.COAL] Unexpected jump of 127.5% in value between 2026-04-01 (22.02363) and 2026-07-01 (50.10693).
+  - [B.MINING_SUPPORT] Unexpected jump of 402.8% in value between 2026-04-01 (26.05138) and 2026-07-01 (130.99016).
+  - [B.OIL_GAS] Unexpected jump of 137.6% in value between 2026-04-01 (-1539.0925) and 2026-07-01 (579.4450099999999).
+  - [B.OTHER_MINING] Unexpected jump of 141.5% in value between 2026-04-01 (9.356) and 2026-07-01 (22.59925).
+  - [C] Unexpected jump of 89.4% in value between 2026-04-01 (855.33856) and 2026-07-01 (1619.69238).
+  - [C.ELECTRICAL] Unexpected jump of 127.1% in value between 2026-04-01 (1.15493) and 2026-07-01 (2.62256).
+  - [C.ELECTRONICS] Unexpected jump of 160.6% in value between 2026-04-01 (9.72838) and 2026-07-01 (25.34826).
+  - [C.METALS] Unexpected jump of 979.6% in value between 2026-04-01 (-62.03663) and 2026-07-01 (545.6682900000001).
+  - [C.OTHER_MANUFACTURING] Unexpected jump of 692.1% in value between 2026-04-01 (-5.0317) and 2026-07-01 (29.79468).
+  - [C.REFINING] Unexpected jump of 473.6% in value between 2026-04-01 (-11.29332) and 2026-07-01 (42.19621).
+  - [C.TRANSPORT_EQUIPMENT] Unexpected jump of 122.2% in value between 2026-04-01 (-30.60085) and 2026-07-01 (6.7990699999999995).
+  - [C.WOOD_PAPER] Unexpected jump of 59.7% in value between 2026-04-01 (2.49957) and 2026-07-01 (3.99157).
+  - [D] Unexpected jump of 219.2% in value between 2026-04-01 (84.34165) and 2026-07-01 (269.26057000000003).
+  - [E] Unexpected jump of 905.1% in value between 2026-04-01 (-0.65141) and 2026-07-01 (5.24455).
+  - [F] Unexpected jump of 66.7% in value between 2026-04-01 (826.30419) and 2026-07-01 (274.99086).
+  - [G] Unexpected jump of 52.2% in value between 2026-04-01 (814.24478) and 2026-07-01 (1239.5365100000001).
+  - [G.OTHER] Unexpected jump of 52.3% in value between 2026-04-01 (811.26309) and 2026-07-01 (1235.2953200000002).
+  - [H] Unexpected jump of 158.5% in value between 2026-04-01 (228.51038) and 2026-07-01 (-133.76595).
+  - [H.AIR] Unexpected jump of 461.1% in value between 2026-04-01 (-0.60913) and 2026-07-01 (2.1993).
+  - ... and 10 more
+- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY**
+  - [AFG] Unexpected jump of 400.0% in value between 2026-04-01 (0.003) and 2026-07-01 (0.015).
+  - [ARE] Unexpected jump of 242.1% in value between 2026-04-01 (107.20469) and 2026-07-01 (366.78303).
+  - [ARG] Gap of 4748 days between 2013-07-01 and 2026-07-01 is outside expected range for frequency=quarterly (80-100d).
+  - [ARG] Unexpected jump of 978.2% in value between 2013-07-01 (0.00238) and 2026-07-01 (0.02566).
+  - [ARM] Unexpected jump of 4082.4% in value between 2026-04-01 (-0.17533) and 2026-07-01 (6.9824).
+  - [AUT] Unexpected jump of 87.5% in value between 2026-04-01 (21.75434) and 2026-07-01 (40.78087).
+  - [AZE] Unexpected jump of 730.3% in value between 2026-04-01 (0.32961) and 2026-07-01 (2.73672).
+  - [BEL] Unexpected jump of 52.7% in value between 2026-04-01 (250.28534) and 2026-07-01 (118.3577).
+  - [BGR] Unexpected jump of 68.5% in value between 2026-04-01 (6.2082) and 2026-07-01 (1.95729).
+  - [BHR] Unexpected jump of 80.3% in value between 2026-04-01 (0.45646) and 2026-07-01 (0.82294).
+  - [BHS] Unexpected jump of 66.7% in value between 2026-04-01 (0.0003) and 2026-07-01 (0.0001).
+  - [BLR] Unexpected jump of 72.0% in value between 2026-04-01 (3.89223) and 2026-07-01 (6.69465).
+  - [BMU] Unexpected jump of 131.7% in value between 2026-04-01 (13.10065) and 2026-07-01 (30.35962).
+  - [CAN] Unexpected jump of 62.6% in value between 2026-04-01 (19.13325) and 2026-07-01 (31.11014).
+  - [CHE] Unexpected jump of 284.3% in value between 2026-04-01 (-257.891601) and 2026-07-01 (475.30359).
+  - [CRI] Unexpected jump of 83.3% in value between 2026-04-01 (0.24563) and 2026-07-01 (0.041).
+  - [CUW] Unexpected jump of 90.4% in value between 2026-04-01 (1.60678) and 2026-07-01 (3.05913).
+  - [CYP] Unexpected jump of 132.3% in value between 2026-04-01 (343.98001) and 2026-07-01 (-111.05504).
+  - [CZE] Unexpected jump of 95.9% in value between 2026-04-01 (6.78613) and 2026-07-01 (13.29238).
+  - [ESP] Unexpected jump of 589.0% in value between 2026-04-01 (-3.44531) and 2026-07-01 (16.84857).
+  - ... and 10 more
+- **nbk/FDI_GROSS_INFLOW_MINING**
+  - Unexpected jump of 328.8% in value between 2026-04-01 (-679.07276) and 2026-07-01 (1553.6456799999999).
+  - Unexpected jump of 145.7% in value between 2026-01-01 (1486.3653299999999) and 2026-04-01 (-679.07276).
+- **nbk/FDI_GROSS_INFLOW_OIL_GAS**
+  - Unexpected jump of 137.6% in value between 2026-04-01 (-1539.0925) and 2026-07-01 (579.4450099999999).
+  - Unexpected jump of 230.4% in value between 2026-01-01 (1180.4156) and 2026-04-01 (-1539.0925).
 
 ## Per-dataset results
 
@@ -688,74 +701,27 @@ EXCHANGE_RATES_OFFICIAL_MONTHLY (18), KASE_INDICES (12), NBK_OPEN_POSITION (11),
 - **nbk/OFC_CLAIMS_ON_NONRESIDENTS** — fetch+validate+process: ok (downloaded=16, processed=16)
 - **nbk/OFC_LIABILITIES_TO_NONRESIDENTS** — fetch+validate+process: ok (downloaded=16, processed=16)
 - **nbk/OFC_CLAIMS_ON_BANKING_SYSTEM** — fetch+validate+process: ok (downloaded=16, processed=16)
-- **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_CENTRAL_BANK** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_BANKS** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_OTHER_SECTORS** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_GOV_GUARANTEED** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_LOANS** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_TRADE_CREDITS** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_SDR** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
-- **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/NBK_XLSX_ED_ANALYTIC
-WHAT CHANGED: no sheet '2. аналитическое представление' in https://nationalbank.kz/file/download/143573 (sheets: ['Метаданные', 'Содержание', '1. стандартное представление', '2. параметры', '3. согласование', '4. чистый внешний долг', '5. показатели ВД'])
-ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
+- **nbk/EXTERNAL_DEBT_GENERAL_GOVERNMENT** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/EXTERNAL_DEBT_CENTRAL_BANK** — fetch+validate+process: ok (downloaded=51, processed=51, warnings=3)
+- **nbk/EXTERNAL_DEBT_BANKS** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/EXTERNAL_DEBT_OTHER_SECTORS** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/EXTERNAL_DEBT_EX_INTERCOMPANY** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/EXTERNAL_DEBT_PUBLIC_SECTOR** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/EXTERNAL_DEBT_STATE_CONTROLLED_GUARANTEED** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/EXTERNAL_DEBT_PRIVATE_SECTOR** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/EXTERNAL_DEBT_GOV_GUARANTEED** — fetch+validate+process: ok (downloaded=51, processed=51)
+- **nbk/EXTERNAL_DEBT_LOANS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_DEBT_SECURITIES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_TRADE_CREDITS** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_CURRENCY_DEPOSITS** — fetch+validate+process: ok (downloaded=51, processed=51, warnings=1)
+- **nbk/EXTERNAL_DEBT_SDR** — fetch+validate+process: ok (downloaded=51, processed=51, warnings=1)
+- **nbk/EXTERNAL_DEBT_OTHER_LIABILITIES** — fetch: error (downloaded=0, processed=0)
+  - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
+- **nbk/EXTERNAL_DEBT_DUE_WITHIN_YEAR** — fetch+validate+process: ok (downloaded=50, processed=50)
 - **nbk/RESERVES_AND_NATIONAL_FUND** — fetch+validate+process: ok (downloaded=87, processed=87)
 - **nbk/RESERVES_AND_NF_IMPORT_COVER** — fetch+validate+process: ok (downloaded=87, processed=87)
 - **nbk/RESERVES_AND_NF_GDP_SHARE** — fetch+validate+process: ok (downloaded=87, processed=87)
@@ -994,7 +960,7 @@ ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
 - **fred/USD_BROAD_INDEX** — fetch+validate+process: ok (downloaded=251, processed=251)
 - **fred/USD_EME_INDEX** — fetch+validate+process: ok (downloaded=251, processed=251)
 - **fred/US_BAA_SPREAD** — fetch+validate+process: ok (downloaded=491, processed=491, warnings=1)
-- **fred/US_NFCI** — fetch+validate+process: ok (downloaded=671, processed=671, warnings=104)
+- **fred/US_NFCI** — fetch+validate+process: ok (downloaded=671, processed=671, warnings=105)
 - **eec/BY_CPI_YOY** — fetch+validate+process: ok (downloaded=263, processed=263)
 - **eec/KG_CPI_YOY** — fetch+validate+process: ok (downloaded=263, processed=263)
 - **imf/CN_CPI_YOY** — fetch+validate+process: ok (downloaded=394, processed=394, warnings=82)
@@ -1161,14 +1127,10 @@ ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
 - **eia/EIA_STEO_KZ_LIQUIDS** — fetch+validate+process: ok (downloaded=72, processed=72)
 - **bns/KZ_EXPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=1169, processed=1169, warnings=31)
 - **bns/KZ_IMPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=1169, processed=1169, warnings=31)
-- **wits/WITS_KZ_EXPORTS_BY_PARTNER** — fetch: error (downloaded=0, processed=0)
-  - ERROR: HTTPSConnectionPool(host='wits.worldbank.org', port=443): Read timed out. (read timeout=120)
-- **wits/WITS_KZ_IMPORTS_BY_PARTNER** — fetch: error (downloaded=0, processed=0)
-  - ERROR: wits.worldbank.org not asked again in this run: it failed earlier (ReadTimeout)
-- **wits/KZ_TARIFF_AVERAGES** — fetch: error (downloaded=0, processed=0)
-  - ERROR: wits.worldbank.org not asked again in this run: it failed earlier (ReadTimeout)
-- **wits/KZ_TARIFF_APPLIED_BY_PARTNER** — fetch: error (downloaded=0, processed=0)
-  - ERROR: wits.worldbank.org not asked again in this run: it failed earlier (ReadTimeout)
+- **wits/WITS_KZ_EXPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=3331, processed=3331, warnings=31)
+- **wits/WITS_KZ_IMPORTS_BY_PARTNER** — fetch+validate+process: ok (downloaded=4621, processed=4621, warnings=31)
+- **wits/KZ_TARIFF_AVERAGES** — fetch+validate+process: ok (downloaded=65, processed=65, warnings=17)
+- **wits/KZ_TARIFF_APPLIED_BY_PARTNER** — fetch+validate+process: ok (downloaded=2758, processed=2758, warnings=31)
 - **wb/WDI_GDP_USD** — fetch+validate+process: ok (downloaded=11764, processed=11764, warnings=32)
 - **wb/WDI_GDP_CONST_USD** — fetch+validate+process: ok (downloaded=11533, processed=11533, warnings=23)
 - **wb/WDI_POPULATION** — fetch+validate+process: ok (downloaded=14292, processed=14292, warnings=1)
@@ -1273,22 +1235,14 @@ ACTION REQUIRED: update NBK_XLSX_FILES in scripts/fetchers/nbk.py
 - **bns/CPI_WEIGHTS** — fetch+validate+process: ok (downloaded=236, processed=236, warnings=24)
 - **derived/CPI_WEIGHTS_ESTIMATED** — fetch+validate+process: ok (downloaded=85, processed=85, warnings=5)
 - **derived/GVA_VOLUME_INDEX_BY_SECTION_DISCRETE** — fetch+validate+process: ok (downloaded=1729, processed=1729, warnings=31)
-- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3936, processed=3936, warnings=3)
+- **krem/TARIFF_DECISIONS** — fetch+validate+process: ok (downloaded=3936, processed=3936, warnings=1)
 - **derived/TARIFF_CHANGE_MONTHS** — fetch+validate+process: ok (downloaded=311, processed=311, warnings=31)
 - **cisstat/CIS_GDP_VOLUME_INDEX** — fetch+validate+process: ok (downloaded=377, processed=377, warnings=2)
 - **cisstat/CIS_CPI** — fetch+validate+process: ok (downloaded=2789, processed=2789, warnings=32)
 - **cisstat/CIS_POPULATION** — fetch+validate+process: ok (downloaded=2818, processed=2818, warnings=13)
 - **cisstat/CIS_MIGRATION** — fetch+validate+process: ok (downloaded=3009, processed=3009, warnings=32)
-- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/FDI_GROSS_INFLOW_BY_INDUSTRY (site fallback)
-WHAT CHANGED: 29 of 4364 shared points differ, first (('2026-01-01', 'F'), 278.10305, 278.23205)
-EXPECTED: the site equal to the stored API dataset on every shared point
-ACTION REQUIRED: compare the site with the API before extending the dataset
-- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY** — fetch: structural_change (downloaded=0, processed=0)
-  - ERROR: STRUCTURAL CHANGE DETECTED in nbk/FDI_GROSS_INFLOW_BY_COUNTRY (site fallback)
-WHAT CHANGED: 24 of 6929 shared points differ, first (('2026-01-01', 'AUS'), 5.79289, 5.921889999999999)
-EXPECTED: the site equal to the stored API dataset on every shared point
-ACTION REQUIRED: compare the site with the API before extending the dataset
+- **nbk/FDI_GROSS_INFLOW_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=4769, processed=4769, warnings=31)
+- **nbk/FDI_GROSS_INFLOW_BY_COUNTRY** — fetch+validate+process: ok (downloaded=7017, processed=7017, warnings=31)
 - **nbk/LOANS_ISSUED_BY_INDUSTRY** — fetch+validate+process: ok (downloaded=564, processed=564, warnings=31)
 - **nbk/LOANS_ISSUED_BY_PURPOSE** — fetch: error (downloaded=0, processed=0)
   - ERROR: data.nationalbank.kz unreachable at the start of the run (preflight probe failed; not requested)
@@ -1396,8 +1350,8 @@ ACTION REQUIRED: compare the site with the API before extending the dataset
 - **bns/GVA_MINING_OIL_GDP_SHARE** — derive+validate+process: ok (downloaded=0, processed=16)
 - **bns/GVA_MINING_OIL_VOLUME_INDEX** — derive+validate+process: ok (downloaded=0, processed=16)
 - **bns/GVA_MINING_OIL_06** — derive+validate+process: ok (downloaded=0, processed=13)
-- **nbk/FDI_GROSS_INFLOW_MINING** — derive+validate+process: ok (downloaded=0, processed=86, warnings=33)
-- **nbk/FDI_GROSS_INFLOW_OIL_GAS** — derive+validate+process: ok (downloaded=0, processed=86, warnings=37)
+- **nbk/FDI_GROSS_INFLOW_MINING** — derive+validate+process: ok (downloaded=0, processed=87, warnings=34)
+- **nbk/FDI_GROSS_INFLOW_OIL_GAS** — derive+validate+process: ok (downloaded=0, processed=87, warnings=38)
 - **bns/FUEL_PRICE_AI92** — derive+validate+process: ok (downloaded=0, processed=191)
 - **bns/FUEL_PRICE_AI95** — derive+validate+process: ok (downloaded=0, processed=191)
 - **bns/FUEL_PRICE_DIESEL_SUMMER** — derive+validate+process: ok (downloaded=0, processed=155)

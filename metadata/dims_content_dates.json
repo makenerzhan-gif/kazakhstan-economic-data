@@ -268,12 +268,12 @@
   "sha": "0d0a43d4a0030ef9"
  },
  "FDI_GROSS_INFLOW_BY_COUNTRY": {
-  "changed": "2026-12-03",
-  "sha": "2976ed8762a2a5d0"
+  "changed": "2026-12-30",
+  "sha": "70770444ab41d168"
  },
  "FDI_GROSS_INFLOW_BY_INDUSTRY": {
-  "changed": "2026-12-03",
-  "sha": "2efc4d51561999a4"
+  "changed": "2026-12-30",
+  "sha": "cf8491b269b77613"
  },
  "FINANCIAL_SECTOR_SURVEY": {
   "changed": "2026-12-03",

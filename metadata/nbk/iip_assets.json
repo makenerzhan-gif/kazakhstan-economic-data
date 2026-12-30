@@ -9,7 +9,7 @@
   "unit": "million USD",
   "currency": "",
   "geography": "Kazakhstan (national)",
-  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept; added 2026-10-01, revised 2026-04-01, 2026-07-01 from NBK's file «Международная инвестиционная позиция …», line 2 (equal to the API on every earlier shared date, checked in this run); the API's figures replace them when it answers again.",
+  "methodology": "The API did not answer (HostUnreachable): the stored API series is kept; added no date from NBK's file «Международная инвестиционная позиция …», line 2 (equal to the API on every earlier shared date, checked in this run); the API's figures replace them when it answers again.",
   "publication_date": null,
   "last_update_date": "2026-12-30",
   "download_date": "2026-12-30",
@@ -17,5 +17,5 @@
   "period_end": "2026-10-01",
   "next_update_date": null,
   "transformation": "level",
-  "revision_status": "revised"
+  "revision_status": "original"
 }

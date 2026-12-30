@@ -1,1 +1,3 @@
 {"indicator_id": "EXTERNAL_DEBT_PUBLIC_SECTOR", "period": "2026-04-01", "old_value": 44671.512272, "new_value": 44689.239281, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "EXTERNAL_DEBT_PUBLIC_SECTOR", "period": "2026-04-01", "old_value": 44689.239281, "new_value": 44735.8264605553, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "EXTERNAL_DEBT_PUBLIC_SECTOR", "period": "2026-07-01", "old_value": 47947.215366, "new_value": 47993.80232646019, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
