@@ -442,17 +442,19 @@ def _sheet(grids: dict[str, list[list]], prefix: str) -> list[list]:
     return grids[name]
 
 
-def _nonzero(values: dict) -> dict:
-    return {k: v for k, v in values.items() if v != 0}
+def _nonzero(values: dict, ds_id: str) -> dict:
+    """The API omits zeros; a zero is kept where the store has the point, so a figure revised to zero is not missed."""
+    stored = {(r["date"], r["item_code"]) for r in dims.load_processed(ds_id)}
+    return {k: v for k, v in values.items() if v != 0 or k in stored}
 
 
 def _fdi_industry() -> tuple[dict, str]:
-    return _nonzero(parse_fdi_industry(_sheet(_fdi_file(), "Лист 1"))), FDI_PAGE
+    return _nonzero(parse_fdi_industry(_sheet(_fdi_file(), "Лист 1")), "FDI_GROSS_INFLOW_BY_INDUSTRY"), FDI_PAGE
 
 
 def _fdi_country() -> tuple[dict, str]:
     names = {r["item_name"].strip().lower(): r["item_code"] for r in dims.load_processed("FDI_GROSS_INFLOW_BY_COUNTRY")}
-    return _nonzero(parse_fdi_country(_sheet(_fdi_file(), "Лист 2"), names)), FDI_PAGE
+    return _nonzero(parse_fdi_country(_sheet(_fdi_file(), "Лист 2"), names), "FDI_GROSS_INFLOW_BY_COUNTRY"), FDI_PAGE
 
 
 # dataset id -> (reader returning ({(date, item): value}, url), tolerance, decimals the API publishes or None, description)
@@ -553,34 +555,48 @@ SOURCES = {
 # ------------------------------------------------------------------------------------------------------------- merge
 # Sources that carry one date and check themselves: a new date may be added with no point shared with the store.
 SELF_CHECKED = {"EXTERNAL_DEBT_SERVICE_SCHEDULE"}
+# Datasets NBK revises with each release: dataset id -> how many of the latest stored dates the site's file may revise.
+# The release of 2026-12-30 (Q3 2026) changed 29 industry and 24 country points, all of 2026 Q1-Q2; the balance of
+# payments of the same day was revised back to 2025 Q1. Every earlier point must still be equal.
+REVISABLE = {"FDI_GROSS_INFLOW_BY_INDUSTRY": 8, "FDI_GROSS_INFLOW_BY_COUNTRY": 8}
 
 
 def extend_dims(ds_id: str, stored: list[dict], site_values: dict[tuple[str, str], float], tolerance: float,
-                ndigits: int | None = None) -> tuple[list[dict], list[str]]:
-    """Stored national records plus the site's dates after the last stored date. Every shared (date, item) must agree
-    within `tolerance`; an item the store has never had is not added (no name, and possibly a different concept)."""
+                ndigits: int | None = None) -> tuple[list[dict], list[str], list[str]]:
+    """(records, dates added, dates revised): stored national records plus the site's dates after the last stored date.
+    Every shared (date, item) must agree within `tolerance`, except on the latest dates of a REVISABLE dataset, where the
+    site's figure replaces the stored one; an item the store has never had is not added (no name, and possibly a
+    different concept)."""
     if not stored:
         raise validation.StructuralChangeError(f"nbk/{ds_id}: no stored dataset to extend")
     if ndigits is not None:
         site_values = {k: round(v, ndigits) for k, v in site_values.items()}
     own = {(r["date"], r["item_code"]): float(r["value"]) for r in stored if (r.get("region") or dims.NATIONAL) == dims.NATIONAL}
     shared = sorted(set(own) & set(site_values))
-    differ = [(k, own[k], site_values[k]) for k in shared if abs(own[k] - site_values[k]) > tolerance]
+    recent = set(sorted({d for d, _ in own})[-REVISABLE[ds_id]:]) if ds_id in REVISABLE else set()
+    changed = [k for k in shared if abs(own[k] - site_values[k]) > tolerance]
+    differ = [(k, own[k], site_values[k]) for k in changed if k[0] not in recent]
     if (not shared and ds_id not in SELF_CHECKED) or differ:
         raise validation.StructuralChangeError("\n".join([
             f"STRUCTURAL CHANGE DETECTED in nbk/{ds_id} (site fallback)",
             f"WHAT CHANGED: {len(differ)} of {len(shared)} shared points differ" + (f", first {differ[0]}" if differ else ""),
-            "EXPECTED: the site equal to the stored API dataset on every shared point",
+            "EXPECTED: the site equal to the stored API dataset on every shared point"
+            + (f" before the latest {REVISABLE[ds_id]} dates" if ds_id in REVISABLE else ""),
             "ACTION REQUIRED: compare the site with the API before extending the dataset"]))
     names = {}
     for r in sorted(stored, key=lambda r: r["date"]):
         names[r["item_code"]] = r["item_name"]
     last = max(r["date"] for r in stored)
     added = sorted((d, item) for d, item in site_values if d > last and item in names)
+    appeared = sorted((d, item) for d, item in site_values if d in recent and item in names and (d, item) not in own)
     records = [{k: (float(v) if k == "value" else v) for k, v in r.items() if k != "transformation"} for r in stored]
+    revised = {k: site_values[k] for k in changed}
+    for r in records:
+        if (r.get("region") or dims.NATIONAL) == dims.NATIONAL and (r["date"], r["item_code"]) in revised:
+            r["value"] = revised[(r["date"], r["item_code"])]
     records += [{"date": d, "region": dims.NATIONAL, "item_code": item, "item_name": names[item], "value": site_values[(d, item)]}
-                for d, item in added]
-    return records, sorted({d for d, _ in added})
+                for d, item in appeared + added]
+    return records, sorted({d for d, _ in added}), sorted({d for d, _ in [*revised, *appeared]})
 
 
 def has_fallback(ds_id: str) -> bool:
@@ -590,10 +606,12 @@ def has_fallback(ds_id: str) -> bool:
 def fallback(ds: dict, exc: Exception) -> tuple[list[dict], dict]:
     reader, tolerance, ndigits, what = SOURCES[ds["id"]]
     values, url = reader()
-    records, added = extend_dims(ds["id"], dims.load_processed(ds["id"]), values, tolerance, ndigits)
+    records, added, revised = extend_dims(ds["id"], dims.load_processed(ds["id"]), values, tolerance, ndigits)
     return records, {
         "frequency": ds["frequency"], "source_url": url, "dataset_id": f"site fallback for formId={ds.get('form_id', '')}",
-        "note": f"{ds.get('note', '')} The API did not answer ({type(exc).__name__}) on {date.today().isoformat()}: the stored "
-                f"dataset is kept and {', '.join(added) or 'no date'} added from {what} (equal to the API on every shared point, "
-                "checked in this run); the API's figures replace them when it answers again.".strip(),
+        "note": (f"{ds.get('note', '')} The API did not answer ({type(exc).__name__}) on {date.today().isoformat()}: the stored "
+                f"dataset is kept and {', '.join(added) or 'no date'} added"
+                + (f", {', '.join(revised)} revised" if revised else "")
+                + f" from {what} (equal to the API on every {'earlier ' if revised else ''}shared point, "
+                "checked in this run); the API's figures replace them when it answers again.").strip(),
     }

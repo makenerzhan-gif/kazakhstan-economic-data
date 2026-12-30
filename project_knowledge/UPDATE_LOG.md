@@ -1380,3 +1380,19 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
 - Nothing is added today: NBK's page still ends at 1 July 2026 (only the preliminary estimate of 1 October is
   posted, and it is not read). The final figures for 1 October usually come in early January; if the API is still
   down then, the dataset takes them from the site.
+
+## 2026-12-30 — external debt and gross FDI fallbacks after NBK's release for Q3 2026 (user: «Да»)
+
+- **What broke in the scheduled run 146.** NBK published external debt on 1 October and FDI for Q3. The debt file no
+  longer has the sheet «2. аналитическое представление» (17 series failed), and the FDI file revised 29 of 4 364
+  industry and 24 of 6 929 country points, all of 2026 Q1-Q2, which the fallback refused (2 datasets).
+- **External debt, nine series** are now lines, or sums of lines, of the sheet «1. стандартное представление»
+  (`ED_SUMS`): equal to the dropped sheet on all 50 quarters 2014-04..2026-07 of the file downloaded 2026-11-26, which
+  had both. **Three** (PUBLIC_SECTOR, STATE_CONTROLLED, PRIVATE_SECTOR) come from the file of the public sector's debt in
+  the extended definition: equal on 46 of 48 quarters, the other two (2026-04, 2026-07) revised by this release.
+- **EXTERNAL_DEBT_DUE_WITHIN_YEAR** comes from the sheet «2. КВД» of the debt-by-remaining-maturity file. It carries one
+  date, still 2026-07-01; the reader checks that the parts add up to the total before a new date is added.
+- **No source: EXTERNAL_DEBT_LOANS, _DEBT_SECURITIES, _TRADE_CREDITS, _OTHER_LIABILITIES.** They include intercompany debt
+  by instrument, and the site prints it undivided (82 529 mln USD on 1 October 2026). Without it loans would read about
+  80 bn lower. They stay at 2026-07-01, before the revision, until the API answers.
+- **Gross FDI** may now be revised in its latest 8 quarters (`REVISABLE`); every earlier point must still be equal.

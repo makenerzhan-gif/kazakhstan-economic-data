@@ -1,6 +1,7 @@
 """Site fallbacks for NBK scalar series from NBK's statistical xlsx files (scripts/fetchers/nbk_scalar_fallback.py),
 used by update_nbk when the open-data API does not answer."""
 import sys
+from datetime import datetime
 from pathlib import Path
 
 import pytest
@@ -172,3 +173,37 @@ def test_an_ended_series_is_kept_quietly_while_the_api_is_down(monkeypatch):
         raise ValueError("the form changed")
     with pytest.raises(ValueError):
         update_nbk._fetch("NPL_RATIO", changed)                                   # only an outage is passed over
+
+
+HEAD = [None, "Код строки", "Состояние на 01.10.2025", "Состояние на 01.01.2026", "Состояние на 01.04.2026", "Состояние на 01.07.2026"]
+
+
+def test_external_debt_rows_are_sums_of_the_lines_of_the_standard_presentation():
+    rows = [HEAD, ["Внешний долг", "1=2+3=\n4+18", 100.0, 101.0, 102.0, 103.0], ["межфирменная", "65=66+67", 40.0, 41.0, 42.0, 43.0]]
+    assert fb.sum_lines(rows, (1, -65)) == {"2025-10-01": 60.0, "2026-01-01": 60.0, "2026-04-01": 60.0, "2026-07-01": 60.0}
+    assert fb.sum_lines(rows, (1, 69)) == {}                               # a line not found: nothing, not a smaller sum
+
+
+def _maturity_sheet(total):
+    return [["Краткосрочный внешний долг"], ["млн. долл. США"], [None, datetime(2026, 10, 1)],
+            ["ВСЕГО краткосрочный внешний долг (по сроку)", total], ["Краткосрочный долг по первоначальному сроку2", 60.0],
+            ["Долгосрочный долг, подлежащий погашению в течение года и менее", 40.0],
+            ["Органы государственного управления", 10.0], ["Краткосрочный долг по первоначальному сроку", 1.0],
+            ["Центральный Банк", 5.0], ["Банки", 25.0], ["Другие сектора", 30.0], ["Прямые инвестиции: межфирменная", 30.0],
+            ["Всего краткосрочный внешний долг, включая вознаграждение", 140.0]]
+
+
+def test_debt_due_within_a_year_is_one_date_that_must_add_up():
+    site = fb.parse_due_within_year(_maturity_sheet(100.0))
+    assert site == {"2026-10-01": 100.0}
+    with pytest.raises(validation.StructuralChangeError):
+        fb.parse_due_within_year(_maturity_sheet(104.0))
+    _, added, _ = fb.merge_release("EXTERNAL_DEBT_DUE_WITHIN_YEAR", STORED, site, 0.01)
+    assert added == ["2026-10-01"]
+    with pytest.raises(validation.StructuralChangeError):                  # any other series needs shared dates
+        fb.merge_release("EXTERNAL_DEBT_BANKS", STORED, site, 0.01)
+
+
+def test_debt_by_instrument_has_no_site_source():
+    """The site prints intercompany debt undivided, so these four would lose about 86 bn USD of it."""
+    assert not any(fb.has_fallback(f"EXTERNAL_DEBT_{k}") for k in ("LOANS", "DEBT_SECURITIES", "TRADE_CREDITS", "OTHER_LIABILITIES"))
