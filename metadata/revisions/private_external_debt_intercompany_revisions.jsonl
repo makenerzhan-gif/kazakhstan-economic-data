@@ -7,3 +7,5 @@
 {"indicator_id": "PRIVATE_EXTERNAL_DEBT_INTERCOMPANY", "period": "2025-10-01", "old_value": 88536.660519, "new_value": 88559.1640625, "detected_date": "2026-10-06", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "PRIVATE_EXTERNAL_DEBT_INTERCOMPANY", "period": "2026-01-01", "old_value": 89714.343475, "new_value": 89736.1953125, "detected_date": "2026-10-06", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "PRIVATE_EXTERNAL_DEBT_INTERCOMPANY", "period": "2026-04-01", "old_value": 87189.52287, "new_value": 86489.6171875, "detected_date": "2026-10-06", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "PRIVATE_EXTERNAL_DEBT_INTERCOMPANY", "period": "2026-04-01", "old_value": 86489.6171875, "new_value": 86493.33661, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "PRIVATE_EXTERNAL_DEBT_INTERCOMPANY", "period": "2026-07-01", "old_value": 86014.953125, "new_value": 85372.84969000002, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

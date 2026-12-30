@@ -7,3 +7,5 @@
 {"indicator_id": "FINANCIAL_ACCOUNT_BALANCE", "period": "2025-07-01", "old_value": -910.699381, "new_value": -909.521501, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "FINANCIAL_ACCOUNT_BALANCE", "period": "2025-10-01", "old_value": -2052.720089, "new_value": -3313.188989, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "FINANCIAL_ACCOUNT_BALANCE", "period": "2026-01-01", "old_value": 758.500412, "new_value": 1583.191703, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "FINANCIAL_ACCOUNT_BALANCE", "period": "2026-01-01", "old_value": 1583.191703, "new_value": 1135.7121855607456, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "FINANCIAL_ACCOUNT_BALANCE", "period": "2026-04-01", "old_value": 3843.320169, "new_value": 3990.9434431624773, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

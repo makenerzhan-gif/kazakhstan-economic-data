@@ -9,3 +9,9 @@
 {"indicator_id": "BOP_GOODS_BALANCE", "period": "2025-04-01", "old_value": 2751.965382, "new_value": 3121.213096, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "BOP_GOODS_BALANCE", "period": "2025-10-01", "old_value": 329.801885, "new_value": -314.65411, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "BOP_GOODS_BALANCE", "period": "2026-01-01", "old_value": 4068.863836, "new_value": 4883.924663, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "BOP_GOODS_BALANCE", "period": "2025-01-01", "old_value": 4569.833797, "new_value": 4688.231927579962, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "BOP_GOODS_BALANCE", "period": "2025-04-01", "old_value": 3121.213096, "new_value": 3235.985384717078, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "BOP_GOODS_BALANCE", "period": "2025-07-01", "old_value": 3012.588013, "new_value": 3127.380935254212, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "BOP_GOODS_BALANCE", "period": "2025-10-01", "old_value": -314.65411, "new_value": -190.29877740126904, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "BOP_GOODS_BALANCE", "period": "2026-01-01", "old_value": 4883.924663, "new_value": 4883.707153741854, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "BOP_GOODS_BALANCE", "period": "2026-04-01", "old_value": 11278.217894, "new_value": 9141.233822544447, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

@@ -54,3 +54,9 @@
 {"indicator_id": "RESERVES_IMPORT_COVER", "period": "2025-10-01", "old_value": 8.89214, "new_value": 8.84835, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "RESERVES_IMPORT_COVER", "period": "2026-01-01", "old_value": 9.776402, "new_value": 9.70387, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "RESERVES_IMPORT_COVER", "period": "2026-04-01", "old_value": 9.752253, "new_value": 9.674267, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RESERVES_IMPORT_COVER", "period": "2025-04-01", "old_value": 8.062738, "new_value": 8.077542312921455, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RESERVES_IMPORT_COVER", "period": "2025-07-01", "old_value": 8.150905, "new_value": 8.17981228292382, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RESERVES_IMPORT_COVER", "period": "2025-10-01", "old_value": 8.84835, "new_value": 8.894350118847527, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RESERVES_IMPORT_COVER", "period": "2026-01-01", "old_value": 9.70387, "new_value": 9.770057043149555, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RESERVES_IMPORT_COVER", "period": "2026-04-01", "old_value": 9.674267, "new_value": 9.723266938966018, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RESERVES_IMPORT_COVER", "period": "2026-07-01", "old_value": 8.866794, "new_value": 8.908092744619449, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

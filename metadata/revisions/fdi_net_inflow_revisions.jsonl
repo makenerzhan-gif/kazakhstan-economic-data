@@ -7,3 +7,5 @@
 {"indicator_id": "FDI_NET_INFLOW", "period": "2025-07-01", "old_value": 716.795427, "new_value": 716.250537, "detected_date": "2026-10-25", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "FDI_NET_INFLOW", "period": "2025-10-01", "old_value": -2495.592967, "new_value": -2542.090277, "detected_date": "2026-10-25", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "FDI_NET_INFLOW", "period": "2026-01-01", "old_value": 3069.95567, "new_value": 2958.03374, "detected_date": "2026-10-25", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "FDI_NET_INFLOW", "period": "2026-01-01", "old_value": 2958.03374, "new_value": 2959.4837699999994, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "FDI_NET_INFLOW", "period": "2026-04-01", "old_value": -2487.406931, "new_value": -2527.6531308953936, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

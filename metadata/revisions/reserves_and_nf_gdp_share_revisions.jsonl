@@ -1,2 +1,5 @@
 {"indicator_id": "RESERVES_AND_NF_GDP_SHARE", "period": "2025-10-01", "old_value": 41.877412, "new_value": 41.865027, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "RESERVES_AND_NF_GDP_SHARE", "period": "2026-01-01", "old_value": 40.936111, "new_value": 40.924396, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RESERVES_AND_NF_GDP_SHARE", "period": "2025-07-01", "old_value": 40.484433, "new_value": 40.44275168551563, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RESERVES_AND_NF_GDP_SHARE", "period": "2026-01-01", "old_value": 40.924396, "new_value": 40.925246798841144, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "RESERVES_AND_NF_GDP_SHARE", "period": "2026-04-01", "old_value": 38.271904, "new_value": 38.27265698388766, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

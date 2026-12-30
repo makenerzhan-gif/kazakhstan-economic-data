@@ -1,6 +1,6 @@
 {
   "source": "nbk",
-  "source_url": "https://nationalbank.kz/file/download/136322",
+  "source_url": "https://nationalbank.kz/file/download/143588",
   "dataset_id": "nbk-xlsx/IIP:151",
   "indicator_id": "IIP_PORTFOLIO_LIABILITIES",
   "indicator_name": "IIP: portfolio investment liabilities",
@@ -11,11 +11,11 @@
   "geography": "Kazakhstan (national)",
   "methodology": "USD million, end of quarter (dated as the file: 01.04 = end of Q1). Portfolio investment liabilities, IIP standard presentation, line 151=152+159 of the NBK file.",
   "publication_date": null,
-  "last_update_date": "2026-12-29",
-  "download_date": "2026-12-29",
+  "last_update_date": "2026-12-30",
+  "download_date": "2026-12-30",
   "period_start": "2001-01-01",
-  "period_end": "2026-07-01",
+  "period_end": "2026-10-01",
   "next_update_date": null,
   "transformation": "level",
-  "revision_status": "original"
+  "revision_status": "revised"
 }

@@ -1193,3 +1193,8 @@
 {"indicator_id": "EUROBOND_SPREAD_BY_ISSUE", "period": "2026-12-01 XS2914770545", "old_value": 60.3, "new_value": 87.3, "detected_date": "2026-12-29", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "EUROBOND_SPREAD_BY_ISSUE", "period": "2026-12-01 XS3093655341", "old_value": 57.2, "new_value": 81.2, "detected_date": "2026-12-29", "source": "kase", "reason": "not stated by source"}
 {"indicator_id": "EUROBOND_SPREAD_BY_ISSUE", "period": "2026-12-01 XS3093658014", "old_value": 57.9, "new_value": 104.9, "detected_date": "2026-12-29", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_SPREAD_BY_ISSUE", "period": "2026-12-01 XS1120709826", "old_value": 93.3, "new_value": 97.5, "detected_date": "2026-12-30", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_SPREAD_BY_ISSUE", "period": "2026-12-01 XS1263139856", "old_value": 107.0, "new_value": 110.2, "detected_date": "2026-12-30", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_SPREAD_BY_ISSUE", "period": "2026-12-01 XS2914770545", "old_value": 87.3, "new_value": 86.8, "detected_date": "2026-12-30", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_SPREAD_BY_ISSUE", "period": "2026-12-01 XS3093655341", "old_value": 81.2, "new_value": 82.2, "detected_date": "2026-12-30", "source": "kase", "reason": "not stated by source"}
+{"indicator_id": "EUROBOND_SPREAD_BY_ISSUE", "period": "2026-12-01 XS3093658014", "old_value": 104.9, "new_value": 107.8, "detected_date": "2026-12-30", "source": "kase", "reason": "not stated by source"}

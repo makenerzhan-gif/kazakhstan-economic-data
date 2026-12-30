@@ -86,3 +86,5 @@
 {"indicator_id": "NEER_IMPORT_WEIGHTED", "period": "2026-12-01 NEER_TOTAL", "old_value": 102.0928, "new_value": 102.152, "detected_date": "2026-12-28", "source": "derived", "reason": "not stated by source"}
 {"indicator_id": "NEER_IMPORT_WEIGHTED", "period": "2026-12-01 NEER_CONSUMER", "old_value": 106.8327, "new_value": 106.9021, "detected_date": "2026-12-29", "source": "derived", "reason": "not stated by source"}
 {"indicator_id": "NEER_IMPORT_WEIGHTED", "period": "2026-12-01 NEER_TOTAL", "old_value": 102.152, "new_value": 102.22, "detected_date": "2026-12-29", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "NEER_IMPORT_WEIGHTED", "period": "2026-12-01 NEER_CONSUMER", "old_value": 106.9021, "new_value": 106.9963, "detected_date": "2026-12-30", "source": "derived", "reason": "not stated by source"}
+{"indicator_id": "NEER_IMPORT_WEIGHTED", "period": "2026-12-01 NEER_TOTAL", "old_value": 102.22, "new_value": 102.3095, "detected_date": "2026-12-30", "source": "derived", "reason": "not stated by source"}

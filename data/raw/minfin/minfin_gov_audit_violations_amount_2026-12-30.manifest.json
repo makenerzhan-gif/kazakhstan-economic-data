@@ -1,0 +1,12 @@
+{
+  "downloaded_at": "2026-12-30T13:21:07.659585",
+  "n_documents_listed": 17,
+  "n_parsed": 12,
+  "skipped_document_ids": [
+    1120760,
+    1106981,
+    1096440,
+    964016
+  ],
+  "source_url": "https://www.gov.kz/api/v1/public/content-manager/documents?directions=448"
+}

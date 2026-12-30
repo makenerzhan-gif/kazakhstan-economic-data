@@ -32,20 +32,20 @@
   "sha": "60e506c9d03fdb57"
  },
  "BUDGET_EXPENDITURE_ECONOMIC_YTD": {
-  "changed": "2026-12-29",
-  "sha": "4207a6b622df9cc2"
+  "changed": "2026-12-30",
+  "sha": "3800d309d6b810ee"
  },
  "BUDGET_LAW_PLAN": {
   "changed": "2026-12-29",
   "sha": "a43663fc6f5fe300"
  },
  "BUDGET_PLAN_BY_EDITION": {
-  "changed": "2026-12-29",
-  "sha": "cc1fc3676376b2be"
+  "changed": "2026-12-30",
+  "sha": "8be525408b944d50"
  },
  "BUDGET_RECEIPTS_BY_CODE_YTD": {
-  "changed": "2026-12-29",
-  "sha": "b5dae04e8a00b862"
+  "changed": "2026-12-30",
+  "sha": "ceb497faf95cba9f"
  },
  "CAPACITY_UTILIZATION_BY_SECTOR": {
   "changed": "2026-12-03",
@@ -216,20 +216,20 @@
   "sha": "6a6305e5c16a7845"
  },
  "EUROBOND_PRICE_BY_ISSUE": {
-  "changed": "2026-12-29",
-  "sha": "26605bcd12a115f2"
+  "changed": "2026-12-30",
+  "sha": "0a75e141f904375b"
  },
  "EUROBOND_SPREAD_BY_ISSUE": {
-  "changed": "2026-12-29",
-  "sha": "7f0ee5180d1dab56"
+  "changed": "2026-12-30",
+  "sha": "e7595fbdf5d4f1ae"
  },
  "EUROBOND_YTM_BY_ISSUE": {
-  "changed": "2026-12-29",
-  "sha": "778229973465ca83"
+  "changed": "2026-12-30",
+  "sha": "9c2e0c4023f59874"
  },
  "EXCHANGE_RATES_OFFICIAL_MONTHLY": {
-  "changed": "2026-12-29",
-  "sha": "454897e7d6373c16"
+  "changed": "2026-12-30",
+  "sha": "77b6635d9b2f7094"
  },
  "EXPORTS_VALUE_BY_COMMODITY_GROUP": {
   "changed": "2026-12-24",
@@ -712,8 +712,8 @@
   "sha": "eb1ce88a2e40a07f"
  },
  "KASE_INDICES": {
-  "changed": "2026-12-28",
-  "sha": "d5cd754e843bbd5d"
+  "changed": "2026-12-30",
+  "sha": "10abf669e68d1ffd"
  },
  "KEI_MONTHLY": {
   "changed": "2026-12-19",
@@ -832,8 +832,8 @@
   "sha": "dffc2f280cf3a7a3"
  },
  "MONETARY_CONDITIONS": {
-  "changed": "2026-12-28",
-  "sha": "0ce0c6fcc847dbdd"
+  "changed": "2026-12-30",
+  "sha": "29b967a78c68f18b"
  },
  "MONEY_MULTIPLIER": {
   "changed": "2026-12-19",
@@ -848,8 +848,8 @@
   "sha": "190dd54539e3003e"
  },
  "NBK_DEPOSIT_AUCTIONS": {
-  "changed": "2026-12-28",
-  "sha": "f0a1f811279c7e87"
+  "changed": "2026-12-30",
+  "sha": "9981d2fd5730ab2b"
  },
  "NBK_FORECAST_ROUNDS": {
   "changed": "2026-12-03",
@@ -864,16 +864,16 @@
   "sha": "6c4abaa0dc52fdbd"
  },
  "NBK_OPEN_POSITION": {
-  "changed": "2026-12-29",
-  "sha": "e0dd4fe97f31c9d9"
+  "changed": "2026-12-30",
+  "sha": "b6daf4f38bb6a5b5"
  },
  "NBK_SURVEY_HISTORY": {
   "changed": "2026-12-09",
   "sha": "994f69a940b1f8c6"
  },
  "NEER_IMPORT_WEIGHTED": {
-  "changed": "2026-12-29",
-  "sha": "e5ac949f5df4581d"
+  "changed": "2026-12-30",
+  "sha": "4cccf30823e16161"
  },
  "NEER_IMPORT_WEIGHTS": {
   "changed": "2026-12-03",
@@ -1076,16 +1076,16 @@
   "sha": "e5c50ac584917188"
  },
  "RB_QUASIFISCAL_YTD": {
-  "changed": "2026-12-29",
-  "sha": "42c46e7986cc8fe0"
+  "changed": "2026-12-30",
+  "sha": "ee46a429e7fcceeb"
  },
  "REAL_SOCIAL_STANDARDS": {
   "changed": "2026-12-11",
   "sha": "f78e55bed361d4f9"
  },
  "REGIONAL_BUDGETS_YTD": {
-  "changed": "2026-12-29",
-  "sha": "31ce6e955b0446bc"
+  "changed": "2026-12-30",
+  "sha": "484ee979a4d495bf"
  },
  "REGIONAL_PRODUCT_BALANCE": {
   "changed": "2026-12-26",
@@ -1100,8 +1100,8 @@
   "sha": "06f3e7ff50df3c82"
  },
  "RESOURCE_PAYMENTS_YTD": {
-  "changed": "2026-12-29",
-  "sha": "08cc451633b46cae"
+  "changed": "2026-12-30",
+  "sha": "edec28fc595cc3c9"
  },
  "RESOURCE_USE_ANNUAL": {
   "changed": "2026-12-03",
@@ -1172,8 +1172,8 @@
   "sha": "d3ec59ab585a01a3"
  },
  "TARIFF_DECISIONS": {
-  "changed": "2026-12-29",
-  "sha": "d0ec8125bae777f6"
+  "changed": "2026-12-30",
+  "sha": "5dd804e007a6877c"
  },
  "TAX_RATES": {
   "changed": "2026-12-03",
@@ -1312,7 +1312,7 @@
   "sha": "30b8abe33b055fc4"
  },
  "YIELD_CURVE_SPREADS": {
-  "changed": "2026-12-29",
-  "sha": "e5c1e34fc3f07d38"
+  "changed": "2026-12-30",
+  "sha": "2901548b1b7ada45"
  }
 }

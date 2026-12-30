@@ -10,3 +10,9 @@
 {"indicator_id": "CURRENT_ACCOUNT_BALANCE", "period": "2025-04-01", "old_value": -2861.708944, "new_value": -2292.444128, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "CURRENT_ACCOUNT_BALANCE", "period": "2025-10-01", "old_value": -5180.443517, "new_value": -5806.561159, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "CURRENT_ACCOUNT_BALANCE", "period": "2026-01-01", "old_value": -2008.012157, "new_value": -796.084017, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "CURRENT_ACCOUNT_BALANCE", "period": "2025-01-01", "old_value": -1305.911926, "new_value": -1169.3249553120597, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "CURRENT_ACCOUNT_BALANCE", "period": "2025-04-01", "old_value": -2292.444128, "new_value": -2159.433616341162, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "CURRENT_ACCOUNT_BALANCE", "period": "2025-07-01", "old_value": -3688.570148, "new_value": -3555.449796584307, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "CURRENT_ACCOUNT_BALANCE", "period": "2025-10-01", "old_value": -5806.561159, "new_value": -5661.27575249016, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "CURRENT_ACCOUNT_BALANCE", "period": "2026-01-01", "old_value": -796.084017, "new_value": -801.407096926557, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "CURRENT_ACCOUNT_BALANCE", "period": "2026-04-01", "old_value": 3171.029227, "new_value": 960.4804636325275, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

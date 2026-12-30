@@ -7,3 +7,5 @@
 {"indicator_id": "IIP_NET", "period": "2025-10-01", "old_value": -31831.796805, "new_value": -31848.251878, "detected_date": "2026-10-23", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "IIP_NET", "period": "2026-01-01", "old_value": -34458.748207, "new_value": -35639.21123, "detected_date": "2026-10-23", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "IIP_NET", "period": "2026-04-01", "old_value": -38741.704766, "new_value": -39373.936443, "detected_date": "2026-10-23", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "IIP_NET", "period": "2026-04-01", "old_value": -39373.936443, "new_value": -39795.01983295666, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "IIP_NET", "period": "2026-07-01", "old_value": -37456.694593, "new_value": -36166.68172276928, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

@@ -10,3 +10,5 @@
 {"indicator_id": "BOP_PRIMARY_INCOME", "period": "2025-04-01", "old_value": -5041.244717, "new_value": -4959.712373, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "BOP_PRIMARY_INCOME", "period": "2025-10-01", "old_value": -4977.434196, "new_value": -4945.316656, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "BOP_PRIMARY_INCOME", "period": "2026-01-01", "old_value": -5956.498687, "new_value": -5445.716767, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "BOP_PRIMARY_INCOME", "period": "2026-01-01", "old_value": -5445.716767, "new_value": -5449.178315660016, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "BOP_PRIMARY_INCOME", "period": "2026-04-01", "old_value": -7739.286154, "new_value": -7647.89820754617, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

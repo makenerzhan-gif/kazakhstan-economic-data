@@ -1,6 +1,6 @@
 {
   "source": "minfin",
-  "source_url": "https://www.gov.kz/uploads/2026/12/1/f712b8be6593fb098fe1acc716cd950e8f7d1b4b3047e4ed8eabe4a08813e7dd_original.1143948.xlsx",
+  "source_url": "https://www.gov.kz/uploads/2026/12/29/403849383ebe1f0e01dd94221ce28a176514f822e9dcee542c51088f2f79b411_original.1144706.xlsx",
   "dataset_id": "statistical-bulletin/табл 21 кв /state-budget/Ұзақ мерзімді облигациялар",
   "indicator_id": "BUDGET_FINANCING_LONG_TERM_BONDS",
   "indicator_name": "State Budget Financing via Long-Term Bonds",
@@ -11,8 +11,8 @@
   "geography": "Kazakhstan (national)",
   "methodology": "Million KZT, flow during the quarter. Financing raised through LONG-TERM bonds -- the dominant domestic instrument.",
   "publication_date": null,
-  "last_update_date": "2026-12-29",
-  "download_date": "2026-12-29",
+  "last_update_date": "2026-12-30",
+  "download_date": "2026-12-30",
   "period_start": "2023-01-01",
   "period_end": "2026-07-01",
   "next_update_date": null,

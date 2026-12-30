@@ -7,3 +7,5 @@
 {"indicator_id": "EXTERNAL_DEBT", "period": "2025-10-01", "old_value": 171558.262373, "new_value": 171531.536923, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "EXTERNAL_DEBT", "period": "2026-01-01", "old_value": 181841.590364, "new_value": 183080.518154, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "EXTERNAL_DEBT", "period": "2026-04-01", "old_value": 182778.238991, "new_value": 184101.90308, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "EXTERNAL_DEBT", "period": "2026-04-01", "old_value": 184101.90308, "new_value": 184569.09174960002, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "EXTERNAL_DEBT", "period": "2026-07-01", "old_value": 187871.072671, "new_value": 187655.13274062765, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

@@ -7,3 +7,5 @@
 {"indicator_id": "PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT", "period": "2025-10-01", "old_value": 26081.78255, "new_value": 26020.34375, "detected_date": "2026-10-06", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT", "period": "2026-01-01", "old_value": 27784.814468, "new_value": 27827.224609375, "detected_date": "2026-10-06", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT", "period": "2026-04-01", "old_value": 28234.039515, "new_value": 29066.29296875, "detected_date": "2026-10-06", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT", "period": "2026-04-01", "old_value": 29066.29296875, "new_value": 29490.59439479799, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "PRIVATE_EXTERNAL_DEBT_BANKS_OTHER_LT", "period": "2026-07-01", "old_value": 31776.98828125, "new_value": 32180.28264163786, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}

@@ -1,2 +1,5 @@
 {"indicator_id": "NATIONAL_FUND_GDP_SHARE", "period": "2025-10-01", "old_value": 20.494094, "new_value": 20.488033, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
 {"indicator_id": "NATIONAL_FUND_GDP_SHARE", "period": "2026-01-01", "old_value": 19.683435, "new_value": 19.677802, "detected_date": "2026-10-17", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NATIONAL_FUND_GDP_SHARE", "period": "2025-07-01", "old_value": 20.995228, "new_value": 20.973611674959624, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NATIONAL_FUND_GDP_SHARE", "period": "2026-01-01", "old_value": 19.677802, "new_value": 19.67821082679516, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
+{"indicator_id": "NATIONAL_FUND_GDP_SHARE", "period": "2026-04-01", "old_value": 19.65749, "new_value": 19.657877118782814, "detected_date": "2026-12-30", "source": "nbk", "reason": "not stated by source"}
