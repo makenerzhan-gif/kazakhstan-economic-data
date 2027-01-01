@@ -1420,6 +1420,57 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
   the site fallback of BASE_RATE failed on them: such rows are skipped. A test of the same fallback read the real date against a
   page saved in 2026 and failed from 1 January, which would have stopped every run; its date is now fixed.
 
+## 2027-01-01 — three vintages of the Government forecast held the numbers of the edition before (user: «Да, исправить»)
+
+GOV_MACRO_FORECAST_VINTAGES (config/gov_forecast_vintages.yaml), gov.kz record 26689, ПСЭР 2018–2022. Found while the vintages were
+compared with the appendices in the project sgp-kz. Every cell was re-read on the pages of the PDFs; the ministry's comparison
+tables (files 35433 and 35430) name the values of each edition. All years of 2017-08, and 2017-2018 of the other two, were wrong.
+
+| Vintage | File was → is | Year | GDP, bn KZT | Real GDP, % | GDP, bn USD | KZT per USD | Brent | Oil, Mt | CPI, % |
+|---|---|---|---|---|---|---|---|---|---|
+| 2017-08 | 35438 → 35436 | 2017 | 49 740.6 → 51 855.3 | 102.5 → 103.4 | 150.7 → 156.4 | 330.1 → 331.6 | 50 | 81.0 → 84.5 | 6-8 |
+| | | 2018 | 54 130.3 → 55 906.2 | 103.1 | 164.0 → 164.4 | 330.1 → 340.1 | 50 → 45 | 86.0 | 5-7 |
+| | | 2019 | 58 571.9 → 60 800.0 | 103.0 → 103.5 | 177.5 → 178.8 | 330.0 → 340.0 | 50 → 45 | 87.0 | 4-6 |
+| | | 2020 | 62 558.5 → 65 352.3 | 103.2 → 103.9 | 189.6 → 192.2 | 329.9 → 340.0 | 50 → 45 | 87.0 → 87.3 | 3-4 |
+| | | 2021 | 66 905.8 → 70 362.3 | 103.3 → 104.0 | 202.7 → 206.9 | 330.1 → 340.1 | 50 → 45 | 87.0 → 87.5 | 3-4 |
+| | | 2022 | 71 714.9 → 75 875.4 | 103.5 → 104.2 | 217.3 → 223.2 | 330.0 → 339.9 | 50 → 45 | 87.0 → 88.6 | 3-4 |
+| 2018-04 | none → 35432 | 2017 | 51 855.3 → 52 413.4 | 103.4 → 104.0 | 156.4 → 160.8 | 331.6 → 326.0 | 50 → 54.4 | 84.5 → 86.2 | 6-8 |
+| | | 2018 | 55 906.2 → 57 206.7 | 103.1 → 103.8 | 164.4 → 168.3 | 340.1 → 339.9 | 45 → 55 | 86.0 → 87.0 | 5-7 |
+| | | 2019-2022 | unchanged | | | | | | |
+| 2018-10 | 35432 → 35430 | 2017 | 52 413.4 → 53 101.3 | 104.0 → 104.1 | 160.8 → 162.9 | 326.0 | 54.4 | 86.2 | 6-8 → 7.1 (actual) |
+| | | 2018 | 57 206.7 → 58 242.9 | 103.8 | 168.3 → 166.4 | 339.9 → 350.0 | 55 → 60 | 87.0 | 5-7 |
+| | | 2019-2022 | removed | | | | | | |
+
+- **2019-2022 of 2018-10 are absent, not carried over.** The October amendment is a table of 2018 only; its footnote sends 2019-2022
+  to the 2019-2023 forecast (vintage 2018-08). 32 observations are gone for that reason; the yaml and dims.yaml say so.
+- **2018-04 keeps 2019-2022**: its appendix prints them, equal to August 2017, with the footnote that they will be revised later.
+- 53 changed values are in metadata/revisions with the reason «pipeline correction». The file format is unchanged. The unified file is
+  rebuilt by the next automated run. Test: `test_government_forecast_2017_2018_vintages_hold_their_own_numbers`.
+- **Not in the dataset** (gov.kz has them, not added): the editions of 2016-02-23, 2016-09-13, 2017-04-27 (file 35438, whose numbers
+  stood under 2017-08), 2017-10-17, 2019-04-29, 2019-10-01.
+
+## 2027-01-01 — six missing editions of the Government forecast added (user: «добавь недостающие редакции ПСЭР»)
+
+GOV_MACRO_FORECAST_VINTAGES goes from 27 to 33 vintages (12 August finals, 8 first-stage drafts, 13 amendments; the note of the
+dataset had miscounted the last two kinds). Every value was read on the pages of the documents on gov.kz.
+
+| Vintage | Forecast | gov.kz record / file | What it holds |
+|---|---|---|---|
+| 2016-02 | 2016–2020, amendment 23.02.2016 | 26678 / 35408 | 2016; Brent 30 to 2020 |
+| 2016-09 | 2016–2020, amendment 13.09.2016 | 26678 / 35407 | 2015 actual, 2016 |
+| 2017-04 | 2018–2022, first stage 27.04.2017 | 26689 / 35438 | 2017-2022, all indicators |
+| 2017-10 | 2017–2021, amendment 17.10.2017 | 26683 / 35417 | 2016 actual, 2017 |
+| 2019-04 | 2020–2024, first stage 29.04.2019 | 287128 / 401894 | 2019-2024, all indicators |
+| 2019-10 | 2019–2023, amendment 01.10.2019 | 24344 / 32143 | Brent 55 in 2019-2023 only |
+
+- **Years and indicators an amendment does not give are absent**, as in 2018-10. 2016-02 has no appendix of its own: 2016 is the
+  «Одобренный 23 февраля 2016 года» column of the September comparison table, Brent for 2017-2020 is from the consolidated text.
+- **2019-10 amended the budget alone**; its macro table was not reissued. Brent is what the consolidated text states, unchanged since
+  2019-03. Do not read the vintage as a new macro forecast.
+- **Still missing:** the amendment of 2015-11-17 (protocol 47) to the 2016–2020 forecast. It is named on the title page of the
+  consolidated text (file 35409); no document of it is in the record.
+- Test: `test_government_forecast_amendments_hold_only_what_they_give`. The unified file is rebuilt by the next automated run.
+
 ## 2027-01-01 — tariff levels and sizes read in the scanned orders of КРЕМ (user: «Начни тарифы»)
 
 - TARIFF_DECISIONS gave a size for 253 of 3 936 decisions, as the level is only in the attached scans. The files of all decisions (2 857, 2017-2026;

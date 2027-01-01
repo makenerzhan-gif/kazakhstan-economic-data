@@ -4823,7 +4823,7 @@ datasets:
     frequency: annual
     unit: "by item: bn KZT, %, bn USD, KZT per USD, USD per barrel, Mt"
     category: fiscal
-    note: "27 vintages (12 August finals 2015-2026, 7 May first-stage drafts, 8 amendments). Item V<YYYY_MM>.<VAR>, dated at the target year; VAR = GDP_KZT_BN, REAL_GDP, GDP_USD_BN, USDKZT (implied: GDP in KZT / GDP in USD -- round in every forecast year of every vintage, which checks the transcription), BRENT (base scenario), CPI_LO / CPI_HI, OIL_MT (to the 2025-2029 vintage). August 2026 vintage (2027-2029, protocol 30): Brent 70, 480 KZT per USD, real growth 105.3 / 105.5 / 105.4 in 2027-2029."
+    note: "33 vintages (12 August finals 2015-2026, 8 April-May first-stage drafts, 13 amendments). Item V<YYYY_MM>.<VAR>, dated at the target year; VAR = GDP_KZT_BN, REAL_GDP, GDP_USD_BN, USDKZT (implied: GDP in KZT / GDP in USD -- round in every forecast year of every vintage, which checks the transcription), BRENT (base scenario), CPI_LO / CPI_HI, OIL_MT (to the 2025-2029 vintage). Some amendments cover only the years they revised: V2016_02 (2016; Brent to 2020), V2016_09, V2017_10, V2018_10 (the year and the actual before it); V2019_10 amended the budget alone and has Brent only. August 2026 vintage (2027-2029, protocol 30): Brent 70, 480 KZT per USD, real growth 105.3 / 105.5 / 105.4 in 2027-2029."
 
   - id: NBK_FORECAST_ROUNDS
     name_ru: "Прогнозы Национального Банка по базовому сценарию (рост ВВП, инфляция, цена нефти) по прогнозным раундам, с декабря 2022 г."
