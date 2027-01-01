@@ -162,6 +162,20 @@ def test_government_forecast_vintages_are_consistent():
                                      "brent": 70.0, "cpi": [7.5, 9.5]}
 
 
+def test_government_forecast_2017_2018_vintages_hold_their_own_numbers():
+    """Until 2027-01-01 three vintages of the 2018-2022 forecast held the numbers of the edition before. The values for
+    2018 are the ones the ministry's comparison tables (gov.kz record 26689, files 35433 and 35430) name by edition."""
+    doc = yaml.safe_load((REPO_ROOT / "config" / "gov_forecast_vintages.yaml").read_text(encoding="utf-8"))
+    by = {v["vintage"]: v for v in doc["vintages"]}
+    fields = ("gdp_kzt_bn", "real_gdp", "gdp_usd_bn", "brent", "oil_mt")
+    got = {k: tuple(by[k]["years"][2018][f] for f in fields) for k in ("2017-08", "2018-04", "2018-10")}
+    assert got == {"2017-08": (55906.2, 103.1, 164.4, 45.0, 86.0), "2018-04": (57206.7, 103.8, 168.3, 55.0, 87.0),
+                   "2018-10": (58242.9, 103.8, 166.4, 60.0, 87.0)}
+    assert set(by["2018-10"]["years"]) == {2017, 2018}        # the amendment gives no 2019-2022
+    links = [v["appendix"] for v in doc["vintages"] if "appendix" in v]
+    assert len(links) == len(set(links))
+
+
 def test_nbk_forecast_rounds_and_records():
     doc = yaml.safe_load((REPO_ROOT / "config" / "nbk_forecast_rounds.yaml").read_text(encoding="utf-8"))
     rounds = doc["rounds"]
