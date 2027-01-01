@@ -13,13 +13,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib import periods, metadata, pipeline_logging, processed_store, revisions, validation  # noqa: E402
 from fetchers import nbk as nbk_fetchers  # noqa: E402
-from fetchers import nbk_scalar_fallback  # noqa: E402
+from fetchers import nbk_decisions, nbk_scalar_fallback  # noqa: E402
 
 AGENCY = "nbk"
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
 FETCHERS = {
     "BASE_RATE": nbk_fetchers.fetch_base_rate,
+    "BASE_RATE_ANNOUNCED": nbk_decisions.fetch_base_rate_announced,
     "EXCHANGE_RATE": nbk_fetchers.fetch_exchange_rate_usd,
     "EXCHANGE_RATE_AVG": nbk_fetchers.fetch_exchange_rate_avg,
     "EXCHANGE_RATE_EUR": nbk_fetchers.fetch_exchange_rate_eur,
@@ -190,7 +191,7 @@ FETCHERS = {
 }
 
 INDICATOR_IDS = [
-    "BASE_RATE", "EXCHANGE_RATE", "EXCHANGE_RATE_AVG", "EXCHANGE_RATE_EUR", "EXCHANGE_RATE_CNY", "EXCHANGE_RATE_RUB", "M2", "M3", "MONETARY_BASE", "M0", "M1",
+    "BASE_RATE", "BASE_RATE_ANNOUNCED", "EXCHANGE_RATE", "EXCHANGE_RATE_AVG", "EXCHANGE_RATE_EUR", "EXCHANGE_RATE_CNY", "EXCHANGE_RATE_RUB", "M2", "M3", "MONETARY_BASE", "M0", "M1",
     "FX_RESERVES", "NATIONAL_FUND_ASSETS", "REER", "NEER", "DEPOSITS_TOTAL",
     "EXTERNAL_DEBT", "LENDING_RATE", "DEPOSIT_RATE", "LOAN_RATE_ISSUED_LEGAL_KZT", "LOAN_RATE_ISSUED_INDIVIDUAL_KZT",
     "NATIONAL_FUND_TRANSFERS", "KASE_USD_VOLUME",
@@ -326,7 +327,8 @@ def _fetch(indicator_id: str, fetch) -> tuple[list[dict], dict]:
     """The indicator's fetcher; for one with a site source (fetchers/nbk_scalar_fallback.py), NBK's statistical files
     when the open-data API does not answer."""
     try:
-        return fetch()
+        records, manifest = fetch()
+        return nbk_scalar_fallback.fill_api_gaps(indicator_id, records, manifest)
     except Exception as exc:  # noqa: BLE001
         if nbk_scalar_fallback.has_fallback(indicator_id) and nbk_fetchers._api_down(exc):
             return nbk_scalar_fallback.fallback(indicator_id, exc, _indicator_meta(indicator_id))

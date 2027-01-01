@@ -240,6 +240,18 @@ indicators:
     observation_type: point_in_time
     observation_evidence: "ставка, действующая с даты решения"
 
+  - id: BASE_RATE_ANNOUNCED
+    name_ru: "Базовая ставка НБ РК, по дате объявления решения"
+    name_en: "NBK Base Rate, dated by the announcement of the decision"
+    agency: nbk
+    frequency: irregular
+    unit: "% p.a."
+    category: monetary
+    source_status: confirmed
+    observation_type: point_in_time
+    observation_evidence: "пресс-релиз НБК о решении: дата в его заголовке; ставка начинает действовать через 0–5 дней (BASE_RATE)"
+    source_note: "The same decisions and rates as BASE_RATE, dated by the day the market learnt them. Both dates of each decision, its corridor and the link of its press release: data/reference/nbk_base_rate_decisions.csv."
+
   - id: EXCHANGE_RATE
     name_ru: "Официальный курс USD/KZT"
     name_en: "Official USD/KZT Exchange Rate"
@@ -2484,6 +2496,7 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "название формы: оборот за период — statistics of payment instruments"
+    source_note: "2025-09..2026-03 are from sheet 4.1 of NBK's Statistical Bulletin: the open-data API (formId=419) never returned these seven months (found 2027-01-02)."
 
   - id: CASHLESS_PAYMENTS_VALUE
     name_ru: "Объём безналичных платежей"
@@ -2495,6 +2508,7 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "название формы: оборот за период — statistics of payment instruments"
+    source_note: "2025-09..2026-03 are from sheet 4.1 of NBK's Statistical Bulletin: the open-data API (formId=419) never returned these seven months (found 2027-01-02)."
 
   - id: CASH_WITHDRAWALS_VALUE
     name_ru: "Объём снятия наличных"
@@ -2506,6 +2520,7 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "название формы: оборот за период — statistics of payment instruments"
+    source_note: "2025-09..2026-03 are from sheet 4.1 of NBK's Statistical Bulletin: the open-data API (formId=419) never returned these seven months (found 2027-01-02)."
 
   - id: PAYMENT_CARDS_VALUE
     name_ru: "Объём операций по платёжным картам"
@@ -2517,6 +2532,7 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "название формы: оборот за период — statistics of payment instruments"
+    source_note: "2025-09..2026-03 are from sheet 4.1 of NBK's Statistical Bulletin: the open-data API (formId=419) never returned these seven months (found 2027-01-02)."
 
   - id: HOUSEHOLD_DEPOSITS_FIXED_TERM_KZT
     name_ru: "Срочные депозиты физлиц в тенге"
@@ -5204,6 +5220,7 @@ indicators:
     observation_type: period_total
     cumulation: year_to_date
     observation_evidence: "Статбюллетень МФ, «табл 3», январь–месяц отчётного года; все страницы списка, с 2020"
+    source_note: "2026-04 is missing at the source: Minfin posted no Statistical Bulletin «на 1 мая 2026 года» (the editions go from «на 1 апреля», 2026-05-05, to «на 1 июня», 2026-07-03; checked 2026-12-28 and again 2027-01-02 in Russian and Kazakh). Not interpolated. May is the January-May total, so its own flow covers two months."
 
   - id: STATE_EXCISE_YTD
     name_ru: "Акцизы (государственный бюджет), нарастающим итогом с начала года, помесячно"
@@ -5940,6 +5957,7 @@ indicators:
     observation_evidence: "к соответствующему месяцу прошлого года"
     comparison_basis: yoy
     comparison_basis_evidence: "единица уже задаёт базу: 'same period previous year=100' / для годовых — 'previous period' есть 'previous year' по определению частоты"
+    source_note: "2025-10 is from the archived BNS trade bulletin of 12.11.2025 (element 354950, one decimal): Taldau 702041 has no value for that month."
 
   - id: RETAIL_TRADE_INDEX_FOOD_MONTHLY
     name_ru: "Индекс физического объёма розничной торговли продовольственными товарами, помесячно"
@@ -5981,6 +5999,7 @@ indicators:
     observation_evidence: "Taldau 702041, период 8 «месяц с накоплением», термин 2695732"
     comparison_basis: ytd_yoy
     comparison_basis_evidence: "Taldau: период с накоплением против того же периода прошлого года"
+    source_note: "2025-10 is from the archived BNS trade bulletin of 12.11.2025 (element 354950, one decimal): Taldau 702041 has no value for that month."
 
   - id: WHOLESALE_TRADE_INDEX_MONTHLY
     name_ru: "Индекс физического объёма оптовой торговли, помесячно"
@@ -6543,6 +6562,7 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "транзакции за месяц"
+    source_note: "2025-09..2026-03 are from sheet 4.1 of NBK's Statistical Bulletin: the open-data API (formId=419) never returned these seven months (found 2027-01-02)."
 
   - id: PAYMENT_CARDS_COUNT
     name_ru: "Количество транзакций по платёжным картам"
@@ -6554,6 +6574,7 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "транзакции за месяц"
+    source_note: "2025-09..2026-03 are from sheet 4.1 of NBK's Statistical Bulletin: the open-data API (formId=419) never returned these seven months (found 2027-01-02)."
 
   - id: CASHLESS_PAYMENTS_COUNT
     name_ru: "Количество безналичных платежей"
@@ -6565,6 +6586,7 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "транзакции за месяц"
+    source_note: "2025-09..2026-03 are from sheet 4.1 of NBK's Statistical Bulletin: the open-data API (formId=419) never returned these seven months (found 2027-01-02)."
 
   - id: CASH_WITHDRAWALS_COUNT
     name_ru: "Количество операций снятия наличных"
@@ -6576,6 +6598,7 @@ indicators:
     source_status: confirmed
     observation_type: period_total
     observation_evidence: "транзакции за месяц"
+    source_note: "2025-09..2026-03 are from sheet 4.1 of NBK's Statistical Bulletin: the open-data API (formId=419) never returned these seven months (found 2027-01-02)."
 
   - id: REMITTANCES_SENT_COUNT
     name_ru: "Количество отправленных денежных переводов"

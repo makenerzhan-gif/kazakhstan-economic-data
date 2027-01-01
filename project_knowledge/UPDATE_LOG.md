@@ -1,195 +1,8 @@
 # Update Log
 
-Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-13 — budget receipts by every classification code (BUDGET_RECEIPTS_BY_CODE_YTD) (user: «Есть ли поступления в разрезе налогов?», «Да, подключи»)» are in docs/UPDATE_LOG_ARCHIVE.md in the
+Recent entries, oldest first; append new ones at the end. Entries from 2026-08-30 to «2026-11-14 — Bulletin history 2005-2012 from the PDF editions; market core CPI with a builder; GDP SA and industrial production checked; KGD fetcher fix» are in docs/UPDATE_LOG_ARCHIVE.md in the
 repository (not synced into the Claude Project). When this file grows past ~60 KB, move the oldest entries there.
 
-## 2026-11-13 — statutory tax and contribution rates (TAX_RATES) (user: «Поищи ещё ставки по налогам?»)
-
-**What.** `config/tax_rates.yaml` + dataset TAX_RATES (`manual_table`, `step: monthly`, agency `legal`): 22 items,
-the rate in force in each month. VAT, CIT (standard; banks from 2026), PIT (base, top bracket, dividends), social
-tax, social contributions, pension contributions of the employee and the employer, medical insurance (employer,
-employee), MET on copper, zinc, gold, iron ore, uranium, coal, excises on cigarettes, petrol, diesel, the fixed
-export duty on crude oil. Every value was read in the text of the act on zakon.uchet.kz (mirror of adilet.zan.kz,
-which now serves an empty JavaScript shell); acts and articles are listed in the head of the yaml.
-
-**Gaps instead of guesses.** `step_records` now takes `YYYY-MM: null`: the months after it are absent until the
-next value. Used where the level was not read or there is no single rate: CIT 2009-2010, social tax 2002-2008
-(regressive scales 2004-2008), dividends 2018-2022, metals MET 2018-2022, gold and uranium MET from 2026 (scales),
-petrol excise 2018-01..2019-05, cigarettes 2011-2013, oil export duty before 2012 and from 2016-03 (price-linked).
-
-**Numbers.** VAT 16 (2001-07), 15 (2004), 14 (2007), 13 (2008), 12 (2009), 16 (2026-01). Social tax 11 (2009), 9.5
-(2018), 11 (2025), 6 (2026); net of social contributions it was 6 in 2018-2025 already. Social contributions 1.5
-(2005), 2, 3, 4 (2009), 5 (2010), 3.5 (2018), 5 (2025). Employer pension contributions 1.5 / 2.5 / 3.5 (2024-2026).
-Medical insurance: employer 1 (2017-07), 1.5, 2 (2020), 3 (2022); employee 1 (2020), 2 (2021). MET from 2023:
-copper 8.55 (5.7 before), zinc 10.5 (7), iron ore 3.64 (2.8). Cigarettes 800 (2010-07) to 18 051 tenge per 1 000
-(2026). Petrol 10 500 (2017-04), 24 435 (2020), 38 134 tenge per tonne (2022-04).
-
-**Not found** (listed in the research note, not loaded): the month 20 % VAT began; the 2009-2010 CIT article; the
-2002-2003 PIT and social-tax wording; original 2017-Code MET table; fuel excises before 2017-04; the oil export
-duty acts of 2008-Q4 and of the 20 -> 40 step. Test: `test_tax_rates_step_series_and_gaps`.
-
-## 2026-11-13 — TAX_RATES: the gaps of the first pass are filled (user: «Найди пропуски»)
-
-**Source that unlocked it.** prg.kz keeps dated editions of each act (`prg.kz/m/amp/document/<edition id>/<page>/`,
-«Данная редакция действовала до внесения изменений от …»); alta.ru/tamdoc shows customs and excise resolutions with
-the superseded text. Both are commercial databases, not the official register; rate changes of 2002-2010 were
-cross-checked against amending laws on zakon.uchet.kz. Notes: `docs/research_tax_gaps_A_2026-11-13.md`, `…_B_…`.
-
-**Filled.** CIT 20 in 2009-2010 (Law 100-IV art. 4 suspended Code art. 147; 17.5 for 2010 and 15 from 2011 were
-legislated and never applied); CIT 30 and VAT 20 from 1995-07. PIT 2002-2003 scale 5/10/20/30 (PIT is now the lowest
-bracket, PIT_TOP the highest); dividends 15 in 2002-2006, 5 in 2018-2022. Social tax 21 in 2002-2003, first bracket
-20 in 2004-2007 and 13 in 2008. MET metals unchanged 2009-2022 (copper 5.7, zinc 7, gold 5, iron ore 2.8); coal 0
-to 2020, 2.7 from 2021; uranium 22 in 2009-2012 as in force (Law 61-V retroactively set 17.5 — not used), 18.5 in
-2013-2022. New item MET_OIL_TOP: 18 in 2009-2026 (the 19 and 20 scheduled in 2008 never applied). Cigarettes 600
-(2009), 800 (2010), 1 000, 1 250, 1 550 (2011-2013). Petrol 4 500 in 2009-2015, 10 500 from 25.11.2015 (PP 887,
-not April 2017 as the first pass had it); diesel 540 to 2016-09. Oil export duty: 109.91 (from 17.05.2008), 203.8
-(11.10.2008), 0 (26.01.2009), 20 (mid-August 2010), 40 (01.01.2011), 60 (mid-April 2013), 80 (12.03.2014), 60
-(19.03.2015), 40 (2016-01).
-
-**Corrections of the first pass.** EXCISE_CIGARETTES 800 starts 2010-01, not 2010-07; EXCISE_PETROL 10 500 starts
-2015-12; oil-duty months moved to the month the rate applied for most of (2013-05, 2015-04). Order N 81 of 2016
-was a step table; «duty = price» dates from Order 311-НҚ of 14.08.2023.
-
-**Finding.** Tax Code 2025 art. 558 has no offset of social contributions against social tax (the 2017 Code art. 486
-had one, and the 2001 Code art. 318 by July 2007). The nominal path 9.5 -> 11 -> 6 is therefore flat in net terms:
-6 net in 2018-2025, 6 paid on top of contributions in 2026.
-
-**Remaining gaps are structural** (no single rate): gold and uranium MET from 2026, diesel excise 2016-10..2022-03
-(seasonal), oil export duty from 2016-03. Open: publication date of PP 805 (2008), PP 173 as signed, the 2017 Code
-before the 19.04.2019 edition, the first three weeks of July 1995 for VAT. 23 items.
-
-## 2026-11-13 — TAX_RATES re-verified independently (user: «Проверь ещё раз»)
-
-A second reader re-fetched the acts for all 95 keys of `config/tax_rates.yaml` (note:
-`docs/verify_tax_rates_2026-11-13.md`): 91 confirmed, no wrong number. Corrected: (1) EXCISE_PETROL and
-EXCISE_DIESEL end at 2025-04 — PP of 28.04.2025 N 280 (in force 11.05.2025) made 38 134 and 35 726 a base plus 50 %
-of the wholesale price above 214 584 / 284 350 tenge per tonne (95 % from 01.09.2026, PP 816), so there is no
-single rate; the first pass had read «rates unchanged»; (2) OIL_EXPORT_DUTY_RATE 20 starts 2010-08 and 60 starts
-2013-04 (the rate applied for most of those months); (3) PENSION_EMPLOYEE starts 2013-07 (Law 105-V): 10 % stood
-in the 1997 law too, but the month it began was not read. Still resting on press only: the start days of the oil
-duty in 2008-2009. Not re-read: PP 133 and PP 173 as signed, the 2017 Code before the 19.04.2019 edition.
-Merging with PR #33 will conflict in six files (sources.yaml, update_dims.py, the two logs, DATA_CATALOG, the
-unified file), not two.
-
-## 2026-11-13 — bulletin history from 2013, National Fund taxes from KGD, tax schedules, rates checked on adilet (user: «Ок, начинай историю бюллетеня»; «по ставкам на налоги нужно сверить их с адилет. найди Нефтяные налоги в Нацфонд … Оцифруй как ряды … Доведи до конца пенсионные взносы»)
-
-**Bulletin backfill.** `.github/workflows/backfill-bulletins.yml` (by hand, or on a push to a `claude/**` branch that
-touches the readers) runs `backfill_minfin_bulletins.py --dims …` over every edition online (166 documents: monthly
-from 2019, yearly archives 2013-2018) and commits to the branch it ran on; six minutes a run, five runs to get the
-older layouts right. Result, all from 2013-01: RESOURCE_PAYMENTS_YTD 160 months; BUDGET_EXPENDITURE_ECONOMIC_YTD state and
-republican budgets 155 months each, local 136;
-BUDGET_RECEIPTS_BY_CODE_YTD state budget 154 months, republican 159. Cross-checks on every common month, no
-difference: STATE.1 / 1011 / 1012 / 1051 / 1052 / 103 against the scalar tax series (98 months), REVENUE (153),
-transfers (152), oil export duty (154 and 160), wages (88).
-What the older editions do differently, now handled in `minfin_classification.py`: a fifth expenditure category
-«Погашение займов» until 2021 (CAT5, inside «Всего»); receipts carry «Поступления займов» and «Используемые остатки
-бюджетных средств» (stored as categories 8 and 9, inside «ПОСТУПЛЕНИЯ»), the latter without any code in the
-republican table; «ПОСТУПЛЕНИЯ*» with an asterisk; «ДОХОДЫ» printed as 0 in the republican table of 2021-01..03
-(row left out); 19 editions of 2015-2018 print fewer specifics than the subclass total (kept as printed, listed in
-`reports/backfill_minfin_bulletins.md`). In archive mode a budget that does not add up is skipped without costing
-the other budgets of its edition; the regular run still stops. A sheet with no «Всего» row is no longer accepted
-(the first backfill run had let such sheets through unchecked; its data was discarded).
-Useful: gov.kz `/uploads/…` files download from the sandbox with plain requests (only the listing API is 403), and
-WebFetch reads the listing — 45 old editions were debugged locally that way.
-
-**NF_RECEIPTS_BY_CODE_KGD_YTD** (`fetchers/kgd_nf.py`): KGD's monthly «Динамика поступлений в Национальный фонд в
-разрезе КБК», 2021-01 .. 2026-09, seven oil-sector taxes and five other codes, sums checked. Equal to the Minfin
-statement (NF_*_YTD) in every December of 2021-2025 and in June 2026; inside a year the two differ by payment
-timing, so they are not spliced. January-September 2026: taxes 3 409.2 bn KZT (CIT 1 381.8, MET 710.4, PSA share
-787.6, rent tax 360.4). Built from downloaded files; the document search on the live listing is unverified.
-
-**TAX_SCHEDULES** (`config/tax_schedules.yaml`, 127 items, 98 in force today): oil MET scale 2009-2026 and the 2027
-matrix, gas, gold, silver, uranium, rent tax on export (oil scale unchanged 2009-2026; coal 2.1, 4.7 from 2018,
-abolished 2021), the oil export-duty table of 2016 and the formula of 2023, the fuel-excise formula of 2025-2026,
-reduced VAT rates, and the duty rate of the month from agency reports (28 months, second-hand). Correction: the
-7-10 mln t step of the oil scale was 14 % in 2009-2010, not 15.
-
-**TAX_RATES against adilet.** adilet.zan.kz has an open JSON API with every dated edition
-(`/api/documents/by-ngr/<id>`, `/api/documents/<uuid>/versions`). All 97 keys were read there: 96 confirmed in
-value and month, none differs; the month of the 203.8 USD/t oil duty (2008-10) is not datable there. Changes:
-PENSION_EMPLOYEE from 1998-01 (Law of 20.06.1997 N 136-I, art. 4 and 69); EXCISE_DIESEL monthly through 2016-2022.
-Notes: `docs/verify_tax_rates_adilet_2026-11-13.md`, `docs/research_tax_scales_2026-11-13.md`.
-
-**A push with red tests.** Commit f72772f went out with two failing tests because the exit code checked was the
-pager's, not pytest's; fixed ten minutes later in fc3d972 (the tests encoded the old skip rule and a month without
-transfers). Nothing reached main.
-
-**Not done.** Monthly oil-duty rates 2016-2023 and the excise actually charged since May 2025 (the prices behind
-them are not published where they can be read); the three bulletin datasets before 2013 (PDF volumes).
-Tests: 930 passed.
-
-## 2026-11-13 — industrial production level rebuilt; inflation models reviewed, corrected, regenerated (user: «проверь все расчеты в этой ветке», «Исправь и проверь все»)
-
-**`ip` in model_data was wrong.** It was chained from IND_PROD_MONTHLY_MOM, which on Taldau is a first print that is
-not revised: chained, it gives 98.4 for 2021 and 114.6 for 2025 against the official 103.6 and 107.7, and +94 % y/y
-by September 2026. New op `chain_yoy` (build_model_data.py): the first year from the m/m chain (January 2014 = 100),
-every later month = the level a year earlier x the y/y index. `ip_yoy` equals the published index in all 141
-months; annual indices within 0.4 of official. Each calendar month is its own chain, so use `ip_yoy` / `ip_sa`,
-not the m/m of the unadjusted level. Registered as `ind_prod_mom_not_revised` in config/source_issues.yaml.
-
-**Inflation models** (branch `claude/inflation-svar-v2`, 100 files, merged into the working branch). All ten
-scripts re-run and read line by line by two independent reviewers, the fixes then checked by a third
-(docs/review_inflation_models_*_2026-11-13.md). Errors corrected:
-- FEVD shares were share-by-share medians (rows summed to 0.83-0.89): now posterior means. SVAR v2, 8 quarters:
-  external 37.6 %, tenge 18.4, supply 16.8, demand 10.2, policy rate 8.1, tariffs 5.6, non-oil deficit 3.3.
-- `svar_v2/mean_<variant>.csv`: posterior-mean decomposition, adds up to inflation exactly; the chart uses it
-  (group medians miss 2024Q4->2025Q4 by 0.78 pp; the median-target draw can sit far from the centre).
-- `hd_v2.png` labelled the non-oil deficit as government consumption.
-- `erpt_border`: the import price index is «December = 100», was read as m/m (food from the NEER 0.65, was 2.59).
-- `erpt_neer`: «перенос 12м» is the cumulative response with the AR(2) terms (food 0.55, t 1.4; the lag sum alone
-  0.14), delta-method t, an upper bound for persistent divisions.
-- `shapiro_goods`: price innovation from the m/m equation, robust band (ambiguous months 31 %, were 46 %),
-  official BNS weights. The first version of this fix lost 46 of 100 months because the BNS weight file has no
-  split for 2015, 2018, 2021 -- caught by the check of the fixes; those years are interpolated.
-- `bvar_sign`, `bvar_sign_ext`, `bvar_market`, `fiscal_lp`: committed files were from the STL data vintage and
-  did not reproduce; regenerated. All scripts now reproduce byte for byte.
-- GDP beyond BNS's adjusted series: X-13 of the extended unadjusted level (a nowcast, about 1.5 pp error).
-Not changed, listed in models/README.md as limitations: recursive fiscal shock on a deficit ratio, tariff steps
-that are in effect the regulated CPI (correlation 0.99), unit roots in 54 % of draws, `v2_ma4` and `v2_split`,
-the 2022 episode behind USD > NEER, 20 clusters in the regional panel, BNS's adjusted GDP +6.5 % q/q in 2026Q2.
-Not verified: how models/cpi_components/ was built (no script), the July 2017 amount against a primary source.
-Tests: tests/test_models_inflation.py (6), two in tests/test_model_data.py; 938 passed.
-
-## 2026-11-13 — the two points of the inflation models left unverified, now checked (user: «Почему не проверено 2 пункта»)
-
-**July 2017 bank rescue.** The amount removed from the non-oil deficit was an estimate (total July expenditure
-minus the August-September average, 2 135.8 bn tenge). Primary data: the republican budget's specific 169
-«Прочие текущие затраты» in BUDGET_EXPENDITURE_ECONOMIC_YTD (loaded by today's bulletin backfill) took 2 109.6 bn
-in July 2017 against 4.0 in June and 14.4 in August, so the one-off is 2 100.4 bn; `bank_rescue_2017()` reads it
-from there. Decree No. 421 of 14.02.2017 (adilet.zan.kz) gives 1 092.9 bn of it as a targeted transfer from the
-National Fund «для оздоровления банковского сектора»; no act was found for the remaining ~1 000 bn. Effect: the
-non-oil deficit of 2017Q3 is 9.24 % of GDP (was 9.02); SVAR v2 variance shares move by at most 0.2 points
-(demand 10.0, policy rate 8.3).
-
-**Market core index** (`models/cpi_components/market_core_index.csv`): there is no builder script and no weights
-for petrol, diesel, coal and regulated utilities in the pipeline, so it cannot be rebuilt exactly. Consistency
-check instead: headline m/m inflation is reproduced within 0.1 pp in every year 2011-2025 as a weighted sum of the
-market core, regulated utilities, fruit and vegetables, petrol and diesel, weights summing to about one (now a
-test). Exact weights and the regional files remain unverified against a source.
-## 2026-11-14 — Bulletin history 2005-2012 from the PDF editions; market core CPI with a builder; GDP SA and industrial production checked; KGD fetcher fix
-
-**Minfin Statistical Bulletin, 2005-2012.** The editions before 2013 are PDF. New `scripts/fetchers/minfin_pdf.py`
-(`pdftotext -tsv`: words with their place on the page; codes by column under the numbering row, values by the
-right edge of the column) produces the sheets the spreadsheet readers expect; the same sum checks decide what is
-loaded, with half a million of rounding per term for tables printed in whole millions and no «INCOMPLETE»
-allowance before 2013. Loaded: `BUDGET_RECEIPTS_BY_CODE_YTD` state 81 and republican 80 of 96 months;
-new dataset `BUDGET_EXPENDITURE_ECONOMIC_2005_2012_YTD` (the classification was renumbered from 2013: separate
-dataset, no GFS bridge) state 91, republican 88; `RESOURCE_PAYMENTS_YTD` 20 months from 2010-12. State revenue
-equals `STATE_BUDGET_REVENUE` on all 20 common dates. What is missing and why: `docs/minfin_bulletin_pdf_2005_2012.md`
-(mostly tables that contradict themselves in the source). 2002-2004 use the pre-2005 classification and are not
-read. `scripts/backfill_minfin_bulletins.py`: PDF editions, `--offline`, unrar for the RAR5 archive of 2012.
-
-**Market core CPI.** `scripts/models/build_market_core.py` builds `models/cpi_components/market_core_index.csv`
-(2011-01 … 2026-10) as the exact exclusion index on December = 100 indices; weights from BNS contributions
-(2020 on) or regressions, inputs in `models/cpi_components/market_core/`. The old file (no builder) carried a
-regulated-utilities weight of about 6 % for 2011-2023. `bvar_market`, `svar_v2` market variants re-estimated.
-
-**GDP SA and industrial production** (`docs/check_gdp_sa_and_ip_2026-11-14.md`): both oddities are in the BNS
-sources. `source_issues`: `qna_2026_first_estimate` (replaces `qna_production_2026_withdrawn`),
-`ind_prod_mom_not_revised` rewritten (neither index is revised; the m/m is inconsistent from April 2024).
-
-**KGD National Fund receipts.** The run of 2026-11-14 dropped eleven months of 2021 and of 2023 (a January
-edition replaced the stored year); stored rows are now kept by month, the 308 rows are restored.
 ## 2026-11-22 — Pipeline check: December 2025 missing from every Minfin bulletin series; freshness check extended to item-level datasets
 
 **Minfin bulletin, January-December 2025.** The edition (gov.kz document 964016, posted 2026-02-04) is titled only
@@ -1496,3 +1309,24 @@ dataset had miscounted the last two kinds). Every value was read on the pages of
 - **Restored, nothing else changed:** 264 values per city in each of the two datasets by HS section, 228 in the volumes by product; in
   REGIONAL_PRODUCT_BALANCE exports, imports and apparent use of both cities.
 - A region whose breakdown is withheld is now a warning of the run, and a test fails if a region lacks it from 2023 on.
+
+## 2027-01-02 — announcement dates of the base-rate decisions; gaps in payments, retail volume and VAT explained (user: план улучшений)
+
+- **BASE_RATE_ANNOUNCED (new, 93 values).** BASE_RATE is unchanged and stays dated by the day a rate takes effect. The new series has the
+  same rates dated by the announcement: the date in the heading of each press release linked from NBK's schedule page. Both dates side by
+  side, the corridor and the links: `data/reference/nbk_base_rate_decisions.csv`. 89 of 93 decisions were announced 1-5 days before the
+  effective day, five of them in the month before (effective 2024-06-03, 2024-09-02, 2024-12-02, 2025-09-02, 2025-12-01); four on the
+  same day (2015-09-02, 2015-10-02, 2020-03-10, 2022-02-24). Every release states the rate of its decision. New decisions are read by the
+  NBK updater (`scripts/fetchers/nbk_decisions.py`). The 93 historical files (45 MB) are not archived; the table has their sha256.
+- **Payments, 2025-09 … 2026-03: published, the API lacks them.** Every archived answer of formId=419 (2026-08-31 … 2026-11-06) jumps from
+  2025-08 to 2026-04. Sheet 4.1 of the Statistical Bulletin has the seven months, and equals the API on the other shared months but for the
+  revisions already listed in KNOWN_DIFFERENCES. Our site fallback read that sheet since December but added only months after the last stored
+  one. Filled in all eight series (PAYMENTS_TOTAL, PAYMENT_CARDS, CASHLESS_PAYMENTS, CASH_WITHDRAWALS; count and value); in each filled month
+  cards = cashless + cash. The same read added 2026-11. When the API answers again the seven months are kept (`fill_api_gaps`).
+- **Still odd at the source:** 2026-10, cards exceed cashless + cash by 381 bn KZT and 7.4 mln operations, also in the bulletin with November.
+- **RETAIL_TRADE_INDEX_MONTHLY and _YTD, 2025-10: published, Taldau lacks it.** 108.7 and 107.4 from the archived trade bulletin of
+  12.11.2025 (element 354950). The bulletins of August, September, November and December 2025 equal Taldau after rounding. The food and
+  non-food indices of that month stay missing: the bulletin has no monthly figure for them.
+- **STATE_VAT_YTD, 2026-04: not published.** Minfin's list goes from «на 1 апреля 2026» (posted 2026-05-05) to «на 1 июня» (2026-07-03), in
+  Russian and Kazakh; re-checked 2027-01-02. Left missing in every bulletin series.
+- Nothing is interpolated. Tests: `tests/test_data_gaps_2027_01.py`. The unified files and DATA_CATALOG.md are rebuilt by the next automated run.

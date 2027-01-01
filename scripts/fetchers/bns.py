@@ -2739,6 +2739,55 @@ def _fetch_local_market_value(row_marker: str, indicator_id: str,
 LOCAL_MARKET_COL_MONTH_YOY, LOCAL_MARKET_COL_YTD_YOY = 2, 4     # positions in the sheet-2 row, see below
 
 
+# Retail volume index of months that Taldau 702041 lacks and that left the page before this pipeline read it: element ids of
+# the archived editions (page «Публикации», year filter). October 2025 (published 12.11.2025) is the only such month since
+# 2016. The neighbouring editions of August, September, November and December 2025 equal Taldau after rounding.
+RETAIL_ARCHIVED_EDITIONS = {"2025-10-01": 354950}
+
+
+def _retail_index_from_archive(indicator_id: str, value_pos: int, have: set[str]) -> dict[str, float]:
+    """{month: index} for the RETAIL_ARCHIVED_EDITIONS not in `have`; the sheets are those of _fetch_local_market_index
+    in the legacy xls format. Once stored, a month is not read again."""
+    out = {}
+    for day, eid in RETAIL_ARCHIVED_EDITIONS.items():
+        if day in have:
+            continue
+        url = f"https://stat.gov.kz/api/iblock/element/{eid}/file/ru/"
+        content = _download(url)
+        out[day] = parse_archived_retail_index(content, day, url)[value_pos]
+        _save_raw(f"{indicator_id}_{eid}", content, "xls",
+                  {"source_url": url, "element_id": eid, "reporting_month": day[:7], "sheet": "2", "section": "Розничная торговля"})
+    return out
+
+
+def parse_archived_retail_index(content: bytes, day: str, url: str) -> list[float]:
+    """The numbers of the row «Республика Казахстан» under «Розничная торговля» on sheet 2 of an xls edition."""
+    import xlrd
+    wb = xlrd.open_workbook(file_contents=content)
+    month = next(name for name, n in RU_MONTHS.items() if n == int(day[5:7]))
+    rows = {n: [wb.sheet_by_name(n).row_values(i) for i in range(wb.sheet_by_name(n).nrows)] for n in ("1", "2")}
+
+    def numbers(sheet: str, label: str, after: str | None = None) -> list[float]:
+        armed = after is None
+        for row in rows[sheet]:
+            text = next((c.strip() for c in row[:2] if isinstance(c, str) and c.strip()), "")
+            if not armed:
+                armed = text == after
+            elif text.startswith(label) and any(isinstance(c, float) for c in row):
+                return [c for c in row if isinstance(c, float)]
+        return []
+
+    header = " ".join(str(c) for row in rows["2"][:6] for c in row).lower()
+    total, index = numbers("1", "Розничная торговля, всего"), numbers("2", LOCAL_MARKET_REGION, "Розничная торговля")
+    if f"{month} {day[:4]}" not in header or len(index) < 5 or len(total) < 2 or abs(total[1] - index[1]) > 1:
+        raise validation.StructuralChangeError("\n".join([
+            "STRUCTURAL CHANGE DETECTED in bns/RETAIL_TRADE_INDEX (archived edition)",
+            f"WHAT CHANGED: {url} is not the edition of {month} {day[:4]}, or its sheets 1 and 2 disagree",
+            f"ACTUAL: sheet 1 {total[:2]}, sheet 2 {index[:5]}",
+            "ACTION REQUIRED: inspect the file and RETAIL_ARCHIVED_EDITIONS in scripts/fetchers/bns.py"]))
+    return index
+
+
 def _fetch_local_market_index(section: str, value_marker: str, indicator_id: str,
                               note: str, value_pos: int = LOCAL_MARKET_COL_MONTH_YOY) -> tuple[list[dict], dict]:
     existing = _load_local_market_history(indicator_id)
@@ -2843,9 +2892,11 @@ def fetch_retail_trade_index_monthly() -> tuple[list[dict], dict]:
         "replacement for the annual RETAIL_TRADE_VOLUME_INDEX. The source row also publishes "
         "month-on-month and year-to-date comparisons; this is the year-on-year monthly one. "
         "History from 2016-01 out of Taldau index 702041 (unrounded there; the bulletin's "
-        "one-decimal value wins where both exist).")
+        "one-decimal value wins where both exist). 2025-10, which Taldau lacks, is from the archived "
+        "bulletin of 12.11.2025 (element 354950).")
     have = {r["date"] for r in records}
     older = {d: v for d, v in _retail_volume_taldau("TOTAL", "RETAIL_TRADE_INDEX_MONTHLY").items() if d not in have}
+    older.update(_retail_index_from_archive("RETAIL_TRADE_INDEX_MONTHLY", LOCAL_MARKET_COL_MONTH_YOY, have | set(older)))
     return sorted(records + [{"date": d, "value": v} for d, v in older.items()], key=lambda r: r["date"]), manifest
 
 
@@ -2873,7 +2924,7 @@ def fetch_retail_trade_index_ytd() -> tuple[list[dict], dict]:
     and Taldau stands wherever it has a value."""
     note = ("Index, January to the month against the same months of the previous year = 100 "
             "(«месяц с накоплением»), total retail trade in real terms: Taldau 702041 from 2016-01; months Taldau "
-            "has not loaded are from the BNS trade bulletin (sheet 2, one decimal).")
+            "has not loaded are from the BNS trade bulletin (sheet 2, one decimal; 2025-10 from its archived edition, element 354950).")
     try:
         bulletin, _ = _fetch_local_market_index("Розничная торговля", "Розничная торговля, всего", "RETAIL_TRADE_INDEX_YTD",
                                                 note, value_pos=LOCAL_MARKET_COL_YTD_YOY)
@@ -2883,7 +2934,9 @@ def fetch_retail_trade_index_ytd() -> tuple[list[dict], dict]:
     except Exception:  # noqa: BLE001 -- the bulletin only fills holes; Taldau and the stored history remain
         from_bulletin = {}
     taldau = _retail_volume_taldau("TOTAL", "RETAIL_TRADE_INDEX_YTD", "8")
-    return _taldau_only_monthly("RETAIL_TRADE_INDEX_YTD", {**from_bulletin, **taldau}, note)
+    archived = _retail_index_from_archive("RETAIL_TRADE_INDEX_YTD", LOCAL_MARKET_COL_YTD_YOY,
+                                          set(_load_local_market_history("RETAIL_TRADE_INDEX_YTD")) | set(from_bulletin) | set(taldau))
+    return _taldau_only_monthly("RETAIL_TRADE_INDEX_YTD", {**archived, **from_bulletin, **taldau}, note)
 
 
 def fetch_wholesale_trade_index_monthly() -> tuple[list[dict], dict]:

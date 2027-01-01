@@ -38,6 +38,7 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from datetime import date, datetime
 
 from fetchers import nbk, nbk_site_fallback as site
@@ -597,6 +598,45 @@ FIRST_RELEASE = {"DEMAND_DIFFUSION_INDEX", "DEMAND_EXPECTATIONS_DIFFUSION_INDEX"
                  "IMPORTERS_SHARE", "LOAN_RATE_ACCEPTABLE_FX", "BUSINESS_ACTIVITY_INDEX"}
 
 
+# Months NBK's open-data API never returned inside its payment-instrument form (formId=419): 2025-09 … 2026-03, absent from
+# every archived answer of 2026-08-31 … 2026-11-06 while the months on both sides are there. NBK did publish them, on sheet
+# «4.1» of the Statistical Bulletin (found 2027-01-02). These series take the months they lack between their first and
+# last date from the bulletin, whether the run reads the API (fill_api_gaps) or the site (merge_release).
+GAP_SERIES = {f"{name}_{kind}" for name in ("PAYMENTS_TOTAL", "PAYMENT_CARDS", "CASHLESS_PAYMENTS", "CASH_WITHDRAWALS")
+              for kind in ("COUNT", "VALUE")}
+
+
+def _inner_gaps(indicator_id: str, stored: dict[str, float], other: dict[str, float]) -> list[str]:
+    """Dates of `other` that `stored` lacks between its first and last date; GAP_SERIES only."""
+    return sorted(d for d in other if d not in stored and min(stored) < d < max(stored)) if indicator_id in GAP_SERIES else []
+
+
+def fill_api_gaps(indicator_id: str, records: list[dict], manifest: dict) -> tuple[list[dict], dict]:
+    """The API's answer with the months it lacks inside GAP_SERIES: from the bulletin while it agrees with the API
+    (merge_release's check), otherwise as already stored. The API's own figures are never replaced."""
+    if indicator_id not in GAP_SERIES:
+        return records, manifest
+    own = {r["date"]: float(r["value"]) for r in records}
+    months = (int(max(own)[:4]) - int(min(own)[:4])) * 12 + int(max(own)[5:7]) - int(min(own)[5:7]) + 1
+    if len(own) == months:
+        return records, manifest
+    kept = nbk._load_processed_series(indicator_id)
+    fill = {d: kept[d] for d in _inner_gaps(indicator_id, own, kept)}
+    source, tolerance, what = SOURCES[indicator_id]
+    url = "the stored series"
+    try:
+        values, url = source()
+        merge_release(indicator_id, own, values, tolerance)
+        fill.update({d: values[d] for d in _inner_gaps(indicator_id, own, values)})
+    except Exception as exc:  # noqa: BLE001 -- a supplement: the API's answer stands, with the months already stored
+        print(f"::warning title=Payment months not re-read::{indicator_id}: {type(exc).__name__}: {exc}", file=sys.stderr)
+    if not fill:
+        return records, manifest
+    note = (f"{manifest.get('note', '')} Months the API does not return ({', '.join(d[:7] for d in sorted(fill))}) are from {what} "
+            f"({url}).").strip()
+    return [{"date": d, "value": v} for d, v in sorted({**own, **fill}.items())], {**manifest, "note": note}
+
+
 def merge_release(indicator_id: str, stored: dict[str, float], site: dict[str, float], tolerance: float) -> tuple[dict[str, float], list[str], list[str]]:
     """(merged series, dates added, dates revised). A new release may revise the latest REVISABLE stored dates (NBK's
     regular revisions of the last quarters); every earlier shared date must be equal within `tolerance`, or the series
@@ -617,7 +657,7 @@ def merge_release(indicator_id: str, stored: dict[str, float], site: dict[str, f
             "EXPECTED: the site equal to the stored API series on every date but the latest revisable ones",
             "ACTION REQUIRED: check the row read from the NBK file before trusting it"]))
     revised = [d for d in shared if d in recent and abs(stored[d] - site[d]) > tolerance]
-    added = sorted(d for d in site if d > max(stored))
+    added = _inner_gaps(indicator_id, stored, site) + sorted(d for d in site if d > max(stored))
     merged = {**stored, **{d: site[d] for d in revised + added}}
     return merged, added, revised
 
