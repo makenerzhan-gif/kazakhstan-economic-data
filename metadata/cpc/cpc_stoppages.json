@@ -1,0 +1,21 @@
+{
+  "source": "cpc",
+  "source_url": "https://www.cpc.ru/RU/press/releases/Pages/default.aspx",
+  "dataset_id": "config/cpc_stoppages.yaml",
+  "indicator_id": "CPC_STOPPAGES",
+  "indicator_name": "CPC stoppages: planned, weather, attacks, repairs and damage of the moorings (events by start date)",
+  "description": "Остановки КТК: плановые, по погоде, атаки, ремонты и повреждения причальных устройств (события по дате начала)",
+  "frequency": "irregular",
+  "unit": "hours out of service (empty when the release gives no end)",
+  "currency": "",
+  "geography": "Tengiz-Novorossiysk pipeline and CPC marine terminal",
+  "methodology": "EVENT dataset, one record per stoppage dated by the day it began; item_code = TYPE.SCOPE (PLANNED, WEATHER, ATTACK, REPAIR, DEFECT, SPILL, INSPECTION; PIPELINE, TERMINAL, PUMP_STATION, SPM1-SPM3). Only PIPELINE and TERMINAL stop the flow: with one mooring out the others load on, and the attack on the pump station of 2025-02-17 was bypassed. Read by hand in CPC's releases 2009-2026 (config/cpc_stoppages.yaml, with URLs). Weather stops are incomplete: CPC announces the long ones only.",
+  "publication_date": null,
+  "last_update_date": "2027-01-01",
+  "download_date": "2027-01-01",
+  "period_start": "2012-08-21",
+  "period_end": "2026-10-06",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

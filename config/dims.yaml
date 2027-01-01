@@ -5134,6 +5134,73 @@ datasets:
     category: production
     note: "KazMunayGas quarterly databook (sheets «стр. 6», «стр. 7»), 2015 Q1 onward. Production items are KMG's equity share; TCO_GROSS = TCO / 0.20, KPO_GROSS = KPO / 0.10, NCOC_GROSS = NCOC / 0.0844 (to 2022 Q2) or / 0.1688 (from 2022 Q4; 2022 Q3 skipped). 2025: Tengiz 39.0 mln t (KMG share 7 802.2 kt), Kashagan 17.9 mln t, Karachaganak 10.9 mln t. TRANSPORT_KTO / _KCP / _MUNAITAS / _CPC (CPC on the basis of KMG's share) / _BATUMI, million tonnes; SHARE_EXPORT / _TRANSIT / _DOMESTIC of pipeline transport, %. Field-level monthly output and crude exports by route (CPC, Atyrau-Samara, Atasu-Alashankou) are published only in Ministry of Energy and KazTransOil press texts and are not connected; oil output by region (Atyrau = Tengiz + Kashagan, West Kazakhstan = Karachaganak) is in INDUSTRY_PRODUCTION_PHYSICAL_BY_REGION_MONTHLY."
 
+  # ---------------------------------------------------------------- oil routes and regulated prices (added 2027-01-01)
+  - id: CPC_SHIPMENTS_BY_ORIGIN
+    name_ru: "Отгрузка нефти на Морском терминале КТК по происхождению: Тенгиз, Карачаганак, Кашаган, прочие казахстанские, российская, помесячно"
+    name_en: "Oil loaded at the CPC marine terminal by origin: Tengiz, Karachaganak, Kashagan, other Kazakhstan, Russia, monthly"
+    agency: cpc
+    fetcher: cpc_shipments
+    min_items: 7
+    frequency: monthly
+    unit: "tonnes, gross"
+    category: external_trade
+    geography: "CPC marine terminal (Kazakhstan and Russian shippers)"
+    note: "CPC press releases, 2016-11 to 2022-01 (59 months; the split by field in 39 of them, from 2018-04; 2016-12, 2017-01, 2017-02 and 2017-10 not stated). In every month with a split the parts add up to the total within 1 tonne, and the months of 2018, 2019 and 2020 to CPC's yearly totals exactly; 2021-10 is the remainder of the yearly total. August and September 2021 share one split and carry totals only. CPC stopped the monthly releases in 2022: for later quarters see KMG_OIL_PRODUCTION_AND_TRANSPORT (TCO_GROSS, NCOC_GROSS, KPO_GROSS)."
+    stale_ok: "CPC has published no monthly loading figures since January 2022 (all releases read 2027-01-01); the fetcher still looks for them in every run."
+
+  - id: CPC_STOPPAGES
+    name_ru: "Остановки КТК: плановые, по погоде, атаки, ремонты и повреждения причальных устройств (события по дате начала)"
+    name_en: "CPC stoppages: planned, weather, attacks, repairs and damage of the moorings (events by start date)"
+    agency: cpc
+    fetcher: cpc_stoppages
+    file: config/cpc_stoppages.yaml
+    min_items: 10
+    frequency: irregular
+    unit: "hours out of service (empty when the release gives no end)"
+    category: external_trade
+    geography: "Tengiz-Novorossiysk pipeline and CPC marine terminal"
+    no_jump_check: [".*"]
+    note: "EVENT dataset, one record per stoppage dated by the day it began; item_code = TYPE.SCOPE (PLANNED, WEATHER, ATTACK, REPAIR, DEFECT, SPILL, INSPECTION; PIPELINE, TERMINAL, PUMP_STATION, SPM1-SPM3). Only PIPELINE and TERMINAL stop the flow: with one mooring out the others load on, and the attack on the pump station of 2025-02-17 was bypassed. Read by hand in CPC's releases 2009-2026 (config/cpc_stoppages.yaml, with URLs). Weather stops are incomplete: CPC announces the long ones only."
+
+  - id: OPEC_PLUS_KAZAKHSTAN
+    name_ru: "ОПЕК+: целевой уровень добычи нефти Казахстана и графики компенсации перепроизводства по версиям, помесячно"
+    name_en: "OPEC+: Kazakhstan's crude production target and compensation plans by vintage, monthly"
+    agency: opec
+    fetcher: manual_table
+    step: monthly
+    file: config/opec_plus_kazakhstan.yaml
+    min_items: 6
+    frequency: monthly
+    unit: "thousand barrels a day, crude without condensate"
+    category: production
+    no_jump_check: ["COMPENSATION.*"]
+    note: "Hand-kept (config/opec_plus_kazakhstan.yaml, a source for every month): opec.org refuses automated requests. TARGET = required production with the voluntary cuts, before compensation, from 2023-04. COMPENSATION.V<month> = the plan as it stood at that month. Compare with EIA_STEO_KZ_CRUDE (million barrels a day)."
+
+  - id: OIL_PRODUCTION_PLAN_VINTAGES
+    name_ru: "План добычи нефти и газового конденсата Минэнерго РК по датам объявления, млн тонн"
+    name_en: "Ministry of Energy plan for oil and condensate output by announcement date, million tonnes"
+    agency: energo
+    fetcher: manual_table
+    file: config/oil_production_plan_vintages.yaml
+    min_items: 6
+    frequency: annual
+    unit: "million tonnes"
+    category: production
+    transformation: forecast
+    note: "Hand-kept (config/oil_production_plan_vintages.yaml). item_code = V<month announced>.OIL_MT, date = the target year. National only: no plan by field is published."
+
+  - id: LPG_PRICE_CAPS
+    name_ru: "Предельные цены на сжиженный нефтяной газ: оптовая (вся страна) и розничная на АГЗС по регионам, помесячно"
+    name_en: "Price caps on liquefied petroleum gas: wholesale (national) and retail at filling stations by region, monthly"
+    agency: krem
+    fetcher: lpg_caps
+    min_items: 3
+    frequency: monthly
+    unit: "KZT per tonne without VAT (WHOLESALE); KZT per litre with VAT (RETAIL, RETAIL_REMOTE)"
+    category: prices
+    geography: "Kazakhstan (national and regions)"
+    note: "Orders on old.adilet.zan.kz, the cap in force in each month. WHOLESALE from 2012-08 with gaps where no act was found or trade went through the exchange (2012-10..2018-09 in part; none 2018-10..2022-03); January and July 2025 are missing because adilet shows those orders in a later redaction. RETAIL 2020-04..2021-02 and from the first amendment of order 458 on; RETAIL_REMOTE = settlements over 200 km from the oblast centre."
+
   - id: FAO_FOOD_PRICE_INDEX
     name_ru: "Индекс продовольственных цен ФАО и его составляющие (мясо, молочная продукция, зерновые, растительные масла, сахар), 2014-2016 = 100, помесячно"
     name_en: "FAO Food Price Index and its sub-indices (meat, dairy, cereals, vegetable oils, sugar), 2014-2016 = 100, monthly"

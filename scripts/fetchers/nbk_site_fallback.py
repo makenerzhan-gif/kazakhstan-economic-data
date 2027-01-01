@@ -98,6 +98,8 @@ def parse_schedule(page_html: str) -> dict[str, dict]:
         day = re.sub(r"\s+", "", cells[0])[:10]
         if not re.fullmatch(r"\d{2}\.\d{2}\.\d{4}", day):
             continue
+        if not cells[1]:              # a date of the year's calendar whose decision has not been taken yet (the 2027 page)
+            continue
         corridor = [x for x in re.split(r"\s*[-–]\s*", cells[2].strip()) if x]
         out[f"{day[6:]}-{day[3:5]}-{day[:2]}"] = {
             "rate": _number(cells[1]),

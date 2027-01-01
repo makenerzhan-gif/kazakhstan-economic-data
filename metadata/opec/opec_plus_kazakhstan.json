@@ -1,0 +1,21 @@
+{
+  "source": "opec",
+  "source_url": "",
+  "dataset_id": "config/opec_plus_kazakhstan.yaml",
+  "indicator_id": "OPEC_PLUS_KAZAKHSTAN",
+  "indicator_name": "OPEC+: Kazakhstan's crude production target and compensation plans by vintage, monthly",
+  "description": "ОПЕК+: целевой уровень добычи нефти Казахстана и графики компенсации перепроизводства по версиям, помесячно",
+  "frequency": "monthly",
+  "unit": "thousand barrels a day, crude without condensate",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Hand-kept (config/opec_plus_kazakhstan.yaml, a source for every month): opec.org refuses automated requests. TARGET = required production with the voluntary cuts, before compensation, from 2023-04. COMPENSATION.V<month> = the plan as it stood at that month. Compare with EIA_STEO_KZ_CRUDE (million barrels a day). Заявления ОПЕК в передаче Reuters, Interfax, Rigzone, Engine; Министерство энергетики РК (2023-2024)",
+  "publication_date": null,
+  "last_update_date": "2027-01-01",
+  "download_date": "2027-01-01",
+  "period_start": "2023-04-01",
+  "period_end": "2027-01-01",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

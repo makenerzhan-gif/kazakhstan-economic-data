@@ -1,0 +1,48 @@
+# Kazakhstan's OPEC+ crude production target and its compensation plans, thousand barrels a day, without gas condensate.
+# Read by scripts/fetchers/manual_vintages.py, fetch_table with `step: monthly` (dataset OPEC_PLUS_KAZAKHSTAN): a level holds
+# from its month until the next one; null opens a gap. Hand-kept: opec.org refuses automated requests, so the figures are
+# taken from agencies quoting its statements. Compiled 2027-01-01; each month's source was read on that day.
+#   TARGET, by month:
+#     2023-04 1628      newshub.kz 2023-06-05 (Ministry of Energy); 2023-05 1550 = 1628 less the voluntary cut of 78 (same)
+#     2024-01 1468      newshub.kz 2023-12-01 (Ministry of Energy: a further cut of 82, «до 1 468 тысяч»); extended to 2025-03
+#                       (Reuters 2025-04-07, history of the pact; Reuters 2025-04-14 gives 1.468 for 2025 Q1)
+#     2025-04 1473, 2025-05 1486, 2025-06 1500     Reuters 2025-05-14
+#     2025-07 1514, 2025-08 1532                   Reuters 2025-07-07
+#     2025-09 1550                                 Reuters 2025-08-04
+#     2025-10 1556, 2025-11 1563                   Reuters 2025-10-06
+#     2025-12 1569                                 Reuters 2026-01-14; unchanged 2026-01..03, Reuters 2026-02-02
+#     2026-04 1579, 2026-05 1589                   Reuters 2026-04-06
+#     2026-06 1599, 2026-07 1608                   Reuters 2026-06-08
+#     2026-08 1618                                 Reuters 2026-10-05
+#     2026-09 1628      Reuters 2026-11-02 (to December). The meeting of 29.11.2026 set no targets for 2027; the current ones
+#                       stay until a new decision (Reuters, Bloomberg), so the level is carried on.
+#     Reuters is read at ru.themoscowtimes.com.
+#   COMPENSATION.V<month> -- the extra cut owed for earlier overproduction, as the plan stood at that month. Each plan
+#   replaces the one before it; the sums OPEC or the agencies give agree with the months (3 536 for V2026_01 with December,
+#   3 488 for V2026_02).
+#     V2025_09  Interfax 2025-09-08 (2026 only; «10-35» a month to the end of 2025 is not split)
+#     V2025_12  Rigzone 2025-12-03;  V2026_01  Rigzone 2026-01-12;  V2026_02  Kursiv 2026-03-02, sum Reuters 2026-02-02
+#     V2026_04  March: Reuters 2026-04-13; April-June: Engine 2026-04 (Trend names «June and July» for the last 879)
+# What the target with the compensation subtracted left: 1 438 in December 2025, 950 in March 2026 (Reuters).
+source: "Заявления ОПЕК в передаче Reuters, Interfax, Rigzone, Engine; Министерство энергетики РК (2023-2024)"
+items:
+  - code: TARGET
+    name: "Целевой уровень добычи нефти Казахстана в ОПЕК+ с учётом добровольных сокращений, без компенсаций, тыс. баррелей в сутки"
+    values: {2023-04: 1628, 2023-05: 1550, 2024-01: 1468, 2025-04: 1473, 2025-05: 1486, 2025-06: 1500, 2025-07: 1514, 2025-08: 1532,
+             2025-09: 1550, 2025-10: 1556, 2025-11: 1563, 2025-12: 1569, 2026-04: 1579, 2026-05: 1589, 2026-06: 1599, 2026-07: 1608,
+             2026-08: 1618, 2026-09: 1628}
+  - code: COMPENSATION.V2025_09
+    name: "Компенсация перепроизводства, график сентября 2025 года, тыс. баррелей в сутки"
+    values: {2026-01: 100, 2026-02: 300, 2026-03: 450, 2026-04: 490, 2026-05: 550, 2026-06: 650, 2026-07: null}
+  - code: COMPENSATION.V2025_12
+    name: "Компенсация перепроизводства, график декабря 2025 года, тыс. баррелей в сутки"
+    values: {2025-11: 83, 2025-12: 131, 2026-01: 259, 2026-02: 508, 2026-03: 569, 2026-06: 669, 2026-07: null}
+  - code: COMPENSATION.V2026_01
+    name: "Компенсация перепроизводства, график января 2026 года, тыс. баррелей в сутки"
+    values: {2025-12: 131, 2026-01: 279, 2026-02: 569, 2026-04: 650, 2026-05: 669, 2026-07: null}
+  - code: COMPENSATION.V2026_02
+    name: "Компенсация перепроизводства, график февраля 2026 года, тыс. баррелей в сутки"
+    values: {2026-01: 503, 2026-02: 629, 2026-03: 549, 2026-04: 569, 2026-06: 669, 2026-07: null}
+  - code: COMPENSATION.V2026_04
+    name: "Компенсация перепроизводства, график апреля 2026 года, тыс. баррелей в сутки"
+    values: {2026-03: 619, 2026-04: 789, 2026-05: 879, 2026-07: null}

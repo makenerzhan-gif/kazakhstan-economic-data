@@ -1,0 +1,21 @@
+{
+  "source": "krem",
+  "source_url": "https://old.adilet.zan.kz",
+  "dataset_id": "29 wholesale acts, 4 retail tables",
+  "indicator_id": "LPG_PRICE_CAPS",
+  "indicator_name": "Price caps on liquefied petroleum gas: wholesale (national) and retail at filling stations by region, monthly",
+  "description": "Предельные цены на сжиженный нефтяной газ: оптовая (вся страна) и розничная на АГЗС по регионам, помесячно",
+  "frequency": "monthly",
+  "unit": "KZT per tonne without VAT (WHOLESALE); KZT per litre with VAT (RETAIL, RETAIL_REMOTE)",
+  "currency": "KZT",
+  "geography": "Kazakhstan (national and regions)",
+  "methodology": "Orders on old.adilet.zan.kz, the cap in force in each month. WHOLESALE from 2012-08 with gaps where no act was found or trade went through the exchange (2012-10..2018-09 in part; none 2018-10..2022-03); January and July 2025 are missing because adilet shows those orders in a later redaction. RETAIL 2020-04..2021-02 and from the first amendment of order 458 on; RETAIL_REMOTE = settlements over 200 km from the oblast centre. Acts shown in an amended redaction: V1400010121, G24JVM00487, G25JVM00261.",
+  "publication_date": null,
+  "last_update_date": "2027-01-01",
+  "download_date": "2027-01-01",
+  "period_start": "2012-08-01",
+  "period_end": "2027-01-01",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

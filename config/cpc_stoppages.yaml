@@ -1,0 +1,150 @@
+# Stoppages of the Caspian Pipeline Consortium (КТК), read by hand in its press releases on 2027-01-01 (all 1 365 releases
+# of 2009-2026 were searched). Read by scripts/fetchers/cpc.py, dataset CPC_STOPPAGES.
+#   type   PLANNED, WEATHER, ATTACK, REPAIR, DEFECT, SPILL, INSPECTION
+#   scope  PIPELINE (the whole line), TERMINAL (all loading), PUMP_STATION, SPM1-SPM3 (one mooring; the others may work on)
+#   hours  the length as stated; without it the value is counted from the dates, without an end it is empty
+#   start_basis  how the start was set when the release does not give it
+# A planned stop in CPC's usual wording is added by the fetcher itself; for any other new release it warns. Not entered,
+# because the release gives no day: the leak repaired on 28.02.2009, the planned stops of May 2012, May 2018 and October 2024,
+# the SPM3 repair finished on 25.01.2026, and the second 72-hour stop of 2026 (a release of 25.11.2026 counts two; only
+# April's has one of its own). The court's 30-day suspension of 05.07.2022 was replaced by a fine on 11.07.2022; no stop.
+# Weather stops are incomplete: CPC says they are regular from autumn to spring and announces only the long ones.
+events:
+  - {type: PLANNED, scope: PIPELINE, start: 2012-08-21, end: 2012-08-24,
+     note: "подключение оборудования проекта расширения",
+     url: "https://www.cpc.ru/RU/press/releases/2012/Pages/20120827.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2012-10-23, end: 2012-10-25, hours: 72,
+     note: "подключение оборудования, замена арматуры",
+     url: "https://www.cpc.ru/RU/press/releases/2012/Pages/20121029.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2013-09-24, end: 2013-09-27, hours: 72,
+     note: "замена запорной арматуры",
+     url: "https://www.cpc.ru/RU/press/releases/2013/Pages/20130927.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2014-10-22, end: 2014-10-25, hours: 72,
+     note: "ремонт и замена запорной арматуры",
+     url: "https://www.cpc.ru/RU/press/releases/2014/Pages/20141028.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2015-08-17, end: 2015-08-20, hours: 72, start_basis: "отсчитано от окончания",
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2015/Pages/20150820.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2016-04-18, end: 2016-04-21, hours: 61, start_basis: "отсчитано от окончания",
+     note: "техническое обслуживание",
+     url: "https://www.cpc.ru/RU/press/releases/2016/Pages/20160422.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2017-04-18, end: 2017-04-20, hours: 56, start_basis: "отсчитано от окончания",
+     note: "подключение объектов проекта расширения",
+     url: "https://www.cpc.ru/RU/press/releases/2017/Pages/20170421.aspx", also: ["https://www.cpc.ru/RU/press/releases/2017/Pages/20170502.aspx"]}
+  - {type: PLANNED, scope: PIPELINE, start: 2018-08-21, end: 2018-08-24, hours: 72,
+     note: "обслуживание; подключено ВПУ-1 после замены плавучих трубопроводов",
+     url: "https://www.cpc.ru/RU/press/releases/2018/Pages/20180824.aspx", also: ["https://www.cpc.ru/RU/press/releases/2018/Pages/20180904.aspx"]}
+  - {type: PLANNED, scope: PIPELINE, start: 2019-10-08, end: 2019-10-11,
+     note: "замена шаровых кранов на НПС «Тенгиз» и «Атырау»",
+     url: "https://www.cpc.ru/RU/press/releases/2019/Pages/20191018.aspx"}
+  - {type: SPILL, scope: SPM1, start: 2021-08-07, end: 2021-10-12,
+     note: "выход нефти при погрузке танкера; замена гидрокомпенсаторов 5 сентября, первая погрузка 12 октября",
+     url: "https://www.cpc.ru/RU/press/releases/2021/Pages/20210906.aspx", also: ["https://www.cpc.ru/RU/press/releases/2021/Pages/20211012.aspx"]}
+  - {type: REPAIR, scope: SPM2, start: 2021-10-12, end: 2021-10-15,
+     note: "замена гидрокомпенсаторов",
+     url: "https://www.cpc.ru/RU/press/releases/2021/Pages/20211025-1.aspx"}
+  - {type: DEFECT, scope: SPM3, start: 2022-03-21, end: 2022-04-23,
+     note: "повреждение плавучего шланга после шторма",
+     url: "https://www.cpc.ru/RU/press/releases/2022/Pages/20220321-2.aspx", also: ["https://www.cpc.ru/RU/press/releases/2022/Pages/20220425.aspx"]}
+  - {type: DEFECT, scope: SPM2, start: 2022-03-22,
+     note: "повреждение двух шлангов после шторма; на 25 апреля 2022 года не в работе",
+     url: "https://www.cpc.ru/RU/press/releases/2022/Pages/20220322-3.aspx", also: ["https://www.cpc.ru/RU/press/releases/2022/Pages/20220425.aspx"]}
+  - {type: DEFECT, scope: SPM1, start: 2022-08-22, end: 2022-11-12, start_basis: "дата релиза (вывод в августе 2022 года)",
+     note: "трещины креплений танка плавучести",
+     url: "https://www.cpc.ru/RU/press/releases/2022/Pages/20220822-1.aspx", also: ["https://www.cpc.ru/RU/press/releases/2022/Pages/20221031.aspx", "https://www.cpc.ru/RU/press/releases/2022/Pages/20221111.aspx"]}
+  - {type: DEFECT, scope: SPM2, start: 2022-08-22, end: 2022-11-29, start_basis: "дата релиза (вывод в августе 2022 года)",
+     note: "трещины креплений танка плавучести; 29 ноября готово к вводу",
+     url: "https://www.cpc.ru/RU/press/releases/2022/Pages/20220822-1.aspx", also: ["https://www.cpc.ru/RU/press/releases/2022/Pages/20221031.aspx", "https://www.cpc.ru/RU/press/releases/2022/Pages/20221129-2.aspx"]}
+  - {type: PLANNED, scope: PIPELINE, start: 2022-10-04, end: 2022-10-07, hours: 72,
+     note: "работы программы устранения узких мест",
+     url: "https://www.cpc.ru/RU/press/releases/2022/Pages/20221013.aspx"}
+  - {type: WEATHER, scope: TERMINAL, start: 2023-02-19, end: 2023-02-22,
+     note: "шторм",
+     url: "https://www.cpc.ru/RU/press/releases/2023/Pages/20230221.aspx", also: ["https://www.cpc.ru/RU/press/releases/2023/Pages/20230222.aspx"]}
+  - {type: REPAIR, scope: SPM2, start: 2023-03-25, end: 2023-04-29,
+     note: "плановая замена плавучих шлангов",
+     url: "https://www.cpc.ru/RU/press/releases/2023/Pages/20230503-1.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2023-04-11, end: 2023-04-14, hours: 72, start_basis: "отсчитано от окончания",
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2023/Pages/20230414-1.aspx"}
+  - {type: REPAIR, scope: SPM3, start: 2023-05-29, end: 2023-06-26,
+     note: "плановая замена плавучих шлангов",
+     url: "https://www.cpc.ru/RU/press/releases/2023/Pages/20230630-1.aspx"}
+  - {type: REPAIR, scope: SPM1, start: 2023-07-20, end: 2023-08-14,
+     note: "замена компенсаторов и шлангов",
+     url: "https://www.cpc.ru/RU/press/releases/2023/Pages/20230814-1.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2023-10-03, end: 2023-10-06, hours: 72, start_basis: "отсчитано от окончания",
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2023/Pages/20231010.aspx"}
+  - {type: WEATHER, scope: TERMINAL, start: 2023-11-27, end: 2023-11-30, start_basis: "дата релиза",
+     note: "шторм; приём нефти от грузоотправителей снижен",
+     url: "https://www.cpc.ru/RU/press/releases/2023/Pages/20231127-1.aspx", also: ["https://www.cpc.ru/RU/press/releases/2023/Pages/20231130.aspx"]}
+  - {type: DEFECT, scope: SPM3, start: 2023-11-30, start_basis: "дата релиза",
+     note: "перегиб шланга после шторма",
+     url: "https://www.cpc.ru/RU/press/releases/2023/Pages/20231130.aspx"}
+  - {type: WEATHER, scope: TERMINAL, start: 2024-01-16, end: 2024-01-17, start_basis: "дата релиза",
+     note: "шторм; приём нефти в систему приостановлен",
+     url: "https://www.cpc.ru/RU/press/releases/2024/Pages/20240116.aspx", also: ["https://www.cpc.ru/RU/press/releases/2024/Pages/20240117-1.aspx"]}
+  - {type: PLANNED, scope: PIPELINE, start: 2024-04-09, end: 2024-04-11, hours: 63,
+     note: "72 часа по плану, завершено на 9 часов раньше",
+     url: "https://www.cpc.ru/RU/press/releases/2024/Pages/20240412.aspx", also: ["https://www.cpc.ru/RU/press/releases/2024/Pages/20240409.aspx"]}
+  - {type: REPAIR, scope: SPM3, start: 2024-07-28,
+     note: "плановая замена 27 шлангов, ориентировочно 60 дней",
+     url: "https://www.cpc.ru/RU/press/releases/2024/Pages/20240729.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2024-08-05, end: 2024-08-08, hours: 62, start_basis: "отсчитано от окончания",
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2024/Pages/20240809.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2025-01-21, end: 2025-01-21, hours: 12,
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20250122.aspx"}
+  - {type: ATTACK, scope: PUMP_STATION, start: 2025-02-17, end: 2025-05-23,
+     note: "НПС «Кропоткинская», БПЛА; перекачка шла в обход станции",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20250217.aspx", also: ["https://www.cpc.ru/RU/press/releases/2025/Pages/20250218.aspx", "https://www.cpc.ru/RU/press/releases/2025/Pages/20250523-1.aspx"]}
+  - {type: INSPECTION, scope: SPM1, start: 2025-03-31, end: 2025-04-09,
+     note: "приостановлен класс морского регистра после проверки Ространснадзора; окончание – дата релиза",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20250331.aspx", also: ["https://www.cpc.ru/RU/press/releases/2025/Pages/20250409.aspx"]}
+  - {type: INSPECTION, scope: SPM2, start: 2025-03-31, end: 2025-08-14,
+     note: "приостановлен класс морского регистра; окончание – инспекция, восстановившая класс",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20250331.aspx", also: ["https://www.cpc.ru/RU/press/releases/2025/Pages/20250818.aspx"]}
+  - {type: PLANNED, scope: PIPELINE, start: 2025-05-20, end: 2025-05-23, hours: 72, start_basis: "отсчитано от окончания",
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20250523.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2025-07-09, end: 2025-07-09, hours: 12,
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20250714.aspx"}
+  - {type: REPAIR, scope: SPM3, start: 2025-08-15, end: 2025-09-01,
+     note: "замена плавучих и подводных шлангов; окончание – дата релиза",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20250901-1.aspx", also: ["https://www.cpc.ru/RU/press/releases/2025/Pages/20250818.aspx"]}
+  - {type: SPILL, scope: SPM2, start: 2025-08-29, end: 2025-11-12,
+     note: "разлив при погрузке танкера; замена гидрокомпенсаторов завершена 12 ноября",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20250829.aspx", also: ["https://www.cpc.ru/RU/press/releases/2025/Pages/20250830.aspx", "https://www.cpc.ru/RU/press/releases/2025/Pages/20250910-1.aspx", "https://www.cpc.ru/RU/press/releases/2025/Pages/20251113.aspx"]}
+  - {type: PLANNED, scope: PIPELINE, start: 2025-10-07, end: 2025-10-10, hours: 72, start_basis: "отсчитано от окончания",
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20251010.aspx"}
+  - {type: ATTACK, scope: SPM2, start: 2025-11-29,
+     note: "безэкипажные катера; дальнейшая эксплуатация ВПУ-2 невозможна",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20251129.aspx"}
+  - {type: WEATHER, scope: TERMINAL, start: 2025-12-29,
+     note: "шторм; приём нефти в систему остановлен",
+     url: "https://www.cpc.ru/RU/press/releases/2025/Pages/20251230.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2026-04-07, end: 2026-04-10, hours: 72, start_basis: "отсчитано от окончания",
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2026/Pages/20260413.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2026-07-08, end: 2026-07-08, hours: 12,
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2026/Pages/20260710.aspx"}
+  - {type: ATTACK, scope: TERMINAL, start: 2026-07-19, end: 2026-07-19,
+     note: "БПЛА, танкеры ASIA и NISSOS IOS; погрузка возобновлена вечером 19 июля",
+     url: "https://www.cpc.ru/RU/press/releases/2026/Pages/20260719.aspx", also: ["https://www.cpc.ru/RU/press/releases/2026/Pages/20260720.aspx"]}
+  - {type: ATTACK, scope: TERMINAL, start: 2026-07-20, end: 2026-07-27,
+     note: "БПЛА, танкер NELSA; 27 июля возобновлена перевалка и запущен нефтепровод",
+     url: "https://www.cpc.ru/RU/press/releases/2026/Pages/20260720.aspx", also: ["https://www.cpc.ru/RU/press/releases/2026/Pages/20260727.aspx"]}
+  - {type: ATTACK, scope: TERMINAL, start: 2026-07-30,
+     note: "БПЛА, танкер NISSOS SIFNOS у ВПУ-3; нефтепровод работал",
+     url: "https://www.cpc.ru/RU/press/releases/2026/Pages/20260730.aspx"}
+  - {type: PLANNED, scope: PIPELINE, start: 2026-10-06, end: 2026-10-06, hours: 12,
+     note: "плановые работы",
+     url: "https://www.cpc.ru/RU/press/releases/2026/Pages/20261008-1.aspx"}
+# releases of the current window whose title speaks of a stop but which report none with a date
+read_no_event:
+  - "https://www.cpc.ru/RU/press/releases/2026/Pages/20260125.aspx"   # SPM3 back in work on 25.01.2026; the start of the repair is not given

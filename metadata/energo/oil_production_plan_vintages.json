@@ -1,0 +1,21 @@
+{
+  "source": "energo",
+  "source_url": "",
+  "dataset_id": "config/oil_production_plan_vintages.yaml",
+  "indicator_id": "OIL_PRODUCTION_PLAN_VINTAGES",
+  "indicator_name": "Ministry of Energy plan for oil and condensate output by announcement date, million tonnes",
+  "description": "План добычи нефти и газового конденсата Минэнерго РК по датам объявления, млн тонн",
+  "frequency": "annual",
+  "unit": "million tonnes",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "Hand-kept (config/oil_production_plan_vintages.yaml). item_code = V<month announced>.OIL_MT, date = the target year. National only: no plan by field is published. Министерство энергетики РК в передаче Reuters, ТАСС, energo-news.ru, zonakz.net",
+  "publication_date": null,
+  "last_update_date": "2027-01-01",
+  "download_date": "2027-01-01",
+  "period_start": "2026-12-31",
+  "period_end": "2027-12-31",
+  "next_update_date": null,
+  "transformation": "forecast",
+  "revision_status": "original"
+}
