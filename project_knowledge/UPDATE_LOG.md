@@ -1419,3 +1419,17 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
 - **Two faults of the new year, fixed in the same change.** NBK's base-rate page for 2027 lists the meetings with empty rates, and
   the site fallback of BASE_RATE failed on them: such rows are skipped. A test of the same fallback read the real date against a
   page saved in 2026 and failed from 1 January, which would have stopped every run; its date is now fixed.
+
+## 2027-01-01 — tariff levels and sizes read in the scanned orders of КРЕМ (user: «Начни тарифы»)
+
+- TARIFF_DECISIONS gave a size for 253 of 3 936 decisions, as the level is only in the attached scans. The files of all decisions (2 857, 2017-2026;
+  their links were already in data/raw/krem) were read by tesseract: 703 decisions now have a size, 450 of them from the orders.
+- **How a level is trusted** (fetchers/krem_orders.py): income / volume of the estimate equals the tariff printed under them (905 rows), the
+  text of the order names it twice or the file has a text layer (619), or two rows print it (50). 1 809 of 3 543 stay unread: half of the
+  amendments change an estimate without naming a tariff, and older scans are poor; 37 files are gone or damaged.
+- **The 450 sizes:** 303 zeros (the estimate changed «без повышения тарифа») and 147 changes, median +6.9 %. Checked: 14 of 14 texts read by
+  eye; the one change also announced in КРЕМ's news (gas, Karaganda, 2023-01: -24 %) reads -23.9 %.
+- **Caveats.** The change is the average tariff without VAT, not the households'. It is missing where the previous order was not read, or where a
+  company holds several tariffs the titles do not tell apart. New dataset KREM_TARIFF_LEVELS: 1 294 levels.
+- New orders are read by the update run (tesseract installed in the workflow, at most 60 files and 7 minutes a run).
+- PITFALL: gov.kz answers 429 to the order PAGES after about 15 requests; the files under /uploads are not limited at one a second.

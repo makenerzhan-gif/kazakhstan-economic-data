@@ -50,6 +50,13 @@ def test_a_tariff_of_the_text_must_be_named_twice():
     assert ko.read_order("[[DIGITAL]]\nтариф 4 860,33 тенге/Гкал", "WATER")["kind"] is None           # the unit of another service
 
 
+def test_the_average_is_taken_from_a_text_that_goes_on_with_the_groups():
+    text = "[[DIGITAL]]\nтариф в размере 3146,32 тенге за Гкал без НДС, в том числе дифференцированные: 2873,68 тенге/Гкал; 3831,57 тенге/Гкал"
+    assert ko.read_order(text, "HEAT")["levels"] == [3146.32]
+    got = ko.read_order(text.replace("в том числе дифференцированные", "а также"), "HEAT")
+    assert len(got["levels"]) == 3 and ko.level_in(_row("3146.32;2873.68;3831.57", method="TEXT"), 2026) is None
+
+
 def test_a_year_is_not_a_tariff_and_a_temporary_tariff_is_no_rise():
     assert ko.read_order("[[DIGITAL]]\nна 2026 тенге/м3, тариф 13,90 тенге/м3", "WATER")["levels"] == [13.9]
     recs = [_decision(1, "2025-01-01"), _decision(2, "2026-01-01", "TEMP_COMP")]
@@ -126,6 +133,10 @@ def test_refresh_stops_when_the_host_asks_to_wait(monkeypatch):
     monkeypatch.setattr(ko.requests.Session, "get", lambda self, url, timeout: Answer())
     notes = ko.refresh([_decision(7, "2026-01-01")], [{"id": 7, "title": "t", "files": ["/uploads/x.pdf"]}])
     assert "429" in notes[0] and not saved
+    Answer.status_code = 404                                      # gone for good: recorded and not asked for again
+    monkeypatch.setattr(ko.time, "sleep", lambda s: None)
+    ko.refresh([_decision(7, "2026-01-01")], [{"id": 7, "title": "t", "files": ["/uploads/x.pdf"]}])
+    assert saved[("7", "WATER")]["evidence"] == "file not read"
 
 
 @pytest.mark.skipif(not ko.can_read(), reason="tesseract, poppler or opencv is not installed")

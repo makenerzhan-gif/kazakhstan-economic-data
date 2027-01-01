@@ -13,7 +13,7 @@ only in the attached order, a SCAN (PDF, or a .docx holding page images). This m
           A level printed by two rows of the order (two annexes, or its two languages) is taken as well (PRINTED_TWICE).
 Everything else stays unread, with the reason counted.
 
-metadata/krem/orders_read.csv keeps what was read of every order: 2 857 files of 2017-2026 were read on 2027-01-01; each run reads the new
+metadata/krem/orders_read.csv keeps what was read of every order: the files of 2017-2026 (2 857) were read on 2027-01-01; each run reads the new
 ones (refresh(), at most BATCH files and BUDGET seconds) where tesseract is installed, as in the update workflow.
 
 The CHANGE of a decision (change_of()) is the level against the last one read for the same region, company, service and OBJECT --
@@ -84,10 +84,10 @@ def readings(line: str) -> list[list[float]]:
     for m in NUMBER.findall(line.replace(" ", " ").replace("|", "  ")):
         v = [_value(m)]
         groups = m.split(" ")
-        if len(groups) > 1:
-            v.append(_value(" ".join(groups[1:])))
+        shorter = [" ".join(groups[1:])] if len(groups) > 1 else []
         if len(groups[0]) > 1:
-            v.append(_value(" ".join([groups[0][1:], *groups[1:]])))
+            shorter.append(" ".join([groups[0][1:], *groups[1:]]))
+        v += [_value(x) for x in shorter if len(re.sub(r"\D", "", x)) >= 4 and x[0].isdigit()]
         if "," not in m and "." not in m and len(re.sub(r"\D", "", m)) >= 4:
             v.append(_value(m) / 100)
         out.append(v)
@@ -148,11 +148,13 @@ def estimate_levels(text: str, service: str, single_service: bool = True) -> lis
         incomes = [v for x in window if INCOME.search(x) for cell in readings(x[INCOME.search(x).end():]) for v in cell]
         incomes += [a - b for x in window if re.search(r"всего доход", x, re.I) for a in numbers(x)
                     for y in window if re.search(r"необоснованн\w+ полученн", y, re.I) for b in numbers(y) if b < a]
-        levels = []
-        for cell in cells:
-            hit = next((t for t in cell if low <= t <= high and any(_agree(t, r, v) for r in incomes for v in volumes)), None)
-            if hit is not None:
-                levels.append(hit)
+        def checks(t: float) -> bool:
+            return low <= t <= high and any(_agree(t, r, v) for r in incomes for v in volumes)
+        printed = [cell[0] for cell in cells if low <= cell[0] <= high]
+        if len(printed) > 2:                  # several years: every figure as printed, once two of them check
+            levels = printed if sum(checks(t) for t in printed) >= 2 else []
+        else:
+            levels = [next(t for t in cell if checks(t)) for cell in cells if any(checks(t) for t in cell)]
         if not levels and len(cells) <= 2:
             figures = NUMBER.findall(line[TARIFF.search(line).end():].replace("|", "  "))
             fixed = _repaired(figures[-1], incomes, volumes, low, high)
@@ -184,7 +186,7 @@ def stated_levels(text: str, service: str) -> list[float]:
         if service not in _unit_service(measure):
             continue
         v = _value(figure)
-        if re.fullmatch(r"20[1-3]\d", figure):          # «… на 2026 год …»: a year read as the figure before the unit
+        if re.fullmatch(r"20[1-3]\d|\d", figure):       # «… на 2026 год …», «тенге/м 3»: not the figure of the tariff
             continue
         if unit == "тенге/1000 м3" and not re.match(r"(?:тыс|1000)", measure, re.I):
             v *= 1000
@@ -221,13 +223,18 @@ def read_order(text: str, service: str, single_service: bool = True) -> dict:
     flat = re.sub(r"\s+", " ", text)
     still = bool(NO_CHANGE.search(flat))
     found = estimate_levels(text, service, single_service)
-    stated = stated_levels(text, service)
+    # in an order on two services measured alike nothing tells whose tariff the text names
+    stated = stated_levels(text, service) if single_service or service in ("HEAT", "ELEC_TRANS", "ELEC_SUPPLY") else []
     everywhere = numbers(flat)            # the annex repeats the figure of the text, without its unit
     repeated = [v for v in dict.fromkeys(stated) if digital or stated.count(v) >= 2 or everywhere.count(v) >= 2]
     if found:
         levels = found[0]["levels"]
         return {"kind": "ESTIMATE", "level": levels[0], "levels": levels, "no_change": still, "evidence": found[0]["line"][:160],
                 "rows": len(found)}
+    if len(repeated) > 1:                 # «в размере 3146,32 тенге за Гкал без НДС, в том числе …»: the average, then the groups
+        first = re.escape(f"{repeated[0]:.2f}".rstrip("0").rstrip(".").replace(".", ",")[-6:])
+        if re.search(first + r"0?\b.{0,70}?(?:в том числе|в т\.ч|с дифференциац|он[ыі][нң] [іи]ш[іи]нде|онын ишинде)", flat, re.I):
+            repeated = repeated[:1]
     if repeated:
         return {"kind": "TEXT", "level": repeated[0], "levels": repeated, "no_change": still, "evidence": ""}
     rows = printed_levels(text, service, single_service)
@@ -320,6 +327,8 @@ def title_object(title: str) -> str:
     """The words of a title that tell one tariff of a company from another: kinds of water, heat or sewage, and places."""
     low = title.lower().replace("ё", "е")
     found = [name for name, pattern in QUALIFIERS if re.search(pattern, low)]
+    if re.search(r"снабжени\w* (?:тепл|электр)|сбыт", low) and not re.search(r"передач|распределен", low):
+        found.append("supply")
     places = {w.strip().lower()[:7] for m in PLACE.finditer(title) for w in re.split(r", ?| и |с\.|п\.", m.group(1)) if w.strip()}
     return "+".join(found + sorted(places))
 
@@ -333,10 +342,9 @@ def title_period(title: str, count: int) -> str:
 
 
 def level_in(row: dict, year: int) -> float | None:
-    """The level in force in a year: the only one, or the column of that year."""
+    """The level in force in a year: the only one, or the column of that year. A text that names several tariffs without saying
+    which is the average gives none."""
     levels = [float(x) for x in row["levels"].split(";") if x]
-    if row["method"] == "TEXT":                 # the order names one tariff, or one per consumer group after it
-        return levels[0] if levels else None
     if len(levels) == 1:
         return levels[0]
     if row["period"]:
@@ -347,7 +355,7 @@ def level_in(row: dict, year: int) -> float | None:
 
 def store_row(doc_id: int, service: str, title: str, got: dict) -> dict:
     levels = got.get("levels") or []
-    return {"id": str(doc_id), "service": service, "method": got["kind"] or "", "period": title_period(title, len(levels)) if len(levels) > 1 else "",
+    return {"id": str(doc_id), "service": service, "method": got["kind"] or "", "period": title_period(title, len(levels)) if len(levels) > 1 and got["kind"] != "TEXT" else "",
             "levels": ";".join(f"{v:g}" if v < 1e5 else f"{v:.2f}" for v in levels), "object": title_object(title),
             "no_change": "1" if got.get("no_change") else "", "evidence": re.sub(r"\s+", " ", got.get("evidence") or got.get("reason") or "")[:160]}
 
@@ -394,9 +402,14 @@ def refresh(records: list[dict], documents: list[dict], today: date | None = Non
             if r.status_code == 429:                       # the host asks to wait: the rest is read by the next run
                 warnings.append("gov.kz answered 429 to an order file; reading stopped")
                 break
-            r.raise_for_status()
-            text = file_text(r.content, url.rsplit(".", 1)[-1].lower())
-        except (requests.RequestException, subprocess.SubprocessError, zipfile.BadZipFile, KeyError) as exc:
+            if r.status_code == 404:                       # removed from the site: recorded, so it is not asked for again
+                text = "[[HTTP 404]]"
+            else:
+                r.raise_for_status()
+                text = file_text(r.content, url.rsplit(".", 1)[-1].lower())
+        except (zipfile.BadZipFile, KeyError):             # a damaged file stays damaged
+            text = "[[ERROR]]"
+        except (requests.RequestException, subprocess.SubprocessError) as exc:
             warnings.append(f"order {doc_id} not read: {type(exc).__name__}")
             continue
         for service in wanted[doc_id]:
@@ -415,7 +428,8 @@ def _files(doc: dict) -> list[str]:
     return [f for f in (doc.get("files") or [x.get("document") for x in doc.get("full_text") or []]) if f]
 
 
-MAX_CHANGE = 100.0              # a larger step is another tariff, or an estimate of another kind: not stored as a change
+# steps outside are another tariff of the company (another service area, supply without transmission), not a decision's size
+MIN_CHANGE, MAX_CHANGE = -50.0, 100.0
 MAX_GAP_DAYS = 3 * 366
 
 
@@ -457,7 +471,7 @@ def changes(records: list[dict], store: dict | None = None) -> dict[str, tuple[f
             change = 100 * (level / base[4] - 1)
             if kind == "TEMP_COMP" and change > 0:           # it pays consumers back: a rise means another base
                 continue
-            if gap <= MAX_GAP_DAYS and abs(change) <= MAX_CHANGE:
+            if gap <= MAX_GAP_DAYS and MIN_CHANGE <= change <= MAX_CHANGE:
                 out[code] = (round(change, 2), f"{base[4]:g} -> {level:g} ({change:+.1f} %) по приказам")
     return out
 
