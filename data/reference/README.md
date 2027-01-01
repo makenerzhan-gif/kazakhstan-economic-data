@@ -37,6 +37,14 @@ the workbooks are archived as `data/raw/minfin/minfin_nf_receipts_history_kgd_<y
 The Minfin fetcher prepends the months before 2018 to the seven `NF_*_YTD` tax series while KGD
 equals Minfin in every December both cover (2018–2024: all seven taxes, to the thousand tenge).
 
+## nbk_base_rate_decisions.csv
+
+Every NBK base-rate decision since 2015-09-02 with two dates: `announced` (the date in the heading of the press release) and
+`effective` (the day the rate takes effect, the date of BASE_RATE); `rate`, `corridor_lower`, `corridor_upper` (% p.a.),
+`press_release_url`, `press_release_sha256`. Unlike the other files here it is kept up to date: the NBK updater adds a row when
+the schedule page shows a new decision (scripts/fetchers/nbk_decisions.py). Join to BASE_RATE on `effective`; the series
+BASE_RATE_ANNOUNCED holds the same rates dated by `announced`. History loaded 2027-01-02 (93 decisions).
+
 ## bns_cpi_history.csv
 
 The national CPI (all goods and services) and its three groups before Taldau, as BNS printed

@@ -2548,6 +2548,16 @@ agencies:
           silently ignored). Fields: effectiveDate, rate, corridorLower, corridorUpper.
           History verified back to 2024-10-14. Also GET /api/v1/data/indicators gives a
           small "latest snapshot" including baseRate for quick current-value checks.
+      BASE_RATE_ANNOUNCED:
+        status: confirmed
+        page_url: "https://nationalbank.kz/ru/news/grafik-prinyatiya-resheniy-po-bazovoy-stavke/rubrics/2365"
+        format: html + pdf
+        notes: >
+          2027-01-02. BASE_RATE is dated by the effective day. Each row of NBK's schedule page (one page per year)
+          links the press release of the decision; the announcement day is the date in the heading of the release.
+          All 93 decisions of 2015-09-02 .. 2026-12-07 read: 89 announced before the effective day, five of them in
+          the month before. Fetcher: scripts/fetchers/nbk_decisions.py; both dates side by side:
+          data/reference/nbk_base_rate_decisions.csv. Open page, no login.
       EXCHANGE_RATE:
         status: confirmed
         current_url: "https://data.nationalbank.kz/api/v1/data/exchange-rates"

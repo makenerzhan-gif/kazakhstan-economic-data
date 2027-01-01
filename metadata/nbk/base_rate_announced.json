@@ -1,0 +1,21 @@
+{
+  "source": "nbk",
+  "source_url": "https://nationalbank.kz/ru/news/grafik-prinyatiya-resheniy-po-bazovoy-stavke/rubrics/2365",
+  "dataset_id": "base-rate press releases",
+  "indicator_id": "BASE_RATE_ANNOUNCED",
+  "indicator_name": "NBK Base Rate, dated by the announcement of the decision",
+  "description": "Базовая ставка НБ РК, по дате объявления решения",
+  "frequency": "irregular",
+  "unit": "% p.a.",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "event-dated by the ANNOUNCEMENT of the decision: the date in the heading of NBK's press release, linked from the schedule page. Same decisions and rates as BASE_RATE, which is dated by the day the rate takes effect (0-5 days later). Both dates, the corridor and the link of each release: data/reference/nbk_base_rate_decisions.csv. Decisions added in this run: none.",
+  "publication_date": null,
+  "last_update_date": "2027-01-02",
+  "download_date": "2027-01-02",
+  "period_start": "2015-09-02",
+  "period_end": "2026-12-04",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}
