@@ -4167,6 +4167,19 @@ datasets:
     geography: "Kazakhstan (national and regions)"
     note: "EVENT dataset, one record per decision and service, dated by the first day of the month the decision takes effect. item_code = REGION.SERVICE.KIND.SOURCE_ID (REGION KZ = national; SERVICE HEAT, HOT_WATER, WATER, WATER_BULK, SEWER, ELEC_TRANS, ELEC_SUPPLY, GAS_DISTR, GAS_TRANS, GAS_STORAGE, GAS_RETAIL, ELEC_GEN_CAP, GAS_WHOLESALE_CAP; KIND APPROVE, AMEND, TEMP_COMP (temporary compensating tariff: a cut), EMERGENCY, CAP_CUT, PRICE_CAP, NEWS, ORDER, PERIOD; SOURCE_ID D<gov.kz document>, N<gov.kz news>_<n>, V…/G… adilet act). item_name: service | decision | company | order | effective date and its basis | change | source URL. (1) КРЕМ/ДКРЕМ orders from the gov.kz «krem» documents listing, read from the TITLE (the order files are scans): 3 413 records 2011-2026, value NaN; effective date stated in 178, estimated as the month after the order date in 2 689 and as the month after publication in 546 (only Карагандинская and Шымкент, which publish within days). (2) КРЕМ press releases: 90 records, 53 with the stated % change (2019-2026). (3) Minenergo electricity generation caps (orders 514 and 508-н/қ and their amendments, old.adilet.zan.kz): 20 acts 2019-2026, value = mean % change of the caps across producer groups for the effective year (16 with a value). (4) Minenergo wholesale gas caps by region (yearly orders 2014-2022, order 210 of 2023 with periods to 2027/28): 202 region-period events, value = % change against the previous period; the 2027-07 period is transformation «forecast». Coverage is uneven across regions: departments that put order dates in titles dominate (Карагандинская 1 116, Костанайская 753, Алматы 428 records; Мангистауская 15, Северо-Казахстанская 10). Sources overlap (a release may report an order that is also listed): aggregate by (date, region, service). See TARIFF_CHANGE_MONTHS for the months the CPI registered the changes."
 
+  # The levels behind TARIFF_DECISIONS (run after it, which reads the new order files).
+  - id: KREM_TARIFF_LEVELS
+    name_ru: "Уровни тарифов субъектов естественных монополий по приказам КРЕМ и ДКРЕМ: тепло, вода, водоотведение, передача электроэнергии, газ"
+    name_en: "Tariff levels of natural monopolies read in the orders of КРЕМ and its departments: heat, water, sewerage, electricity transmission, gas"
+    agency: krem
+    fetcher: krem_orders
+    frequency: monthly
+    unit: "KZT without VAT per Gcal (HEAT), m3 (WATER, WATER_BULK, SEWER, HOT_WATER), kWh (ELEC_*), 1000 m3 (GAS_*)"
+    category: prices
+    geography: "Kazakhstan (national and regions)"
+    no_jump_check: [".*"]
+    note: "Read by tesseract in the scanned orders (fetchers/krem_orders.py; what was read of each order: metadata/krem/orders_read.csv). A level is kept only when it checks: income / volume of the tariff estimate gives it, or the order prints it twice, or the file has a text layer. item_code as in TARIFF_DECISIONS. One value per order: the average tariff without VAT for the year it takes effect in; the other years of a long estimate are in item_name. A company may hold several tariffs of one service (drinking and technical water, villages), so compare orders by title before chaining them."
+
   # Derived from CPI_DETAIL_MOM (run after it).
   - id: TARIFF_CHANGE_MONTHS
     name_ru: "Месяцы изменения цен на коммунальные услуги в ИПЦ (м/м), по услугам"
