@@ -1448,3 +1448,25 @@ tables (files 35433 and 35430) name the values of each edition. All years of 201
   rebuilt by the next automated run. Test: `test_government_forecast_2017_2018_vintages_hold_their_own_numbers`.
 - **Not in the dataset** (gov.kz has them, not added): the editions of 2016-02-23, 2016-09-13, 2017-04-27 (file 35438, whose numbers
   stood under 2017-08), 2017-10-17, 2019-04-29, 2019-10-01.
+
+## 2027-01-01 — six missing editions of the Government forecast added (user: «добавь недостающие редакции ПСЭР»)
+
+GOV_MACRO_FORECAST_VINTAGES goes from 27 to 33 vintages (12 August finals, 8 first-stage drafts, 13 amendments; the note of the
+dataset had miscounted the last two kinds). Every value was read on the pages of the documents on gov.kz.
+
+| Vintage | Forecast | gov.kz record / file | What it holds |
+|---|---|---|---|
+| 2016-02 | 2016–2020, amendment 23.02.2016 | 26678 / 35408 | 2016; Brent 30 to 2020 |
+| 2016-09 | 2016–2020, amendment 13.09.2016 | 26678 / 35407 | 2015 actual, 2016 |
+| 2017-04 | 2018–2022, first stage 27.04.2017 | 26689 / 35438 | 2017-2022, all indicators |
+| 2017-10 | 2017–2021, amendment 17.10.2017 | 26683 / 35417 | 2016 actual, 2017 |
+| 2019-04 | 2020–2024, first stage 29.04.2019 | 287128 / 401894 | 2019-2024, all indicators |
+| 2019-10 | 2019–2023, amendment 01.10.2019 | 24344 / 32143 | Brent 55 in 2019-2023 only |
+
+- **Years and indicators an amendment does not give are absent**, as in 2018-10. 2016-02 has no appendix of its own: 2016 is the
+  «Одобренный 23 февраля 2016 года» column of the September comparison table, Brent for 2017-2020 is from the consolidated text.
+- **2019-10 amended the budget alone**; its macro table was not reissued. Brent is what the consolidated text states, unchanged since
+  2019-03. Do not read the vintage as a new macro forecast.
+- **Still missing:** the amendment of 2015-11-17 (protocol 47) to the 2016–2020 forecast. It is named on the title page of the
+  consolidated text (file 35409); no document of it is in the record.
+- Test: `test_government_forecast_amendments_hold_only_what_they_give`. The unified file is rebuilt by the next automated run.
