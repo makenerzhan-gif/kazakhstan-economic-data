@@ -127,3 +127,49 @@ def test_national_total_row_may_read_in_either_case_form():
     wb.save(buf)
     with pytest.raises(validation.StructuralChangeError):
         bns_trade.parse_groups(buf.getvalue(), GROUPS, DS)
+
+
+def _with_headings(stray_after: str | None = None, stray: str = "Атырауская", break_region: str | None = None) -> bytes:
+    """The workbook with the regions' published totals in their headings, as in the real file; `stray_after` = a heading to be
+    followed by a second, empty one; `break_region` = a region whose published total its lines do not reach."""
+    wb = openpyxl.load_workbook(io.BytesIO(_workbook()))
+    ws = wb["2025"]
+    heads = [r for r in range(5, ws.max_row + 1) if not str(ws.cell(r, 1).value).isdigit()] + [ws.max_row + 1]
+    for first, last in zip(heads, heads[1:]):
+        for col in range(4, 4 + 3 * len(MONTHS)):
+            total = sum(ws.cell(r, col).value or 0 for r in range(first + 1, last))
+            ws.cell(first, col).value = total * (2 if ws.cell(first, 1).value == break_region else 1)
+    if stray_after:
+        at = next(r for r in heads if ws.cell(r, 1).value == stray_after)
+        ws.insert_rows(at + 1)
+        ws.cell(at + 1, 1).value = stray
+    buf = io.BytesIO()
+    wb.save(buf)
+    return buf.getvalue()
+
+
+def test_an_empty_heading_under_a_heading_with_figures_does_not_take_its_lines():
+    """Sheet 2023 of the exports: an empty «г. Шымкент» right under «г. Алматы»; both cities lost their breakdown."""
+    groups = {"d": GROUPS}
+    plain = bns_trade.scan(_with_headings(), groups, DS)
+    stray = bns_trade.scan(_with_headings(stray_after="Акмолинская"), groups, DS)
+    assert stray.sums == plain.sums and stray.region_total == plain.region_total
+    assert stray.verified_region == plain.verified_region and len(plain.verified_region["usd"]) == 2 * len(MONTHS)
+    assert stray.sums["usd"]["2025-01-01"][("d", "AKM", "WHEAT")] == 30.0
+    assert bns_trade.withheld_regions(stray, "usd") == []
+
+
+def test_a_region_that_loses_its_breakdown_is_warned_of():
+    sc = bns_trade.scan(_with_headings(break_region="Атырауская"), {"d": GROUPS}, DS)
+    warnings = bns_trade.withheld_regions(sc, "usd")
+    assert len(warnings) == 1 and warnings[0].startswith("ATY 2025") and f"in {len(MONTHS)} month(s)" in warnings[0]
+
+
+def test_no_region_lacks_its_export_breakdown_in_a_year():
+    """The gap of Almaty and Shymkent in 2023 stood unnoticed from the first load."""
+    import pandas as pd
+    path = Path(__file__).resolve().parents[1] / "data/processed/dims/exports_value_by_region_hs_section.csv"
+    d = pd.read_csv(path, dtype={"item_code": str})
+    rows = d[d.item_code != "TOTAL"].groupby([d.date, "region"]).size().unstack()
+    regions = rows.loc["2023-01-01":].drop(columns=[c for c in rows if c == "YKO"])
+    assert regions.notna().all().all(), regions.columns[regions.isna().any()].tolist()
