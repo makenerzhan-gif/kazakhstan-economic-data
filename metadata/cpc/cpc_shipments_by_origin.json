@@ -1,0 +1,21 @@
+{
+  "source": "cpc",
+  "source_url": "https://www.cpc.ru/RU/press/releases/Pages/default.aspx",
+  "dataset_id": "press releases",
+  "indicator_id": "CPC_SHIPMENTS_BY_ORIGIN",
+  "indicator_name": "Oil loaded at the CPC marine terminal by origin: Tengiz, Karachaganak, Kashagan, other Kazakhstan, Russia, monthly",
+  "description": "Отгрузка нефти на Морском терминале КТК по происхождению: Тенгиз, Карачаганак, Кашаган, прочие казахстанские, российская, помесячно",
+  "frequency": "monthly",
+  "unit": "tonnes, gross",
+  "currency": "",
+  "geography": "CPC marine terminal (Kazakhstan and Russian shippers)",
+  "methodology": "CPC press releases, 2016-11 to 2022-01 (59 months; the split by field in 39 of them, from 2018-04; 2016-12, 2017-01, 2017-02 and 2017-10 not stated). In every month with a split the parts add up to the total within 1 tonne, and the months of 2018, 2019 and 2020 to CPC's yearly totals exactly; 2021-10 is the remainder of the yearly total. August and September 2021 share one split and carry totals only. CPC stopped the monthly releases in 2022: for later quarters see KMG_OIL_PRODUCTION_AND_TRANSPORT (TCO_GROSS, NCOC_GROSS, KPO_GROSS).",
+  "publication_date": null,
+  "last_update_date": "2027-01-01",
+  "download_date": "2027-01-01",
+  "period_start": "2016-11-01",
+  "period_end": "2022-01-01",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

@@ -92,3 +92,10 @@ JavaScript, скачана headless-браузером; 2001-2002 -- с зерк
 РК по СРП, рентный налог на экспорт); в 2006 г. до этой даты шёл прежний механизм. Строки сумм проверяются в `tests/test_nf_reports.py`.
 Отчёт за 2003 год утверждён указом № 1381 от 9.06.2004, но к указу в базе не приложен; указ об отчёте за 2008 год не найден
 (подробнее -- data/raw/nf_reports/README.md).
+
+## cpc_shipments_monthly.csv
+
+Oil loaded at the CPC marine terminal by origin (`date, item_code, tonnes, source_url`; 293 rows, 2016-11 to 2022-01): read on
+2027-01-01 from the consortium's press releases by `scripts/fetchers/cpc.py` (`parse_shipments`). Totals of 2017-12, 2018-03, 2018-12
+and 2019-12 are quoted in later releases; 2021-10 is the yearly total less the other eleven months. The file is the history of
+CPC_SHIPMENTS_BY_ORIGIN; the fetcher adds any month CPC states again.

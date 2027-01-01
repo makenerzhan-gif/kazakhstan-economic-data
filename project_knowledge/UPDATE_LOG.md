@@ -1399,3 +1399,23 @@ SECTOR_ACCOUNTS; the seven regional Taldau indexes came through.
 - **Run 147 loaded both and was stopped by a test**, nothing committed: `test_oil_sector.py` expected exactly 86 quarters
   of gross FDI in mining and got 87. It and two annual counts of the same kind (oil and gas investment, 23 years; volume
   indices of oil and gas value added, 16) now check that no period is missing, whatever the length.
+
+## 2027-01-01 — CPC shipments and stoppages, OPEC+ targets, oil plans, LPG price caps (user: «Сделай PR»)
+
+- **CPC_SHIPMENTS_BY_ORIGIN** (fetchers/cpc.py): tonnes loaded at the marine terminal from Tengiz, Karachaganak, Kashagan, other
+  Kazakhstan producers and Russia, 59 months of 2016-11..2022-01, split in 39. All 1 365 press releases of 2009-2026 were read. The
+  parts add up to each month's total, and the months of 2018, 2019 and 2020 to CPC's yearly totals to the tonne. 2021-10 is the
+  remainder of the year. CPC stopped these releases in 2022.
+- **CPC_STOPPAGES** (config/cpc_stoppages.yaml): 45 stoppages of 2012-2026 with URLs. A new planned stop is added by itself; any
+  other release about a stop is a warning, to be read and entered. Weather stops are incomplete.
+- **OPEC_PLUS_KAZAKHSTAN** (config/opec_plus_kazakhstan.yaml): the target by month from 2023-04 and five versions of the
+  compensation plan. Hand-kept, as opec.org refuses automated requests (403): enter a new target after each OPEC+ meeting.
+- **OIL_PRODUCTION_PLAN_VINTAGES**: the Ministry of Energy's plan for 2026 as it fell from 100.5 to 95 mln t, and for 2027.
+- **LPG_PRICE_CAPS** (fetchers/lpg_caps.py): wholesale cap from 2012-08 (29 acts) and retail caps by region (2020-04..2021-02,
+  from 2024-07), read on old.adilet.zan.kz; new orders are found by the site's search.
+- **Not found:** a plan by field, and monthly output by field or exports by route from an official page. САЦ ТЭК compiles both, but
+  only Reuters' retelling is public; they wait for a table from САЦ ТЭК or the Ministry of Energy. Motor fuel caps are not
+  entered: order V1500011165 is shown in its last redaction only.
+- **Two faults of the new year, fixed in the same change.** NBK's base-rate page for 2027 lists the meetings with empty rates, and
+  the site fallback of BASE_RATE failed on them: such rows are skipped. A test of the same fallback read the real date against a
+  page saved in 2026 and failed from 1 January, which would have stopped every run; its date is now fixed.

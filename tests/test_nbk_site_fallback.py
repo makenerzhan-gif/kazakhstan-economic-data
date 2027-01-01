@@ -44,6 +44,13 @@ def test_a_date_written_with_a_space_is_read():
     assert fb.parse_schedule(page) == {"2021-04-27": {"rate": 9.0, "lower": 8.0, "upper": 10.0}}
 
 
+def test_planned_meetings_without_a_decision_are_skipped():
+    """The page of a new year lists its dates with empty rates («22.01.2027*», seen 2027-01-01)."""
+    page = ("<table><tr><th>Дата установления базовой ставки</th><th>Размер</th><th>Коридор</th></tr>"
+            "<tr><td>22.01.2027</td><td>15,50</td><td>14,50 - 16,50</td></tr><tr><td>12.03.2027*</td><td></td><td></td></tr></table>")
+    assert list(fb.parse_schedule(page)) == ["2027-01-22"]
+
+
 def test_year_pages_are_found_from_the_links():
     rubrics = fb.schedule_rubrics(SCHEDULE)
     assert rubrics[2026] == "2365" and rubrics[2015] == "1548" and len(rubrics) == 12
@@ -61,6 +68,12 @@ def test_base_rate_falls_back_to_the_site_when_the_api_does_not_answer(offline, 
         raise preflight.HostUnreachable("data.nationalbank.kz unreachable at the start of the run")
     monkeypatch.setattr(nbk, "_download", down)
     monkeypatch.setattr(nbk, "_load_processed_series", lambda ind: dict(stored))
+
+    class Dec2026(date):                                 # the saved page is the one of 2026
+        @classmethod
+        def today(cls):
+            return cls(2026, 12, 8)
+    monkeypatch.setattr(fb, "date", Dec2026)
     records, manifest = nbk.fetch_base_rate()
     assert records[-1] == {"date": "2026-12-07", "value": 15.75} and {"date": "2026-10-27", "value": 15.75} in records
     assert "schedule" in manifest["dataset_id"] and "HostUnreachable" in manifest["note"]

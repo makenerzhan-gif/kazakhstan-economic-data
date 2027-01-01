@@ -1,0 +1,18 @@
+# The Ministry of Energy's plan for Kazakhstan's oil and condensate output, million tonnes, by the month it was announced.
+# Read by scripts/fetchers/manual_vintages.py, fetch_table (dataset OIL_PRODUCTION_PLAN_VINTAGES). Compiled 2027-01-01.
+# National only: no plan by field is published. The Government's own forecast (ПСЭР) is in GOV_FORECAST_VINTAGES, OIL_MT.
+#   V2026_01  2026 100.5   zonakz.net «Тенгиз и Кашаган ждут ремонта …», December 2026 («с 100,5 млн тонн в начале 2026-го»);
+#                          kt.kz names 99.55 as the first plan, which is the output of 2025 (energo-news.ru 2026-12-17)
+#   V2026_06  2026 98      TASS, angi.ru 2026-06-26
+#   V2026_08  2026 96      Reuters 2026-08-25 (minister Akkenzhenov: limits on КТК)
+#   V2026_12  2026 95      energo-news.ru 2026-12-17 (minister Akkenzhenov; 86.2 in January-November)
+#   V2026_09  2027 96      draft republican budget 2027-2029, streamlinefeed.co.ke 2026-09-17
+#   V2026_11  2027 99      Ministry of Energy in November 2026, zonakz.net as above
+source: "Министерство энергетики РК в передаче Reuters, ТАСС, energo-news.ru, zonakz.net"
+items:
+  - {code: V2026_01.OIL_MT, name: "План добычи нефти и газового конденсата, начало 2026 года, млн тонн", values: {2026: 100.5}}
+  - {code: V2026_06.OIL_MT, name: "План добычи нефти и газового конденсата, июнь 2026 года, млн тонн", values: {2026: 98}}
+  - {code: V2026_08.OIL_MT, name: "План добычи нефти и газового конденсата, август 2026 года, млн тонн", values: {2026: 96}}
+  - {code: V2026_09.OIL_MT, name: "План добычи нефти и газового конденсата, проект бюджета, сентябрь 2026 года, млн тонн", values: {2027: 96}}
+  - {code: V2026_11.OIL_MT, name: "План добычи нефти и газового конденсата, ноябрь 2026 года, млн тонн", values: {2027: 99}}
+  - {code: V2026_12.OIL_MT, name: "Оценка добычи нефти и газового конденсата, декабрь 2026 года, млн тонн", values: {2026: 95}}
