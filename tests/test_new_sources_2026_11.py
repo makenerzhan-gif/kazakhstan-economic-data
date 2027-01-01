@@ -176,6 +176,17 @@ def test_government_forecast_2017_2018_vintages_hold_their_own_numbers():
     assert len(links) == len(set(links))
 
 
+def test_government_forecast_amendments_hold_only_what_they_give():
+    doc = yaml.safe_load((REPO_ROOT / "config" / "gov_forecast_vintages.yaml").read_text(encoding="utf-8"))
+    names = [v["vintage"] for v in doc["vintages"]]
+    assert names == sorted(names)
+    by = {v["vintage"]: v["years"] for v in doc["vintages"]}
+    assert {k: sorted(by[k]) for k in ("2016-09", "2017-10")} == {"2016-09": [2015, 2016], "2017-10": [2016, 2017]}
+    assert by["2016-02"][2016]["gdp_kzt_bn"] == 44166.5 and all(by["2016-02"][y] == {"brent": 30.0} for y in range(2017, 2021))
+    assert by["2019-10"] == {y: {"brent": 55.0} for y in range(2019, 2024)}
+    assert by["2017-04"][2018]["gdp_kzt_bn"] == 54130.3 and by["2019-04"][2024]["gdp_kzt_bn"] == 101268.0
+
+
 def test_nbk_forecast_rounds_and_records():
     doc = yaml.safe_load((REPO_ROOT / "config" / "nbk_forecast_rounds.yaml").read_text(encoding="utf-8"))
     rounds = doc["rounds"]
