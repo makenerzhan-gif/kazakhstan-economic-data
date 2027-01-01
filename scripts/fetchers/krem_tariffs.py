@@ -890,11 +890,13 @@ def build_document_records(docs: list[dict]) -> tuple[list[dict], dict[str, int]
 
 
 def fetch(ds: dict) -> tuple[list[dict], dict]:
+    from fetchers import krem_orders          # it imports this module
     today = date.today()
     stored = _stored()
     days = ds.get("refresh_days", 0)
     last = imf_dims.last_download(SOURCE, ds["id"])
     if days and stored and last and (today - last).days < days and os.environ.get(ENV_FULL) != "1":
+        krem_orders.apply_changes(stored)
         return stored, {"frequency": ds["frequency"], "note": ds.get("note", ""),
                         "warnings": [f"not re-downloaded: last download {last.isoformat()}, refreshed every {days} days"]}
     session = _session()
@@ -954,6 +956,11 @@ def fetch(ds: dict) -> tuple[list[dict], dict]:
         kept_docs = doc_records + [r for r in stored if (m := DOC_CODE.search(r["item_code"])) and m.group(1) not in window]
     records = kept_docs + news_records + elec_records + gas_records
     records.sort(key=lambda r: (r["date"], r["region"], r["item_code"]))
+    try:
+        order_notes = krem_orders.refresh(records, docs)
+    except Exception as exc:  # noqa: BLE001 -- the levels are an addition; the decisions must not fail with them
+        order_notes = [f"orders not read: {type(exc).__name__}: {str(exc)[:200]}"]
+    sized = krem_orders.apply_changes(records)
     raw_store.write_download_manifest(SOURCE, ds["id"], today, {
         "downloaded_at": datetime.now().isoformat(), "source_url": f"{DOCS_URL}?projects={PROJECT}",
         "documents_read": len(docs), "full_listing": bool(full), "document_records": len(doc_records),
@@ -965,6 +972,6 @@ def fetch(ds: dict) -> tuple[list[dict], dict]:
         "frequency": ds["frequency"], "source_url": f"{DOCS_URL}?projects={PROJECT}",
         "dataset_id": "gov.kz krem documents + news; adilet Minenergo price-cap orders",
         "note": ds.get("note", ""),
-        "warnings": [f"records by source: {by_src}",
+        "warnings": [*order_notes, f"decisions sized from their orders: {sized}", f"records by source: {by_src}",
                      f"documents skipped by reason: {dict(sorted(doc_skipped.items()))}",
                      f"news clauses skipped by reason: {dict(sorted(news_skipped.items()))}"]}

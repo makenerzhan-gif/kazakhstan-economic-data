@@ -47,6 +47,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Install tesseract for the scanned tariff orders
+        # scripts/fetchers/krem_orders.py reads the new orders of КРЕМ with it; without it they wait for a later run.
+        continue-on-error: true
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-rus poppler-utils
+
       - name: Fetch the X-13 binary (the one LFS file the run needs)
         # The checkout leaves LFS files as pointers (the archived workbooks are 1 GB). The
         # model_data build needs tools/x13as/x13as_ascii; without it scripts/lib/x13.py downloads
