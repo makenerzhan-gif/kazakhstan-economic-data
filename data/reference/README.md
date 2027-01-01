@@ -107,3 +107,12 @@ Oil loaded at the CPC marine terminal by origin (`date, item_code, tonnes, sourc
 2027-01-01 from the consortium's press releases by `scripts/fetchers/cpc.py` (`parse_shipments`). Totals of 2017-12, 2018-03, 2018-12
 and 2019-12 are quoted in later releases; 2021-10 is the yearly total less the other eleven months. The file is the history of
 CPC_SHIPMENTS_BY_ORIGIN; the fetcher adds any month CPC states again.
+
+## local_budget_programmes.csv, local_budget_reports.csv
+
+Субсидии АПК в местных бюджетах: программы 047 (в городах 044), 050 и 056 по регионам и годам, тыс. тенге, как в отчётах областей об
+исполнении бюджета на gov.kz. 61 пара «регион — год» в 15 регионах, 2014-2025; пропуск означает «отчёт не найден или не читается», а не
+ноль. `budget`: region -- бюджет области с районами, oblast -- только областной бюджет (по этим программам суммы одинаковы);
+`total_spending` -- все расходы из того же отчёта, для сверки со Статистическим бюллетенем; `member` -- файл внутри архива. Сами файлы
+не сохранены, есть ссылка и sha256. Жетісу за 2024 год прочитан глазами со страницы 138 PDF. Читает и пополняет
+`scripts/fetchers/local_budget_programmes.py`; `local_budget_reports.csv` (появится при первом поиске) -- список уже просмотренных файлов.
