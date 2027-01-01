@@ -11,6 +11,7 @@
 # oil_mt (oil and condensate output, Mt; the row was dropped from the 2026-2028 vintage on). The first year of a vintage
 # is the Government's estimate for the current year. Values transcribed 2026-11-07 from the appendices
 # («Приложение 1 к Прогнозу…»); the 2023-08 and 2024-08 vintages from the English DOCX annex.
+# Corrected 2027-01-01: 2017-08, 2018-04 and 2018-10 each held the numbers of the edition before (see UPDATE_LOG).
 
 source: "Министерство национальной экономики РК, Прогноз социально-экономического развития, приложение (основные макроэкономические показатели)"
 base_url: "https://www.gov.kz"
@@ -58,22 +59,25 @@ vintages:
     kind: final           # final = approved in August; stage1 = first-stage draft; amend = mid-year amendment
     approved: "2017-08-29 прот.34"
     gov_kz_record: "26689"
-    appendix: "/uploads/2020/4/10/772560e427e687d22ad000a42bf43bf5_original.323089.pdf"
+    appendix: "/uploads/2020/4/10/d1ab3fd50d5dcc001ae16d5d4143808e_original.322878.pdf"
     years:
-      2017: {gdp_kzt_bn: 49740.6, real_gdp: 102.5, gdp_usd_bn: 150.7, usdkzt: 330.1, brent: 50.0, oil_mt: 81.0, cpi: [6.0, 8.0]}   # estimate
-      2018: {gdp_kzt_bn: 54130.3, real_gdp: 103.1, gdp_usd_bn: 164.0, usdkzt: 330.1, brent: 50.0, oil_mt: 86.0, cpi: [5.0, 7.0]}
-      2019: {gdp_kzt_bn: 58571.9, real_gdp: 103.0, gdp_usd_bn: 177.5, usdkzt: 330.0, brent: 50.0, oil_mt: 87.0, cpi: [4.0, 6.0]}
-      2020: {gdp_kzt_bn: 62558.5, real_gdp: 103.2, gdp_usd_bn: 189.6, usdkzt: 329.9, brent: 50.0, oil_mt: 87.0, cpi: [3.0, 4.0]}
-      2021: {gdp_kzt_bn: 66905.8, real_gdp: 103.3, gdp_usd_bn: 202.7, usdkzt: 330.1, brent: 50.0, oil_mt: 87.0, cpi: [3.0, 4.0]}
-      2022: {gdp_kzt_bn: 71714.9, real_gdp: 103.5, gdp_usd_bn: 217.3, usdkzt: 330.0, brent: 50.0, oil_mt: 87.0, cpi: [3.0, 4.0]}
+      2017: {gdp_kzt_bn: 51855.3, real_gdp: 103.4, gdp_usd_bn: 156.4, usdkzt: 331.6, brent: 50.0, oil_mt: 84.5, cpi: [6.0, 8.0]}   # estimate
+      2018: {gdp_kzt_bn: 55906.2, real_gdp: 103.1, gdp_usd_bn: 164.4, usdkzt: 340.1, brent: 45.0, oil_mt: 86.0, cpi: [5.0, 7.0]}
+      2019: {gdp_kzt_bn: 60800.0, real_gdp: 103.5, gdp_usd_bn: 178.8, usdkzt: 340.0, brent: 45.0, oil_mt: 87.0, cpi: [4.0, 6.0]}
+      2020: {gdp_kzt_bn: 65352.3, real_gdp: 103.9, gdp_usd_bn: 192.2, usdkzt: 340.0, brent: 45.0, oil_mt: 87.3, cpi: [3.0, 4.0]}
+      2021: {gdp_kzt_bn: 70362.3, real_gdp: 104.0, gdp_usd_bn: 206.9, usdkzt: 340.1, brent: 45.0, oil_mt: 87.5, cpi: [3.0, 4.0]}
+      2022: {gdp_kzt_bn: 75875.4, real_gdp: 104.2, gdp_usd_bn: 223.2, usdkzt: 339.9, brent: 45.0, oil_mt: 88.6, cpi: [3.0, 4.0]}
   - vintage: "2018-04"
     title: "ПСЭР 2018–2022"
     kind: amend           # final = approved in August; stage1 = first-stage draft; amend = mid-year amendment
     approved: "2018-04-03 прот.14 изм."
     gov_kz_record: "26689"
+    appendix: "/uploads/2020/4/10/4ffba9293e7d2473699fa147cbe9c441_original.325850.pdf"
+    # Only 2017 and 2018 were revised: the appendix reprints 2019-2022 from the August 2017 vintage and its footnote says
+    # they «будут уточнены в рамках Прогноза социально-экономического развития на 2019-2023 годы».
     years:
-      2017: {gdp_kzt_bn: 51855.3, real_gdp: 103.4, gdp_usd_bn: 156.4, usdkzt: 331.6, brent: 50.0, oil_mt: 84.5, cpi: [6.0, 8.0]}   # estimate
-      2018: {gdp_kzt_bn: 55906.2, real_gdp: 103.1, gdp_usd_bn: 164.4, usdkzt: 340.1, brent: 45.0, oil_mt: 86.0, cpi: [5.0, 7.0]}
+      2017: {gdp_kzt_bn: 52413.4, real_gdp: 104.0, gdp_usd_bn: 160.8, usdkzt: 326.0, brent: 54.4, oil_mt: 86.2, cpi: [6.0, 8.0]}   # estimate
+      2018: {gdp_kzt_bn: 57206.7, real_gdp: 103.8, gdp_usd_bn: 168.3, usdkzt: 339.9, brent: 55.0, oil_mt: 87.0, cpi: [5.0, 7.0]}
       2019: {gdp_kzt_bn: 60800.0, real_gdp: 103.5, gdp_usd_bn: 178.8, usdkzt: 340.0, brent: 45.0, oil_mt: 87.0, cpi: [4.0, 6.0]}
       2020: {gdp_kzt_bn: 65352.3, real_gdp: 103.9, gdp_usd_bn: 192.2, usdkzt: 340.0, brent: 45.0, oil_mt: 87.3, cpi: [3.0, 4.0]}
       2021: {gdp_kzt_bn: 70362.3, real_gdp: 104.0, gdp_usd_bn: 206.9, usdkzt: 340.1, brent: 45.0, oil_mt: 87.5, cpi: [3.0, 4.0]}
@@ -109,14 +113,13 @@ vintages:
     kind: amend           # final = approved in August; stage1 = first-stage draft; amend = mid-year amendment
     approved: "2018-10-09 прот.40 изм."
     gov_kz_record: "26689"
-    appendix: "/uploads/2020/4/10/4ffba9293e7d2473699fa147cbe9c441_original.325850.pdf"
+    appendix: "/uploads/2020/4/8/d5b0600fa6b2897a90a635d40bc92860_original.292653.pdf"
+    # The document is a comparison table of 2018 only (column «Уточнение октябрь 2018 года») with the 2017 actual. It gives no
+    # 2019-2022: footnote «Прогнозные параметры на 2019-2022 годы уточнены в рамках Прогноза ... на 2019-2023 годы» (vintage
+    # 2018-08). Those years are absent here on purpose; do not carry them over from an earlier vintage.
     years:
-      2017: {gdp_kzt_bn: 52413.4, real_gdp: 104.0, gdp_usd_bn: 160.8, usdkzt: 326.0, brent: 54.4, oil_mt: 86.2, cpi: [6.0, 8.0]}   # estimate
-      2018: {gdp_kzt_bn: 57206.7, real_gdp: 103.8, gdp_usd_bn: 168.3, usdkzt: 339.9, brent: 55.0, oil_mt: 87.0, cpi: [5.0, 7.0]}
-      2019: {gdp_kzt_bn: 60800.0, real_gdp: 103.5, gdp_usd_bn: 178.8, usdkzt: 340.0, brent: 45.0, oil_mt: 87.0, cpi: [4.0, 6.0]}
-      2020: {gdp_kzt_bn: 65352.3, real_gdp: 103.9, gdp_usd_bn: 192.2, usdkzt: 340.0, brent: 45.0, oil_mt: 87.3, cpi: [3.0, 4.0]}
-      2021: {gdp_kzt_bn: 70362.3, real_gdp: 104.0, gdp_usd_bn: 206.9, usdkzt: 340.1, brent: 45.0, oil_mt: 87.5, cpi: [3.0, 4.0]}
-      2022: {gdp_kzt_bn: 75875.4, real_gdp: 104.2, gdp_usd_bn: 223.2, usdkzt: 339.9, brent: 45.0, oil_mt: 88.6, cpi: [3.0, 4.0]}
+      2017: {gdp_kzt_bn: 53101.3, real_gdp: 104.1, gdp_usd_bn: 162.9, usdkzt: 326.0, brent: 54.4, oil_mt: 86.2, cpi: [7.1, 7.1]}   # actual («Факт»)
+      2018: {gdp_kzt_bn: 58242.9, real_gdp: 103.8, gdp_usd_bn: 166.4, usdkzt: 350.0, brent: 60.0, oil_mt: 87.0, cpi: [5.0, 7.0]}
   - vintage: "2018-11"
     title: "ПСЭР 2019–2023"
     kind: amend           # final = approved in August; stage1 = first-stage draft; amend = mid-year amendment
