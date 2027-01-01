@@ -1484,3 +1484,15 @@ dataset had miscounted the last two kinds). Every value was read on the pages of
   company holds several tariffs the titles do not tell apart. New dataset KREM_TARIFF_LEVELS: 1 294 levels.
 - New orders are read by the update run (tesseract installed in the workflow, at most 60 files and 7 minutes a run).
 - PITFALL: gov.kz answers 429 to the order PAGES after about 15 requests; the files under /uploads are not limited at one a second.
+
+## 2027-01-01 — exports of Almaty and Shymkent by product for 2023 restored (user: «Да»)
+
+- **The gap:** in 2023 both cities had their total exports but no HS sections and no products. BNS has the lines; our loader withheld them.
+- **Why:** on the sheet 2023 of the export workbook (element 446905) an empty second heading «г. Шымкент» (row 47675) stands right under «г. Алматы»
+  (row 47674). The 4 607 lines of Almaty were counted as Shymkent's, neither city met its published total, and the check dropped both for
+  all 12 months. Nothing wrong was stored.
+- **Fix** (fetchers/bns_trade.py): an empty heading right under a heading with figures is skipped. The lines under it add up to Almaty's
+  total in all 24 columns, and every region of 2023 now verifies. 2023: Almaty 7 137.6, Shymkent 785.9 mln USD.
+- **Restored, nothing else changed:** 264 values per city in each of the two datasets by HS section, 228 in the volumes by product; in
+  REGIONAL_PRODUCT_BALANCE exports, imports and apparent use of both cities.
+- A region whose breakdown is withheld is now a warning of the run, and a test fails if a region lacks it from 2023 on.

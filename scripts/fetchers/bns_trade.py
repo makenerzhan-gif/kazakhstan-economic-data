@@ -129,7 +129,7 @@ class Scan:
 def scan(content: bytes, dictionaries: dict[str, list[dict]], ds: dict) -> Scan:
     """Read every data sheet once. A month whose 6-digit lines do not add up to the published
     national total is left unverified (the group sums are withheld, the published row stays);
-    likewise a region whose lines miss its heading row. Region headings are matched to
+    likewise a region whose lines miss its heading row (fetch() warns of it). Region headings are matched to
     dictionaries/regions.csv -- an unknown one is a structural change."""
     wb = openpyxl.load_workbook(io.BytesIO(content), read_only=True, data_only=True)
     out = Scan()
@@ -147,6 +147,7 @@ def scan(content: bytes, dictionaries: dict[str, list[dict]], ds: dict) -> Scan:
         ws = wb[sheet_name]
         header_row = national_row = None
         region = None
+        under_heading = False                     # the last row read is a region heading with figures
         sums: dict[tuple, dict[int, float]] = defaultdict(lambda: defaultdict(float))
         nat_sums: dict[tuple, dict[int, float]] = defaultdict(lambda: defaultdict(float))
         region_heads: dict[str, tuple] = {}
@@ -172,14 +173,21 @@ def scan(content: bytes, dictionaries: dict[str, list[dict]], ds: dict) -> Scan:
                 code = code.rstrip("*")
             if not code.isdigit():
                 hit = region_of(code)
-                if hit is None and not any(isinstance(v, (int, float)) and not isinstance(v, bool) for v in row[1:]):
+                empty = not any(isinstance(v, (int, float)) and not isinstance(v, bool) for v in row[1:])
+                if hit is None and empty:
                     continue                              # a footnote («*Предварительные данные.»)
+                if empty and under_heading:
+                    # Sheet 2023 of the exports: an empty «г. Шымкент» sits between the heading row of «г. Алматы» and its
+                    # 4 607 lines, and Shymkent's own heading follows them. The lines belong to the heading with figures;
+                    # the check of the lines against it below decides whether that reading holds.
+                    continue
                 if hit is None:
                     _structural(ds, f"sheet {sheet_name!r} row {i + 1}: {code!r} is neither a 6-digit code nor a region",
                                 "a region heading from dictionaries/regions.csv", code)
-                region = hit
+                region, under_heading = hit, not empty
                 region_heads[region] = row
                 continue
+            under_heading = False
             if len(code) != 6:
                 _structural(ds, f"sheet {sheet_name!r} row {i + 1} has a {len(code)}-digit code {code!r}",
                             "a flat 6-digit breakdown (mixed lengths would double-count)", code)
@@ -288,6 +296,17 @@ def _flow_dictionaries(flow: str) -> dict[str, list[dict]]:
     return {n: load_groups(n) for n in sorted(names)}
 
 
+def withheld_regions(sc: Scan, unit: str) -> list[str]:
+    """One warning per region and year whose lines miss the heading row, so that the breakdown is withheld."""
+    months: dict[tuple[str, str], int] = defaultdict(int)
+    for iso, totals in sc.region_total[unit].items():
+        for region in totals:
+            if (iso, region) not in sc.verified_region[unit]:
+                months[(iso[:4], region)] += 1
+    return [f"{region} {year}: the product lines do not add up to the region's published total in {n} month(s); only TOTAL is kept"
+            for (year, region), n in sorted(months.items())]
+
+
 def fetch(ds: dict) -> tuple[list[dict], dict]:
     """ds['flow'] is 'exports' (default) or 'imports', ds['measure'] 'usd' (thousand USD) or
     'tonnes'; ds['by_region'] adds the regions (national rows included)."""
@@ -311,4 +330,5 @@ def fetch(ds: dict) -> tuple[list[dict], dict]:
                    for iso in sorted(by_month) for code, v in by_month[iso].items()]
     element = FLOWS[flow]["element"]
     return records, {"frequency": "monthly", "source_url": _url(flow), "dataset_id": f"{element},measure={ds['measure']}",
-                     "note": ds.get("note", "") + f" Raw file: {origin}.", "warnings": [], "raw_file": origin}
+                     "note": ds.get("note", "") + f" Raw file: {origin}.",
+                     "warnings": withheld_regions(sc, ds["measure"]) if ds.get("by_region") else [], "raw_file": origin}
