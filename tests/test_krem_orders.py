@@ -50,6 +50,12 @@ def test_a_tariff_of_the_text_must_be_named_twice():
     assert ko.read_order("[[DIGITAL]]\nтариф 4 860,33 тенге/Гкал", "WATER")["kind"] is None           # the unit of another service
 
 
+def test_a_year_is_not_a_tariff_and_a_temporary_tariff_is_no_rise():
+    assert ko.read_order("[[DIGITAL]]\nна 2026 тенге/м3, тариф 13,90 тенге/м3", "WATER")["levels"] == [13.9]
+    recs = [_decision(1, "2025-01-01"), _decision(2, "2026-01-01", "TEMP_COMP")]
+    assert ko.changes(recs, {("1", "WATER"): _row("100"), ("2", "WATER"): _row("180")}) == {}
+
+
 def test_an_order_on_two_services_gives_each_the_estimate_headed_with_it():
     two = SEWER + "[[PAGE]]\nТарифная смета на услугу по подаче воды по распределительным сетям\nВсего доходов тыс. тенге 1 000,00\nОбъем услуг тыс. м3 10,00\nТариф тенге/м3 100,00"
     assert ko.read_order(two, "SEWER", False)["level"] == 846.92 and ko.read_order(two, "WATER", False)["level"] == 100.0

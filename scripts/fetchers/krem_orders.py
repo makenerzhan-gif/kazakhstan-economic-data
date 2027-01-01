@@ -184,6 +184,8 @@ def stated_levels(text: str, service: str) -> list[float]:
         if service not in _unit_service(measure):
             continue
         v = _value(figure)
+        if re.fullmatch(r"20[1-3]\d", figure):          # «… на 2026 год …»: a year read as the figure before the unit
+            continue
         if unit == "тенге/1000 м3" and not re.match(r"(?:тыс|1000)", measure, re.I):
             v *= 1000
         if service == "WATER_BULK" and re.match(r"(?:тыс|1000)", measure, re.I):
@@ -453,6 +455,8 @@ def changes(records: list[dict], store: dict | None = None) -> dict[str, tuple[f
                 continue
             gap = (date.fromisoformat(starts) - date.fromisoformat(base[1])).days
             change = 100 * (level / base[4] - 1)
+            if kind == "TEMP_COMP" and change > 0:           # it pays consumers back: a rise means another base
+                continue
             if gap <= MAX_GAP_DAYS and abs(change) <= MAX_CHANGE:
                 out[code] = (round(change, 2), f"{base[4]:g} -> {level:g} ({change:+.1f} %) по приказам")
     return out
