@@ -1342,3 +1342,12 @@ dataset had miscounted the last two kinds). Every value was read on the pages of
 - **Access:** the files are under gov.kz/uploads/, disallowed for robots in robots.txt; the author approved automated reading on 2027-01-02.
   One request a second; the search for last year's reports runs on Mondays.
 - Not read: reports in PDF (Turkestan 2024-2025, Zhetisu 2022; Zhetisu 2024 was read by eye). Files are not archived, the table has links and sha256.
+
+## 2027-01-02 — East Kazakhstan 2025 budget total explained (corrects the entry above)
+
+- The 637.8 against 614.8 bn KZT of LOCAL_BUDGET_AGRI_SUBSIDIES is a difference of definition, not of data. The row «Расходы» of this report
+  (document 958071, a form without the sections I-VI) is all payments: spending, budget loans issued, purchase of financial assets and
+  repayment of loans. REGIONAL_BUDGETS_YTD `EXP` is «Затраты» only.
+- The 22,979.97 mln KZT are: loans issued 8,503.44 (groups 07 and 10), financial assets bought 3,978.99 (group 13), loans repaid 10,497.54
+  (group 16). Less the loans returned (5,030.44) and the assets sold (193.14) the first two give exactly the bulletin's NET_LENDING 3,473.00 and
+  FIN_ASSETS 3,785.84; the other functional groups agree. The values of the three programmes are not affected.

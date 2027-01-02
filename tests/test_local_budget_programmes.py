@@ -98,7 +98,7 @@ def test_total_spending_equals_the_statistical_bulletin():
         if abs(float(r["total_spending"]) / bulletin - 1) > 0.001:
             off.add((r["region"], r["year"]))
     assert checked > 90
-    assert off <= {("VKO", "2025")}  # 637.8 bn KZT in the report, 614.8 in the bulletin
+    assert off <= {("VKO", "2025")}  # its «Расходы» also holds loans issued and repaid and assets bought
 
 
 def test_missing_stage_gives_no_record():
