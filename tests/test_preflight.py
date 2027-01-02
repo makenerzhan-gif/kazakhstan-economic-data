@@ -108,3 +108,77 @@ def test_a_host_that_connects_but_is_slow_to_answer_is_up(net, monkeypatch):
 def test_taldau_and_gov_kz_are_probed():
     """2026-12-23 run 132: both refused connections all run and their 189 series stopped the commit."""
     assert {"data.nationalbank.kz", "taldau.stat.gov.kz", "www.gov.kz"} <= set(preflight.PROBES)
+
+
+def _hanging(monkeypatch, hang):
+    """Hosts for which `hang(url)` is true take the connection and never answer."""
+    calls = []
+
+    def fake(self, method, url, *a, **k):
+        calls.append(url)
+        if hang(url):
+            raise requests.ReadTimeout("read timed out")
+        return _Resp(200)
+    monkeypatch.setattr(preflight, "_original_request", fake)
+    return calls
+
+
+def test_a_host_that_answers_the_probe_and_then_hangs_is_given_up(net, monkeypatch):
+    """Run 149, 2027-01-02: Taldau."""
+    calls = _hanging(monkeypatch, lambda u: "taldau" in u and "/ru" not in u)
+    assert preflight.run({"taldau.example": "https://taldau.example/ru"}) == []
+    for _ in range(preflight.STALL_TRIES):
+        with pytest.raises(requests.ReadTimeout):
+            requests.get("https://taldau.example/data", timeout=120)
+    n = len(calls)
+    for _ in range(40):
+        with pytest.raises(preflight.HostUnreachable) as err:
+            requests.get("https://taldau.example/data", timeout=120)
+    assert len(calls) == n and preflight.is_outage(str(err.value)) and preflight.STALLED_MARKER in str(err.value)
+    assert requests.get("https://other.example/ok").status_code == 200
+
+
+def test_an_answer_in_between_starts_the_count_again_but_the_time_lost_adds_up(net, monkeypatch):
+    clock = [0.0]
+    monkeypatch.setattr(preflight.time, "monotonic", lambda: clock[0])
+    state = {"hang": False}
+
+    def fake(self, method, url, *a, **k):
+        if state["hang"]:
+            clock[0] += 120
+            raise requests.ReadTimeout("read timed out")
+        return _Resp(200)
+    monkeypatch.setattr(preflight, "_original_request", fake)
+    preflight.run({"taldau.example": "https://taldau.example/ru"})
+    for k in range(5):                                            # two timeouts are never in a row here; the fifth makes 600 s
+        state["hang"] = True
+        with pytest.raises(requests.ReadTimeout):
+            requests.get("https://taldau.example/data")
+        state["hang"] = False
+        if k < 4:
+            assert requests.get("https://taldau.example/data").status_code == 200
+    with pytest.raises(preflight.HostUnreachable):
+        requests.get("https://taldau.example/data")
+
+
+def test_a_stalled_host_comes_back_only_with_a_full_answer(net, monkeypatch):
+    state = {"hang": False}
+    _hanging(monkeypatch, lambda u: state["hang"])
+    preflight.run({"taldau.example": "https://taldau.example/ru"})
+    state["hang"] = True
+    for _ in range(preflight.STALL_TRIES):
+        pytest.raises(requests.ReadTimeout, requests.get, "https://taldau.example/data")
+    monkeypatch.setattr(preflight, "RECHECK_SECONDS", 0)
+    with pytest.raises(preflight.HostUnreachable) as err:        # the probe hangs too: still down
+        requests.get("https://taldau.example/data")
+    assert "probed again" in str(err.value)
+    state["hang"] = False
+    assert requests.get("https://taldau.example/data").status_code == 200
+
+
+def test_hosts_that_are_not_probed_keep_their_own_timeouts(net, monkeypatch):
+    calls = _hanging(monkeypatch, lambda u: "slow" in u)
+    preflight.run({"taldau.example": "https://taldau.example/ru"})
+    for _ in range(6):
+        pytest.raises(requests.ReadTimeout, requests.get, "https://slow.example/x")
+    assert sum("slow" in u for u in calls) == 6
