@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import io
+import re
 import sys
 import zipfile
 from pathlib import Path
@@ -72,6 +73,28 @@ def test_zip_names_and_problems():
     assert lbp.unpack(buffer.getvalue(), "zip") == [("отчет/бюджет области.xlsx", b"x")]
     assert lbp.problems({"values": {"INTEREST": {"adjusted": 10.0, "executed": 20.0}}})
     assert not lbp.problems({"values": {"INTEREST": {"adjusted": 2000.0, "executed": 2000.0}}})
+
+
+def test_search_day_is_a_day_of_the_scheduled_run():
+    """Until 2027-01-02 the search was set to Monday, and the scheduled run is on Wednesdays and Saturdays: it would never have run."""
+    workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "update.yml").read_text(encoding="utf-8")
+    days = re.search(r'cron: "\S+ \S+ \S+ \S+ ([\d,]+)"', workflow)[1].split(",")
+    assert (lbp.SEARCH_WEEKDAY + 1) % 7 in {int(d) % 7 for d in days}  # cron counts from Sunday = 0
+
+
+def test_program_that_writes_empty_files_is_passed_over(monkeypatch):
+    def run(command, **kwargs):
+        empty = command[0] == "7z"
+        out = Path(command[3][2:]) if empty else Path(command[command.index("-o") + 1])
+        (out / "бюджет.xlsx").write_bytes(b"" if empty else b"x")
+
+    monkeypatch.setattr(lbp.shutil, "which", lambda name: name if name in ("7z", "unar") else None)
+    monkeypatch.setattr(lbp.Path, "exists", lambda self: False)
+    monkeypatch.setattr(lbp.subprocess, "run", run)
+    assert lbp.unpack(b"rar", "rar") == [("бюджет.xlsx", b"x")]
+    monkeypatch.setattr(lbp.shutil, "which", lambda name: name if name == "7z" else None)
+    with pytest.raises(RuntimeError, match="tried: 7z"):
+        lbp.unpack(b"rar", "rar")
 
 
 def test_stored_table():
