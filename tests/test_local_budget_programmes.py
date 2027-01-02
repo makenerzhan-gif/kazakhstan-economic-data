@@ -99,7 +99,7 @@ def test_program_that_writes_empty_files_is_passed_over(monkeypatch):
 
 def test_stored_table():
     rows = lbp._load(lbp.TABLE)
-    assert len(rows) >= 172 and len({(r["region"], r["year"]) for r in rows}) >= 61
+    assert len(rows) >= 205 and len({(r["region"], r["year"]) for r in rows}) >= 74
     assert len({(r["region"], r["year"], r["programme"]) for r in rows}) == len(rows)
     for r in rows:
         assert r["file_url"].startswith("https://www.gov.kz/uploads/") and len(r["sha256"]) == 64
@@ -109,6 +109,20 @@ def test_stored_table():
     values = {(r["region"], r["year"], r["programme"]): r for r in rows}
     zko = values["ZKO", "2022", "INVESTMENT"]
     assert [zko[s] for s in lbp.STAGES] == ["3604163", "4899872", "4649872", "4443491.9261"]
+
+
+def test_reports_of_the_agriculture_departments():
+    """Karaganda, Kyzylorda and Almaty city: their finance departments print no programmes. Three programmes cannot exceed the
+    region's whole spending on agriculture in the Statistical Bulletin."""
+    agriculture = {(r["region"], r["date"][:4]): float(r["value"]) * 1000 for r in lbp.dims.load_processed("REGIONAL_BUDGETS_YTD")
+                   if r["item_code"] == "EXP.10" and r["date"][5:7] == "12"}
+    paid: dict = {}
+    for r in lbp._load(lbp.TABLE):
+        if "agriculture department" in r["member"]:
+            assert not r["approved"] and not r["total_spending"] and r["budget"] == "oblast"
+            paid[r["region"], r["year"]] = paid.get((r["region"], r["year"]), 0) + float(r["executed"])
+    assert {region for region, _ in paid} == {"KRG", "KZL", "ALA"} and len(paid) == 13
+    assert all(value < agriculture[key] for key, value in paid.items())
 
 
 def test_total_spending_equals_the_statistical_bulletin():
