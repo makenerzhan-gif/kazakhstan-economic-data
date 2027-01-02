@@ -1352,6 +1352,13 @@ dataset had miscounted the last two kinds). Every value was read on the pages of
   (group 16). Less the loans returned (5,030.44) and the assets sold (193.14) the first two give exactly the bulletin's NET_LENDING 3,473.00 and
   FIN_ASSETS 3,785.84; the other functional groups agree. The values of the three programmes are not affected.
 
+## 2027-01-02 — LOCAL_BUDGET_AGRI_SUBSIDIES: the search for new reports could not run
+
+- The search was set to Mondays, while update.yml runs on Wednesdays and Saturdays; it is on Wednesdays now, and a test compares the day with
+  the schedule. No values were affected: the table was filled by hand-started runs.
+- .tar reports (Ulytau, 2026) are read too. .rar reports (Akmola, East Kazakhstan): 7z without its rar codec writes empty files, so the loader now tries bsdtar, 7z, unar and unrar in
+  turn and passes over one that gives empty files; update.yml installs bsdtar and unar.
+
 ## 2027-01-02 — household income and expenditure by decile: units, definitions, 2025, CPI by income group (user: «исправь в конвейере данных»)
 
 - **HH_EXPENDITURE_BOTTOM_TOP_DECILE, 2001-2010 divided by 12 (150 values).** Taldau 704518 states no period for its sums; they were stored

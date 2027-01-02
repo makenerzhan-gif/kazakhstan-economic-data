@@ -54,6 +54,15 @@ jobs:
           sudo apt-get update -q
           sudo apt-get install -y -q tesseract-ocr tesseract-ocr-rus poppler-utils
 
+      - name: Install unpackers for the regions' budget reports
+        # scripts/fetchers/local_budget_programmes.py: some regions publish .rar, which the runner's 7z may not read. One package at a
+        # time: one missing name fails the whole install.
+        continue-on-error: true
+        run: |
+          for pkg in libarchive-tools unar; do
+            sudo apt-get install -y -q "$pkg" > /dev/null 2>&1 || echo "::notice::apt: $pkg not installed"
+          done
+
       - name: Fetch the X-13 binary (the one LFS file the run needs)
         # The checkout leaves LFS files as pointers (the archived workbooks are 1 GB). The
         # model_data build needs tools/x13as/x13as_ascii; without it scripts/lib/x13.py downloads

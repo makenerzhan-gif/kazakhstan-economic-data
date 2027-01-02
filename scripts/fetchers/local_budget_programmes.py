@@ -17,7 +17,7 @@ The year is read from the report itself, never from the document's title: Pavlod
 января 2021 года», holds the report as of 1 January 2022.
 
 Stored: data/reference/local_budget_programmes.csv (the values with the document of each) and
-data/reference/local_budget_reports.csv (every file examined, so a run does not download it again). On Mondays
+data/reference/local_budget_reports.csv (every file examined, so a run does not download it again). On Wednesdays
 a run looks for last year's reports of the regions the table lacks; one request a second.
 
 Two kinds of report: of the region's whole budget («бюджет области», `budget` = region: the oblast with its districts) and
@@ -79,7 +79,7 @@ PROJECTS = {
     "ULT": ("ulytau-finance", "ulytau"), "VKO": ("vko-karzhy", "akimvko"), "AST": ("astana-karzhy", "astana"),
     "ALA": ("almaty-finance-econom", "almaty"), "SHM": ("shymkent-karzhy", "shymkent", "shymkent-maslihat"),
 }
-SEARCH_WEEKDAY = 0  # Monday
+SEARCH_WEEKDAY = 2  # Wednesday: update.yml runs on Wednesdays and Saturdays only
 PAUSE = 1.0  # seconds between requests to gov.kz
 _AS_OF = re.compile(r"(?:на|за)\s+0?1\s*(?:-?о?е)?\s*январ[ья]\s+(20\d\d)|0?1\.0?1\.(20\d\d)")
 _FOR_YEAR = re.compile(r"(?:за|на)\s+(20\d\d)\s*(?:год|г\b)")
@@ -223,6 +223,33 @@ def _zip_name(info: zipfile.ZipInfo) -> str:
         return info.filename
 
 
+def _unpack_with_program(content: bytes, ext: str) -> list[tuple[str, bytes]]:
+    """The files of a rar, 7z or tar archive, from the first program that opens it. 7z without its rar codec writes empty files."""
+    system_tar = Path("C:/Windows/System32/tar.exe")  # libarchive; GNU tar reads neither format
+    programs = [("bsdtar", shutil.which("bsdtar") or (str(system_tar) if system_tar.exists() else None)),
+                *((name, shutil.which(name)) for name in ("7z", "unar", "unrar"))]
+    tried = []
+    for name, tool in programs:
+        if tool is None:
+            continue
+        with tempfile.TemporaryDirectory() as tmp:
+            packed, out = Path(tmp) / f"a.{ext}", Path(tmp) / "out"
+            packed.write_bytes(content)
+            out.mkdir()
+            command = {"bsdtar": [tool, "-xf", str(packed), "-C", str(out)], "7z": [tool, "x", "-y", f"-o{out}", str(packed)],
+                       "unar": [tool, "-q", "-f", "-D", "-o", str(out), str(packed)], "unrar": [tool, "x", "-y", str(packed), f"{out}/"]}[name]
+            try:
+                subprocess.run(command, check=True, capture_output=True, timeout=120)
+            except (subprocess.SubprocessError, OSError):
+                tried.append(name)
+                continue
+            files = [(p.relative_to(out).as_posix(), p.read_bytes()) for p in sorted(out.rglob("*")) if p.is_file()]
+        if files and all(body for _, body in files):
+            return files
+        tried.append(name)
+    raise RuntimeError(f"no program opened the .{ext} archive (tried: {', '.join(tried) or 'none installed'})")
+
+
 def unpack(content: bytes, ext: str) -> list[tuple[str, bytes]]:
     """(name, content) of the workbooks in a document's file: itself, or the members of an archive."""
     if ext in ("xls", "xlsx"):
@@ -231,19 +258,8 @@ def unpack(content: bytes, ext: str) -> list[tuple[str, bytes]]:
     if ext == "zip":
         with zipfile.ZipFile(io.BytesIO(content)) as z:
             return [(n, z.read(i)) for i in z.infolist() if wanted.search(n := _zip_name(i))]
-    if ext in ("rar", "7z"):
-        system_tar = Path("C:/Windows/System32/tar.exe")  # libarchive; GNU tar reads neither format
-        tool = shutil.which("7z") or shutil.which("bsdtar") or (str(system_tar) if system_tar.exists() else None)
-        if tool is None:
-            raise RuntimeError(f"no program to open .{ext} (7z or bsdtar)")
-        with tempfile.TemporaryDirectory() as tmp:
-            packed, out = Path(tmp) / f"a.{ext}", Path(tmp) / "out"
-            packed.write_bytes(content)
-            out.mkdir()
-            command = [tool, "x", "-y", f"-o{out}", str(packed)] if Path(tool).stem == "7z" else [tool, "-xf", str(packed), "-C", str(out)]
-            subprocess.run(command, check=True, capture_output=True, timeout=120)
-            files = sorted(p for p in out.rglob("*") if p.is_file())
-            return [(n, p.read_bytes()) for p in files if wanted.search(n := p.relative_to(out).as_posix())]
+    if ext in ("rar", "7z", "tar"):
+        return [(n, body) for n, body in _unpack_with_program(content, ext) if wanted.search(n)]
     return []
 
 
@@ -353,7 +369,7 @@ def update_table(year: int) -> tuple[list[dict], list[str], list[str]]:
             for file in (doc.get("full_text") or []) + (doc.get("other_files") or []):
                 path = file.get("document") or ""
                 ext, url = path.rsplit(".", 1)[-1].lower(), minfin.GOV_KZ_BASE + path
-                if url in examined or ext not in ("xls", "xlsx", "zip", "rar", "7z") or region in have:
+                if url in examined or ext not in ("xls", "xlsx", "zip", "rar", "7z", "tar") or region in have:
                     continue
                 try:
                     content = minfin._download(path)
