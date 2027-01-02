@@ -336,3 +336,28 @@ def test_stored_records_are_reused_only_when_they_cover_every_issuer(monkeypatch
         kase_ifrs.fetch({**ds, "issuers": {"BTRK": "Байтерек", "FPKR": "ФПК"}})
     with pytest.raises(RuntimeError, match="download"):
         kase_ifrs.fetch({**ds, "fin_data": ["BTRK"]})
+
+
+def test_an_issuer_that_left_kase_keeps_its_stored_statements(monkeypatch):
+    """2027-01-02: KASE answers 403 to the files of FPKR and KZAG, and the whole dataset of eight issuers failed on them."""
+    stored = [{"date": "2021-03-31", "region": "national", "item_code": "FPKR.TOTAL_ASSETS", "item_name": "ФПК: всего", "value": "77.0"},
+              {"date": "2021-03-31", "region": "national", "item_code": "BTRK.TOTAL_ASSETS", "item_name": "Байтерек: всего", "value": "1.0"}]
+    monkeypatch.setattr(kase_ifrs.dims, "load_processed", lambda ds_id: stored)
+    records, _ = _offline_fetch(monkeypatch, 100_000_000.0)
+    out = {(r["item_code"], r["date"]): r["value"] for r in records}
+    assert out[("FPKR.TOTAL_ASSETS", "2021-03-31")] == 77.0 and out[("BTRK.TOTAL_ASSETS", "2026-03-31")] == 100.0
+    assert ("BTRK.TOTAL_ASSETS", "2021-03-31") not in out                       # a listed issuer is read again, not kept
+
+
+def test_a_refusal_is_not_asked_again(monkeypatch):
+    calls = []
+
+    class Refused:
+        status_code = 403
+
+        def raise_for_status(self):
+            raise kase_ifrs.requests.HTTPError("403", response=self)
+    monkeypatch.setattr(kase_ifrs.requests, "get", lambda url, **k: calls.append(url) or Refused())
+    with pytest.raises(kase_ifrs.requests.HTTPError):
+        kase_ifrs._get("https://kase.example/f.xlsx", missing_ok=True)
+    assert len(calls) == 1

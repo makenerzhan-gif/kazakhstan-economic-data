@@ -71,6 +71,9 @@ jobs:
         run: git lfs pull --include "tools/x13as/x13as_ascii"
 
       - name: Run pipeline
+        # 45-60 minutes as a rule. Without a limit of its own a run that hangs holds the next ones in the queue for GitHub's 6 hours,
+        # and is then killed whole; here the steps after it still save the logs and open the issue.
+        timeout-minutes: 180
         env:
           # Populate with `secrets.<NAME>` here if/when any source ends up requiring
           # an API key. Never hardcode a key in this file or in raw data.

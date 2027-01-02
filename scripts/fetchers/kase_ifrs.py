@@ -445,11 +445,19 @@ def _get(url: str, missing_ok: bool = False) -> bytes | None:
                 return None
             r.raise_for_status()
             return r.content
-        except requests.RequestException:  # kase.kz resets connections under load: retry serially
-            if attempt == 3:
-                raise
+        except requests.RequestException as exc:  # kase.kz resets connections under load: retry serially
+            status = exc.response.status_code if exc.response is not None else None
+            if attempt == 3 or (status is not None and 400 <= status < 500 and status != 429):
+                raise                             # a refusal does not change by asking again
             time.sleep(2 ** (attempt + 1))
     raise AssertionError
+
+
+def _stored_issuer(ds_id: str, issuer: str) -> list[dict]:
+    """The stored records of an issuer that left KASE (STATIC_DOCS). Its statements are complete and read, and since 2027-01-02 KASE
+    answers 403 to the files, which failed the whole dataset; they are downloaded only where nothing is stored."""
+    return [{"date": r["date"], "region": r["region"], "item_code": r["item_code"], "item_name": r["item_name"], "value": float(r["value"])}
+            for r in dims.load_processed(ds_id) if r["item_code"].split(".")[0] == issuer]
 
 
 def fetch(ds: dict) -> tuple[list[dict], dict]:
@@ -462,7 +470,10 @@ def fetch(ds: dict) -> tuple[list[dict], dict]:
     names = {c: n for c, n, _ in LINES} | {c: n for c, n, _ in FD_LINES}
     best: dict[tuple[str, str], tuple[str, float]] = {}  # (issuer.line, date) -> (link, value) of the latest statement
     warnings, files = [], 0
+    closed = {i: rows for i in ds["issuers"] if i in STATIC_DOCS for rows in [_stored_issuer(ds["id"], i)] if rows}
     for issuer in ds["issuers"]:
+        if issuer in closed:
+            continue
         for _, link in documents(issuer):
             content = _get(FILE_BASE + link, missing_ok=True)
             if content is None:  # listed but not served (skkzfm3_2013_nb_rus.xlsx)
@@ -508,6 +519,7 @@ def fetch(ds: dict) -> tuple[list[dict], dict]:
     records = [{"date": d, "region": dims.NATIONAL, "item_code": code,
                 "item_name": f"{ds['issuers'][code.split('.')[0]]}: {names[code.split('.', 1)[1]]}, млрд тенге",
                 "value": round(v, 6)} for (code, d), (_, v) in sorted(best.items())]
+    records = sorted(records + [r for rows in closed.values() for r in rows], key=lambda r: (r["item_code"], r["date"]))
     got = {r["item_code"].split(".")[0] for r in records if not r["item_code"].split(".", 1)[1].startswith("FD_")}
     if got != set(ds["issuers"]):
         raise validation.StructuralChangeError(f"kase_ifrs: no balance sheet read for {sorted(set(ds['issuers']) - got)}")

@@ -1389,3 +1389,16 @@ dataset had miscounted the last two kinds). Every value was read on the pages of
 - Where both kinds of report exist the payments agree up to rounding: Atyrau 2022, Shymkent 2019, Kostanay 2023, North Kazakhstan 2025 (050, 056).
 - Atyrau 2021 is from the Kazakh sheet (the Russian one is shifted by a row). The table of Aktobe 2025 prints no year; the department's budget
   for 2025 of 10 December 2025 has the same three sums. Kostanay 2021 exists, but gov.kz answers 500 for the file.
+
+## 2027-01-02 — a source that hangs no longer holds the run; statements of issuers that left KASE (user: «Отмени и сделай PR»)
+
+- **Run 149** was cancelled at 1 h 48 min with nothing committed; a run takes 45 minutes as a rule. By its log, two causes:
+  - Taldau (taldau.stat.gov.kz) answered the probe and then hung on and off. Three regional datasets took 31 minutes and a fourth failed after 6;
+    the next ones were waiting when the run was stopped.
+  - DEVELOPMENT_INSTITUTIONS_BALANCE_SHEETS took 17 minutes and failed: KASE now answers 403 to the statements of FPKR and KZAG.
+- **lib/preflight.py:** a probed host (Taldau, NBK's API, gov.kz) that hangs during the run is given up after 3 read timeouts in a row or 600
+  seconds lost, and its series keep their data. Every 10 minutes it is probed again; only a full answer brings it back. Such failures do
+  not count towards the failure limit, as with a host that is down from the start.
+- **kase_ifrs.py:** the two issuers left KASE, and their statements (2012-2021) are complete: the stored records are kept and no file of
+  theirs is asked for. A refusal (4xx) is not repeated.
+- **update.yml:** the step «Run pipeline» stops after 180 minutes, so the log and the issue are still written and the next run is not held.
