@@ -116,3 +116,13 @@ CPC_SHIPMENTS_BY_ORIGIN; the fetcher adds any month CPC states again.
 `total_spending` -- все расходы из того же отчёта, для сверки со Статистическим бюллетенем; `member` -- файл внутри архива. Сами файлы
 не сохранены, есть ссылка и sha256. Жетісу за 2024 год прочитан глазами со страницы 138 PDF. Читает и пополняет
 `scripts/fetchers/local_budget_programmes.py`; `local_budget_reports.csv` (появится при первом поиске) -- список уже просмотренных файлов.
+
+## bns_group_cpi.csv
+
+Official CPI of the 10 % of the population with the lowest (D01) and the highest (D10) income, with the weights, 2001-2022
+(612 rows; `value_published, unit, source_url, source_location, source_sha256` in every row): BNS «Индексы потребительских цен для
+групп населения с различным уровнем среднедушевых денежных доходов» (stat.gov.kz, listings name=28171 and name=168466), 22 December
+editions. `measure`: `yoy` (December on December), `avg_yoy` (year on year), `to_base` (base year in `unit`), `weight` (% of the group's
+basket). BNS stopped the publication after December 2022. Read 2027-01-02 in the project kz-household-distribution
+(`scripts/extract_official.py`); the files are not archived here. The header of the 2003 edition misprints the year as 2002 (`note`).
+Served as CPI_BY_INCOME_DECILE_DEC, CPI_BY_INCOME_DECILE_AVG and CPI_WEIGHTS_BY_INCOME_DECILE.

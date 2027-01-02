@@ -1351,3 +1351,18 @@ dataset had miscounted the last two kinds). Every value was read on the pages of
 - The 22,979.97 mln KZT are: loans issued 8,503.44 (groups 07 and 10), financial assets bought 3,978.99 (group 13), loans repaid 10,497.54
   (group 16). Less the loans returned (5,030.44) and the assets sold (193.14) the first two give exactly the bulletin's NET_LENDING 3,473.00 and
   FIN_ASSETS 3,785.84; the other functional groups agree. The values of the three programmes are not affected.
+
+## 2027-01-02 — household income and expenditure by decile: units, definitions, 2025, CPI by income group (user: «исправь в конвейере данных»)
+
+- **HH_EXPENDITURE_BOTTOM_TOP_DECILE, 2001-2010 divided by 12 (150 values).** Taldau 704518 states no period for its sums; they were stored
+  as monthly, but up to 2010 they are annual. As monthly the bottom decile would have spent 2.0-2.6 times the country's average income
+  (2010: 99 142 KZT a person against PER_CAPITA_INCOME 39 014); as annual 0.17-0.21 of it, and 0.22 in 2011. This is our inference, BNS does
+  not say it. The 150 lines in the revisions file are this correction, not a revision by BNS. If Taldau changes the period, the fetcher stops.
+- **The same dataset, 2025 added (18 values)** from table 10 of the annual edition 341349; 2022-2024 equal Taldau (enforced).
+- **INCOME_UPPER_BOUND_BY_DECILE, 2022 removed (10 values).** In edition 37365 the means of nine deciles lie outside the printed intervals
+  (D05: mean 59 645, interval 86 451-96 588). The other 20 editions are consistent. Such an edition gives no bounds from now on.
+- **INCOME_SHARE_BY_DECILE, INCOME_MEAN_BY_DECILE: description only.** The "income" is the income used for consumption (edition table 8 / 100,
+  checked for D01 and D10 in 2022-2025), not income before saving.
+- **New, static: CPI_BY_INCOME_DECILE_DEC, CPI_BY_INCOME_DECILE_AVG, CPI_WEIGHTS_BY_INCOME_DECILE**, 2001-2022, from
+  `data/reference/bns_group_cpi.csv`. BNS stopped the publication in 2022.
+- Rebuilt from the archived files, nothing downloaded from BNS. The unified files are rebuilt by the next automated run.

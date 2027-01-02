@@ -54,7 +54,9 @@ def test_every_dataset_has_a_fetcher_and_a_known_layout():
         elif key == "kase_eurobonds":
             assert ds["measure"] in ("clean", "ytm", "spread") and ds["frequency"] == "monthly"
         elif key == "bns_living":
-            assert ds["table"] in ("deciles", "expenditure_tails")
+            assert ds["table"] in ("deciles", "expenditure_tails", "group_cpi")
+            if ds["table"] == "group_cpi":
+                assert ds["measure"] in ("yoy", "avg_yoy", "weight") and ds["frequency"] == "annual"
             if ds["table"] == "deciles":
                 assert ds["kind"] == ds["frequency"] and ds["measure"] in ("share", "mean", "upper")
         elif key == "nbk_debt_schedule":

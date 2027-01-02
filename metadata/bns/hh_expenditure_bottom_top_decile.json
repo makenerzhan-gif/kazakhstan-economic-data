@@ -1,7 +1,7 @@
 {
   "source": "bns",
   "source_url": "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData",
-  "dataset_id": "taldau/704518",
+  "dataset_id": "taldau/704518 + bns/18651 table 10",
   "indicator_id": "HH_EXPENDITURE_BOTTOM_TOP_DECILE",
   "indicator_name": "Money expenditure of the bottom and top income decile, by item",
   "description": "Денежные расходы домашних хозяйств 10% наименее и 10% наиболее обеспеченного населения, по статьям",
@@ -9,13 +9,13 @@
   "unit": "KZT per month per 100 household members",
   "currency": "KZT",
   "geography": "Kazakhstan (national)",
-  "methodology": "Taldau 704518, annual 2001-2024 (food from 2004; 2019 not published there -- left missing). Items D01_* / D10_*: money and consumer expenditure, food, eating out, non-food, services, transfers to other households, taxes, debt repayment. The middle deciles are published for 2024 only and are not taken. 2024 equals the annual edition's table 10.",
+  "methodology": "Taldau 704518, annual 2001-2024 (food from 2004; 2019: the totals of the bottom decile are not published -- left missing); 2025 from table 10 of the annual edition 341349. Taldau gives 2001-2010 as annual sums without saying so: divided by 12 here (2010 as monthly would be 2.5 times the average income for the bottom decile, as annual 0.21; 2011 0.22). Items D01_* / D10_*: money and consumer expenditure, food, eating out, non-food, services, transfers to other households, taxes, debt repayment. The middle deciles are published for 2024 only and are not taken. 2022-2024 equal table 10 of the annual editions (enforced). From the annual editions: 2025 (edition 341349).",
   "publication_date": null,
-  "last_update_date": "2026-12-30",
+  "last_update_date": "2027-01-02",
   "download_date": "2026-12-30",
   "period_start": "2001-12-31",
-  "period_end": "2024-12-31",
+  "period_end": "2025-12-31",
   "next_update_date": null,
   "transformation": "level",
-  "revision_status": "original"
+  "revision_status": "revised"
 }
