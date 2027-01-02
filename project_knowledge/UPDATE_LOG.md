@@ -1373,3 +1373,11 @@ dataset had miscounted the last two kinds). Every value was read on the pages of
 - **New, static: CPI_BY_INCOME_DECILE_DEC, CPI_BY_INCOME_DECILE_AVG, CPI_WEIGHTS_BY_INCOME_DECILE**, 2001-2022, from
   `data/reference/bns_group_cpi.csv`. BNS stopped the publication in 2022.
 - Rebuilt from the archived files, nothing downloaded from BNS. The unified files are rebuilt by the next automated run.
+
+## 2027-01-02 — LOCAL_BUDGET_AGRI_SUBSIDIES: Karaganda, Kyzylorda and Almaty city from the agriculture departments (user: «только по открытым данным»)
+
+- 33 rows, 13 region-years: Karaganda 2020-2024, Kyzylorda 2019-2023, Almaty city 2020, 2022, 2024. The departments' reports on their programmes
+  print plan and payment; the plan is the adjusted budget (West Kazakhstan 2020, where both kinds of report exist, agrees in all six numbers).
+  Read by eye: the formats differ from year to year, so the loader does not search these pages. Now 74 region-years in 18 regions.
+- Corrects the research note of the same day: Almaty's report as of 1 November 2021 does hold the three programmes, its names are broken.
+- Left out: Karaganda 2018, 2019, 2025 (a table that mixes plan and payment) and Kyzylorda 2024, 2025 (no closed year). Nothing for Abai, Ulytau.
