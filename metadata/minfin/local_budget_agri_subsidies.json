@@ -1,0 +1,21 @@
+{
+  "source": "minfin",
+  "source_url": "https://www.gov.kz",
+  "dataset_id": "reports of the regions on the execution of their budgets",
+  "indicator_id": "LOCAL_BUDGET_AGRI_SUBSIDIES",
+  "indicator_name": "Agricultural subsidies in local budgets by region, annual: fertilisers, investment costs, interest rates; plan and execution",
+  "description": "Субсидии АПК из местных бюджетов по регионам за год: удобрения, инвестиционные вложения, ставки вознаграждения; план и исполнение",
+  "frequency": "annual",
+  "unit": "million KZT, full year",
+  "currency": "KZT",
+  "geography": "Kazakhstan (national and regions)",
+  "methodology": "Budget programmes 047 (044 in the cities of republican significance) FERTILISER, 050 INVESTMENT and 056 INTEREST, read from the regions' own reports on the execution of their budgets on gov.kz. Stages: APPROVED, SPECIFIED and ADJUSTED budget, EXECUTED (paid). INCOMPLETE BY CONSTRUCTION: there is no single table, a region-year without a readable report is missing, never zero, so regions must not be summed to a national total. Nothing is there for Karaganda, Kyzylorda, Abai, Ulytau and Almaty city. Astana has no fertiliser programme. 056 appears from 2016. Document of every value: data/reference/local_budget_programmes.csv. The total spending of the reports of a whole region's budget equals the Statistical Bulletin's (REGIONAL_BUDGETS_YTD), except East Kazakhstan 2025 (637.8 against 614.8 bn KZT). Regions with a 2026 report: none yet; added in this run: none.",
+  "publication_date": null,
+  "last_update_date": "2027-01-02",
+  "download_date": "2027-01-02",
+  "period_start": "2014-12-31",
+  "period_end": "2025-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

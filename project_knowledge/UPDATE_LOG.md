@@ -1330,3 +1330,15 @@ dataset had miscounted the last two kinds). Every value was read on the pages of
 - **STATE_VAT_YTD, 2026-04: not published.** Minfin's list goes from «на 1 апреля 2026» (posted 2026-05-05) to «на 1 июня» (2026-07-03), in
   Russian and Kazakh; re-checked 2027-01-02. Left missing in every bulletin series.
 - Nothing is interpolated. Tests: `tests/test_data_gaps_2027_01.py`. The unified files and DATA_CATALOG.md are rebuilt by the next automated run.
+
+## 2027-01-02 — agricultural subsidies in local budgets by region (user: «Делать загрузчик»)
+
+- **LOCAL_BUDGET_AGRI_SUBSIDIES (new, item-level, annual, 667 values).** Programmes 047 fertilisers (044 in the cities), 050 investment costs,
+  056 interest rates: approved, specified, adjusted budget and payment. 61 region-years in 15 regions, 2014-2025, from the regions' own
+  reports on gov.kz. Missing is not zero; do not sum the regions. Nothing for Karaganda, Kyzylorda, Abai, Ulytau, Almaty city.
+- **Checks:** a row needs both the code and the name; the year is read from the file (Pavlodar's document 115003 is titled for 2020 and holds
+  2021); all duplicate reports of one region-year agree; the total spending of the reports of a whole region equals REGIONAL_BUDGETS_YTD
+  within 0.1 %, except East Kazakhstan 2025 (637.8 against 614.8 bn KZT, cause unknown).
+- **Access:** the files are under gov.kz/uploads/, disallowed for robots in robots.txt; the author approved automated reading on 2027-01-02.
+  One request a second; the search for last year's reports runs on Mondays.
+- Not read: reports in PDF (Turkestan 2024-2025, Zhetisu 2022; Zhetisu 2024 was read by eye). Files are not archived, the table has links and sha256.

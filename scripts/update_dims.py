@@ -19,7 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib import dims, metadata, pipeline_logging, revisions, validation  # noqa: E402
 from fetchers import analytics, nbk_deposits, bns_balances, bns_cpi, cisstat, comtrade, cpi_weights, gdp_discrete, krem_tariffs, minfin_quasifiscal, nbk_balance_groups, nbk_records, tariff_jumps, damu, gfss, minfin_regions, neer_import, kase_ifrs, nbk_expectations, nbk_fx, bns_dims, bns_living, bns_resource_use, bns_trade, eia, gravity, imf_dims, kase_dims, kase_eurobonds, kmg, manual_vintages, nbk_cube, nbk_operations, nbk_dims, regional_balance, taldau_dims, wb, world_misc  # noqa: E402
-from fetchers import budget_law, cpc, energy_resources, kgd_nf, krem_orders, lpg_caps, minfin_budget_plan, minfin_execution, minfin_classification, tax_by_industry  # noqa: E402
+from fetchers import budget_law, cpc, energy_resources, kgd_nf, krem_orders, local_budget_programmes, lpg_caps, minfin_budget_plan, minfin_execution, minfin_classification, tax_by_industry  # noqa: E402
 from fetchers import nbk, nbk_dims_fallback  # noqa: E402
 
 # Keyed by a dataset's `fetcher` when it names one, else by its agency.
@@ -40,7 +40,7 @@ AGENCY_FETCHERS = {"bns": bns_dims.fetch, "bns_trade": bns_trade.fetch, "wb": wb
                    "nbk_expectations": nbk_expectations.fetch, "kase_ifrs": kase_ifrs.fetch,
                    "nbk_fx": nbk_fx.fetch, "comtrade": comtrade.fetch,
                    "gfss": gfss.fetch, "neer_import": neer_import.fetch,
-                   "minfin_regions": minfin_regions.fetch,
+                   "local_budget_programmes": local_budget_programmes.fetch, "minfin_regions": minfin_regions.fetch,
                    "cpi_weights": cpi_weights.fetch,
                    "gdp_discrete": gdp_discrete.fetch,
                    "minfin_quasifiscal": minfin_quasifiscal.fetch,

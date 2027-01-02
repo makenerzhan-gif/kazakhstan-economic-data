@@ -4769,6 +4769,16 @@ agencies:
     access_type: xlsx
     protection: none
     endpoints:
+      LOCAL_BUDGET_AGRI_SUBSIDIES:
+        status: partial
+        listing_url: "https://www.gov.kz/api/v1/public/content-manager/documents?projects=eq:<region's page>&title=исполнени"
+        format: xls + xlsx + zip + rar
+        notes: >
+          2027-01-02. Reports of the regions' finance departments on the execution of their budgets, each on the region's own
+          page of gov.kz; no single table, no common format, years missing. Files are under /uploads/, which the robots.txt of
+          www.gov.kz disallows for robots; the repository's author approved automated reading on 2027-01-02, at most one request a
+          second. Terms of use not found. Fetcher: scripts/fetchers/local_budget_programmes.py (searches on Mondays for last
+          year's reports); document of each value: data/reference/local_budget_programmes.csv.
       GOV_REVENUE:
         status: confirmed
         listing_url: "https://www.gov.kz/api/v1/public/content-manager/documents?directions=448"
