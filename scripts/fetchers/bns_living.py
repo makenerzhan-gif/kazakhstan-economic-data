@@ -24,6 +24,10 @@ keyed 2026-06 that no edition confirms, and values differ from the editions in t
 decimal (III quarter 2025, top decile: 24.73 against 24.77). So quarterly Taldau values are
 used only BEFORE the first quarterly edition (2011-Q1 to 2022-Q2), and the overlap with the
 editions is reported in the note of every dataset.
+
+Corrected 2027-01-02: Taldau 704518 gives 2001-2010 as annual sums without saying so (divided by 12
+here); 2025 is read from table 10 of the annual edition; an edition whose mean incomes lie outside
+their own intervals gives no upper bounds; the "income" is the income used for consumption.
 """
 from __future__ import annotations
 
@@ -49,6 +53,8 @@ TALDAU_URL = "https://taldau.stat.gov.kz/ru/NewIndex/GetIndexTreeData"
 FIRST_LISTING_YEAR = 2022
 DECILE_TITLE = "Распределение доходов по 10-процентным"
 POVERTY_TITLE = "Основные показатели бедности"
+EXPENDITURE_TITLE = "Денежные расходы домашних хозяйств, их структура по децильным группам"
+GROUP_CPI_REFERENCE = Path(__file__).resolve().parents[2] / "data" / "reference" / "bns_group_cpi.csv"
 QUARTER_RE = re.compile(r"\b(IV|III|II|I)\s*квартал\w*\s+(\d{4})", re.I)
 YEAR_RE = re.compile(r"^(?:за\s+)?(\d{4})\s*год", re.I)
 QUARTER_NUM = {"i": 1, "ii": 2, "iii": 3, "iv": 4}
@@ -129,6 +135,38 @@ def parse_decile_table(rows: list[list]) -> dict[str, dict[str, float]]:
     return out
 
 
+def decile_bounds_consistent(deciles: dict[str, dict[str, float]]) -> bool:
+    """Every decile's mean lies inside its own interval (false for the 2022 annual edition: nine of ten do not)."""
+    return all(d["lower"] <= d["mean"] <= d["upper"] for d in deciles.values())
+
+
+# the row label of table 10 (its beginning) -> the item names of Taldau 704518
+EXPENDITURE_LABELS = {"Денежные расходы": "MONEY_EXPENDITURE", "Потребительские расходы": "CONSUMER_EXPENDITURE",
+                      "Продовольственные товары": "FOOD", "Питание вне дома": "EATING_OUT",
+                      "Непродовольственные товары": "NONFOOD", "Платные услуги": "SERVICES",
+                      "Материальная помощь": "TRANSFERS_TO_HOUSEHOLDS", "Налоги, платежи": "TAXES_AND_PAYMENTS",
+                      "Погашение кредита": "DEBT_REPAYMENT"}
+
+
+def parse_expenditure_table(rows: list[list]) -> dict[str, float]:
+    """{D01_FOOD: …, D10_FOOD: …} from table 10, the block «Все домашние хозяйства» (the first two number columns)."""
+    hi = next((i for i, r in enumerate(rows) if sum(isinstance(c, str) and "обеспеченного" in c for c in r) >= 2), None)
+    if hi is None:
+        return {}
+    cols = [j for j, c in enumerate(rows[hi]) if isinstance(c, str) and "обеспеченного" in c][:2]
+    if not ("наименее" in rows[hi][cols[0]] and "наиболее" in rows[hi][cols[1]]):
+        return {}
+    out: dict[str, float] = {}
+    for r in rows[hi + 1:]:
+        label = " ".join(str(r[0]).split()) if r and isinstance(r[0], str) else ""
+        name = next((n for start, n in EXPENDITURE_LABELS.items() if label.startswith(start)), None)
+        values = [_number(r[j]) for j in cols] if name else []
+        if name is None or None in values or f"D01_{name}" in out:
+            continue
+        out[f"D01_{name}"], out[f"D10_{name}"] = values
+    return out
+
+
 def parse_poverty_table(rows: list[list]) -> dict[str, float]:
     """National row of «Основные показатели бедности»: depth, severity, gini10, gini20, ratio."""
     hi = next((i for i, r in enumerate(rows) if any(isinstance(c, str) and "Джини" in c for c in r)), None)
@@ -173,10 +211,12 @@ def editions() -> list[dict]:
         period = edition_period([list(r) for r in wb[cover].iter_rows(max_row=30, values_only=True)])
         dec = _find_table(wb, DECILE_TITLE)
         pov = _find_table(wb, POVERTY_TITLE)
+        exp = _find_table(wb, EXPENDITURE_TITLE)
         if period is None or dec is None:
             continue
         rec = {"eid": eid, "kind": period[0], "year": period[1], "sub": period[2],
-               "deciles": parse_decile_table(dec), "poverty": parse_poverty_table(pov) if pov else {}}
+               "deciles": parse_decile_table(dec), "poverty": parse_poverty_table(pov) if pov else {},
+               "expenditure": parse_expenditure_table(exp) if exp else {}}
         if len(rec["deciles"]) != 10:
             raise validation.StructuralChangeError(
                 f"bns/18651 edition {eid}: the decile table parsed to {len(rec['deciles'])} rows, expected 10")
@@ -252,10 +292,16 @@ def fetch_deciles(ds: dict) -> tuple[list[dict], dict]:
     if not eds:
         _structural(f"no {kind} edition of «{DECILE_TITLE}» on {LISTING_URL}")
     values: dict[str, dict[str, float]] = {}
+    unusable = [e for e in eds if measure == "upper" and not decile_bounds_consistent(e["deciles"])]
     for e in eds:
+        if e in unusable:
+            continue
         for code, row in e["deciles"].items():
             values.setdefault(code, {})[period_date(kind, e["year"], e["sub"])] = row[measure]
     note = ds.get("note", "")
+    if unusable:
+        note += (" Left missing because the edition's mean incomes lie outside its own intervals: "
+                 + ", ".join(f"{e['year']}{'Q' + str(e['sub']) if kind == 'quarterly' else ''} (edition {e['eid']})" for e in unusable) + ".")
     if measure == "share":
         hist = taldau_decile_shares(kind)
         first_edition = min(period_date(kind, e["year"], e["sub"]) for e in eds)
@@ -292,8 +338,20 @@ EXPENDITURE_ITEMS = {"545138": "MONEY_EXPENDITURE", "545139": "CONSUMER_EXPENDIT
                      "545199": "TRANSFERS_TO_HOUSEHOLDS", "545205": "TAXES_AND_PAYMENTS", "545210": "DEBT_REPAYMENT"}
 
 
+# Taldau 704518 states no period for its sums. Up to 2010 they are annual, from 2011 monthly: read as monthly, the
+# bottom decile would have spent 2.0-2.6 times the average income of the country in every year 2001-2010
+# (2010: 99 142 KZT a person against PER_CAPITA_INCOME 39 014); divided by 12 it is 0.17-0.21 of it, and 0.22 in 2011.
+LAST_ANNUAL_SUM_YEAR = 2010
+
+
+def monthly_expenditure(values: dict[str, float]) -> dict[str, float]:
+    """One item of Taldau 704518, {date: KZT per month per 100 members}."""
+    return {d: round(v / 12, 2) if int(d[:4]) <= LAST_ANNUAL_SUM_YEAR else v for d, v in values.items()}
+
+
 def fetch_expenditure_tails(ds: dict) -> tuple[list[dict], dict]:
-    """Money expenditure of the bottom (D01) and top (D10) decile by item, Taldau 704518."""
+    """Money expenditure of the bottom (D01) and top (D10) decile by item: Taldau 704518, and table 10 of the annual
+    editions for the years Taldau does not have yet."""
     records = []
     for item, name in EXPENDITURE_ITEMS.items():
         nodes = _taldau("704518", "7", "1", f"741880,741917,808297,{item},{DECILE_ROOT}", "67,749,270,735,838",
@@ -302,17 +360,55 @@ def fetch_expenditure_tails(ds: dict) -> tuple[list[dict], dict]:
             code = DECILE_TERMS.get(str(n.get("id")))
             if code not in ("D01", "D10"):
                 continue                                   # the middle deciles exist for 2024 only
-            for d, v in taldau_values(n, "annual").items():
+            for d, v in monthly_expenditure(taldau_values(n, "annual")).items():
                 records.append({"date": d, "region": dims.NATIONAL, "item_code": f"{code}_{name}",
                                 "item_name": f"{code}: {name.replace('_', ' ').lower()}", "value": v})
     if len({r["item_code"] for r in records}) < 12:
         _structural(f"Taldau 704518 gave only {len({r['item_code'] for r in records})} decile x item series")
-    return records, {"frequency": "annual", "source_url": TALDAU_URL, "dataset_id": "taldau/704518",
-                     "note": ds.get("note", "")}
+    have = {(r["date"], r["item_code"]): r["value"] for r in records}
+    for code in ("D01", "D10"):                            # the source moving to monthly sums must not be divided again
+        old, new = (have.get((f"{y}-12-31", f"{code}_CONSUMER_EXPENDITURE")) for y in (LAST_ANNUAL_SUM_YEAR, LAST_ANNUAL_SUM_YEAR + 1))
+        if old and new and not 0.5 < new / old < 2:
+            _structural(f"Taldau 704518 {code}: consumer expenditure {old} in 2010 and {new} in 2011 per month -- "
+                        "has the source changed the period of the sums of 2001-2010?")
+    added = []
+    for e in editions():
+        if e["kind"] != "annual":
+            continue
+        if len(e["expenditure"]) != 2 * len(EXPENDITURE_ITEMS):
+            _structural(f"edition {e['eid']}: table 10 parsed to {len(e['expenditure'])} values, expected {2 * len(EXPENDITURE_ITEMS)}")
+        d = period_date("annual", e["year"], 12)
+        for item, v in e["expenditure"].items():
+            if (d, item) not in have:
+                records.append({"date": d, "region": dims.NATIONAL, "item_code": item,
+                                "item_name": f"{item[:3]}: {item[4:].replace('_', ' ').lower()}", "value": v})
+                added.append(f"{e['year']} (edition {e['eid']})")
+            elif abs(have[d, item] - v) > 0.5:
+                _structural(f"{item} {d}: {have[d, item]} in Taldau 704518 against {v} in edition {e['eid']}")
+    return records, {"frequency": "annual", "source_url": TALDAU_URL, "dataset_id": "taldau/704518 + bns/18651 table 10",
+                     "note": ds.get("note", "") + (f" From the annual editions: {', '.join(sorted(set(added)))}." if added else "")}
+
+
+def fetch_group_cpi(ds: dict) -> tuple[list[dict], dict]:
+    """CPI of the bottom and top income decile and their weights, 2001-2022, from data/reference/bns_group_cpi.csv
+    (BNS stopped the publication with December 2022; every row there has its file, cell and sha256)."""
+    with GROUP_CPI_REFERENCE.open(encoding="utf-8", newline="") as f:
+        rows = [r for r in csv.DictReader(f) if r["measure"] == ds["measure"]]
+    label = {"TOTAL": "все товары и услуги", "FOOD": "продовольственные товары", "NONFOOD": "непродовольственные товары",
+             "SERVICES": "платные услуги"}
+    records = [{"date": f"{r['year']}-12-31", "region": dims.NATIONAL, "item_code": f"{r['group_code']}_{r['category_code']}",
+                "item_name": f"{int(r['group_code'][1:])}-я децильная группа: {label[r['category_code']]}", "value": float(r["value_published"])}
+               for r in rows]
+    if not records:
+        _structural(f"no rows of measure {ds['measure']!r} in {GROUP_CPI_REFERENCE.name}")
+    return sorted(records, key=lambda r: (r["item_code"], r["date"])), {
+        "frequency": "annual", "source_url": "https://stat.gov.kz/ru/industries/economy/prices/spreadsheets/?name=28171",
+        "dataset_id": "data/reference/bns_group_cpi.csv", "note": ds.get("note", "")}
 
 
 def fetch(ds: dict) -> tuple[list[dict], dict]:
-    return {"deciles": fetch_deciles, "expenditure_tails": fetch_expenditure_tails}[ds["table"]](ds)
+    return {"deciles": fetch_deciles, "expenditure_tails": fetch_expenditure_tails,
+            "group_cpi": fetch_group_cpi}[ds["table"]](ds)
 
 
 # ---------------------------------------------------------------- scalar series (update_bns)

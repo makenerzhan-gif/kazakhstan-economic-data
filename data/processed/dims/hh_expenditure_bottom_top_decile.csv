@@ -1,14 +1,14 @@
 date,region,item_code,item_name,value,transformation
-2008-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,7771425.0,level
-2004-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,2907648.0,level
-2010-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,10228974.0,level
-2002-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,1987029.0,level
-2006-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,4533136.0,level
-2005-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,3486495.0,level
-2009-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,9068952.0,level
-2007-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,5916625.0,level
-2003-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,2506942.0,level
-2001-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,1570083.0,level
+2008-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,647618.75,level
+2004-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,242304.0,level
+2010-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,852414.5,level
+2002-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,165585.75,level
+2006-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,377761.33,level
+2005-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,290541.25,level
+2009-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,755746.0,level
+2007-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,493052.08,level
+2003-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,208911.83,level
+2001-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,130840.25,level
 2017-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,1843934.0,level
 2018-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,2025306.0,level
 2015-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,1540186.0,level
@@ -22,16 +22,16 @@ date,region,item_code,item_name,value,transformation
 2023-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,3655798.0,level
 2021-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,2814008.0,level
 2024-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,3906639.0,level
-2010-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,64149322.0,level
-2002-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,18632940.0,level
-2009-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,51830443.0,level
-2006-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,38384868.0,level
-2005-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,27295368.0,level
-2001-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,16551368.0,level
-2007-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,48547458.0,level
-2003-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,20536351.0,level
-2008-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,53749139.0,level
-2004-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,23289877.0,level
+2010-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,5345776.83,level
+2002-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,1552745.0,level
+2009-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,4319203.58,level
+2006-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,3198739.0,level
+2005-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,2274614.0,level
+2001-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,1379280.67,level
+2007-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,4045621.5,level
+2003-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,1711362.58,level
+2008-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,4479094.92,level
+2004-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,1940823.08,level
 2017-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,11154095.0,level
 2018-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,12482800.0,level
 2015-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,9033734.0,level
@@ -46,16 +46,16 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,13601107.0,level
 2021-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,16935805.0,level
 2024-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,24432034.0,level
-2010-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,9914247.0,level
-2002-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,1946754.0,level
-2009-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,8780510.0,level
-2006-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,4422156.0,level
-2005-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,3389954.0,level
-2001-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,1540079.0,level
-2007-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,5747841.0,level
-2003-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,2437525.0,level
-2008-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,7593767.0,level
-2004-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,2820346.0,level
+2010-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,826187.25,level
+2002-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,162229.5,level
+2009-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,731709.17,level
+2006-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,368513.0,level
+2005-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,282496.17,level
+2001-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,128339.92,level
+2007-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,478986.75,level
+2003-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,203127.08,level
+2008-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,632813.92,level
+2004-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,235028.83,level
 2017-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,1760005.0,level
 2018-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,1957834.0,level
 2015-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,1478357.0,level
@@ -69,16 +69,16 @@ date,region,item_code,item_name,value,transformation
 2023-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,3526696.0,level
 2021-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,2720336.0,level
 2024-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,3802690.0,level
-2008-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,48163447.0,level
-2001-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,15786404.0,level
-2010-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,58502884.0,level
-2009-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,46088011.0,level
-2007-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,43658878.0,level
-2002-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,17484868.0,level
-2006-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,34678508.0,level
-2005-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,24661114.0,level
-2003-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,19128992.0,level
-2004-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,21380147.0,level
+2008-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,4013620.58,level
+2001-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,1315533.67,level
+2010-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,4875240.33,level
+2009-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,3840667.58,level
+2007-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,3638239.83,level
+2002-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,1457072.33,level
+2006-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,2889875.67,level
+2005-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,2055092.83,level
+2003-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,1594082.67,level
+2004-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,1781678.92,level
 2017-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,10013731.0,level
 2018-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,11207867.0,level
 2015-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,8125316.0,level
@@ -93,13 +93,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,12224396.0,level
 2021-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,15259949.0,level
 2024-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,21368925.0,level
-2004-12-31,national,D01_FOOD,D01: food,1571952.0,level
-2010-12-31,national,D01_FOOD,D01: food,5039245.0,level
-2007-12-31,national,D01_FOOD,D01: food,3072628.0,level
-2009-12-31,national,D01_FOOD,D01: food,4612088.0,level
-2005-12-31,national,D01_FOOD,D01: food,1870078.0,level
-2008-12-31,national,D01_FOOD,D01: food,4220611.0,level
-2006-12-31,national,D01_FOOD,D01: food,2436628.0,level
+2004-12-31,national,D01_FOOD,D01: food,130996.0,level
+2010-12-31,national,D01_FOOD,D01: food,419937.08,level
+2007-12-31,national,D01_FOOD,D01: food,256052.33,level
+2009-12-31,national,D01_FOOD,D01: food,384340.67,level
+2005-12-31,national,D01_FOOD,D01: food,155839.83,level
+2008-12-31,national,D01_FOOD,D01: food,351717.58,level
+2006-12-31,national,D01_FOOD,D01: food,203052.33,level
 2017-12-31,national,D01_FOOD,D01: food,1029596.0,level
 2018-12-31,national,D01_FOOD,D01: food,1177789.0,level
 2015-12-31,national,D01_FOOD,D01: food,856172.0,level
@@ -114,13 +114,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D01_FOOD,D01: food,1277405.0,level
 2021-12-31,national,D01_FOOD,D01: food,1679083.0,level
 2024-12-31,national,D01_FOOD,D01: food,2366338.0,level
-2007-12-31,national,D10_FOOD,D10: food,13752646.0,level
-2005-12-31,national,D10_FOOD,D10: food,9182173.0,level
-2008-12-31,national,D10_FOOD,D10: food,17012947.0,level
-2004-12-31,national,D10_FOOD,D10: food,8322714.0,level
-2010-12-31,national,D10_FOOD,D10: food,23695300.0,level
-2006-12-31,national,D10_FOOD,D10: food,10977404.0,level
-2009-12-31,national,D10_FOOD,D10: food,17855728.0,level
+2007-12-31,national,D10_FOOD,D10: food,1146053.83,level
+2005-12-31,national,D10_FOOD,D10: food,765181.08,level
+2008-12-31,national,D10_FOOD,D10: food,1417745.58,level
+2004-12-31,national,D10_FOOD,D10: food,693559.5,level
+2010-12-31,national,D10_FOOD,D10: food,1974608.33,level
+2006-12-31,national,D10_FOOD,D10: food,914783.67,level
+2009-12-31,national,D10_FOOD,D10: food,1487977.33,level
 2017-12-31,national,D10_FOOD,D10: food,4440418.0,level
 2018-12-31,national,D10_FOOD,D10: food,5273791.0,level
 2015-12-31,national,D10_FOOD,D10: food,3378640.0,level
@@ -135,13 +135,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D10_FOOD,D10: food,6143426.0,level
 2021-12-31,national,D10_FOOD,D10: food,7928150.0,level
 2024-12-31,national,D10_FOOD,D10: food,10470272.0,level
-2010-12-31,national,D01_EATING_OUT,D01: eating out,130376.0,level
-2009-12-31,national,D01_EATING_OUT,D01: eating out,98990.0,level
-2008-12-31,national,D01_EATING_OUT,D01: eating out,79640.0,level
-2007-12-31,national,D01_EATING_OUT,D01: eating out,59259.0,level
-2004-12-31,national,D01_EATING_OUT,D01: eating out,21507.0,level
-2006-12-31,national,D01_EATING_OUT,D01: eating out,44032.0,level
-2005-12-31,national,D01_EATING_OUT,D01: eating out,23702.0,level
+2010-12-31,national,D01_EATING_OUT,D01: eating out,10864.67,level
+2009-12-31,national,D01_EATING_OUT,D01: eating out,8249.17,level
+2008-12-31,national,D01_EATING_OUT,D01: eating out,6636.67,level
+2007-12-31,national,D01_EATING_OUT,D01: eating out,4938.25,level
+2004-12-31,national,D01_EATING_OUT,D01: eating out,1792.25,level
+2006-12-31,national,D01_EATING_OUT,D01: eating out,3669.33,level
+2005-12-31,national,D01_EATING_OUT,D01: eating out,1975.17,level
 2017-12-31,national,D01_EATING_OUT,D01: eating out,23057.0,level
 2018-12-31,national,D01_EATING_OUT,D01: eating out,21734.0,level
 2015-12-31,national,D01_EATING_OUT,D01: eating out,20620.0,level
@@ -156,13 +156,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D01_EATING_OUT,D01: eating out,21093.0,level
 2021-12-31,national,D01_EATING_OUT,D01: eating out,13352.0,level
 2024-12-31,national,D01_EATING_OUT,D01: eating out,33553.0,level
-2010-12-31,national,D10_EATING_OUT,D10: eating out,2041874.0,level
-2004-12-31,national,D10_EATING_OUT,D10: eating out,780899.0,level
-2007-12-31,national,D10_EATING_OUT,D10: eating out,1353826.0,level
-2006-12-31,national,D10_EATING_OUT,D10: eating out,1002376.0,level
-2009-12-31,national,D10_EATING_OUT,D10: eating out,1520949.0,level
-2008-12-31,national,D10_EATING_OUT,D10: eating out,1489563.0,level
-2005-12-31,national,D10_EATING_OUT,D10: eating out,861307.0,level
+2010-12-31,national,D10_EATING_OUT,D10: eating out,170156.17,level
+2004-12-31,national,D10_EATING_OUT,D10: eating out,65074.92,level
+2007-12-31,national,D10_EATING_OUT,D10: eating out,112818.83,level
+2006-12-31,national,D10_EATING_OUT,D10: eating out,83531.33,level
+2009-12-31,national,D10_EATING_OUT,D10: eating out,126745.75,level
+2008-12-31,national,D10_EATING_OUT,D10: eating out,124130.25,level
+2005-12-31,national,D10_EATING_OUT,D10: eating out,71775.58,level
 2017-12-31,national,D10_EATING_OUT,D10: eating out,326962.0,level
 2018-12-31,national,D10_EATING_OUT,D10: eating out,358663.0,level
 2015-12-31,national,D10_EATING_OUT,D10: eating out,255869.0,level
@@ -177,16 +177,16 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D10_EATING_OUT,D10: eating out,290926.0,level
 2021-12-31,national,D10_EATING_OUT,D10: eating out,312247.0,level
 2024-12-31,national,D10_EATING_OUT,D10: eating out,723354.0,level
-2005-12-31,national,D01_NONFOOD,D01: nonfood,784688.0,level
-2009-12-31,national,D01_NONFOOD,D01: nonfood,2166518.0,level
-2008-12-31,national,D01_NONFOOD,D01: nonfood,1721171.0,level
-2007-12-31,national,D01_NONFOOD,D01: nonfood,1416092.0,level
-2001-12-31,national,D01_NONFOOD,D01: nonfood,292491.0,level
-2004-12-31,national,D01_NONFOOD,D01: nonfood,662501.0,level
-2006-12-31,national,D01_NONFOOD,D01: nonfood,1033048.0,level
-2002-12-31,national,D01_NONFOOD,D01: nonfood,353408.0,level
-2010-12-31,national,D01_NONFOOD,D01: nonfood,2659636.0,level
-2003-12-31,national,D01_NONFOOD,D01: nonfood,520747.0,level
+2005-12-31,national,D01_NONFOOD,D01: nonfood,65390.67,level
+2009-12-31,national,D01_NONFOOD,D01: nonfood,180543.17,level
+2008-12-31,national,D01_NONFOOD,D01: nonfood,143430.92,level
+2007-12-31,national,D01_NONFOOD,D01: nonfood,118007.67,level
+2001-12-31,national,D01_NONFOOD,D01: nonfood,24374.25,level
+2004-12-31,national,D01_NONFOOD,D01: nonfood,55208.42,level
+2006-12-31,national,D01_NONFOOD,D01: nonfood,86087.33,level
+2002-12-31,national,D01_NONFOOD,D01: nonfood,29450.67,level
+2010-12-31,national,D01_NONFOOD,D01: nonfood,221636.33,level
+2003-12-31,national,D01_NONFOOD,D01: nonfood,43395.58,level
 2017-12-31,national,D01_NONFOOD,D01: nonfood,417323.0,level
 2018-12-31,national,D01_NONFOOD,D01: nonfood,435154.0,level
 2015-12-31,national,D01_NONFOOD,D01: nonfood,341043.0,level
@@ -201,16 +201,16 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D01_NONFOOD,D01: nonfood,458312.0,level
 2021-12-31,national,D01_NONFOOD,D01: nonfood,565183.0,level
 2024-12-31,national,D01_NONFOOD,D01: nonfood,733565.0,level
-2008-12-31,national,D10_NONFOOD,D10: nonfood,17040700.0,level
-2004-12-31,national,D10_NONFOOD,D10: nonfood,7545142.0,level
-2010-12-31,national,D10_NONFOOD,D10: nonfood,18757882.0,level
-2002-12-31,national,D10_NONFOOD,D10: nonfood,5438771.0,level
-2006-12-31,national,D10_NONFOOD,D10: nonfood,14350296.0,level
-2005-12-31,national,D10_NONFOOD,D10: nonfood,8744363.0,level
-2009-12-31,national,D10_NONFOOD,D10: nonfood,15323064.0,level
-2007-12-31,national,D10_NONFOOD,D10: nonfood,17453743.0,level
-2003-12-31,national,D10_NONFOOD,D10: nonfood,6183266.0,level
-2001-12-31,national,D10_NONFOOD,D10: nonfood,4650550.0,level
+2008-12-31,national,D10_NONFOOD,D10: nonfood,1420058.33,level
+2004-12-31,national,D10_NONFOOD,D10: nonfood,628761.83,level
+2010-12-31,national,D10_NONFOOD,D10: nonfood,1563156.83,level
+2002-12-31,national,D10_NONFOOD,D10: nonfood,453230.92,level
+2006-12-31,national,D10_NONFOOD,D10: nonfood,1195858.0,level
+2005-12-31,national,D10_NONFOOD,D10: nonfood,728696.92,level
+2009-12-31,national,D10_NONFOOD,D10: nonfood,1276922.0,level
+2007-12-31,national,D10_NONFOOD,D10: nonfood,1454478.58,level
+2003-12-31,national,D10_NONFOOD,D10: nonfood,515272.17,level
+2001-12-31,national,D10_NONFOOD,D10: nonfood,387545.83,level
 2017-12-31,national,D10_NONFOOD,D10: nonfood,2881599.0,level
 2018-12-31,national,D10_NONFOOD,D10: nonfood,3058325.0,level
 2015-12-31,national,D10_NONFOOD,D10: nonfood,2582023.0,level
@@ -225,16 +225,16 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D10_NONFOOD,D10: nonfood,3281909.0,level
 2021-12-31,national,D10_NONFOOD,D10: nonfood,4610518.0,level
 2024-12-31,national,D10_NONFOOD,D10: nonfood,6260717.0,level
-2010-12-31,national,D01_SERVICES,D01: services,2215366.0,level
-2001-12-31,national,D01_SERVICES,D01: services,239789.0,level
-2007-12-31,national,D01_SERVICES,D01: services,1259121.0,level
-2006-12-31,national,D01_SERVICES,D01: services,952480.0,level
-2003-12-31,national,D01_SERVICES,D01: services,489110.0,level
-2002-12-31,national,D01_SERVICES,D01: services,359109.0,level
-2008-12-31,national,D01_SERVICES,D01: services,1651985.0,level
-2005-12-31,national,D01_SERVICES,D01: services,735188.0,level
-2004-12-31,national,D01_SERVICES,D01: services,585893.0,level
-2009-12-31,national,D01_SERVICES,D01: services,2001904.0,level
+2010-12-31,national,D01_SERVICES,D01: services,184613.83,level
+2001-12-31,national,D01_SERVICES,D01: services,19982.42,level
+2007-12-31,national,D01_SERVICES,D01: services,104926.75,level
+2006-12-31,national,D01_SERVICES,D01: services,79373.33,level
+2003-12-31,national,D01_SERVICES,D01: services,40759.17,level
+2002-12-31,national,D01_SERVICES,D01: services,29925.75,level
+2008-12-31,national,D01_SERVICES,D01: services,137665.42,level
+2005-12-31,national,D01_SERVICES,D01: services,61265.67,level
+2004-12-31,national,D01_SERVICES,D01: services,48824.42,level
+2009-12-31,national,D01_SERVICES,D01: services,166825.33,level
 2017-12-31,national,D01_SERVICES,D01: services,313086.0,level
 2018-12-31,national,D01_SERVICES,D01: services,344891.0,level
 2015-12-31,national,D01_SERVICES,D01: services,281142.0,level
@@ -249,16 +249,16 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D01_SERVICES,D01: services,409548.0,level
 2021-12-31,national,D01_SERVICES,D01: services,476070.0,level
 2024-12-31,national,D01_SERVICES,D01: services,702787.0,level
-2008-12-31,national,D10_SERVICES,D10: services,14109800.0,level
-2001-12-31,national,D10_SERVICES,D10: services,3494773.0,level
-2010-12-31,national,D10_SERVICES,D10: services,16049702.0,level
-2009-12-31,national,D10_SERVICES,D10: services,12909219.0,level
-2007-12-31,national,D10_SERVICES,D10: services,12452489.0,level
-2002-12-31,national,D10_SERVICES,D10: services,3776930.0,level
-2006-12-31,national,D10_SERVICES,D10: services,9350808.0,level
-2005-12-31,national,D10_SERVICES,D10: services,6734578.0,level
-2003-12-31,national,D10_SERVICES,D10: services,4217042.0,level
-2004-12-31,national,D10_SERVICES,D10: services,5512291.0,level
+2008-12-31,national,D10_SERVICES,D10: services,1175816.67,level
+2001-12-31,national,D10_SERVICES,D10: services,291231.08,level
+2010-12-31,national,D10_SERVICES,D10: services,1337475.17,level
+2009-12-31,national,D10_SERVICES,D10: services,1075768.25,level
+2007-12-31,national,D10_SERVICES,D10: services,1037707.42,level
+2002-12-31,national,D10_SERVICES,D10: services,314744.17,level
+2006-12-31,national,D10_SERVICES,D10: services,779234.0,level
+2005-12-31,national,D10_SERVICES,D10: services,561214.83,level
+2003-12-31,national,D10_SERVICES,D10: services,351420.17,level
+2004-12-31,national,D10_SERVICES,D10: services,459357.58,level
 2017-12-31,national,D10_SERVICES,D10: services,2691715.0,level
 2018-12-31,national,D10_SERVICES,D10: services,2875751.0,level
 2015-12-31,national,D10_SERVICES,D10: services,2164653.0,level
@@ -273,13 +273,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D10_SERVICES,D10: services,2799061.0,level
 2021-12-31,national,D10_SERVICES,D10: services,2721281.0,level
 2024-12-31,national,D10_SERVICES,D10: services,4637936.0,level
-2004-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,48540.0,level
-2010-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,202445.0,level
-2008-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,73395.0,level
-2009-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,121252.0,level
-2007-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,87803.0,level
-2005-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,48457.0,level
-2006-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,50964.0,level
+2004-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,4045.0,level
+2010-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,16870.42,level
+2008-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,6116.25,level
+2009-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,10104.33,level
+2007-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,7316.92,level
+2005-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,4038.08,level
+2006-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,4247.0,level
 2017-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,54815.0,level
 2018-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,39533.0,level
 2015-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,37816.0,level
@@ -294,13 +294,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,36667.0,level
 2021-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,30780.0,level
 2024-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,26330.0,level
-2005-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,1238675.0,level
-2007-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,1946863.0,level
-2009-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,2501898.0,level
-2006-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,1671696.0,level
-2008-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,2177208.0,level
-2004-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,1054486.0,level
-2010-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,2538510.0,level
+2005-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,103222.92,level
+2007-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,162238.58,level
+2009-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,208491.5,level
+2006-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,139308.0,level
+2008-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,181434.0,level
+2004-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,87873.83,level
+2010-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,211542.5,level
 2017-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,509395.0,level
 2018-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,503495.0,level
 2015-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,419166.0,level
@@ -315,13 +315,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,534950.0,level
 2021-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,515394.0,level
 2024-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,721340.0,level
-2009-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,8526.0,level
-2008-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,9093.0,level
-2010-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,10549.0,level
-2005-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,6199.0,level
-2004-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,4503.0,level
-2007-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,6961.0,level
-2006-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,3228.0,level
+2009-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,710.5,level
+2008-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,757.75,level
+2010-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,879.08,level
+2005-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,516.58,level
+2004-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,375.25,level
+2007-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,580.08,level
+2006-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,269.0,level
 2017-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,1340.0,level
 2018-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,2012.0,level
 2015-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,1662.0,level
@@ -336,13 +336,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,2250.0,level
 2021-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,2606.0,level
 2024-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,5719.0,level
-2004-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,64345.0,level
-2008-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,90271.0,level
-2005-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,73343.0,level
-2007-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,105614.0,level
-2006-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,58600.0,level
-2010-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,116456.0,level
-2009-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,134138.0,level
+2004-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,5362.08,level
+2008-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,7522.58,level
+2005-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,6111.92,level
+2007-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,8801.17,level
+2006-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,4883.33,level
+2010-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,9704.67,level
+2009-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,11178.17,level
 2017-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,23415.0,level
 2018-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,31118.0,level
 2015-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,25699.0,level
@@ -357,13 +357,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,35924.0,level
 2021-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,29549.0,level
 2024-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,54379.0,level
-2010-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,101733.0,level
-2006-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,56788.0,level
-2009-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,158664.0,level
-2007-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,74020.0,level
-2005-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,41885.0,level
-2004-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,34259.0,level
-2008-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,95170.0,level
+2010-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,8477.75,level
+2006-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,4732.33,level
+2009-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,13222.0,level
+2007-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,6168.33,level
+2005-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,3490.42,level
+2004-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,2854.92,level
+2008-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,7930.83,level
 2017-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,27774.0,level
 2018-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,25927.0,level
 2015-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,22351.0,level
@@ -378,13 +378,13 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,35366.0,level
 2021-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,60286.0,level
 2024-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,71900.0,level
-2004-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,790899.0,level
-2005-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,1322236.0,level
-2010-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,2991472.0,level
-2006-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,1976064.0,level
-2007-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,2836103.0,level
-2009-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,3106396.0,level
-2008-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,3318213.0,level
+2004-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,65908.25,level
+2005-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,110186.33,level
+2010-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,249289.33,level
+2006-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,164672.0,level
+2007-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,236341.92,level
+2009-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,258866.33,level
+2008-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,276517.75,level
 2017-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,607553.0,level
 2018-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,740320.0,level
 2015-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,463553.0,level
@@ -399,3 +399,21 @@ date,region,item_code,item_name,value,transformation
 2019-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,805837.0,level
 2021-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,1130913.0,level
 2024-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,2287390.0,level
+2025-12-31,national,D01_MONEY_EXPENDITURE,D01: money expenditure,4368438.0,level
+2025-12-31,national,D10_MONEY_EXPENDITURE,D10: money expenditure,26300702.0,level
+2025-12-31,national,D01_CONSUMER_EXPENDITURE,D01: consumer expenditure,4216432.0,level
+2025-12-31,national,D10_CONSUMER_EXPENDITURE,D10: consumer expenditure,23070523.0,level
+2025-12-31,national,D01_FOOD,D01: food,2598663.0,level
+2025-12-31,national,D10_FOOD,D10: food,12022257.0,level
+2025-12-31,national,D01_EATING_OUT,D01: eating out,35669.0,level
+2025-12-31,national,D10_EATING_OUT,D10: eating out,731432.0,level
+2025-12-31,national,D01_NONFOOD,D01: nonfood,815119.0,level
+2025-12-31,national,D10_NONFOOD,D10: nonfood,6043685.0,level
+2025-12-31,national,D01_SERVICES,D01: services,802650.0,level
+2025-12-31,national,D10_SERVICES,D10: services,5004581.0,level
+2025-12-31,national,D01_TRANSFERS_TO_HOUSEHOLDS,D01: transfers to households,35718.0,level
+2025-12-31,national,D10_TRANSFERS_TO_HOUSEHOLDS,D10: transfers to households,796800.0,level
+2025-12-31,national,D01_TAXES_AND_PAYMENTS,D01: taxes and payments,3598.0,level
+2025-12-31,national,D10_TAXES_AND_PAYMENTS,D10: taxes and payments,49913.0,level
+2025-12-31,national,D01_DEBT_REPAYMENT,D01: debt repayment,112690.0,level
+2025-12-31,national,D10_DEBT_REPAYMENT,D10: debt repayment,2383466.0,level

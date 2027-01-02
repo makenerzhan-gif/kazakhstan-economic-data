@@ -1,0 +1,21 @@
+{
+  "source": "bns",
+  "source_url": "https://stat.gov.kz/ru/industries/economy/prices/spreadsheets/?name=28171",
+  "dataset_id": "data/reference/bns_group_cpi.csv",
+  "indicator_id": "CPI_WEIGHTS_BY_INCOME_DECILE",
+  "indicator_name": "CPI weights of the bottom and top income decile: food, non-food, services",
+  "description": "Веса ИПЦ 10% населения с наименьшими и 10% с наибольшими доходами: продовольственные, непродовольственные товары, услуги",
+  "frequency": "annual",
+  "unit": "percent of the basket",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "The weights of CPI_BY_INCOME_DECILE_DEC, 2001-2022; FOOD + NONFOOD + SERVICES = 100 for each decile. These are CPI weights, not the survey expenditure shares of HH_EXPENDITURE_BOTTOM_TOP_DECILE.",
+  "publication_date": null,
+  "last_update_date": "2027-01-02",
+  "download_date": "2027-01-02",
+  "period_start": "2001-12-31",
+  "period_end": "2022-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}

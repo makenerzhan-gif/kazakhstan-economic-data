@@ -1,0 +1,21 @@
+{
+  "source": "bns",
+  "source_url": "https://stat.gov.kz/ru/industries/economy/prices/spreadsheets/?name=28171",
+  "dataset_id": "data/reference/bns_group_cpi.csv",
+  "indicator_id": "CPI_BY_INCOME_DECILE_AVG",
+  "indicator_name": "CPI of the bottom and top income decile, year average on year average",
+  "description": "ИПЦ для 10% населения с наименьшими и 10% с наибольшими доходами, январь-декабрь к январю-декабрю предыдущего года",
+  "frequency": "annual",
+  "unit": "January-December of the previous year = 100",
+  "currency": "",
+  "geography": "Kazakhstan (national)",
+  "methodology": "As CPI_BY_INCOME_DECILE_DEC, the whole year against the whole previous year, 2001-2022.",
+  "publication_date": null,
+  "last_update_date": "2027-01-02",
+  "download_date": "2027-01-02",
+  "period_start": "2001-12-31",
+  "period_end": "2022-12-31",
+  "next_update_date": null,
+  "transformation": "level",
+  "revision_status": "original"
+}
