@@ -1381,3 +1381,11 @@ dataset had miscounted the last two kinds). Every value was read on the pages of
   Read by eye: the formats differ from year to year, so the loader does not search these pages. Now 74 region-years in 18 regions.
 - Corrects the research note of the same day: Almaty's report as of 1 November 2021 does hold the three programmes, its names are broken.
 - Left out: Karaganda 2018, 2019, 2025 (a table that mixes plan and payment) and Kyzylorda 2024, 2025 (no closed year). Nothing for Abai, Ulytau.
+
+## 2027-01-02 — LOCAL_BUDGET_AGRI_SUBSIDIES: 12 more region-years from the agriculture departments
+
+- 34 rows: Aktobe 2022, 2023, 2025; Atyrau 2021, 2024; Kostanay 2022; Mangystau 2017-2020; Shymkent 2018 (050 alone), 2021. Now 86 region-years in
+  18 regions. Read by eye; nothing stored before was changed.
+- Where both kinds of report exist the payments agree up to rounding: Atyrau 2022, Shymkent 2019, Kostanay 2023, North Kazakhstan 2025 (050, 056).
+- Atyrau 2021 is from the Kazakh sheet (the Russian one is shifted by a row). The table of Aktobe 2025 prints no year; the department's budget
+  for 2025 of 10 December 2025 has the same three sums. Kostanay 2021 exists, but gov.kz answers 500 for the file.
